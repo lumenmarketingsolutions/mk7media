@@ -5,4 +5,81 @@ Disallow: /sampler
 Disallow: /logos
 Disallow: /admin
 
+User-Agent: GPTBot
+Allow: /
+Disallow: /palettes
+Disallow: /sampler
+Disallow: /logos
+Disallow: /admin
+
+User-Agent: OAI-SearchBot
+Allow: /
+Disallow: /palettes
+Disallow: /sampler
+Disallow: /logos
+Disallow: /admin
+
+User-Agent: ChatGPT-User
+Allow: /
+Disallow: /palettes
+Disallow: /sampler
+Disallow: /logos
+Disallow: /admin
+
+User-Agent: PerplexityBot
+Allow: /
+Disallow: /palettes
+Disallow: /sampler
+Disallow: /logos
+Disallow: /admin
+
+User-Agent: Perplexity-User
+Allow: /
+Disallow: /palettes
+Disallow: /sampler
+Disallow: /logos
+Disallow: /admin
+
+User-Agent: ClaudeBot
+Allow: /
+Disallow: /palettes
+Disallow: /sampler
+Disallow: /logos
+Disallow: /admin
+
+User-Agent: Claude-SearchBot
+Allow: /
+Disallow: /palettes
+Disallow: /sampler
+Disallow: /logos
+Disallow: /admin
+
+User-Agent: Claude-User
+Allow: /
+Disallow: /palettes
+Disallow: /sampler
+Disallow: /logos
+Disallow: /admin
+
+User-Agent: Google-Extended
+Allow: /
+Disallow: /palettes
+Disallow: /sampler
+Disallow: /logos
+Disallow: /admin
+
+User-Agent: Applebot-Extended
+Allow: /
+Disallow: /palettes
+Disallow: /sampler
+Disallow: /logos
+Disallow: /admin
+
+User-Agent: Bingbot
+Allow: /
+Disallow: /palettes
+Disallow: /sampler
+Disallow: /logos
+Disallow: /admin
+
 Sitemap: https://mk7media.com/sitemap.xml
