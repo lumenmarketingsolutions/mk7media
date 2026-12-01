@@ -79,3 +79,29 @@ Claims the owner should double check before publishing. All example numbers in t
 - "A short minimum term is reasonable": opinion, no length stated. Check it fits MK7 contract terms.
 - Describes /tools/meta-ads-budget-calculator as turning target results per month into a monthly and daily budget (matches the tool page). The break-even cost per sale is left to the reader.
 - FAQ answer "You should see real data in the first week" mirrors the /services/paid-ads FAQ.
+
+## google-business-profile-lebanon
+- Verification methods listed (phone/text, email, recorded video, live video call, postcard) are hedged "at the time of writing" and "Google decides which options to offer". Google changes these often; confirm before relying on the list.
+- Video verification tips (one continuous clip: surroundings, signage, interior, proof of management) reflect Google's current on-screen guidance as of 2025. Hedged with "requirements change".
+- "Postcards can be slow or unreliable in Lebanon" is an observation, not a sourced fact. Remove if it does not match your experience.
+- Service area business rule (hide the address if customers do not visit you) is from Google's guidelines for representing your business. Accurate as of 2025.
+- Keyword stuffed business names breaking guidelines and risking suspension: per Google's guidelines. Accurate as of 2025.
+- Review policy (no incentives, no fake reviews, no review gating/selective solicitation): per Google's prohibited and restricted content policy for reviews. Accurate as of 2025.
+- Request access process for a profile someone else owns: described generally, no waiting times given on purpose.
+- Did not state category limits (Google allows one primary plus several additional) or whether posts expire, since both have changed over time.
+- "Sharing a short review link from the dashboard": GBP provides a "Ask for reviews" link. Confirm the label.
+- AI section avoids claiming how AI Overviews/Maps AI pick businesses ("not fully public").
+- Example searches (dentist Jounieh, florist in Achrafieh, sushi Beirut) are illustrations, not clients.
+
+## whatsapp-marketing-lebanon
+- "WhatsApp is where buying happens in Lebanon" is hedged as a general pattern, no stat given.
+- Business app features (profile, catalog, quick replies, greeting/away messages, labels, broadcast lists): true as of 2025.
+- Business app broadcasts only reach contacts who saved your number: long standing WhatsApp behavior; confirm still true. Broadcast list size limit (256) deliberately not stated.
+- Platform pricing "by category (marketing, utility, authentication) and customer's country": Meta moved to per message pricing on 1 July 2025. Hedged "at the time of writing".
+- 24 hour customer service window and approved templates outside it: correct as of 2025.
+- Free messaging window for conversations started from click to WhatsApp ads: Meta has offered a 72 hour free entry point window; the post does not give the number and says "check the current terms".
+- Using the app and the Platform on the same number ("coexistence"): Meta rolled this out in 2025; the post only says Meta "has been adding ways" and to ask the provider.
+- Opt in requirement: per WhatsApp Business Messaging Policy. Meta also caps marketing messages per user across businesses (frequency capping) and has messaging limits by number quality: stated generally.
+- Quality rating, restrictions and bans from blocks/reports: accurate as of 2025.
+- MK7 platform description ("runs through Meta's official WhatsApp platform as an app Meta has approved", reports sales back to pixel, team can keep chatting) mirrors /services/whatsapp-automation copy.
+- Links to /blog/meta-ads-lebanon-guide in addition to the requested links.

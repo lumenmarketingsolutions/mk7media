@@ -9,6 +9,15 @@ import { ServiceBlock, ServiceFaq, ServiceCloser } from "@/components/site/servi
 import { SERVICE_DEFS, getService } from "@/lib/services";
 import { CTA_HREF, CTA_LABEL, SITE } from "@/lib/site";
 
+/* Each service links to its Lebanon landing page (internal linking for "… in Lebanon" searches). */
+const LEBANON: Record<string, { href: string; label: string }> = {
+  seo: { href: "/seo-agency-lebanon", label: "SEO agency in Lebanon" },
+  "paid-ads": { href: "/meta-ads-agency-lebanon", label: "Meta ads agency in Lebanon" },
+  websites: { href: "/website-design-lebanon", label: "Website design in Lebanon" },
+  ecommerce: { href: "/ecommerce-website-lebanon", label: "Ecommerce websites in Lebanon" },
+  "content-social": { href: "/social-media-marketing-lebanon", label: "Social media marketing in Lebanon" },
+};
+
 export function generateStaticParams() {
   return SERVICE_DEFS.map((s) => ({ slug: s.slug }));
 }
@@ -96,6 +105,18 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       {s.blocks.map((b, i) => (
         <ServiceBlock key={i} b={b} />
       ))}
+
+      {LEBANON[s.slug] && (
+        <section className="border-t border-line-soft py-12 md:py-14">
+          <div className="wrap flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+            <p className="text-[17px] tracking-[-0.01em] text-muted">Based in Lebanon? See how we do this for Lebanese businesses.</p>
+            <Link href={LEBANON[s.slug].href} className="group inline-flex items-center gap-2 text-[16px] font-medium tracking-[-0.02em]">
+              {LEBANON[s.slug].label}
+              <span className="text-faint transition-all group-hover:translate-x-0.5 group-hover:text-text">→</span>
+            </Link>
+          </div>
+        </section>
+      )}
 
       <ServiceFaq faqs={s.faqs} />
       <ServiceCloser title={s.closer} />
