@@ -4,12 +4,17 @@ import { SERVICE_DEFS } from "@/lib/services";
 import { getPosts } from "@/lib/blog";
 
 const BASE = "https://mk7media.com";
+// Lebanon landing pages (one per search MK7 already shows up for) and free tools
+const LANDING = ["/seo-agency-lebanon", "/meta-ads-agency-lebanon", "/website-design-lebanon", "/ecommerce-website-lebanon", "/social-media-marketing-lebanon"];
+const TOOLS = ["/tools", "/tools/meta-ads-budget-calculator", "/tools/roas-calculator", "/tools/website-cost-calculator"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
   return [
     { url: `${BASE}/`, lastModified: now, priority: 1 },
     { url: `${BASE}/marketing-agency-lebanon`, lastModified: now, priority: 0.9 },
+    ...LANDING.map((p) => ({ url: `${BASE}${p}`, lastModified: now, priority: 0.9 })),
+    ...TOOLS.map((p) => ({ url: `${BASE}${p}`, lastModified: now, priority: 0.7 })),
     { url: `${BASE}/services`, lastModified: now, priority: 0.9 },
     ...SERVICE_DEFS.map((s) => ({ url: `${BASE}/services/${s.slug}`, lastModified: now, priority: 0.9 })),
     { url: `${BASE}/work`, lastModified: now, priority: 0.8 },

@@ -265,8 +265,28 @@ def _client_ctx():
 SITE_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "site_build")
 
 
+_GZIP_TYPES = (".html", ".css", ".js", ".json", ".svg", ".txt", ".xml", ".webmanifest")
+
+
 def _site_file(rel, status=200):
     from flask import send_from_directory
+    # Text files of the marketing site are sent gzip-compressed when the browser accepts it (faster pages,
+    # better Google page-experience). Only affects site_build/ files; bots, webhooks and proposals are untouched.
+    full = os.path.join(SITE_DIR, rel)
+    if rel.endswith(_GZIP_TYPES) and "gzip" in (request.headers.get("Accept-Encoding") or "") and os.path.isfile(full):
+        import gzip, mimetypes
+        with open(full, "rb") as f:
+            data = f.read()
+        if len(data) > 1024:
+            body = gzip.compress(data, compresslevel=6)
+            mime = mimetypes.guess_type(full)[0] or "application/octet-stream"
+            if mime.startswith("text/") or mime in ("application/javascript", "application/json", "image/svg+xml", "application/xml"):
+                mime += "; charset=utf-8" if "charset" not in mime and not mime.startswith("image/") else ""
+            resp = app.response_class(body, status=status, mimetype=None, content_type=mime)
+            resp.headers["Content-Encoding"] = "gzip"
+            resp.headers["Vary"] = "Accept-Encoding"
+            resp.headers["Cache-Control"] = "public, max-age=300" if rel.endswith(".html") else "public, max-age=86400"
+            return resp
     resp = send_from_directory(SITE_DIR, rel)
     resp.status_code = status
     if rel.endswith(".html"):

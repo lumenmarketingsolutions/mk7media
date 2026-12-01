@@ -16,10 +16,22 @@ const COLS = [
     ],
   },
   {
+    title: "In Lebanon",
+    links: [
+      { label: "SEO agency", href: "/seo-agency-lebanon" },
+      { label: "Meta ads agency", href: "/meta-ads-agency-lebanon" },
+      { label: "Website design", href: "/website-design-lebanon" },
+      { label: "Ecommerce websites", href: "/ecommerce-website-lebanon" },
+      { label: "Social media marketing", href: "/social-media-marketing-lebanon" },
+      { label: "Free marketing tools", href: "/tools" },
+    ],
+  },
+  {
     title: "Connect",
     links: [
       { label: "WhatsApp", href: `https://wa.me/${SITE.whatsapp}` },
-      { label: "Instagram", href: "https://instagram.com/" }, // TODO handle
+      { label: "Instagram", href: `https://instagram.com/${SITE.instagram}` },
+      { label: "Email", href: `mailto:${SITE.email}` },
       { label: "Strategy call", href: CTA_HREF },
     ],
   },
@@ -55,7 +67,7 @@ export function Footer() {
             </Cta>
           </div>
 
-          <div className="mt-24 grid grid-cols-2 gap-x-6 gap-y-12 border-t border-line pt-12 md:grid-cols-[1.4fr_1fr_1fr_1fr]">
+          <div className="mt-24 grid grid-cols-2 gap-x-6 gap-y-12 border-t border-line pt-12 md:grid-cols-[1.4fr_1fr_1fr_1fr_1fr]">
             <div className="col-span-2 md:col-span-1">
               <Logo />
               <p className="mt-4 max-w-[30ch] text-[14px] leading-relaxed text-muted">

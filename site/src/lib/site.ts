@@ -4,8 +4,8 @@ export const SITE = {
   city: "Beirut, Lebanon",
   whatsapp: "96179018107",
   whatsappPretty: "+961 79 018 107",
-  instagram: "", // TODO: handle
-  email: "", // TODO: contact email
+  instagram: "mk7_media_design",
+  email: "mary@mk7media.com",
 };
 
 export type Service = {

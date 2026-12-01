@@ -60,3 +60,22 @@ Claims the owner should double check before publishing. All example numbers in t
 ## General
 - All posts are dated 2026-11-13 as requested.
 - Internal links used only the allowed /services/* paths and /contact. The Meta Lebanon guide mentions the WhatsApp tracking post by name without linking, since /blog paths were not on the allowed list. Add a link once blog URLs are final if you want it.
+
+## how-much-does-seo-cost-in-lebanon
+- No prices or market price ranges are given, on purpose. If you want to add MK7 pricing or "typical" ranges, add them yourself so they match your real quotes.
+- "Google itself warns against anyone who guarantees rankings." Based on Google Search Central's "Do you need an SEO?" guidance ("no one can guarantee a #1 ranking on Google"). Confirm the page still says this.
+- Bulk/cheap link packages "are what Google's spam policies are designed to catch": Google's spam policies list link schemes and buying links. Accurate as of 2025.
+- Timelines (weeks for technical/GBP, a few months for content, six months+ for competitive terms) are general guidance, not promises. Make sure they match what you tell clients on calls (they match the /services/seo FAQ wording).
+- "Google's AI Overviews appear at the top of many search results" (hedged "at the time of writing"). Confirm AI Overviews are shown in Lebanon and for the languages your clients search in.
+- "Some searches now end without a click": widely reported, no stat given.
+- Example locations (Mar Mikhael restaurant, Jounieh dentist) are illustrations, not clients.
+
+## how-to-choose-a-meta-ads-agency-in-lebanon
+- "Meta counts the purchase when the order is placed" for cash on delivery: true for standard pixel/Shopify Meta app behavior; same note as the Shopify post.
+- "Meta Business portfolio (what used to be called Business Manager)": Meta renamed Business Manager to Business portfolio in 2023/24. Confirm current label.
+- "Meta has been removing many detailed targeting options and pushing broader, automated audiences" (hedged "at the time of writing"). Meta removed several detailed targeting options in 2022 and again in 2025, and Advantage+ audience is the default. Confirm wording still fits.
+- Deduplication via matching event name + event ID: correct as of 2025.
+- Recommendation that clients pay Meta directly with their own card: make sure this matches how MK7 actually bills ad spend.
+- "A short minimum term is reasonable": opinion, no length stated. Check it fits MK7 contract terms.
+- Describes /tools/meta-ads-budget-calculator as turning target results per month into a monthly and daily budget (matches the tool page). The break-even cost per sale is left to the reader.
+- FAQ answer "You should see real data in the first week" mirrors the /services/paid-ads FAQ.

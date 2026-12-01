@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { Nav } from "@/components/site/nav";
 import { Cta } from "@/components/site/cta";
 import { HeroDashboard } from "@/components/site/hero-dashboard";
@@ -12,6 +13,9 @@ import { FAQS } from "@/lib/faqs";
 import { Footer } from "@/components/site/footer";
 import { CTA_HREF, CTA_LABEL, SITE } from "@/lib/site";
 
+/* Canonical for the home page (other pages set their own). */
+export const metadata: Metadata = { alternates: { canonical: "/" } };
+
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -25,6 +29,8 @@ const jsonLd = {
       address: { "@type": "PostalAddress", addressLocality: "Beirut", addressCountry: "LB" },
       areaServed: ["LB", "AE", "QA", "SA", "US", "CA", "AM", "AU", "GB", "FR"],
       telephone: `+${SITE.whatsapp}`,
+      email: SITE.email,
+      sameAs: [`https://www.instagram.com/${SITE.instagram}/`],
       foundingDate: "2023",
       knowsAbout: ["Meta Ads", "Google Ads", "Shopify", "WhatsApp automation", "GoHighLevel CRM", "SEO", "AI automation"],
     },
