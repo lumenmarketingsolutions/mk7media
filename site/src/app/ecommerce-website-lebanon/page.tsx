@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title: "Ecommerce Website Agency Lebanon: Shopify Stores",
   description:
     "MK7 Media builds Shopify stores in Lebanon with cash on delivery, WhatsApp orders and full Meta tracking, then runs the ads that bring buyers in, from Beirut.",
-  alternates: { canonical: PATH },
+  alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
 };
 
 const EYEBROW = "Ecommerce · Shopify · Lebanon";

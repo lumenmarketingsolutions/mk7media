@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title: "Meta Ads Agency in Lebanon: Facebook, Instagram",
   description:
     "MK7 Media is a Meta ads agency in Beirut. Facebook and Instagram ads for Lebanese brands, with pixel, Conversions API and WhatsApp sales tracking built in.",
-  alternates: { canonical: PATH },
+  alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
 };
 
 const EYEBROW = "Meta ads · Beirut, Lebanon";

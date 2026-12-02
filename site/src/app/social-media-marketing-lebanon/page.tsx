@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title: "Social Media Marketing in Lebanon: Beirut Agency",
   description:
     "Social media marketing in Lebanon from MK7 Media, a social media agency in Beirut. Reels, ad creative, posting and page management that build a brand and sell.",
-  alternates: { canonical: PATH },
+  alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
 };
 
 const EYEBROW = "Social media · Beirut, Lebanon";

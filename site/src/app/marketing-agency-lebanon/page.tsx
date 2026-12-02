@@ -11,7 +11,10 @@ export const metadata: Metadata = {
   title: "Marketing Agency in Lebanon: Ads, Websites and WhatsApp Sales",
   description:
     "MK7 Media is a digital marketing agency in Beirut, Lebanon. Meta and Google ads, Shopify stores, websites, WhatsApp automation, CRM and SEO for Lebanese brands that want to grow.",
-  alternates: { canonical: "/marketing-agency-lebanon" },
+  alternates: {
+    canonical: "/marketing-agency-lebanon",
+    languages: { en: "/marketing-agency-lebanon", ar: "/ar", "x-default": "/marketing-agency-lebanon" },
+  },
 };
 
 const WHY = [
