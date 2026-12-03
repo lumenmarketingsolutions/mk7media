@@ -11,8 +11,18 @@ export const metadata: Metadata = {
   alternates: { canonical: "/work" },
 };
 
-/* Real numbers from MK7's existing case studies. Client names stay private. */
-const CASES = [
+/* Real numbers from MK7's existing case studies. Client names stay private
+   unless the client agreed to be named (those entries carry a link). */
+type Case = {
+  tag: string;
+  title: string;
+  services: string[];
+  stats: { v: string; l: string }[];
+  line: string;
+  link?: { href: string; label: string };
+};
+
+const CASES: Case[] = [
   {
     tag: "Service business · entering a new market",
     title: "A new market, filled in 82 days.",
@@ -66,6 +76,17 @@ const CASES = [
     ],
     line: "Ads, website and systems installed from zero.",
   },
+  {
+    tag: "Cloud phone platform · DeviceFarm",
+    title: "A standalone site, live in 12 languages.",
+    services: ["Website", "Stripe checkout", "Lead alerts", "SEO"],
+    stats: [
+      { v: "12", l: "Languages" },
+      { v: "2", l: "Search engines indexed" },
+    ],
+    line: "Real Android phones on ARM servers, streamed to the browser for agencies and multi-account teams. We built and launched devicefarm.co with on-site Stripe checkout, Telegram lead alerts and Google and Bing indexing.",
+    link: { href: "https://www.devicefarm.co", label: "Visit devicefarm.co" },
+  },
 ];
 
 export default function Work() {
@@ -98,6 +119,17 @@ export default function Work() {
                   <li key={s}>{s}</li>
                 ))}
               </ul>
+              {c.link && (
+                <a
+                  href={c.link.href}
+                  target="_blank"
+                  rel="noopener"
+                  className="group mt-8 inline-flex items-center gap-2 text-[15px] text-text transition-colors hover:text-brand"
+                >
+                  {c.link.label}
+                  <span aria-hidden className="transition-transform duration-300 group-hover:translate-x-0.5">↗</span>
+                </a>
+              )}
             </FadeUp>
             <FadeUp delay={0.1}>
               <dl className="grid grid-cols-2 gap-px overflow-hidden rounded-[6px] border border-line bg-line">
