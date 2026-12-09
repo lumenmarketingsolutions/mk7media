@@ -11,7 +11,7 @@ import type { Part } from "@/lib/services";
 const PATH = "/social-media-marketing-lebanon";
 
 export const metadata: Metadata = {
-  title: "Social Media Marketing in Lebanon: Beirut Agency",
+  title: "Social Media Agency in Lebanon: Social Media Marketing in Beirut",
   description:
     "Social media marketing in Lebanon from MK7 Media, a social media agency in Beirut. Reels, ad creative, posting and page management that build a brand and sell.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
@@ -72,6 +72,10 @@ const FAQ = [
   {
     q: "How much does social media management cost in Lebanon?",
     a: "It depends on how much content you need each month, whether we shoot it, and whether page management and ad creative are included. Book a free strategy call and we will recommend a plan and give you an honest quote.",
+  },
+  {
+    q: "Do you offer social media management packages?",
+    a: "Yes. Social media management can cover content planning, Reels and posts, publishing, community replies and ad creative. We build the package around how often you want to post and which platforms matter for your business, then quote it on a free strategy call.",
   },
   {
     q: "Do you make organic content or ad creative?",

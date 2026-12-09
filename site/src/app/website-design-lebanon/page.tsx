@@ -11,7 +11,7 @@ import type { Part } from "@/lib/services";
 const PATH = "/website-design-lebanon";
 
 export const metadata: Metadata = {
-  title: "Website Design in Lebanon: Web Design Company",
+  title: "Website Design in Lebanon: Website Development in Beirut",
   description:
     "Website design in Lebanon by MK7 Media, a web design company in Beirut. Fast, mobile first sites, Shopify stores and web apps built to bring in leads and sales.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },

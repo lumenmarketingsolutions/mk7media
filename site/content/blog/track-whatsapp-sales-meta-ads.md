@@ -1,5 +1,5 @@
 ---
-title: "How to track WhatsApp sales back to your Meta ads"
+title: "How to track WhatsApp sales from Meta ads (step-by-step, 2026)"
 description: "Learn how to connect WhatsApp sales to the Meta ads that started them, using click IDs and the Conversions API, so you can see which ads really sell."
 date: "2026-11-13"
 category: "WhatsApp"

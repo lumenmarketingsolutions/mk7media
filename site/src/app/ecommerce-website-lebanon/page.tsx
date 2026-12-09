@@ -11,7 +11,7 @@ import type { Part } from "@/lib/services";
 const PATH = "/ecommerce-website-lebanon";
 
 export const metadata: Metadata = {
-  title: "Ecommerce Website Agency Lebanon: Shopify Stores",
+  title: "Ecommerce Website Development in Lebanon: Shopify Store Agency",
   description:
     "MK7 Media builds Shopify stores in Lebanon with cash on delivery, WhatsApp orders and full Meta tracking, then runs the ads that bring buyers in, from Beirut.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },

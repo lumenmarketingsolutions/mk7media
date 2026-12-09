@@ -11,9 +11,9 @@ import type { Part } from "@/lib/services";
 const PATH = "/google-ads-agency-lebanon";
 
 export const metadata: Metadata = {
-  title: "Google Ads Agency in Lebanon: Search, Shopping and YouTube Ads",
+  title: "Google Ads Agency in Lebanon: PPC Management for Search and YouTube",
   description:
-    "Google Ads management in Lebanon from MK7 Media in Beirut. Search, Shopping, Performance Max and YouTube campaigns with conversion tracking built around sales.",
+    "Google Ads and pay-per-click (PPC) management in Lebanon from MK7 Media in Beirut. Search, Shopping, Performance Max and YouTube campaigns with tracking built around sales.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
 };
 
