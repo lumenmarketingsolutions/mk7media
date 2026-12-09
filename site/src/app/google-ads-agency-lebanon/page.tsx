@@ -1,0 +1,296 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Shell } from "@/components/site/shell";
+import { RevealHeading, FadeUp } from "@/components/site/reveal";
+import { Cta } from "@/components/site/cta";
+import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
+import type { Part } from "@/lib/services";
+
+/* Landing page for "google ads agency lebanon" searches. */
+
+const PATH = "/google-ads-agency-lebanon";
+
+export const metadata: Metadata = {
+  title: "Google Ads Agency in Lebanon: Search, Shopping and YouTube Ads",
+  description:
+    "Google Ads management in Lebanon from MK7 Media in Beirut. Search, Shopping, Performance Max and YouTube campaigns with conversion tracking built around sales.",
+  alternates: { canonical: PATH },
+};
+
+const EYEBROW = "Google Ads · Beirut, Lebanon";
+const LEDE =
+  "Google Ads management in Lebanon for businesses that want to show up the moment someone searches for what they sell, and pay only for clicks that can turn into customers.";
+const PRICING =
+  "There is no fixed Google Ads package that fits every business. Your ad budget is paid to Google, and our management depends on how many campaigns, products and markets you run. On a free strategy call we look at your account or your plans, then give you a clear scope and a quote before anything starts.";
+const H = {
+  h1: ["Google Ads agency", { t: "in Lebanon.", accent: true }],
+  intro: ["People search.", "You show up."],
+  get: ["What our Google Ads", "management", { t: "includes.", accent: true }],
+  steps: ["How we", { t: "work.", accent: true }],
+  pricing: ["Google Ads pricing", "in Lebanon."],
+  faq: ["Google Ads in Lebanon,", { t: "answered.", accent: true }],
+  closer: ["Let's get you", { t: "in front of buyers.", accent: true }],
+} satisfies Record<string, Part[]>;
+
+const INTRO = [
+  "Someone in Lebanon who types \"furniture store Beirut\" or \"best dentist in Jounieh\" into Google is ready to act. Google Ads puts your business at the top of that page, on YouTube and across Google Shopping, at the moment the buyer is looking.",
+  "MK7 Media is a digital marketing agency in Beirut that runs Google Ads around sales, not clicks. We set up conversion tracking first, build campaigns around the searches that bring buyers, and report what each campaign returned, so every dollar you give Google has a job.",
+];
+
+const GET = [
+  {
+    n: "Search campaigns",
+    l: "Ads on the Google results page for the exact searches your buyers use, with keyword research, negative keywords and ad copy that matches what people are looking for.",
+  },
+  {
+    n: "Shopping and Performance Max",
+    l: "For online stores: your products with photos and prices on Google Shopping, YouTube and across Google, fed from your product catalog.",
+  },
+  {
+    n: "YouTube ads",
+    l: "Video ads in front of the right audience in Lebanon and the Gulf, for launches, brand awareness and retargeting people who visited your site.",
+  },
+  {
+    n: "Conversion tracking",
+    l: "Google tags and conversion events set up properly, including WhatsApp clicks, calls and purchases, so Google optimises for real customers.",
+  },
+  {
+    n: "Monthly reporting in plain words",
+    l: "What you spent, what it brought in and what we change next. No jargon, just the numbers that matter for your business.",
+  },
+];
+
+const STEPS = [
+  { n: "Audit", l: "We review your account or your plans, your competitors and the searches that bring buyers in your market." },
+  { n: "Track first", l: "Conversion tracking goes in before money is spent, so every campaign is judged on results." },
+  { n: "Launch and test", l: "Campaigns go live with clear budgets, and we test keywords, ads and landing pages to find what converts." },
+  { n: "Scale and report", l: "We move budget to what works, cut what does not, and send a short report every month." },
+];
+
+const FAQ = [
+  {
+    q: "How much does Google Ads cost in Lebanon?",
+    a: "You set the ad budget, which is paid directly to Google, and you can start small. Our management fee depends on the size of the account. Book a free strategy call and we will scope it before you commit.",
+  },
+  {
+    q: "Google Ads or Meta ads: which is better?",
+    a: "Google Ads catches people who are already searching for what you sell. Meta ads on Facebook and Instagram create demand by showing your product to people who match your buyers. Many businesses use both, and we help you decide where to start.",
+  },
+  {
+    q: "How fast do Google Ads bring results?",
+    a: "Ads can bring visits and enquiries in the first days. The first weeks are for learning which searches and ads convert, then results improve as we optimise.",
+  },
+  {
+    q: "Can you run ads for customers outside Lebanon?",
+    a: "Yes. We run campaigns for Lebanon, the Gulf and other markets, in English, Arabic or French.",
+  },
+  {
+    q: "Do I need a new website for Google Ads?",
+    a: "Not always. The page people land on has to load fast and make it easy to buy or contact you. If it does not, we can build a landing page that converts.",
+  },
+  {
+    q: "Can you take over an existing Google Ads account?",
+    a: "Yes. We audit what is running, keep what works, fix the tracking and restructure what wastes budget.",
+  },
+];
+
+const SVC = {
+  name: "Google Ads management in Lebanon",
+  type: "Pay-per-click advertising",
+  description: "Google Search, Shopping, Performance Max and YouTube ads with conversion tracking for businesses in Lebanon.",
+  crumb: "Google Ads agency in Lebanon",
+};
+
+const LINKS = [
+  { href: "/meta-ads-agency-lebanon", n: "Meta ads agency in Lebanon", l: "Facebook and Instagram ads that create demand." },
+  { href: "/services/paid-ads", n: "Paid ads", l: "How we run Meta, Google, YouTube and TikTok ads." },
+  { href: "/tools/roas-calculator", n: "ROAS calculator", l: "Work out your break-even ROAS before you spend." },
+  { href: "/seo-agency-lebanon", n: "SEO company in Lebanon", l: "Rank on Google without paying for every click." },
+  { href: "/website-design-lebanon", n: "Website design in Lebanon", l: "Landing pages that turn clicks into customers." },
+  { href: "/work", n: "Our work", l: "Results from MK7 clients." },
+];
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": `${SITE.url}${PATH}#service`,
+      name: SVC.name,
+      serviceType: SVC.type,
+      description: SVC.description,
+      url: `${SITE.url}${PATH}`,
+      provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
+      areaServed: { "@type": "Country", name: "Lebanon" },
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
+        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` },
+      ],
+    },
+  ],
+};
+
+export default function GoogleAdsAgencyLebanon() {
+  return (
+    <Shell>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+
+      <section className="pt-32 pb-12 md:pt-44 md:pb-16">
+        <div className="wrap">
+          <FadeUp instant>
+            <p className="eyebrow">{EYEBROW}</p>
+          </FadeUp>
+          <RevealHeading as="h1" onView={false} delay={0.1} className="h-display mt-5 max-w-[15ch]" parts={H.h1} />
+          <FadeUp instant delay={0.4}>
+            <p className="lede mt-6 max-w-[48ch]">
+              {LEDE}
+            </p>
+          </FadeUp>
+          <FadeUp instant delay={0.55} className="mt-10 w-full max-w-[340px] md:w-auto md:max-w-none">
+            <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
+              {CTA_LABEL}
+            </Cta>
+          </FadeUp>
+        </div>
+      </section>
+
+      {/* INTRO */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              {H.intro[0]} <span className="text-brand">{H.intro[1]}</span>
+            </h2>
+          </FadeUp>
+          <div className="space-y-5">
+            {INTRO.map((p) => (
+              <FadeUp key={p.slice(0, 24)}>
+                <p className="text-[16.5px] leading-relaxed text-muted">{p}</p>
+              </FadeUp>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* WHAT YOU GET */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap">
+          <RevealHeading as="h2" className="h-section max-w-[18ch]" parts={H.get} />
+          <div className="mt-14 grid gap-px overflow-hidden rounded-[6px] border border-line bg-line sm:grid-cols-2 md:mt-20">
+            {GET.map((b, i) => (
+              <FadeUp key={b.n} delay={i * 0.06} className="bg-bg">
+                <div className="h-full p-7 md:p-10">
+                  <p className="font-mono text-[12px] text-brand">{String(i + 1).padStart(2, "0")}</p>
+                  <h3 className="mt-10 text-[22px] font-semibold tracking-[-0.03em] md:text-[26px]">{b.n}</h3>
+                  <p className="mt-3 max-w-[42ch] text-[15px] leading-relaxed text-muted">{b.l}</p>
+                </div>
+              </FadeUp>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* HOW WE WORK */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap">
+          <RevealHeading as="h2" className="h-section max-w-[18ch]" parts={H.steps} />
+          <ol className="mt-12 grid gap-8 sm:grid-cols-2 md:mt-16 lg:grid-cols-4">
+            {STEPS.map((s, i) => (
+              <FadeUp key={s.n} delay={i * 0.06}>
+                <li className="border-t border-line pt-6">
+                  <p className="font-mono text-[12px] text-brand">Step {i + 1}</p>
+                  <h3 className="mt-4 text-[19px] font-semibold tracking-[-0.025em] md:text-[21px]">{s.n}</h3>
+                  <p className="mt-2 text-[15px] leading-relaxed text-muted">{s.l}</p>
+                </li>
+              </FadeUp>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* PRICING */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              {H.pricing[0]} <span className="text-brand">{H.pricing[1]}</span>
+            </h2>
+          </FadeUp>
+          <div>
+            <FadeUp>
+              <p className="text-[16.5px] leading-relaxed text-muted">
+                {PRICING}
+              </p>
+            </FadeUp>
+            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
+              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
+                {CTA_LABEL}
+              </Cta>
+            </FadeUp>
+          </div>
+        </div>
+      </section>
+
+      {/* FAQ */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap max-w-3xl">
+          <RevealHeading as="h2" className="h-section" parts={H.faq} />
+          <div className="mt-12 divide-y divide-line border-y border-line">
+            {FAQ.map((f) => (
+              <FadeUp key={f.q}>
+                <div className="py-7">
+                  <h3 className="text-[18px] font-semibold tracking-[-0.02em] md:text-[20px]">{f.q}</h3>
+                  <p className="mt-3 text-[15.5px] leading-relaxed text-muted">{f.a}</p>
+                </div>
+              </FadeUp>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* RELATED */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              Keep <span className="text-brand">reading.</span>
+            </h2>
+          </FadeUp>
+          <ul>
+            {LINKS.map((s, i) => (
+              <FadeUp key={s.href} delay={i * 0.04}>
+                <li className="border-t border-line first:border-t-0 md:first:border-t">
+                  <Link href={s.href} className="group flex items-center justify-between gap-5 py-6">
+                    <span>
+                      <span className="block text-[19px] font-semibold tracking-[-0.025em] md:text-[22px]">{s.n}</span>
+                      <span className="mt-1 block text-[14.5px] leading-relaxed text-muted">{s.l}</span>
+                    </span>
+                    <span className="text-faint transition-all duration-300 group-hover:translate-x-1 group-hover:text-text">→</span>
+                  </Link>
+                </li>
+              </FadeUp>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="section-tight border-t border-line-soft">
+        <div className="wrap flex flex-col items-center text-center">
+          <RevealHeading className="h-section max-w-[16ch]" parts={H.closer} />
+          <FadeUp delay={0.2} className="mt-10 w-full max-w-[340px] md:w-auto md:max-w-none">
+            <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
+              {CTA_LABEL}
+            </Cta>
+          </FadeUp>
+        </div>
+      </section>
+    </Shell>
+  );
+}

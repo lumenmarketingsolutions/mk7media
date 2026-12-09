@@ -111,6 +111,7 @@ const SVC = {
 };
 
 const LINKS = [
+  { href: "/shopify-developer-lebanon", n: "Shopify developer in Lebanon", l: "Shopify stores with cash on delivery and WhatsApp orders." },
   { href: "/services/ecommerce", n: "Ecommerce services", l: "Shopify stores built to sell, with the traffic behind them." },
   { href: "/blog/shopify-store-lebanon", n: "Launching a Shopify store in Lebanon", l: "Payments, cash on delivery, delivery zones and tracking." },
   { href: "/blog/track-whatsapp-sales-meta-ads", n: "How to track WhatsApp sales back to your Meta ads", l: "Count the orders that happen in chat." },

@@ -322,7 +322,7 @@ export const SERVICE_DEFS: ServiceDef[] = [
   {
     slug: "seo",
     name: "SEO",
-    seoTitle: "SEO Agency in Beirut: Google, Maps and AI Search",
+    seoTitle: "SEO Services: Google, Google Maps and AI Search (GEO)",
     seoDescription:
       "Get found on Google, Google Maps and in AI answers from ChatGPT and Perplexity. Technical SEO, local SEO and content by MK7 in Beirut.",
     eyebrow: "SEO",

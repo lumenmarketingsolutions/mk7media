@@ -11,9 +11,9 @@ import type { Part } from "@/lib/services";
 const PATH = "/seo-agency-lebanon";
 
 export const metadata: Metadata = {
-  title: "SEO Agency in Lebanon: SEO Services in Beirut",
+  title: "SEO Company in Lebanon: SEO Agency and Services in Beirut",
   description:
-    "SEO services in Lebanon from MK7 Media in Beirut. Technical SEO, Google Business Profile, content that ranks and AI search visibility for Lebanese brands.",
+    "MK7 Media is an SEO company in Lebanon, based in Beirut. SEO services with technical fixes, Google Business Profile, content that ranks and AI search (GEO) visibility.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
 };
 
@@ -107,6 +107,7 @@ const SVC = {
 
 const LINKS = [
   { href: "/blog/how-much-does-seo-cost-in-lebanon", n: "How much does SEO cost in Lebanon?", l: "What drives the price, and the red flags to avoid." },
+  { href: "/geo-services-lebanon", n: "GEO services in Lebanon", l: "Get recommended by ChatGPT and AI search." },
   { href: "/services/seo", n: "SEO services", l: "How our SEO work is set up, step by step." },
   { href: "/website-design-lebanon", n: "Website design in Lebanon", l: "A fast site with SEO built in from day one." },
   { href: "/meta-ads-agency-lebanon", n: "Meta ads agency in Lebanon", l: "Quick sales from Facebook and Instagram while SEO grows." },

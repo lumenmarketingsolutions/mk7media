@@ -18,10 +18,13 @@ const COLS = [
   {
     title: "In Lebanon",
     links: [
-      { label: "SEO agency", href: "/seo-agency-lebanon" },
+      { label: "SEO company", href: "/seo-agency-lebanon" },
+      { label: "GEO / AI search", href: "/geo-services-lebanon" },
       { label: "Meta ads agency", href: "/meta-ads-agency-lebanon" },
+      { label: "Google Ads agency", href: "/google-ads-agency-lebanon" },
       { label: "Website design", href: "/website-design-lebanon" },
       { label: "Ecommerce websites", href: "/ecommerce-website-lebanon" },
+      { label: "Shopify developer", href: "/shopify-developer-lebanon" },
       { label: "Social media marketing", href: "/social-media-marketing-lebanon" },
       { label: "Free marketing tools", href: "/tools" },
     ],

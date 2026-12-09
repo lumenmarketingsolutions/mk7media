@@ -1,5 +1,5 @@
 ---
-title: "Meta ads explained: campaigns, ad sets, ads, pixel and events in plain words"
+title: "What are Meta ads? Campaigns, ad sets, ads and the pixel explained"
 description: "A plain English guide to how Meta ads work: campaigns, ad sets, ads, the pixel, events and the Conversions API, explained for business owners."
 date: "2026-11-13"
 category: "Paid Ads"
@@ -105,9 +105,27 @@ Meta already moved more budget to the decorating video because it was selling. T
 
 That only works because the pixel and Conversions API are reporting purchases. Without them, the bakery would only see clicks, and the owner video might have looked like the winner.
 
+## Quick answers about Meta ads
+
+### What are Meta ads?
+
+Meta ads are paid ads you run on Facebook, Instagram, Messenger, WhatsApp and Meta's partner apps, all from one tool called Meta Ads Manager. You choose a goal, an audience and a budget, and Meta shows your ad to the people most likely to take that action.
+
+### What is a Meta ad set?
+
+An ad set is the middle layer of a Meta campaign. It decides who sees your ads, where they appear, when they run and how much you spend. One campaign can have several ad sets, and each ad set holds one or more ads.
+
+### What is the difference between a campaign, an ad set and an ad?
+
+The campaign sets the goal, like sales or leads. The ad set sets the audience, placements and budget. The ad is the image or video people actually see.
+
+### Do I need the Meta pixel to run ads?
+
+You can run ads without it, but Meta then cannot see who bought after clicking. With the pixel and the Conversions API reporting purchases or leads, Meta can find more people like your buyers, and you can see which ads really sell.
+
 ## Where to go from here
 
-Once you understand these pieces, you can read any Meta ad account and ask good questions. Start with: what is the campaign objective, what event is each ad set optimizing for, and is tracking reporting every sale? If you would rather have someone handle it, our [paid ads](/services/paid-ads) team builds and runs these accounts every day.
+Once you understand these pieces, you can read any Meta ad account and ask good questions. Start with: what is the campaign objective, what event is each ad set optimizing for, and is tracking reporting every sale? If you would rather have someone handle it, our [paid ads](/services/paid-ads) team builds and runs these accounts every day, and in Lebanon you can work with our [Meta ads agency in Beirut](/meta-ads-agency-lebanon).
 
 ## Want help with this?
 

@@ -111,6 +111,7 @@ const SVC = {
 };
 
 const LINKS = [
+  { href: "/google-ads-agency-lebanon", n: "Google Ads agency in Lebanon", l: "Catch buyers who are already searching." },
   { href: "/blog/how-to-choose-a-meta-ads-agency-in-lebanon", n: "How to choose a Meta ads agency in Lebanon", l: "The questions to ask and the red flags to watch for." },
   { href: "/services/paid-ads", n: "Paid ads services", l: "Meta, Google, YouTube and TikTok ads, built around sales." },
   { href: "/blog/meta-ads-lebanon-guide", n: "How to run Meta ads in Lebanon that actually sell", l: "Our 2026 guide to tracking, WhatsApp campaigns and budgets." },
