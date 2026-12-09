@@ -46,6 +46,9 @@ const SERVICES_AR: ArLink[] = [
   { href: "/services/crm", n: "أنظمة CRM (بالإنجليزية)", l: "إعداد HighLevel لا يضيع فيه أي عميل محتمل." },
   { href: "/ar/social-media-marketing-lebanon", n: "المحتوى والسوشيال ميديا", l: "ريلز وإعلانات تجعل الناس يتوقفون عن التمرير." },
   { href: "/ar/seo-agency-lebanon", n: "SEO وتحسين محركات البحث", l: "الظهور على Google وفي إجابات الذكاء الاصطناعي عندما يبحث المشترون." },
+  { href: "/ar/google-ads-agency-lebanon", n: "إعلانات Google", l: "إعلانات البحث والتسوق ويوتيوب أمام من يبحث عمّا تبيعه." },
+  { href: "/ar/shopify-developer-lebanon", n: "تطوير متاجر Shopify", l: "متاجر Shopify مع الدفع عند الاستلام وطلبات WhatsApp." },
+  { href: "/ar/geo-services-lebanon", n: "GEO والظهور في ChatGPT", l: "اجعل أدوات الذكاء الاصطناعي توصي بنشاطك." },
 ];
 
 const FAQ_AR = [

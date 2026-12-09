@@ -6,7 +6,7 @@ import { getPosts } from "@/lib/blog";
 const BASE = "https://mk7media.com";
 // Lebanon landing pages (one per search MK7 already shows up for) and free tools
 const LANDING = ["/seo-agency-lebanon", "/meta-ads-agency-lebanon", "/website-design-lebanon", "/ecommerce-website-lebanon", "/social-media-marketing-lebanon"];
-// English-only Lebanon pages added 2026-12-09 (no Arabic version yet)
+// Lebanon pages added 2026-12-09 (Arabic versions under /ar too)
 const LANDING_EN = ["/google-ads-agency-lebanon", "/shopify-developer-lebanon", "/geo-services-lebanon"];
 const TOOLS = ["/tools", "/tools/meta-ads-budget-calculator", "/tools/roas-calculator", "/tools/website-cost-calculator"];
 
@@ -20,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...TOOLS.map((p) => ({ url: `${BASE}${p}`, lastModified: now, priority: 0.7 })),
     // Arabic versions of the Lebanon pages
     { url: `${BASE}/ar`, lastModified: now, priority: 0.8 },
-    ...LANDING.map((p) => ({ url: `${BASE}/ar${p}`, lastModified: now, priority: 0.8 })),
+    ...[...LANDING, ...LANDING_EN].map((p) => ({ url: `${BASE}/ar${p}`, lastModified: now, priority: 0.8 })),
     { url: `${BASE}/services`, lastModified: now, priority: 0.9 },
     ...SERVICE_DEFS.map((s) => ({ url: `${BASE}/services/${s.slug}`, lastModified: now, priority: 0.9 })),
     { url: `${BASE}/work`, lastModified: now, priority: 0.8 },

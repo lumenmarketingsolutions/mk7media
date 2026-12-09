@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title: "GEO Services in Lebanon: Get Found in ChatGPT and AI Search",
   description:
     "GEO (generative engine optimisation) services in Lebanon from MK7 Media. Get your business recommended by ChatGPT, Perplexity, Gemini and Google AI Overviews.",
-  alternates: { canonical: PATH },
+  alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
 };
 
 const EYEBROW = "GEO · AI search · Beirut, Lebanon";
