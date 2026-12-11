@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Shell } from "@/components/site/shell";
+import { JsonLd, ORG_REF, crumbs } from "@/components/site/json-ld";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { CTA_HREF, CTA_LABEL } from "@/lib/site";
@@ -92,6 +93,7 @@ const CASES: Case[] = [
 export default function Work() {
   return (
     <Shell>
+      <JsonLd data={{ "@context": "https://schema.org", "@graph": [{ "@type": "CollectionPage", name: "MK7 Media results and case studies", url: "https://mk7media.com/work", publisher: ORG_REF }, crumbs([["Work", "/work"]])] }} />
       <section className="pt-32 pb-12 md:pt-44 md:pb-16">
         <div className="wrap">
           <FadeUp instant>

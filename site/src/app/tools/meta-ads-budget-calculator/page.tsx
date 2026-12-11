@@ -6,7 +6,7 @@ import { MetaBudgetCalculator } from "./calculator";
 const PATH = "/tools/meta-ads-budget-calculator";
 const NAME = "Meta Ads Budget Calculator";
 const DESC =
-  "Free Meta ads budget calculator. Enter how many WhatsApp messages, leads or sales you want a month and your cost per result to get a monthly and daily Facebook and Instagram ad budget.";
+  "Free Meta ads budget calculator: enter the messages, leads or sales you want and your cost per result to get a monthly and daily ad budget.";
 
 export const metadata: Metadata = {
   title: "Meta Ads Budget Calculator (Free): Monthly and Daily Budget",

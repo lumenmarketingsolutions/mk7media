@@ -13,7 +13,7 @@ const PATH = "/shopify-developer-lebanon";
 export const metadata: Metadata = {
   title: "Shopify Developer in Lebanon: Shopify Store Design and Setup",
   description:
-    "Shopify developer in Lebanon. MK7 Media in Beirut designs and builds Shopify stores with cash on delivery, WhatsApp orders, Arabic and English, ready to sell from day one.",
+    "Shopify developer in Lebanon. MK7 Media builds Shopify stores with cash on delivery, WhatsApp orders, Arabic and English, ready to sell.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
 };
 

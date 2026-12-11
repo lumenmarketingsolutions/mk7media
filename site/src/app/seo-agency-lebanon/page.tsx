@@ -13,7 +13,7 @@ const PATH = "/seo-agency-lebanon";
 export const metadata: Metadata = {
   title: "SEO Company in Lebanon: SEO Agency and Services in Beirut",
   description:
-    "MK7 Media is an SEO company in Lebanon, based in Beirut. SEO services with technical fixes, Google Business Profile, content that ranks and AI search (GEO) visibility.",
+    "SEO company in Lebanon, based in Beirut: technical SEO, Google Business Profile, content that ranks and AI search (GEO) visibility.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
 };
 

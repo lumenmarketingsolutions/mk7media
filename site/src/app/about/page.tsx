@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Shell } from "@/components/site/shell";
+import { JsonLd, ORG_REF, crumbs } from "@/components/site/json-ld";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { Globe } from "@/components/site/globe";
@@ -22,6 +23,7 @@ const BELIEFS = [
 export default function About() {
   return (
     <Shell>
+      <JsonLd data={{ "@context": "https://schema.org", "@graph": [{ "@type": "AboutPage", name: "About MK7 Media", url: "https://mk7media.com/about", about: ORG_REF, mainEntity: ORG_REF }, crumbs([["About", "/about"]])] }} />
       <section className="pt-32 pb-12 md:pt-40 md:pb-16">
         <div className="wrap">
           <FadeUp instant>

@@ -6,7 +6,7 @@ import { RoasCalculator } from "./calculator";
 const PATH = "/tools/roas-calculator";
 const NAME = "ROAS and Break-even ROAS Calculator";
 const DESC =
-  "Free ROAS calculator with break-even ROAS. Add ad spend, revenue, product cost, delivery and other costs per order to see your profit, break-even ROAS and the most you can pay per purchase.";
+  "Free ROAS and break-even ROAS calculator: add ad spend, revenue and costs per order to see your profit and the most you can pay per sale.";
 
 export const metadata: Metadata = {
   title: "ROAS Calculator and Break-even ROAS Calculator (Free)",

@@ -10,7 +10,7 @@ import { SERVICES, SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 export const metadata: Metadata = {
   title: "Marketing Agency in Lebanon: Ads, Websites and WhatsApp Sales",
   description:
-    "MK7 Media is a digital marketing agency in Beirut, Lebanon. Meta and Google ads, Shopify stores, websites, WhatsApp automation, CRM and SEO for Lebanese brands that want to grow.",
+    "MK7 Media is a digital marketing agency in Beirut, Lebanon: Meta and Google ads, Shopify stores, websites, WhatsApp automation, CRM and SEO.",
   alternates: {
     canonical: "/marketing-agency-lebanon",
     languages: { en: "/marketing-agency-lebanon", ar: "/ar", "x-default": "/marketing-agency-lebanon" },

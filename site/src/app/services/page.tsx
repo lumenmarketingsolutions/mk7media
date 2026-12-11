@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Shell } from "@/components/site/shell";
+import { JsonLd, ORG_REF, crumbs } from "@/components/site/json-ld";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { AppIcon } from "@/components/site/app-icons";
@@ -34,6 +35,7 @@ const GROUPS = [
 export default function Services() {
   return (
     <Shell>
+      <JsonLd data={{ "@context": "https://schema.org", "@graph": [{ "@type": "ItemList", name: "MK7 Media services", itemListElement: SERVICES.map((s, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Service", name: s.name, description: s.short, url: `https://mk7media.com/services/${s.slug}`, provider: ORG_REF, areaServed: "Lebanon" } })) }, crumbs([["Services", "/services"]])] }} />
       <section className="pt-32 pb-16 md:pt-44 md:pb-20">
         <div className="wrap">
           <FadeUp instant>

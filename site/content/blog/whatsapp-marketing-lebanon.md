@@ -1,5 +1,5 @@
 ---
-title: "WhatsApp marketing in Lebanon: how to sell on WhatsApp Business (2026 guide)"
+title: "WhatsApp Marketing in Lebanon: Selling on WhatsApp Business"
 description: "A practical guide to WhatsApp marketing in Lebanon: the Business app vs the API, click to WhatsApp ads, catalogs, follow ups, broadcast rules and tracking sales."
 date: "2026-12-02"
 category: "WhatsApp"

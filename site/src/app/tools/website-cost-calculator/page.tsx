@@ -6,7 +6,7 @@ import { WebsiteScopeCalculator } from "./calculator";
 const PATH = "/tools/website-cost-calculator";
 const NAME = "Website Cost Calculator";
 const DESC =
-  "Free website cost calculator for Lebanese businesses. Pick a landing page, business site or Shopify store, your pages and features, and get a scope summary and prep checklist to request an accurate quote.";
+  "Free website cost calculator: pick a landing page, business site or Shopify store and your features to get a scope summary for an accurate quote.";
 
 export const metadata: Metadata = {
   title: "Website Cost Calculator: Plan Your Site Scope (Free)",

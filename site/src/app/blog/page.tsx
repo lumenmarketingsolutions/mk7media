@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Shell } from "@/components/site/shell";
+import { JsonLd, ORG_REF, crumbs } from "@/components/site/json-ld";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { getPosts } from "@/lib/blog";
 
@@ -16,6 +17,7 @@ export default function Blog() {
   const [lead, ...rest] = posts;
   return (
     <Shell>
+      <JsonLd data={{ "@context": "https://schema.org", "@graph": [{ "@type": "Blog", name: "MK7 Media Blog", url: "https://mk7media.com/blog", publisher: ORG_REF, blogPost: posts.map((p) => ({ "@type": "BlogPosting", headline: p.title, description: p.description, datePublished: p.date, url: `https://mk7media.com/blog/${p.slug}` })) }, crumbs([["Blog", "/blog"]])] }} />
       <section className="pt-32 pb-12 md:pt-44 md:pb-16">
         <div className="wrap">
           <FadeUp instant>
