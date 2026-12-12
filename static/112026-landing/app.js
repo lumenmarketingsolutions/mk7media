@@ -108,7 +108,7 @@
       bar.style.width = "100%";
       document.getElementById("done").classList.add("active");
       /* Until a webhook is connected, the thank you button carries the answers to WhatsApp so no lead is lost */
-      var msg = "Hi Fixaligner, I would like to book my assessment.\nName: " + payload.name + "\nWould like to fix: " + payload.concern + "\nAge: " + payload.age + "\nStart: " + payload.timing + "\nPrice: " + payload.budget;
+      var msg = "Hi Fixaligner, I would like to book my 10 minute scan.\nName: " + payload.name + "\nWould like to fix: " + payload.concern + "\nAge: " + payload.age + "\nStart: " + payload.timing + "\nPrice: " + payload.budget;
       var wa = document.querySelector("#done a[href*=\"wa.me\"]");
       if (wa) wa.href = "https://wa.me/" + CONFIG.WHATSAPP + "?text=" + encodeURIComponent(msg);
       form.scrollIntoView({ behavior: "smooth", block: "start" });
