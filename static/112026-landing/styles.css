@@ -442,3 +442,7 @@ footer strong { color: #fff; display: block; margin-bottom: 6px; }
 .book .head { margin-bottom: 22px; }
 @media (min-width: 1000px) { .book .head { margin-bottom: 0; } }
 .book .quiz { color: var(--ink); }
+/* "Question 1 of 3" centered in the form; Back stays on the left */
+.quiz-nav { position: relative; justify-content: center; min-height: 44px; }
+.quiz-nav .back { position: absolute; left: 0; top: 50%; transform: translateY(-50%); }
+#count { text-align: center; }
