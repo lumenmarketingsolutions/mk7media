@@ -313,3 +313,111 @@ footer strong { color: #fff; display: block; margin-bottom: 6px; }
 .stars { color: #e8b339; font-size: 20px; letter-spacing: 4px; }
 .quote p { font-size: 18px; line-height: 1.6; }
 @media (min-width: 900px) { .quote { padding: 40px 38px; gap: 18px; } .quote p { font-size: 19px; } }
+
+/* ===== Draft 5 mobile pass ===== */
+
+/* Floating WhatsApp: green circle in the corner, glides into the booking bar's slot */
+.wa-float { position: fixed; z-index: 60; right: var(--gutter); bottom: calc(20px + env(safe-area-inset-bottom, 0px)); width: 58px; height: 58px; border-radius: 50%;
+  background: #25d366; color: #fff; display: flex; align-items: center; justify-content: center; text-decoration: none;
+  box-shadow: 0 6px 18px rgba(0,0,0,.18); transition: bottom .35s ease, width .35s ease, height .35s ease, box-shadow .35s ease, transform .15s ease; -webkit-tap-highlight-color: transparent; }
+.wa-float svg { width: 28px; height: 28px; transition: width .35s ease, height .35s ease; }
+.wa-float:active { transform: scale(.96); }
+.bar { grid-template-columns: 1fr 52px; }
+.bar .wa-slot { width: 52px; height: 52px; }
+@media (max-width: 899px) {
+  body.bar-on .wa-float { bottom: calc(12px + env(safe-area-inset-bottom, 0px)); width: 52px; height: 52px; box-shadow: none; }
+  body.bar-on .wa-float svg { width: 24px; height: 24px; }
+}
+@media (min-width: 900px) { .wa-float { right: 32px; bottom: 32px; } }
+
+/* Mobile: tighter everything */
+@media (max-width: 759px) {
+  :root { --section: 56px; }
+  .head { margin-bottom: 26px; gap: 10px; }
+  .head h2 { font-size: 28px; }
+  .head p { font-size: 16px; }
+  .kicker { font-size: 12px; }
+
+  /* hero: less dead space above the photo */
+  .hero { padding-top: 44px; }
+  .hero-media { margin-top: 12px; }
+  .hero-media img { aspect-ratio: 4 / 3; object-position: 50% 78%; }
+  .hero-media::after { height: 48px; }
+
+  /* 4 steps: compact rows, small picture left */
+  .steps { gap: 10px; }
+  .step { grid-template-columns: 104px 1fr; align-items: center; }
+  .step-img { aspect-ratio: 1; height: 100%; }
+  .step-img img, .step-img svg { width: 100%; height: 100%; object-fit: cover; }
+  .step-img.contain img { object-fit: contain; }
+  .step-body { padding: 14px 16px; gap: 2px; }
+  .step-body .n { font-size: 12px; }
+  .step-body h3 { font-size: 18px; }
+  .step-body p { font-size: 14px; line-height: 1.45; }
+
+  /* supervised */
+  .sup { gap: 20px; }
+  .sup-img img { aspect-ratio: 16 / 10; }
+  .sup-body h2 { font-size: 28px; }
+  .sup-body p { font-size: 16px; margin-top: 10px; }
+
+  /* life strip */
+  .life { grid-auto-columns: 60%; }
+  .life img { aspect-ratio: 1; }
+
+  /* benefits: small tiles */
+  .benefits { gap: 8px; }
+  .benefit { padding: 14px 14px 16px; gap: 6px; border-radius: 14px; }
+  .benefit svg { width: 22px; height: 22px; }
+  .benefit h3 { font-size: 15px; }
+  .benefit p { font-size: 13px; line-height: 1.4; }
+
+  /* price: card fits on one screen */
+  .price-grid { gap: 0; }
+  .box-photo { display: none; }
+  .price .head { margin-bottom: 22px; }
+  .price-inner { padding: 22px 20px 20px; gap: 14px; }
+  .big { font-size: 44px; }
+  .big small { font-size: 14px; margin-top: 6px; }
+  .incl { gap: 7px; }
+  .incl li { font-size: 15px; grid-template-columns: 18px 1fr; gap: 10px; }
+  .incl svg { width: 17px; height: 17px; margin-top: 4px; }
+  .deposit { font-size: 13px; padding: 10px 12px; }
+  .price-card .btn { min-height: 52px; }
+
+  /* reviews */
+  .quotes { gap: 10px; }
+  .quote { padding: 20px 18px; gap: 10px; }
+  .quote p { font-size: 16px; }
+  .stars { font-size: 17px; }
+
+  /* form */
+  .book-grid { gap: 0; }
+  .book .head { margin-bottom: 20px; }
+  .quiz { padding: 22px 18px; border-radius: 20px; }
+  .quiz-progress { margin-bottom: 20px; }
+  .q { gap: 14px; }
+  .q h3 { font-size: 19px; }
+  .opts { gap: 8px; }
+  .opt { min-height: 48px; padding: 10px 16px; font-size: 15px; border-radius: 12px; }
+  .field input { min-height: 50px; }
+  .quiz-nav { margin-top: 6px; }
+
+  /* FAQ */
+  .faq summary { padding: 16px 36px 16px 0; font-size: 16px; }
+  .faq summary::after { font-size: 22px; }
+  .faq .a { padding-bottom: 18px; font-size: 15px; }
+
+  /* final */
+  .final .inner { gap: 16px; }
+  .final h2 { font-size: 30px; }
+  .final p { font-size: 16px; }
+  footer { padding-top: 36px; }
+}
+@media (max-width: 759px) {
+  .steps .step { grid-template-columns: 104px minmax(0, 1fr); }
+  .steps .step-img { width: 104px; height: 104px; overflow: hidden; }
+  .steps .step .step-body { padding: 14px 16px 14px 18px; }
+}
+.wa-float.away { opacity: 0; pointer-events: none; transform: scale(.85); }
+.wa-float { transition: bottom .35s ease, width .35s ease, height .35s ease, box-shadow .35s ease, transform .25s ease, opacity .25s ease; }

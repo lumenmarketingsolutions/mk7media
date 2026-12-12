@@ -8,7 +8,7 @@
   var CONFIG = {
     WEBHOOK_URL: "", // for example "https://n8n.fixaligner.com/webhook/aligner-landing"
     WHATSAPP: "96170000557",
-    QUESTIONS: 4
+    QUESTIONS: 3
   };
 
   function track(meta, ga, params, eventId) {
@@ -69,9 +69,9 @@
   });
   back.addEventListener("click", function () { if (current > 0) show(current - 1); });
 
-  /* A lead counts as qualified when the patient is 14 or older and accepts the price or the deposit */
+  /* A lead counts as qualified when they accept the price or the deposit */
   function qualified() {
-    return answers.age !== "Under 14" && answers.budget !== "I need to think about it";
+    return answers.budget !== "I need to think about it";
   }
 
   form.addEventListener("submit", function (e) {
@@ -108,10 +108,10 @@
       bar.style.width = "100%";
       document.getElementById("done").classList.add("active");
       /* Until a webhook is connected, the thank you button carries the answers to WhatsApp so no lead is lost */
-      var msg = "Hi Fixaligner, I would like to book my 10 minute scan.\nName: " + payload.name + "\nWould like to fix: " + payload.concern + "\nAge: " + payload.age + "\nStart: " + payload.timing + "\nPrice: " + payload.budget;
+      var msg = "Hi Fixaligner, I would like to book my 10 minute scan.\nName: " + payload.name + "\nWould like to improve: " + payload.concern + "\nStart: " + payload.timing + "\nPrice: " + payload.budget;
       var wa = document.querySelector("#done a[href*=\"wa.me\"]");
       if (wa) wa.href = "https://wa.me/" + CONFIG.WHATSAPP + "?text=" + encodeURIComponent(msg);
-      form.scrollIntoView({ behavior: "smooth", block: "start" });
+      toForm();
     }
 
     if (!CONFIG.WEBHOOK_URL) { setTimeout(finish, 400); return; }
@@ -126,14 +126,37 @@
 
   show(0);
 
-  /* 4. Sticky booking bar on phones: shows after the hero, hides while the form is on screen */
+  /* 4. Every "book" button goes straight to the form, centered on the screen */
+  var quiz = form;
+  function toForm() {
+    var r = quiz.getBoundingClientRect(), vh = window.innerHeight, head = 72;
+    var gap = Math.max(head, (vh - r.height) / 2);
+    window.scrollTo({ top: window.scrollY + r.top - gap, behavior: "smooth" });
+  }
+  document.querySelectorAll('a[href="#book"]').forEach(function (a) {
+    a.addEventListener("click", function (e) { e.preventDefault(); toForm(); });
+  });
+
+  /* 5. Booking bar on phones: shows after the hero, hides while another book button
+     (price card, form, final section) is on screen. The floating WhatsApp glides into the bar. */
   var stickyBar = document.getElementById("bar");
   var hero = document.querySelector(".hero");
-  var book = document.getElementById("book");
-  var pastHero = false, onForm = false;
-  function update() { stickyBar.classList.toggle("show", pastHero && !onForm); }
+  var blockers = [document.querySelector(".price-card .btn"), quiz, document.querySelector(".final")].filter(Boolean);
+  var pastHero = false, seen = new Set();
+  function update() {
+    var on = pastHero && seen.size === 0;
+    stickyBar.classList.toggle("show", on);
+    document.body.classList.toggle("bar-on", on);
+  }
   if ("IntersectionObserver" in window) {
     new IntersectionObserver(function (en) { pastHero = !en[0].isIntersecting; update(); }).observe(hero);
-    new IntersectionObserver(function (en) { onForm = en[0].isIntersecting; update(); }, { threshold: 0.15 }).observe(book);
+    var io = new IntersectionObserver(function (en) {
+      en.forEach(function (x) { if (x.isIntersecting) seen.add(x.target); else seen.delete(x.target); });
+      update();
+    });
+    blockers.forEach(function (el) { io.observe(el); });
+    /* the closing section has its own WhatsApp button, so the floating one steps aside there */
+    var waFloat = document.getElementById("wa-float"), fin = document.querySelector(".final");
+    if (waFloat && fin) new IntersectionObserver(function (en) { waFloat.classList.toggle("away", en[0].isIntersecting); }, { threshold: 0.25 }).observe(fin);
   }
 })();
