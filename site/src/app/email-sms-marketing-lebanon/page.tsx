@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title: "Email and SMS Marketing in Lebanon: WhatsApp, SMS and Email",
   description:
     "Email, SMS and WhatsApp marketing in Lebanon from MK7 Media, Beirut: customer lists, automated follow ups and campaigns that bring buyers back.",
-  alternates: { canonical: PATH },
+  alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
 };
 
 const EYEBROW = "Email, SMS and WhatsApp · Beirut, Lebanon";

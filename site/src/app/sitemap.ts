@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...LANDING.map((p) => ({ url: `${BASE}${p}`, lastModified: now, priority: 0.9 })),
     ...LANDING_EN.map((p) => ({ url: `${BASE}${p}`, lastModified: now, priority: 0.9 })),
     { url: `${BASE}/email-sms-marketing-lebanon`, lastModified: now, priority: 0.9 },
+    { url: `${BASE}/ar/email-sms-marketing-lebanon`, lastModified: now, priority: 0.8 },
     ...TOOLS.map((p) => ({ url: `${BASE}${p}`, lastModified: now, priority: 0.7 })),
     // Arabic versions of the Lebanon pages
     { url: `${BASE}/ar`, lastModified: now, priority: 0.8 },

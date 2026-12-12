@@ -49,6 +49,7 @@ const SERVICES_AR: ArLink[] = [
   { href: "/ar/google-ads-agency-lebanon", n: "إعلانات Google", l: "إعلانات البحث والتسوق ويوتيوب أمام من يبحث عمّا تبيعه." },
   { href: "/ar/shopify-developer-lebanon", n: "تطوير متاجر Shopify", l: "متاجر Shopify مع الدفع عند الاستلام وطلبات WhatsApp." },
   { href: "/ar/geo-services-lebanon", n: "GEO والظهور في ChatGPT", l: "اجعل أدوات الذكاء الاصطناعي توصي بنشاطك." },
+  { href: "/ar/email-sms-marketing-lebanon", n: "التسويق عبر البريد والرسائل النصية", l: "متابعات وحملات عبر WhatsApp وSMS والبريد الإلكتروني تعيد زبائنك إليك." },
 ];
 
 const FAQ_AR = [
