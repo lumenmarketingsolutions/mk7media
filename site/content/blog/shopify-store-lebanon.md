@@ -90,7 +90,7 @@ With the same ads and the same traffic, revenue grew by 50 percent, just from ge
 
 You do not need 300 products on day one. Start with your best sellers, make those pages excellent, and run ads to them. Watch where people drop off: product page, cart or checkout. Fix the biggest leak first, then add products and budget.
 
-If you want a team to build or fix the store with all of this in place, that is what our [ecommerce](/services/ecommerce) service is for.
+If you want a team to build or fix the store with all of this in place, that is what our [ecommerce](/services/ecommerce) service is for. You can also see how we work as a [Shopify developer in Lebanon](/shopify-developer-lebanon).
 
 ## Want help with this?
 

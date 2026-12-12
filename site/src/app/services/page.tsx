@@ -32,6 +32,17 @@ const GROUPS = [
   { name: "Run it smoothly", slugs: ["crm", "ai-automation"] },
 ];
 
+const LEBANON = [
+  { href: "/seo-agency-lebanon", name: "SEO company in Lebanon", line: "Rank on Google and Google Maps when people in Lebanon search for what you sell." },
+  { href: "/meta-ads-agency-lebanon", name: "Meta ads agency in Lebanon", line: "Instagram and Facebook ads that send buyers to your WhatsApp, with sales tracked back to each ad." },
+  { href: "/google-ads-agency-lebanon", name: "Google Ads agency in Lebanon", line: "Search and Performance Max campaigns for people already looking to buy." },
+  { href: "/social-media-marketing-lebanon", name: "Social media agency in Lebanon", line: "Reels, content and page management for Lebanese brands." },
+  { href: "/website-design-lebanon", name: "Website design in Lebanon", line: "Fast websites built in Beirut that turn visitors into enquiries." },
+  { href: "/ecommerce-website-lebanon", name: "Ecommerce website development in Lebanon", line: "Online stores with cash on delivery, WhatsApp orders and local delivery set up." },
+  { href: "/shopify-developer-lebanon", name: "Shopify developer in Lebanon", line: "Shopify stores built, fixed and sped up by our Beirut team." },
+  { href: "/geo-services-lebanon", name: "GEO and AI search in Lebanon", line: "Get your business named in ChatGPT, Perplexity and Google AI answers." },
+];
+
 export default function Services() {
   return (
     <Shell>
@@ -83,6 +94,29 @@ export default function Services() {
           </div>
         </section>
       ))}
+
+      <section className="border-t border-line-soft py-12 md:py-16">
+        <div className="wrap grid gap-10 md:grid-cols-[220px_1fr] md:gap-16">
+          <FadeUp>
+            <p className="font-mono text-[12px] text-brand">LB</p>
+            <h2 className="mt-3 text-[24px] font-semibold tracking-[-0.03em]">In Lebanon</h2>
+            <p className="mt-3 text-[14.5px] leading-relaxed text-muted">We are based in Beirut. These pages explain how each service works for Lebanese businesses.</p>
+          </FadeUp>
+          <ul className="grid gap-x-10 sm:grid-cols-2">
+            {LEBANON.map((l) => (
+              <li key={l.href} className="border-t border-line">
+                <Link href={l.href} className="group block py-5">
+                  <span className="flex items-center justify-between gap-4 text-[17px] font-semibold tracking-[-0.02em]">
+                    {l.name}
+                    <span className="text-faint transition-all duration-300 group-hover:translate-x-1 group-hover:text-text">→</span>
+                  </span>
+                  <span className="mt-1 block text-[14px] leading-relaxed text-muted">{l.line}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
       <section className="section-tight border-t border-line-soft">
         <div className="wrap flex flex-col items-center text-center">

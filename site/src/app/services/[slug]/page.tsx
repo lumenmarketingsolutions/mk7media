@@ -11,11 +11,11 @@ import { CTA_HREF, CTA_LABEL, SITE } from "@/lib/site";
 
 /* Each service links to its Lebanon landing page (internal linking for "… in Lebanon" searches). */
 const LEBANON: Record<string, { href: string; label: string }> = {
-  seo: { href: "/seo-agency-lebanon", label: "SEO agency in Lebanon" },
+  seo: { href: "/seo-agency-lebanon", label: "SEO company in Lebanon" },
   "paid-ads": { href: "/meta-ads-agency-lebanon", label: "Meta ads agency in Lebanon" },
   websites: { href: "/website-design-lebanon", label: "Website design in Lebanon" },
-  ecommerce: { href: "/ecommerce-website-lebanon", label: "Ecommerce websites in Lebanon" },
-  "content-social": { href: "/social-media-marketing-lebanon", label: "Social media marketing in Lebanon" },
+  ecommerce: { href: "/ecommerce-website-lebanon", label: "Ecommerce website development in Lebanon" },
+  "content-social": { href: "/social-media-marketing-lebanon", label: "Social media agency in Lebanon" },
 };
 
 export function generateStaticParams() {
@@ -86,6 +86,15 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
             <RevealHeading as="h1" onView={false} delay={0.1} className="h-display mt-5 max-w-[14ch]" parts={s.title} />
             <FadeUp instant delay={0.45}>
               <p className="lede mt-6 max-w-[42ch]">{s.lede}</p>
+              {LEBANON[s.slug] && (
+                <p className="mt-4 text-[15px] text-muted">
+                  Business in Lebanon? See our{" "}
+                  <Link href={LEBANON[s.slug].href} className="text-text underline decoration-line underline-offset-4 transition-colors hover:decoration-text">
+                    {LEBANON[s.slug].label}
+                  </Link>{" "}
+                  page.
+                </p>
+              )}
               <div className="mt-10 flex flex-col items-start gap-5 sm:flex-row sm:items-center sm:gap-8">
                 <Cta href={CTA_HREF} size="lg">
                   {CTA_LABEL}

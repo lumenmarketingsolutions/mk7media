@@ -34,9 +34,9 @@ export const SERVICE_DEFS: ServiceDef[] = [
   {
     slug: "paid-ads",
     name: "Paid Ads",
-    seoTitle: "Meta Ads and Google Ads Agency in Beirut",
+    seoTitle: "Paid Ads Management: Meta, Google, YouTube and TikTok",
     seoDescription:
-      "MK7 runs Meta, Google, YouTube and TikTok ads for brands in Lebanon and the Gulf. Pixel, Conversions API and campaigns built around sales, not clicks.",
+      "MK7 runs Meta, Google, YouTube and TikTok ads for brands across the Middle East and beyond. Pixel, Conversions API and campaigns built around sales, not clicks.",
     eyebrow: "Paid ads · Meta, Google, YouTube, TikTok",
     title: ["Ads that answer", { t: "to your sales.", accent: true }],
     lede: "You tell us the goal. We pick the right campaign, build it, run it and keep improving it until the numbers move.",
@@ -149,9 +149,9 @@ export const SERVICE_DEFS: ServiceDef[] = [
   {
     slug: "ecommerce",
     name: "Ecommerce",
-    seoTitle: "Shopify Store Development and Ecommerce Ads in Lebanon",
+    seoTitle: "Shopify Store Development and Ecommerce Ads",
     seoDescription:
-      "Custom coded Shopify stores, tracking done right and the ads that fill them. MK7 builds and grows ecommerce brands from Beirut.",
+      "Custom coded Shopify stores, tracking done right and the ads that fill them. MK7 builds and grows ecommerce brands.",
     eyebrow: "Ecommerce · Shopify",
     title: ["A Shopify store,", { t: "and the buyers to fill it.", accent: true }],
     lede: "Custom coded Shopify themes, tracking that sees every order, and the ads that bring buyers in. One team from first product to thousandth order.",
@@ -190,7 +190,7 @@ export const SERVICE_DEFS: ServiceDef[] = [
   {
     slug: "websites",
     name: "Websites",
-    seoTitle: "Website Development in Beirut: Shopify and Custom Sites",
+    seoTitle: "Website Development: Shopify, Custom Sites and Web Apps",
     seoDescription:
       "Fast websites that turn visitors into customers. Shopify for online stores, custom coded sites and web apps built and hosted by MK7.",
     eyebrow: "Websites",
@@ -324,7 +324,7 @@ export const SERVICE_DEFS: ServiceDef[] = [
     name: "SEO",
     seoTitle: "SEO Services: Google, Google Maps and AI Search (GEO)",
     seoDescription:
-      "Get found on Google, Google Maps and in AI answers from ChatGPT and Perplexity. Technical SEO, local SEO and content by MK7 in Beirut.",
+      "Get found on Google, Google Maps and in AI answers from ChatGPT and Perplexity. Technical SEO, local SEO and content that brings buyers.",
     eyebrow: "SEO",
     title: ["Found when buyers", { t: "go looking.", accent: true }],
     lede: "On Google, on Maps and in the answers people get from ChatGPT and Perplexity. Customers who find you on their own buy faster.",
@@ -353,7 +353,7 @@ export const SERVICE_DEFS: ServiceDef[] = [
   {
     slug: "content-social",
     name: "Content & Social",
-    seoTitle: "Content Creation and Social Media Management in Beirut",
+    seoTitle: "Content Creation and Social Media Management",
     seoDescription:
       "Reels, ad creative and social media management from MK7. We shoot, edit and post content that stops the scroll and sells.",
     eyebrow: "Content & social",
