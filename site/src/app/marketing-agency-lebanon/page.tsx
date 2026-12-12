@@ -8,9 +8,9 @@ import { SERVICES, SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 /* Landing page for "marketing agency in Lebanon" searches. Linked from the footer and the sitemap. */
 
 export const metadata: Metadata = {
-  title: "Marketing Agency in Lebanon: Ads, Websites and WhatsApp Sales",
+  title: "Marketing Agency in Lebanon: Digital Marketing in Beirut",
   description:
-    "MK7 Media is a digital marketing agency in Beirut, Lebanon: Meta and Google ads, Shopify stores, websites, WhatsApp automation, CRM and SEO.",
+    "MK7 Media is a digital marketing agency in Beirut, Lebanon: Meta and Google ads, SEO, websites, Shopify stores and WhatsApp sales tracking.",
   alternates: {
     canonical: "/marketing-agency-lebanon",
     languages: { en: "/marketing-agency-lebanon", ar: "/ar", "x-default": "/marketing-agency-lebanon" },
@@ -36,6 +36,31 @@ const WHY = [
   },
 ];
 
+const INTRO = [
+  "A digital marketing agency in Lebanon has one job: bring you more customers than it costs. That sounds obvious, but many businesses here pay for posts and likes and never see what the money brought back. Lebanese buyers find you on Instagram, check your Google reviews, then send a WhatsApp message to ask the price. If any step in that chain is weak, the sale goes to someone else.",
+  "MK7 Media is a marketing agency based in Beirut. We build every step of that chain: the ads that get you seen, the website or Shopify store that makes you look serious, the Google and Maps presence that people check before they buy, and the WhatsApp follow up and tracking that turn conversations into sales you can measure. We work with businesses in Beirut, Mount Lebanon, the North, the South and the Bekaa, and with Lebanese brands selling to the Gulf.",
+];
+
+const LB_PAGES = [
+  { href: "/meta-ads-agency-lebanon", n: "Meta ads agency in Lebanon", l: "Instagram and Facebook ads that bring buyers to your WhatsApp." },
+  { href: "/google-ads-agency-lebanon", n: "Google Ads agency in Lebanon", l: "Search and PPC campaigns for people already looking to buy." },
+  { href: "/seo-agency-lebanon", n: "SEO company in Lebanon", l: "Rank on Google and Google Maps for the searches that matter." },
+  { href: "/geo-services-lebanon", n: "GEO and AI search", l: "Get named when people ask ChatGPT or Google AI for a recommendation." },
+  { href: "/social-media-marketing-lebanon", n: "Social media agency in Lebanon", l: "Reels, content and page management that support your ads." },
+  { href: "/website-design-lebanon", n: "Website design in Lebanon", l: "Fast sites that turn visitors into enquiries." },
+  { href: "/ecommerce-website-lebanon", n: "Ecommerce websites in Lebanon", l: "Online stores with cash on delivery and WhatsApp orders." },
+  { href: "/shopify-developer-lebanon", n: "Shopify developer in Lebanon", l: "Shopify stores built, fixed and made faster." },
+];
+
+const SECTORS = [
+  { n: "Restaurants and delivery", l: "Instagram ads around the menu, a simple ordering page or WhatsApp ordering, and Google Maps reviews that win the 'near me' search." },
+  { n: "Clinics and beauty", l: "Lead ads and WhatsApp booking, reminders that cut no shows, and a Google Business Profile people trust before they call." },
+  { n: "Fashion and online stores", l: "Shopify with cash on delivery, ads tracked to real orders, and creative tested every week so budget goes to what sells." },
+  { n: "Real estate and car dealers", l: "Every lead from every ad saved with its source, followed up fast, and the deals that close reported back to Meta." },
+  { n: "Schools and training centres", l: "Enrolment campaigns before each intake, with sign ups, not enquiries, counted as the result." },
+  { n: "Service and B2B companies", l: "Google Search, SEO and a website that explains what you do clearly, so the right clients reach you first." },
+];
+
 const FAQ_LB = [
   {
     q: "What does a marketing agency in Lebanon do for my business?",
@@ -48,6 +73,22 @@ const FAQ_LB = [
   {
     q: "Can you track sales that happen on WhatsApp or with cash on delivery?",
     a: "Yes. We connect your WhatsApp conversations to your Meta pixel and Conversions API, so a chat that becomes an order counts as a sale in your ads.",
+  },
+  {
+    q: "How much does a marketing agency in Lebanon cost?",
+    a: "It depends on what you need: ads management only, ads plus content, a new website, SEO, or the full setup. Your ad budget is separate and goes straight to Meta or Google. On a free strategy call we look at your business and give you a clear scope and quote before anything starts.",
+  },
+  {
+    q: "Do you only work with businesses in Beirut?",
+    a: "No. Our team is in Beirut, but we work with businesses all over Lebanon, from Jounieh and Byblos to Tripoli, Saida, Tyre and Zahle. Most of the work happens on calls and WhatsApp, and we meet in person when it helps.",
+  },
+  {
+    q: "Do you do marketing in Arabic?",
+    a: "Yes. We write ads and content in English, Arabic or both, depending on who your customers are. Many Lebanese brands do best with a mix.",
+  },
+  {
+    q: "How soon will I see results?",
+    a: "Ads can bring enquiries within the first week or two, then improve as we test and learn. SEO and Google Maps take longer, usually a few months. We report every week in plain words, so you always know what is working.",
   },
   {
     q: "Where is MK7 Media based?",
@@ -100,6 +141,24 @@ export default function MarketingAgencyLebanon() {
         </div>
       </section>
 
+      {/* INTRO */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              A digital marketing agency <span className="text-brand">in Beirut.</span>
+            </h2>
+          </FadeUp>
+          <div className="space-y-5">
+            {INTRO.map((t) => (
+              <FadeUp key={t.slice(0, 20)}>
+                <p className="text-[16.5px] leading-relaxed text-muted">{t}</p>
+              </FadeUp>
+            ))}
+          </div>
+        </div>
+      </section>
+
       {/* WHY MK7 */}
       <section className="border-t border-line-soft py-16 md:py-20">
         <div className="wrap">
@@ -141,6 +200,52 @@ export default function MarketingAgencyLebanon() {
               </FadeUp>
             ))}
           </ul>
+        </div>
+      </section>
+
+      {/* LEBANON SERVICE PAGES */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap">
+          <RevealHeading as="h2" className="h-section max-w-[18ch]" parts={["Every service,", { t: "for Lebanon.", accent: true }]} />
+          <ul className="mt-12 grid gap-x-10 sm:grid-cols-2">
+            {LB_PAGES.map((l) => (
+              <li key={l.href} className="border-t border-line">
+                <Link href={l.href} className="group block py-5">
+                  <span className="flex items-center justify-between gap-4 text-[18px] font-semibold tracking-[-0.02em]">
+                    {l.n}
+                    <span className="text-faint transition-all duration-300 group-hover:translate-x-1 group-hover:text-text">→</span>
+                  </span>
+                  <span className="mt-1 block text-[14.5px] leading-relaxed text-muted">{l.l}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* SECTORS */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap">
+          <RevealHeading as="h2" className="h-section max-w-[18ch]" parts={["What works for", { t: "your kind of business.", accent: true }]} />
+          <div className="mt-12 grid gap-px overflow-hidden rounded-[6px] border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
+            {SECTORS.map((b) => (
+              <div key={b.n} className="bg-bg p-7 md:p-8">
+                <h3 className="text-[19px] font-semibold tracking-[-0.025em]">{b.n}</h3>
+                <p className="mt-3 text-[15px] leading-relaxed text-muted">{b.l}</p>
+              </div>
+            ))}
+          </div>
+          <p className="mt-10 max-w-[60ch] text-[15.5px] leading-relaxed text-muted">
+            Comparing agencies? Read{" "}
+            <Link href="/blog/choosing-marketing-agency-beirut" className="text-text underline decoration-line underline-offset-4 hover:decoration-text">
+              how to choose a marketing agency in Beirut
+            </Link>{" "}
+            and{" "}
+            <Link href="/blog/digital-marketing-agency-dubai-vs-lebanon" className="text-text underline decoration-line underline-offset-4 hover:decoration-text">
+              a Dubai agency or a Lebanese one
+            </Link>
+            .
+          </p>
         </div>
       </section>
 

@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { Shell } from "@/components/site/shell";
 import { JsonLd, ORG_REF, crumbs } from "@/components/site/json-ld";
@@ -98,6 +99,10 @@ export default function About() {
             <FadeUp delay={0.15}>
               <p className="lede mt-6 max-w-[40ch]">
                 Our team lives and works here, with an American founder. Our clients stretch from Toronto to Dubai to Sydney.
+              </p>
+              <p className="mt-5 text-[15.5px] text-muted">
+                Working with a business in Lebanon? See what we do as a{" "}
+                <Link href="/marketing-agency-lebanon" className="text-text underline decoration-line underline-offset-4 hover:decoration-text">marketing agency in Lebanon</Link>.
               </p>
             </FadeUp>
           </div>

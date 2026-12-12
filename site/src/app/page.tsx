@@ -1,3 +1,4 @@
+import Link from "next/link";
 import type { Metadata } from "next";
 import { Nav } from "@/components/site/nav";
 import { Cta } from "@/components/site/cta";
@@ -52,7 +53,7 @@ export default function Home() {
           <div className="wrap relative">
             <div className="mx-auto max-w-3xl text-center">
               <FadeUp instant>
-                <p className="eyebrow">Based in Beirut, Lebanon</p>
+                <p className="eyebrow"><Link href="/marketing-agency-lebanon" className="transition-colors hover:text-text">Marketing agency based in Beirut, Lebanon</Link></p>
               </FadeUp>
               <RevealHeading
                 as="h1"

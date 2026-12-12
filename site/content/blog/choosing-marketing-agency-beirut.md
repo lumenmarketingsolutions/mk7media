@@ -93,4 +93,4 @@ The right agency feels like a partner who understands your margins and your cust
 
 ## Want help with this?
 
-If you are comparing agencies, we are happy to review your current setup on a call and answer every question on this list about ourselves. [Book a free strategy call](/contact).
+If you are comparing agencies, we are a [marketing agency in Lebanon](/marketing-agency-lebanon) based in Beirut and happy to review your current setup on a call and answer every question on this list about ourselves. [Book a free strategy call](/contact).
