@@ -421,3 +421,5 @@ footer strong { color: #fff; display: block; margin-bottom: 6px; }
 }
 .wa-float.away { opacity: 0; pointer-events: none; transform: scale(.85); }
 .wa-float { transition: bottom .35s ease, width .35s ease, height .35s ease, box-shadow .35s ease, transform .25s ease, opacity .25s ease; }
+/* Phones: the floating green WhatsApp replaces the hero's WhatsApp pill */
+@media (max-width: 759px) { .hero .ctas .btn-line { display: none; } }
