@@ -434,3 +434,11 @@ footer strong { color: #fff; display: block; margin-bottom: 6px; }
 }
 @media (max-width: 759px) { .hero { padding-bottom: 96px; } .hero-media { margin-top: 0; } }
 @media (max-width: 759px) { .hero { padding-bottom: 46px; } }
+/* Booking: dark section so the white form stands out */
+.book { background: var(--black); color: #fff; }
+.book .head h2 { color: #fff; }
+.book .kicker { color: #c3a6ff; }
+.book .quiz { border: 0; box-shadow: none; }
+.book .head { margin-bottom: 22px; }
+@media (min-width: 1000px) { .book .head { margin-bottom: 0; } }
+.book .quiz { color: var(--ink); }
