@@ -446,3 +446,5 @@ footer strong { color: #fff; display: block; margin-bottom: 6px; }
 .quiz-nav { position: relative; justify-content: center; min-height: 44px; }
 .quiz-nav .back { position: absolute; left: 0; top: 50%; transform: translateY(-50%); }
 #count { text-align: center; }
+.quiz-nav .back { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; margin-left: -10px; color: var(--ink-2); }
+.quiz-nav .back[hidden] { display: none; }
