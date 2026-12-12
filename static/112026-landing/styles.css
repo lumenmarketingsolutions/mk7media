@@ -433,3 +433,4 @@ footer strong { color: #fff; display: block; margin-bottom: 6px; }
     -webkit-mask-composite: source-in; mask-image: linear-gradient(to bottom, transparent 0%, #000 14%, #000 90%, transparent 100%), linear-gradient(to right, transparent 0%, #000 7%, #000 93%, transparent 100%); mask-composite: intersect; }
 }
 @media (max-width: 759px) { .hero { padding-bottom: 96px; } .hero-media { margin-top: 0; } }
+@media (max-width: 759px) { .hero { padding-bottom: 46px; } }
