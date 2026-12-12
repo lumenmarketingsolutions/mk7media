@@ -128,10 +128,15 @@
 
   /* 4. Every "book" button goes straight to the form, centered on the screen */
   var quiz = form;
+  /* centers the whole booking block (headline + form) in the space under the sticky header */
   function toForm() {
-    var r = quiz.getBoundingClientRect(), vh = window.innerHeight, head = 72;
-    var gap = Math.max(head, (vh - r.height) / 2);
-    window.scrollTo({ top: window.scrollY + r.top - gap, behavior: "smooth" });
+    var target = document.querySelector("#book .book-grid") || quiz;
+    var header = document.querySelector(".top");
+    var head = header ? header.getBoundingClientRect().height : 64;
+    var vh = window.visualViewport ? window.visualViewport.height : window.innerHeight;
+    var r = target.getBoundingClientRect(), avail = vh - head;
+    var gap = r.height < avail ? (avail - r.height) / 2 : 12;
+    window.scrollTo({ top: window.scrollY + r.top - head - gap, behavior: "smooth" });
   }
   document.querySelectorAll('a[href="#book"]').forEach(function (a) {
     a.addEventListener("click", function (e) { e.preventDefault(); toForm(); });
@@ -157,6 +162,14 @@
     blockers.forEach(function (el) { io.observe(el); });
     /* the closing section has its own WhatsApp button, so the floating one steps aside there */
     var waFloat = document.getElementById("wa-float"), fin = document.querySelector(".final");
-    if (waFloat && fin) new IntersectionObserver(function (en) { waFloat.classList.toggle("away", en[0].isIntersecting); }, { threshold: 0.25 }).observe(fin);
+    /* it also steps aside while the form is on screen, so it never covers the form */
+    if (waFloat && fin) {
+      var away = new Set();
+      var wio = new IntersectionObserver(function (en) {
+        en.forEach(function (x) { if (x.isIntersecting) away.add(x.target); else away.delete(x.target); });
+        waFloat.classList.toggle("away", away.size > 0);
+      }, { threshold: 0.25 });
+      wio.observe(fin); wio.observe(quiz);
+    }
   }
 })();
