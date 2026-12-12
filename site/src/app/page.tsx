@@ -31,7 +31,12 @@ const jsonLd = {
       areaServed: ["LB", "AE", "QA", "SA", "US", "CA", "AM", "AU", "GB", "FR"],
       telephone: `+${SITE.whatsapp}`,
       email: SITE.email,
-      sameAs: [`https://www.instagram.com/${SITE.instagram}/`],
+      sameAs: [
+        `https://www.instagram.com/${SITE.instagram}/`,
+        "https://clutch.co/profile/mk7-media",
+        "https://www.designrush.com/agency/profile/mk7-media",
+        "https://www.goodfirms.co/company/mk7-media",
+      ],
       foundingDate: "2023",
       knowsAbout: ["Meta Ads", "Google Ads", "Shopify", "WhatsApp automation", "GoHighLevel CRM", "SEO", "AI automation"],
     },
