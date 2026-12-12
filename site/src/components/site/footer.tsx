@@ -26,6 +26,7 @@ const COLS = [
       { label: "Ecommerce websites", href: "/ecommerce-website-lebanon" },
       { label: "Shopify developer", href: "/shopify-developer-lebanon" },
       { label: "Social media marketing", href: "/social-media-marketing-lebanon" },
+      { label: "Email and SMS marketing", href: "/email-sms-marketing-lebanon" },
       { label: "Free marketing tools", href: "/tools" },
     ],
   },

@@ -47,6 +47,7 @@ const LB_PAGES = [
   { href: "/seo-agency-lebanon", n: "SEO company in Lebanon", l: "Rank on Google and Google Maps for the searches that matter." },
   { href: "/geo-services-lebanon", n: "GEO and AI search", l: "Get named when people ask ChatGPT or Google AI for a recommendation." },
   { href: "/social-media-marketing-lebanon", n: "Social media agency in Lebanon", l: "Reels, content and page management that support your ads." },
+  { href: "/email-sms-marketing-lebanon", n: "Email and SMS marketing in Lebanon", l: "Follow ups and campaigns that bring customers back." },
   { href: "/website-design-lebanon", n: "Website design in Lebanon", l: "Fast sites that turn visitors into enquiries." },
   { href: "/ecommerce-website-lebanon", n: "Ecommerce websites in Lebanon", l: "Online stores with cash on delivery and WhatsApp orders." },
   { href: "/shopify-developer-lebanon", n: "Shopify developer in Lebanon", l: "Shopify stores built, fixed and made faster." },

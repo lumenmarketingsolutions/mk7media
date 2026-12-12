@@ -15,6 +15,7 @@ const LEBANON: Record<string, { href: string; label: string }> = {
   "paid-ads": { href: "/meta-ads-agency-lebanon", label: "Meta ads agency in Lebanon" },
   websites: { href: "/website-design-lebanon", label: "Website design in Lebanon" },
   ecommerce: { href: "/ecommerce-website-lebanon", label: "Ecommerce website development in Lebanon" },
+  crm: { href: "/email-sms-marketing-lebanon", label: "Email and SMS marketing in Lebanon" },
   "content-social": { href: "/social-media-marketing-lebanon", label: "Social media agency in Lebanon" },
 };
 

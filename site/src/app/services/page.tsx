@@ -40,6 +40,7 @@ const LEBANON = [
   { href: "/website-design-lebanon", name: "Website design in Lebanon", line: "Fast websites built in Beirut that turn visitors into enquiries." },
   { href: "/ecommerce-website-lebanon", name: "Ecommerce website development in Lebanon", line: "Online stores with cash on delivery, WhatsApp orders and local delivery set up." },
   { href: "/shopify-developer-lebanon", name: "Shopify developer in Lebanon", line: "Shopify stores built, fixed and sped up by our Beirut team." },
+  { href: "/email-sms-marketing-lebanon", name: "Email and SMS marketing in Lebanon", line: "WhatsApp, SMS and email follow ups that bring past customers back." },
   { href: "/geo-services-lebanon", name: "GEO and AI search in Lebanon", line: "Get your business named in ChatGPT, Perplexity and Google AI answers." },
 ];
 

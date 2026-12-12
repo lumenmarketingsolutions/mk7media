@@ -69,6 +69,14 @@ const STEPS = [
 
 const FAQ = [
   {
+    q: "What is pay-per-click (PPC) advertising?",
+    a: "Pay-per-click means you pay only when someone clicks your ad, not when they see it. Google Ads is the biggest PPC platform: your ad shows when someone in Lebanon searches for what you sell, and you pay for the visit. Done well, PPC is the fastest way to reach people who are ready to buy today.",
+  },
+  {
+    q: "Do you manage PPC campaigns in Lebanon outside Google?",
+    a: "Yes. Besides Google Search, Shopping, Performance Max and YouTube, we run Meta ads on Facebook and Instagram, which most Lebanese businesses use alongside Google. We plan the budget across both based on where your buyers are.",
+  },
+  {
     q: "How much does Google Ads cost in Lebanon?",
     a: "You set the ad budget, which is paid directly to Google, and you can start small. Our management fee depends on the size of the account. Book a free strategy call and we will scope it before you commit.",
   },
