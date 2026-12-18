@@ -8,6 +8,9 @@ import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { ServiceHeroVisual } from "@/components/site/service-hero-visual";
 import { ServiceBlock, ServiceFaq, ServiceCloser } from "@/components/site/service-blocks";
 import { SERVICE_DEFS, getService } from "@/lib/services";
+import GUIDES from "@/lib/service-guides.json";
+
+type Guide = { heading: string[]; sections: { h: string; p: string[]; list?: string[] }[]; faqs: { q: string; a: string }[] };
 import { CTA_HREF, CTA_LABEL, SITE } from "@/lib/site";
 
 /* Each service links to its Lebanon landing page (internal linking for "… in Lebanon" searches). */
@@ -42,6 +45,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
   if (!s) notFound();
 
   const others = SERVICE_DEFS.filter((x) => x.slug !== s.slug);
+  const guide = (GUIDES as Record<string, Guide>)[s.slug];
+  const faqs = guide ? [...s.faqs, ...guide.faqs] : s.faqs;
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -56,7 +61,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       },
       {
         "@type": "FAQPage",
-        mainEntity: s.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+        mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
       },
       {
         "@type": "BreadcrumbList",
@@ -129,7 +134,34 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </section>
       )}
 
-      <ServiceFaq faqs={s.faqs} />
+      {guide && (
+        <section className="border-t border-line-soft py-16 md:py-24">
+          <div className="wrap max-w-3xl">
+            <RevealHeading as="h2" className="h-section" parts={[guide.heading[0], { t: guide.heading[1], accent: true }]} />
+            <div className="mt-12 space-y-12">
+              {guide.sections.map((g) => (
+                <div key={g.h}>
+                  <h3 className="text-[21px] font-semibold tracking-[-0.025em] md:text-[24px]">{g.h}</h3>
+                  {g.p.map((p) => (
+                    <p key={p.slice(0, 24)} className="mt-4 text-[16px] leading-relaxed text-muted">
+                      {p}
+                    </p>
+                  ))}
+                  {g.list && (
+                    <ul className="mt-4 list-disc space-y-2 pl-5 text-[16px] leading-relaxed text-muted marker:text-brand">
+                      {g.list.map((l) => (
+                        <li key={l.slice(0, 24)}>{l}</li>
+                      ))}
+                    </ul>
+                  )}
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      <ServiceFaq faqs={faqs} />
       <ServiceCloser title={s.closer} />
 
       {/* more services */}
