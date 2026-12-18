@@ -8,7 +8,7 @@ import { getPosts } from "@/lib/blog";
 export const metadata: Metadata = {
   title: "Blog: Meta Ads, WhatsApp, Shopify and Growth Guides",
   description:
-    "Practical guides from MK7 Media on Meta ads, Google ads, WhatsApp sales tracking, Shopify, websites and automation, written for businesses in Lebanon and the Gulf.",
+    "Practical guides from MK7 Media on Meta ads, Google ads, WhatsApp sales tracking, Shopify and websites, written for businesses in Lebanon and the Gulf.",
   alternates: { canonical: "/blog" },
 };
 
@@ -52,8 +52,7 @@ export default function Blog() {
         <div className="wrap">
           <ul>
             {rest.map((p, i) => (
-              <FadeUp key={p.slug} delay={Math.min(i, 4) * 0.04}>
-                <li className="border-b border-line">
+              <FadeUp as="li" key={p.slug} delay={Math.min(i, 4) * 0.04} className="border-b border-line">
                   <Link href={`/blog/${p.slug}`} className="group grid gap-2 py-8 md:grid-cols-[160px_1fr_auto] md:items-baseline md:gap-10">
                     <span className="text-[13px] text-brand">{p.category}</span>
                     <span>
@@ -62,8 +61,7 @@ export default function Blog() {
                     </span>
                     <span className="text-[13px] text-faint">{p.readMinutes} min</span>
                   </Link>
-                </li>
-              </FadeUp>
+                </FadeUp>
             ))}
           </ul>
         </div>

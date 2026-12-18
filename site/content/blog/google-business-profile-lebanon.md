@@ -1,6 +1,6 @@
 ---
 title: "Google Business Profile in Lebanon: Get on Google Maps"
-description: "A step by step guide to setting up and running a Google Business Profile in Lebanon: categories, service areas, photos, reviews, verification and common problems."
+description: "A step by step guide to running a Google Business Profile in Lebanon: categories, service areas, photos, reviews, verification and common problems."
 date: "2026-12-02"
 category: "SEO"
 readMinutes: 8

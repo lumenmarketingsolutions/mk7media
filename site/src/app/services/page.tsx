@@ -75,8 +75,7 @@ export default function Services() {
                 const def = SERVICE_DEFS.find((x) => x.slug === slug)!;
                 const Icon = ICONS[slug];
                 return (
-                  <FadeUp key={slug} delay={i * 0.06}>
-                    <li className="border-t border-line first:border-t-0 md:first:border-t">
+                  <FadeUp as="li" key={slug} delay={i * 0.06} className="border-t border-line first:border-t-0 md:first:border-t">
                       <Link href={`/services/${slug}`} className="group grid grid-cols-[40px_1fr_auto] items-center gap-5 py-7 md:py-8">
                         <span className="block size-10">
                           <Icon />
@@ -87,8 +86,7 @@ export default function Services() {
                         </span>
                         <span className="text-faint transition-all duration-300 group-hover:translate-x-1 group-hover:text-text">→</span>
                       </Link>
-                    </li>
-                  </FadeUp>
+                    </FadeUp>
                 );
               })}
             </ul>

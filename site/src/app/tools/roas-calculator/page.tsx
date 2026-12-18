@@ -9,7 +9,7 @@ const DESC =
   "Free ROAS and break-even ROAS calculator: add ad spend, revenue and costs per order to see your profit and the most you can pay per sale.";
 
 export const metadata: Metadata = {
-  title: "ROAS Calculator and Break-even ROAS Calculator (Free)",
+  title: { absolute: "ROAS Calculator and Break-even ROAS Calculator (Free)" },
   description: DESC,
   alternates: { canonical: PATH },
   openGraph: { title: "ROAS and Break-even ROAS Calculator", description: DESC, url: PATH },

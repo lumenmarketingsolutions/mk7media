@@ -101,16 +101,20 @@ export function FadeUp({
   delay = 0,
   className,
   instant,
+  as = "div",
 }: {
   children: React.ReactNode;
   delay?: number;
   className?: string;
   instant?: boolean;
+  /* "li" when the animated block is itself a list item, so lists stay valid HTML */
+  as?: "div" | "li";
 }) {
   const { ref, shown } = useShown<HTMLDivElement>(!instant);
+  const Tag = as as "div";
   return (
-    <div ref={ref} className={cn("fade-in-up", className)} data-in={shown ? "" : undefined} style={{ animationDelay: `${delay}s` }}>
+    <Tag ref={ref} className={cn("fade-in-up", className)} data-in={shown ? "" : undefined} style={{ animationDelay: `${delay}s` }}>
       {children}
-    </div>
+    </Tag>
   );
 }

@@ -35,3 +35,6 @@ export const NAV = [
 
 export const CTA_HREF = "/contact";
 export const CTA_LABEL = "Book a free strategy call";
+
+/* Long titles drop the " | MK7 Media" suffix so Google does not cut them off (about 60 characters fit). */
+export const seoTitle = (t: string) => (t.length > 52 ? { absolute: t } : t);

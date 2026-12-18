@@ -8,12 +8,12 @@ import { SERVICES, SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 /* Landing page for "marketing agency in Lebanon" searches. Linked from the footer and the sitemap. */
 
 export const metadata: Metadata = {
-  title: "Marketing Agency in Lebanon: Digital Marketing in Beirut",
+  title: { absolute: "Marketing Agency in Lebanon: Digital Marketing in Beirut" },
   description:
     "MK7 Media is a digital marketing agency in Beirut, Lebanon: Meta and Google ads, SEO, websites, Shopify stores and WhatsApp sales tracking.",
   alternates: {
     canonical: "/marketing-agency-lebanon",
-    languages: { en: "/marketing-agency-lebanon", ar: "/ar", "x-default": "/marketing-agency-lebanon" },
+    languages: { en: "/marketing-agency-lebanon", ar: "/ar", fr: "/fr", "x-default": "/marketing-agency-lebanon" },
   },
 };
 
@@ -188,8 +188,7 @@ export default function MarketingAgencyLebanon() {
           </FadeUp>
           <ul>
             {SERVICES.map((s, i) => (
-              <FadeUp key={s.slug} delay={i * 0.04}>
-                <li className="border-t border-line first:border-t-0 md:first:border-t">
+              <FadeUp as="li" key={s.slug} delay={i * 0.04} className="border-t border-line first:border-t-0 md:first:border-t">
                   <Link href={`/services/${s.slug}`} className="group flex items-center justify-between gap-5 py-6">
                     <span>
                       <span className="block text-[19px] font-semibold tracking-[-0.025em] md:text-[22px]">{s.name}</span>
@@ -197,8 +196,7 @@ export default function MarketingAgencyLebanon() {
                     </span>
                     <span className="text-faint transition-all duration-300 group-hover:translate-x-1 group-hover:text-text">→</span>
                   </Link>
-                </li>
-              </FadeUp>
+                </FadeUp>
             ))}
           </ul>
         </div>

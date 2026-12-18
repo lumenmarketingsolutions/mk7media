@@ -24,6 +24,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Arabic versions of the Lebanon pages
     { url: `${BASE}/ar`, lastModified: now, priority: 0.8 },
     ...[...LANDING, ...LANDING_EN].map((p) => ({ url: `${BASE}/ar${p}`, lastModified: now, priority: 0.8 })),
+    // French versions of the Lebanon pages
+    { url: `${BASE}/fr`, lastModified: now, priority: 0.8 },
+    ...[...LANDING, ...LANDING_EN, "/email-sms-marketing-lebanon"].map((p) => ({ url: `${BASE}/fr${p}`, lastModified: now, priority: 0.8 })),
     // Country pages (English, Arabic for the Gulf, Greek for Cyprus)
     ...(["en", "ar", "el"] as Locale[]).flatMap((l) => COUNTRIES[l].map((c) => ({ url: `${BASE}${countryPath(l, c.slug)}`, lastModified: now, priority: l === "en" ? 0.9 : 0.8 }))),
     { url: `${BASE}/services`, lastModified: now, priority: 0.9 },

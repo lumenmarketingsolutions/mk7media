@@ -88,12 +88,10 @@ function List({ b }: { b: Extract<Block, { type: "list" }> }) {
         </div>
         <ul>
           {b.items.map((x, i) => (
-            <FadeUp key={x.name} delay={i * 0.05}>
-              <li className="grid gap-1.5 border-t border-line py-6 sm:grid-cols-[200px_1fr] sm:gap-8 md:py-7">
+            <FadeUp as="li" key={x.name} delay={i * 0.05} className="grid gap-1.5 border-t border-line py-6 sm:grid-cols-[200px_1fr] sm:gap-8 md:py-7">
                 <p className="text-[16px] font-medium tracking-[-0.02em]">{x.name}</p>
                 <p className="text-[15px] leading-relaxed text-muted">{x.line}</p>
-              </li>
-            </FadeUp>
+              </FadeUp>
           ))}
         </ul>
       </div>
@@ -108,13 +106,11 @@ function Flow({ b }: { b: Extract<Block, { type: "flow" }> }) {
         <Head eyebrow={b.eyebrow} title={b.title} />
         <ol className="mt-14 grid gap-px overflow-hidden rounded-[6px] border border-line bg-line sm:grid-cols-2 md:mt-20 lg:grid-cols-4">
           {b.steps.map((s, i) => (
-            <FadeUp key={s.name} delay={i * 0.08} className="bg-bg">
-              <li className="flex h-full flex-col p-7 md:p-8">
+            <FadeUp as="li" key={s.name} delay={i * 0.08} className="bg-bg flex h-full flex-col p-7 md:p-8">
                 <span className="font-mono text-[12px] text-brand">{String(i + 1).padStart(2, "0")}</span>
                 <p className="mt-10 text-[19px] font-semibold tracking-[-0.025em] md:mt-14">{s.name}</p>
                 <p className="mt-2 text-[14.5px] leading-relaxed text-muted">{s.line}</p>
-              </li>
-            </FadeUp>
+              </FadeUp>
           ))}
         </ol>
       </div>
@@ -192,16 +188,14 @@ function Examples({ b }: { b: Extract<Block, { type: "examples" }> }) {
         <Head eyebrow={b.eyebrow} title={b.title} />
         <ul className="mt-10 md:mt-14">
           {b.items.map((x, i) => (
-            <FadeUp key={x.from} delay={i * 0.05}>
-              <li className="grid items-center gap-2 border-t border-line py-6 md:grid-cols-[1fr_auto_1.3fr] md:gap-10 md:py-7">
+            <FadeUp as="li" key={x.from} delay={i * 0.05} className="grid items-center gap-2 border-t border-line py-6 md:grid-cols-[1fr_auto_1.3fr] md:gap-10 md:py-7">
                 <p className="text-[17px] font-medium tracking-[-0.02em]">{x.from}</p>
                 <span className="hidden text-brand md:block">→</span>
                 <p className="text-[15px] leading-relaxed text-muted">
                   <span className="mr-2 text-brand md:hidden">→</span>
                   {x.to}
                 </p>
-              </li>
-            </FadeUp>
+              </FadeUp>
           ))}
         </ul>
         {b.note && <p className="mt-8 text-[14px] text-muted">{b.note}</p>}

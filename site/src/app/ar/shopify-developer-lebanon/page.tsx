@@ -9,7 +9,7 @@ const EN = "/shopify-developer-lebanon";
 export const metadata = arMetadata({
   title: "مطوّر Shopify في لبنان: تصميم متجر Shopify وإعداده | MK7 Media",
   description:
-    "مطوّر Shopify في لبنان. MK7 Media في بيروت تصمم متاجر Shopify وتبنيها مع الدفع نقداً عند الاستلام، والطلب عبر WhatsApp، والعربية والإنجليزية، وجاهزة للبيع من اليوم الأول.",
+    "مطوّر Shopify في لبنان. MK7 Media في بيروت تبني متاجر Shopify مع الدفع عند الاستلام والطلب عبر WhatsApp، بالعربية والإنجليزية.",
   path: PATH,
   enPath: EN,
 });

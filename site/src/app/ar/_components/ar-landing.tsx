@@ -52,7 +52,7 @@ export function arMetadata({
     description,
     alternates: {
       canonical: path,
-      languages: { en: enPath, ar: path, "x-default": enPath },
+      languages: { en: enPath, ar: path, fr: path.replace(/^\/ar/, "/fr"), "x-default": enPath },
     },
     openGraph: {
       type: "website",
@@ -78,8 +78,7 @@ export function ArLinkList({ items }: { items: ArLink[] }) {
   return (
     <ul>
       {items.map((s, i) => (
-        <FadeUp key={s.href} delay={i * 0.04}>
-          <li className="border-t border-line first:border-t-0 md:first:border-t">
+        <FadeUp as="li" key={s.href} delay={i * 0.04} className="border-t border-line first:border-t-0 md:first:border-t">
             <Link href={s.href} className="group flex items-center justify-between gap-5 py-6">
               <span>
                 <span className="block text-[19px] font-semibold md:text-[22px]">{s.n}</span>
@@ -89,8 +88,7 @@ export function ArLinkList({ items }: { items: ArLink[] }) {
                 ←
               </span>
             </Link>
-          </li>
-        </FadeUp>
+          </FadeUp>
       ))}
     </ul>
   );
@@ -222,13 +220,11 @@ export function ArLanding({ d }: { d: ArLandingData }) {
           <RevealHeading as="h2" className="h-section max-w-[18ch]" parts={d.h.steps} />
           <ol className="mt-12 grid gap-8 sm:grid-cols-2 md:mt-16 lg:grid-cols-4">
             {d.steps.map((s, i) => (
-              <FadeUp key={s.n} delay={i * 0.06}>
-                <li className="border-t border-line pt-6">
+              <FadeUp as="li" key={s.n} delay={i * 0.06} className="border-t border-line pt-6">
                   <p className="text-[12px] text-brand">الخطوة {i + 1}</p>
                   <h3 className="mt-4 text-[19px] font-semibold md:text-[21px]">{s.n}</h3>
                   <p className="mt-2 text-[15px] leading-loose text-muted">{s.l}</p>
-                </li>
-              </FadeUp>
+                </FadeUp>
             ))}
           </ol>
         </div>

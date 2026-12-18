@@ -7,7 +7,7 @@ const PATH = "/ar/email-sms-marketing-lebanon";
 const EN = "/email-sms-marketing-lebanon";
 
 export const metadata = arMetadata({
-  title: "التسويق عبر البريد الإلكتروني والرسائل النصية في لبنان: WhatsApp وSMS | MK7 Media",
+  title: "التسويق بالبريد الإلكتروني وSMS في لبنان | MK7 Media",
   description:
     "التسويق عبر البريد الإلكتروني والرسائل النصية في لبنان من MK7 Media في بيروت: قوائم زبائن، متابعات آلية، وحملات تعيد المشترين إليك.",
   path: PATH,

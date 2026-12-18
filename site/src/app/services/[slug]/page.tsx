@@ -1,3 +1,4 @@
+import { seoTitle } from "@/lib/site";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -28,7 +29,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const s = getService(slug);
   if (!s) return {};
   return {
-    title: s.seoTitle,
+    title: seoTitle(s.seoTitle),
     description: s.seoDescription,
     alternates: { canonical: `/services/${s.slug}` },
     openGraph: { title: `${s.seoTitle} | MK7 Media`, description: s.seoDescription, url: `/services/${s.slug}` },

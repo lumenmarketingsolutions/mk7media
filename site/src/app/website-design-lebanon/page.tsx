@@ -11,10 +11,10 @@ import type { Part } from "@/lib/services";
 const PATH = "/website-design-lebanon";
 
 export const metadata: Metadata = {
-  title: "Website Design in Lebanon: Website Development in Beirut",
+  title: { absolute: "Website Design in Lebanon: Website Development in Beirut" },
   description:
     "Website design in Lebanon by MK7 Media, a web design company in Beirut. Fast, mobile first sites, Shopify stores and web apps built to bring in leads and sales.",
-  alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
+  alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, fr: `/fr${PATH}`, "x-default": PATH } },
 };
 
 const EYEBROW = "Web design · Beirut, Lebanon";
@@ -213,13 +213,11 @@ export default function WebsiteDesignLebanon() {
           <RevealHeading as="h2" className="h-section max-w-[18ch]" parts={H.steps} />
           <ol className="mt-12 grid gap-8 sm:grid-cols-2 md:mt-16 lg:grid-cols-4">
             {STEPS.map((s, i) => (
-              <FadeUp key={s.n} delay={i * 0.06}>
-                <li className="border-t border-line pt-6">
+              <FadeUp as="li" key={s.n} delay={i * 0.06} className="border-t border-line pt-6">
                   <p className="font-mono text-[12px] text-brand">Step {i + 1}</p>
                   <h3 className="mt-4 text-[19px] font-semibold tracking-[-0.025em] md:text-[21px]">{s.n}</h3>
                   <p className="mt-2 text-[15px] leading-relaxed text-muted">{s.l}</p>
-                </li>
-              </FadeUp>
+                </FadeUp>
             ))}
           </ol>
         </div>
@@ -275,8 +273,7 @@ export default function WebsiteDesignLebanon() {
           </FadeUp>
           <ul>
             {LINKS.map((s, i) => (
-              <FadeUp key={s.href} delay={i * 0.04}>
-                <li className="border-t border-line first:border-t-0 md:first:border-t">
+              <FadeUp as="li" key={s.href} delay={i * 0.04} className="border-t border-line first:border-t-0 md:first:border-t">
                   <Link href={s.href} className="group flex items-center justify-between gap-5 py-6">
                     <span>
                       <span className="block text-[19px] font-semibold tracking-[-0.025em] md:text-[22px]">{s.n}</span>
@@ -284,8 +281,7 @@ export default function WebsiteDesignLebanon() {
                     </span>
                     <span className="text-faint transition-all duration-300 group-hover:translate-x-1 group-hover:text-text">→</span>
                   </Link>
-                </li>
-              </FadeUp>
+                </FadeUp>
             ))}
           </ul>
         </div>

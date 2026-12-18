@@ -4,7 +4,7 @@ export function Logo({ size = 25 }: { size?: number }) {
     <span
       className="inline-flex items-baseline font-extrabold leading-none tracking-[-0.065em] text-text"
       style={{ fontSize: size }}
-      aria-label="MK7 Media"
+      role="img" aria-label="MK7 Media"
     >
       <span aria-hidden>MK</span>
       <svg

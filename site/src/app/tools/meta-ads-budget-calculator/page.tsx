@@ -9,7 +9,7 @@ const DESC =
   "Free Meta ads budget calculator: enter the messages, leads or sales you want and your cost per result to get a monthly and daily ad budget.";
 
 export const metadata: Metadata = {
-  title: "Meta Ads Budget Calculator (Free): Monthly and Daily Budget",
+  title: { absolute: "Meta Ads Budget Calculator (Free): Monthly and Daily Budget" },
   description: DESC,
   alternates: { canonical: PATH },
   openGraph: { title: "Meta Ads Budget Calculator", description: DESC, url: PATH },

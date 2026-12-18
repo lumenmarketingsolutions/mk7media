@@ -8,7 +8,7 @@ import { ToolCta, JsonLd } from "./tool-parts";
 const DESC = "Free marketing calculators from MK7 Media: plan a Meta ads budget, check your ROAS and break-even ROAS, and scope a new website.";
 
 export const metadata: Metadata = {
-  title: "Free Marketing Calculators: ROAS, Ad Budget, Website Cost",
+  title: { absolute: "Free Marketing Calculators: ROAS, Ad Budget, Website Cost" },
   description: DESC,
   alternates: { canonical: "/tools" },
   openGraph: { title: "Free Marketing Tools and Calculators", description: DESC, url: "/tools" },
