@@ -4,6 +4,7 @@ import { Shell } from "@/components/site/shell";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { SERVICES, SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
+import { CITIES, cityPath } from "@/lib/countries";
 
 /* Landing page for "marketing agency in Lebanon" searches. Linked from the footer and the sitemap. */
 
@@ -215,6 +216,22 @@ export default function MarketingAgencyLebanon() {
                     <span className="text-faint transition-all duration-300 group-hover:translate-x-1 group-hover:text-text">→</span>
                   </span>
                   <span className="mt-1 block text-[14.5px] leading-relaxed text-muted">{l.l}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {/* AREAS */}
+      <section className="border-t border-line-soft py-14">
+        <div className="wrap">
+          <h2 className="text-[20px] font-semibold tracking-[-0.02em]">Marketing across Lebanon</h2>
+          <ul className="mt-5 flex flex-wrap gap-x-6 gap-y-2 text-[15.5px]">
+            {CITIES.map((c) => (
+              <li key={c.slug}>
+                <Link href={cityPath(c.slug)} className="text-muted underline decoration-line underline-offset-4 hover:text-text">
+                  {c.country}
                 </Link>
               </li>
             ))}

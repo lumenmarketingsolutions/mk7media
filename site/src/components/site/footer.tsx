@@ -37,6 +37,8 @@ const COLS = [
       { label: "Saudi Arabia", href: "/marketing-agency/saudi-arabia" },
       { label: "Qatar", href: "/marketing-agency/qatar" },
       { label: "Kuwait", href: "/marketing-agency/kuwait" },
+      { label: "Jordan", href: "/marketing-agency/jordan" },
+      { label: "Iraq", href: "/marketing-agency/iraq" },
       { label: "Cyprus", href: "/marketing-agency/cyprus" },
       { label: "United States", href: "/marketing-agency/usa" },
       { label: "United Kingdom", href: "/marketing-agency/uk" },

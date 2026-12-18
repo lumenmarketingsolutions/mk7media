@@ -1,6 +1,7 @@
 import en from "./en.json";
 import ar from "./ar.json";
 import el from "./el.json";
+import cities from "./cities.json";
 
 /* Country landing pages (/marketing-agency/<slug>), with Arabic versions for the Gulf and Greek for Cyprus.
    Copy lives in the JSON files; the page template is components/site/country-landing.tsx. */
@@ -26,9 +27,13 @@ export type Locale = "en" | "ar" | "el";
 
 export const COUNTRIES: Record<Locale, Country[]> = { en, ar, el };
 
+/* Lebanese city and area pages (/marketing-agency-lebanon/<slug>), English only for now */
+export const CITIES: Country[] = cities;
+export const cityPath = (slug: string) => `/marketing-agency-lebanon/${slug}`;
+
 /* ISO codes for schema areaServed */
 export const ISO: Record<string, string> = {
-  uae: "AE", "saudi-arabia": "SA", qatar: "QA", kuwait: "KW", cyprus: "CY", usa: "US", uk: "GB", canada: "CA", australia: "AU",
+  uae: "AE", "saudi-arabia": "SA", qatar: "QA", kuwait: "KW", cyprus: "CY", usa: "US", uk: "GB", canada: "CA", australia: "AU", jordan: "JO", iraq: "IQ",
 };
 
 export function getCountry(locale: Locale, slug: string) {

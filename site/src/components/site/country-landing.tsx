@@ -2,22 +2,35 @@ import Link from "next/link";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF } from "@/lib/site";
-import { COUNTRIES, ISO, LABELS, countryPath, type Country, type Locale } from "@/lib/countries";
+import { COUNTRIES, CITIES, ISO, LABELS, countryPath, cityPath, type Country, type Locale } from "@/lib/countries";
 
 /* One template for every country page, in any locale. Content comes from lib/countries/*.json. */
-export function CountryLanding({ c, locale }: { c: Country; locale: Locale }) {
+export function CountryLanding({ c, locale, city = false }: { c: Country; locale: Locale; city?: boolean }) {
   const L = LABELS[locale];
-  const others = COUNTRIES.en.filter((o) => o.slug !== c.slug);
+  const path = city ? cityPath(c.slug) : countryPath(locale, c.slug);
+  const others = city
+    ? CITIES.filter((o) => o.slug !== c.slug).map((o) => ({ href: cityPath(o.slug), name: o.country }))
+    : [{ href: "/marketing-agency-lebanon", name: "Lebanon" }, ...COUNTRIES.en.filter((o) => o.slug !== c.slug).map((o) => ({ href: countryPath("en", o.slug), name: o.country }))];
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
       {
         "@type": "Service",
         name: c.title.split(" | ")[0],
-        url: `${SITE.url}${countryPath(locale, c.slug)}`,
+        url: `${SITE.url}${path}`,
         provider: { "@id": `${SITE.url}/#org` },
-        areaServed: { "@type": "Country", name: c.country, identifier: ISO[c.slug] },
+        areaServed: city
+          ? { "@type": "City", name: c.country, containedInPlace: { "@type": "Country", name: "Lebanon" } }
+          : { "@type": "Country", name: c.country, identifier: ISO[c.slug] },
         inLanguage: locale,
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
+          ...(city ? [{ "@type": "ListItem", position: 2, name: "Lebanon", item: `${SITE.url}/marketing-agency-lebanon` }] : []),
+          { "@type": "ListItem", position: city ? 3 : 2, name: c.country, item: `${SITE.url}${path}` },
+        ],
       },
       {
         "@type": "FAQPage",
@@ -113,14 +126,11 @@ export function CountryLanding({ c, locale }: { c: Country; locale: Locale }) {
 
       <section className="border-t border-line-soft py-14">
         <div className="wrap" dir="ltr" lang="en">
-          <p className="text-[14px] text-faint">{L.others}</p>
+          <p className="text-[14px] text-faint">{city ? "Other areas in Lebanon" : L.others}</p>
           <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[15px]">
-            <li>
-              <Link href="/marketing-agency-lebanon" className="text-muted hover:text-text">Lebanon</Link>
-            </li>
             {others.map((o) => (
-              <li key={o.slug}>
-                <Link href={countryPath("en", o.slug)} className="text-muted hover:text-text">{o.country}</Link>
+              <li key={o.href}>
+                <Link href={o.href} className="text-muted hover:text-text">{o.name}</Link>
               </li>
             ))}
           </ul>
