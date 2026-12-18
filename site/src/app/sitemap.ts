@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 export const dynamic = "force-static";
 import { SERVICE_DEFS } from "@/lib/services";
 import { getPosts } from "@/lib/blog";
+import { BUILDS } from "@/lib/builds";
 import { COUNTRIES, CITIES, countryPath, cityPath, type Locale } from "@/lib/countries";
 
 const BASE = "https://mk7media.com";
@@ -33,6 +34,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/services`, lastModified: now, priority: 0.9 },
     ...SERVICE_DEFS.map((s) => ({ url: `${BASE}/services/${s.slug}`, lastModified: now, priority: 0.9 })),
     { url: `${BASE}/work`, lastModified: now, priority: 0.8 },
+    ...BUILDS.map((b) => ({ url: `${BASE}/work/${b.slug}`, lastModified: now, priority: 0.7 })),
     { url: `${BASE}/about`, lastModified: now, priority: 0.7 },
     { url: `${BASE}/contact`, lastModified: now, priority: 0.7 },
     { url: `${BASE}/blog`, lastModified: now, priority: 0.7 },

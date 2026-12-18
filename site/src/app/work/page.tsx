@@ -3,7 +3,9 @@ import { Shell } from "@/components/site/shell";
 import { JsonLd, ORG_REF, crumbs } from "@/components/site/json-ld";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
+import Link from "next/link";
 import { CTA_HREF, CTA_LABEL } from "@/lib/site";
+import { BUILDS } from "@/lib/builds";
 
 export const metadata: Metadata = {
   title: "Results and Case Studies",
@@ -146,6 +148,25 @@ export default function Work() {
           </div>
         </section>
       ))}
+
+      {/* LIVE SITES WE BUILT */}
+      <section className="border-t border-line-soft py-16 md:py-24">
+        <div className="wrap">
+          <RevealHeading as="h2" className="h-section max-w-[18ch]" parts={["Live sites", { t: "we built.", accent: true }]} />
+          <ul className="mt-12 grid gap-px overflow-hidden rounded-[6px] border border-line bg-line md:grid-cols-3">
+            {BUILDS.map((b) => (
+              <li key={b.slug} className="bg-bg">
+                <Link href={`/work/${b.slug}`} className="group block h-full p-7 md:p-8">
+                  <p className="text-[13px] text-faint">{b.tag}</p>
+                  <h3 className="mt-6 text-[22px] font-semibold tracking-[-0.03em]">{b.name}</h3>
+                  <p className="mt-3 text-[15px] leading-relaxed text-muted">{b.description}</p>
+                  <span className="mt-6 inline-block text-[15px] font-medium text-text transition-transform group-hover:translate-x-1">Read the case study →</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
       <section className="section-tight border-t border-line-soft">
         <div className="wrap flex flex-col items-center text-center">
