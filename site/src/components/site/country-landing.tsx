@@ -1,0 +1,142 @@
+import Link from "next/link";
+import { RevealHeading, FadeUp } from "@/components/site/reveal";
+import { Cta } from "@/components/site/cta";
+import { SITE, CTA_HREF } from "@/lib/site";
+import { COUNTRIES, ISO, LABELS, countryPath, type Country, type Locale } from "@/lib/countries";
+
+/* One template for every country page, in any locale. Content comes from lib/countries/*.json. */
+export function CountryLanding({ c, locale }: { c: Country; locale: Locale }) {
+  const L = LABELS[locale];
+  const others = COUNTRIES.en.filter((o) => o.slug !== c.slug);
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        name: c.title.split(" | ")[0],
+        url: `${SITE.url}${countryPath(locale, c.slug)}`,
+        provider: { "@id": `${SITE.url}/#org` },
+        areaServed: { "@type": "Country", name: c.country, identifier: ISO[c.slug] },
+        inLanguage: locale,
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: c.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+      },
+    ],
+  };
+
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
+
+      <section className="pt-32 pb-12 md:pt-44 md:pb-16">
+        <div className="wrap">
+          <FadeUp instant>
+            <p className="eyebrow">{c.eyebrow}</p>
+          </FadeUp>
+          <RevealHeading as="h1" onView={false} delay={0.1} className="h-display mt-5 max-w-[15ch]" parts={[c.h1a, { t: c.h1b, accent: true }]} />
+          <FadeUp instant delay={0.4}>
+            <p className="lede mt-6 max-w-[48ch]">{c.lede}</p>
+          </FadeUp>
+          <FadeUp instant delay={0.55} className="mt-10 w-full max-w-[340px] md:w-auto md:max-w-none">
+            <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
+              {L.cta}
+            </Cta>
+          </FadeUp>
+        </div>
+      </section>
+
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              {c.h1a} <span className="text-brand">{c.h1b}</span>
+            </h2>
+          </FadeUp>
+          <div className="space-y-5">
+            {c.intro.map((t) => (
+              <FadeUp key={t.slice(0, 24)}>
+                <p className="text-[16.5px] leading-relaxed text-muted">{t}</p>
+              </FadeUp>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap">
+          <RevealHeading as="h2" className="h-section max-w-[18ch]" parts={[L.why, { t: L.whyAccent, accent: true }]} />
+          <div className="mt-14 grid gap-px overflow-hidden rounded-[6px] border border-line bg-line sm:grid-cols-2 md:mt-20">
+            {c.why.map((b, i) => (
+              <FadeUp key={b.n} delay={i * 0.06} className="bg-bg">
+                <div className="h-full p-7 md:p-10">
+                  <p className="font-mono text-[12px] text-brand">{String(i + 1).padStart(2, "0")}</p>
+                  <h3 className="mt-10 text-[22px] font-semibold tracking-[-0.03em] md:text-[26px]">{b.n}</h3>
+                  <p className="mt-3 max-w-[42ch] text-[15px] leading-relaxed text-muted">{b.l}</p>
+                </div>
+              </FadeUp>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap">
+          <RevealHeading as="h2" className="h-section max-w-[18ch]" parts={[L.sectors, { t: L.sectorsAccent, accent: true }]} />
+          <div className="mt-12 grid gap-px overflow-hidden rounded-[6px] border border-line bg-line sm:grid-cols-2">
+            {c.sectors.map((b) => (
+              <div key={b.n} className="bg-bg p-7 md:p-8">
+                <h3 className="text-[19px] font-semibold tracking-[-0.025em]">{b.n}</h3>
+                <p className="mt-3 text-[15px] leading-relaxed text-muted">{b.l}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap max-w-3xl">
+          <RevealHeading as="h2" className="h-section" parts={[L.faq, { t: `${c.in}.`, accent: true }]} />
+          <div className="mt-12 divide-y divide-line border-y border-line">
+            {c.faq.map((f) => (
+              <FadeUp key={f.q}>
+                <div className="py-7">
+                  <h3 className="text-[18px] font-semibold tracking-[-0.02em] md:text-[20px]">{f.q}</h3>
+                  <p className="mt-3 text-[15.5px] leading-relaxed text-muted">{f.a}</p>
+                </div>
+              </FadeUp>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="border-t border-line-soft py-14">
+        <div className="wrap" dir="ltr" lang="en">
+          <p className="text-[14px] text-faint">{L.others}</p>
+          <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[15px]">
+            <li>
+              <Link href="/marketing-agency-lebanon" className="text-muted hover:text-text">Lebanon</Link>
+            </li>
+            {others.map((o) => (
+              <li key={o.slug}>
+                <Link href={countryPath("en", o.slug)} className="text-muted hover:text-text">{o.country}</Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="section-tight border-t border-line-soft">
+        <div className="wrap flex flex-col items-center text-center">
+          <RevealHeading className="h-section max-w-[16ch]" parts={[L.ready, { t: `${c.in}?`, accent: true }]} />
+          <FadeUp delay={0.2} className="mt-10 w-full max-w-[340px] md:w-auto md:max-w-none">
+            <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
+              {L.cta}
+            </Cta>
+          </FadeUp>
+        </div>
+      </section>
+    </>
+  );
+}

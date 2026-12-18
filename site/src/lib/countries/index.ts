@@ -1,0 +1,55 @@
+import en from "./en.json";
+import ar from "./ar.json";
+import el from "./el.json";
+
+/* Country landing pages (/marketing-agency/<slug>), with Arabic versions for the Gulf and Greek for Cyprus.
+   Copy lives in the JSON files; the page template is components/site/country-landing.tsx. */
+
+export type Item = { n: string; l: string };
+export type Country = {
+  slug: string;
+  country: string;
+  in: string;
+  cities: string[];
+  title: string;
+  description: string;
+  eyebrow: string;
+  h1a: string;
+  h1b: string;
+  lede: string;
+  intro: string[];
+  why: Item[];
+  sectors: Item[];
+  faq: { q: string; a: string }[];
+};
+export type Locale = "en" | "ar" | "el";
+
+export const COUNTRIES: Record<Locale, Country[]> = { en, ar, el };
+
+/* ISO codes for schema areaServed */
+export const ISO: Record<string, string> = {
+  uae: "AE", "saudi-arabia": "SA", qatar: "QA", kuwait: "KW", cyprus: "CY", usa: "US", uk: "GB", canada: "CA", australia: "AU",
+};
+
+export function getCountry(locale: Locale, slug: string) {
+  return COUNTRIES[locale].find((c) => c.slug === slug);
+}
+
+export function countryPath(locale: Locale, slug: string) {
+  return `${locale === "en" ? "" : `/${locale}`}/marketing-agency/${slug}`;
+}
+
+/* hreflang map for one country: English always, plus any translation that exists */
+export function countryLanguages(slug: string) {
+  const langs: Record<string, string> = { en: countryPath("en", slug), "x-default": countryPath("en", slug) };
+  (["ar", "el"] as const).forEach((l) => {
+    if (getCountry(l, slug)) langs[l] = countryPath(l, slug);
+  });
+  return langs;
+}
+
+export const LABELS: Record<Locale, { why: string; whyAccent: string; sectors: string; sectorsAccent: string; faq: string; ready: string; others: string; lang: string; cta: string }> = {
+  en: { why: "Why work with", whyAccent: "MK7.", sectors: "Where we", sectorsAccent: "can help.", faq: "Common", ready: "Ready to grow", others: "Other countries we work in", lang: "English", cta: "Book a free strategy call" },
+  ar: { why: "لماذا تعمل مع", whyAccent: "MK7؟", sectors: "القطاعات التي", sectorsAccent: "نخدمها.", faq: "أسئلة", ready: "جاهز للنمو", others: "دول أخرى نعمل فيها", lang: "العربية", cta: "احجز مكالمة استراتيجية مجانية" },
+  el: { why: "Γιατί να συνεργαστείτε με", whyAccent: "την MK7.", sectors: "Πού μπορούμε", sectorsAccent: "να βοηθήσουμε.", faq: "Συχνές", ready: "Έτοιμοι να αναπτυχθείτε", others: "Άλλες χώρες όπου εργαζόμαστε", lang: "Ελληνικά", cta: "Κλείστε δωρεάν κλήση στρατηγικής" },
+};

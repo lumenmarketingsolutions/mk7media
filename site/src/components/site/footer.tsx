@@ -31,6 +31,20 @@ const COLS = [
     ],
   },
   {
+    title: "Worldwide",
+    links: [
+      { label: "UAE", href: "/marketing-agency/uae" },
+      { label: "Saudi Arabia", href: "/marketing-agency/saudi-arabia" },
+      { label: "Qatar", href: "/marketing-agency/qatar" },
+      { label: "Kuwait", href: "/marketing-agency/kuwait" },
+      { label: "Cyprus", href: "/marketing-agency/cyprus" },
+      { label: "United States", href: "/marketing-agency/usa" },
+      { label: "United Kingdom", href: "/marketing-agency/uk" },
+      { label: "Canada", href: "/marketing-agency/canada" },
+      { label: "Australia", href: "/marketing-agency/australia" },
+    ],
+  },
+  {
     title: "Connect",
     links: [
       { label: "WhatsApp", href: `https://wa.me/${SITE.whatsapp}` },
@@ -71,7 +85,7 @@ export function Footer() {
             </Cta>
           </div>
 
-          <div className="mt-24 grid grid-cols-2 gap-x-6 gap-y-12 border-t border-line pt-12 md:grid-cols-[1.4fr_1fr_1fr_1fr_1fr]">
+          <div className="mt-24 grid grid-cols-2 gap-x-6 gap-y-12 border-t border-line pt-12 md:grid-cols-3 lg:grid-cols-[1.4fr_1fr_1fr_1fr_1fr_1fr]">
             <div className="col-span-2 md:col-span-1">
               <Logo />
               <p className="mt-4 max-w-[30ch] text-[14px] leading-relaxed text-muted">

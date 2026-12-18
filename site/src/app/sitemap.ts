@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 export const dynamic = "force-static";
 import { SERVICE_DEFS } from "@/lib/services";
 import { getPosts } from "@/lib/blog";
+import { COUNTRIES, countryPath, type Locale } from "@/lib/countries";
 
 const BASE = "https://mk7media.com";
 // Lebanon landing pages (one per search MK7 already shows up for) and free tools
@@ -23,6 +24,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Arabic versions of the Lebanon pages
     { url: `${BASE}/ar`, lastModified: now, priority: 0.8 },
     ...[...LANDING, ...LANDING_EN].map((p) => ({ url: `${BASE}/ar${p}`, lastModified: now, priority: 0.8 })),
+    // Country pages (English, Arabic for the Gulf, Greek for Cyprus)
+    ...(["en", "ar", "el"] as Locale[]).flatMap((l) => COUNTRIES[l].map((c) => ({ url: `${BASE}${countryPath(l, c.slug)}`, lastModified: now, priority: l === "en" ? 0.9 : 0.8 }))),
     { url: `${BASE}/services`, lastModified: now, priority: 0.9 },
     ...SERVICE_DEFS.map((s) => ({ url: `${BASE}/services/${s.slug}`, lastModified: now, priority: 0.9 })),
     { url: `${BASE}/work`, lastModified: now, priority: 0.8 },
