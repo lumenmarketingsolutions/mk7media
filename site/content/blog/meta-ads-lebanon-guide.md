@@ -94,4 +94,4 @@ Change one thing at a time, give it a few days, and keep notes. That habit alone
 
 ## Want help with this?
 
-If you want us to look at your ad account and tell you honestly what is holding it back, [book a free strategy call](/contact). We will walk you through what we would change first.
+We are a [Meta ads agency in Lebanon](/meta-ads-agency-lebanon) based in Beirut. If you want us to look at your ad account and tell you honestly what is holding it back, [book a free strategy call](/contact). We will walk you through what we would change first.

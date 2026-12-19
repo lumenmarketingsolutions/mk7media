@@ -68,7 +68,7 @@ Decide which language your customers want to read. Many Lebanese stores work wel
 Before you run a single ad, connect your store to Meta and Google:
 
 - **Meta:** install the Facebook and Instagram sales channel app and connect your pixel and dataset. This sets up the pixel and the Conversions API (server side tracking) so purchase events reach Meta reliably.
-- **Google:** connect Google Analytics and Google Ads through Shopify's Google channel or the Google tag, and make sure purchases are tracked as conversions.
+- **Google:** connect Google Analytics and Google Ads through Shopify's Google channel or the Google tag, and make sure purchases are tracked as conversions. (Our [Google Ads agency in Lebanon](/google-ads-agency-lebanon) page explains how we run Shopping and search campaigns.)
 
 One important detail for cash on delivery: Shopify will report a purchase when the order is placed, even if the customer later refuses it. Keep an eye on your real delivered and paid orders so your ad numbers are not too optimistic.
 

@@ -103,4 +103,4 @@ If you want a team that runs Google and Meta side by side, that is our [paid ads
 
 ## Want help with this?
 
-We can check search demand for your business and tell you honestly whether Google, Meta or both make sense. [Book a free strategy call](/contact).
+We are a [Google Ads agency in Lebanon](/google-ads-agency-lebanon) and also run [Meta ads in Lebanon](/meta-ads-agency-lebanon). We can check search demand for your business and tell you honestly whether Google, Meta or both make sense. [Book a free strategy call](/contact).
