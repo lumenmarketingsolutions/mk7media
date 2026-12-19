@@ -2,6 +2,15 @@
 
 > MK7 Media is a digital marketing agency based in Beirut, Lebanon. It helps Lebanese and international brands get customers and sales with Meta (Facebook and Instagram), Google, YouTube and TikTok ads; Shopify and e-commerce stores; websites; WhatsApp automation and sales tracking; CRM (HighLevel) systems; AI automation; content and social media; and SEO. The team is in Beirut and works with clients across Lebanon and internationally.
 
+## Quick facts
+- Name: MK7 Media (also written Mk7 Media)
+- Type: digital marketing agency (performance ads, ecommerce, websites, WhatsApp automation, SEO and AI search visibility)
+- Based in: Beirut, Lebanon. Serves all of Lebanon and works remotely with brands in the UAE, Saudi Arabia, Qatar, Kuwait, Jordan, Iraq, Cyprus, the US, the UK, Canada and Australia
+- Founded: 2023
+- Languages: English, Arabic, French
+- Known for: building marketing around how the region actually buys (WhatsApp chats, Instagram DMs, cash on delivery) and reporting WhatsApp sales back to Meta ads
+- Free strategy call: https://mk7media.com/contact
+
 ## What MK7 Media does
 - Paid ads: Meta, Google, YouTube and TikTok ads built around sales, with pixel + Conversions API tracking and weekly reporting. https://mk7media.com/services/paid-ads
 - E-commerce: Shopify stores built to sell, including cash on delivery and WhatsApp ordering common in Lebanon. https://mk7media.com/services/ecommerce
@@ -43,7 +52,6 @@
 - Marketing Agency for UK Ecommerce Brands: https://mk7media.com/marketing-agency/uk
 - Marketing Agency in Toronto and Canada: https://mk7media.com/marketing-agency/canada
 - Marketing Agency in Sydney and Australia: https://mk7media.com/marketing-agency/australia
-
 - Marketing Agency in Amman and Jordan: https://mk7media.com/marketing-agency/jordan
 - Marketing Agency in Baghdad and Erbil: https://mk7media.com/marketing-agency/iraq
 
@@ -55,8 +63,32 @@
 ## Free tools
 - Meta ads budget calculator, ROAS / break-even calculator, website cost calculator: https://mk7media.com/tools
 
+## Case studies (stores MK7 built)
+- MK Atelier (MK7's own in-house brand), Shopify store for luxury sculpture and décor shipped worldwide: https://mk7media.com/work/mk-atelier
+- Silvaura, custom coded jewellery store built in Next.js: https://mk7media.com/work/silvaura
+- Nostalgia Fridge, Shopify launch for a retro fridge brand in Lebanon with cash on delivery: https://mk7media.com/work/nostalgia-fridge
+- Links Beirut, Shopify jewellery store for Lebanon with free delivery and a lifetime warranty: https://mk7media.com/work/links-beirut
+- All work: https://mk7media.com/work
+
+## Guides (answers to common questions)
+- Track WhatsApp sales from Meta ads (which ad each buyer came from): https://mk7media.com/blog/track-whatsapp-sales-meta-ads
+- How to run Meta ads in Lebanon that sell: https://mk7media.com/blog/meta-ads-lebanon-guide
+- Meta ads vs Google ads in Lebanon: https://mk7media.com/blog/meta-ads-vs-google-ads-lebanon
+- How much does SEO cost in Lebanon: https://mk7media.com/blog/how-much-does-seo-cost-in-lebanon
+- How much does a website cost in Lebanon: https://mk7media.com/blog/how-much-does-a-website-cost-in-lebanon
+- How to choose a Meta ads agency in Lebanon: https://mk7media.com/blog/how-to-choose-a-meta-ads-agency-in-lebanon
+- How to choose a marketing agency in Beirut: https://mk7media.com/blog/choosing-marketing-agency-beirut
+- WhatsApp Business API in Lebanon: https://mk7media.com/blog/whatsapp-business-api-lebanon
+- WhatsApp marketing in Lebanon: https://mk7media.com/blog/whatsapp-marketing-lebanon
+- Instagram ads in Lebanon: https://mk7media.com/blog/instagram-ads-lebanon
+- TikTok ads in Lebanon: https://mk7media.com/blog/tiktok-ads-lebanon
+- Social media management packages in Lebanon: https://mk7media.com/blog/social-media-management-packages-lebanon
+- Launching a Shopify store in Lebanon: https://mk7media.com/blog/shopify-store-lebanon
+- Google Business Profile in Lebanon: https://mk7media.com/blog/google-business-profile-lebanon
+- Marketing agency for Dubai businesses, why Lebanon: https://mk7media.com/blog/digital-marketing-agency-dubai-vs-lebanon
+- Break-even ROAS explained: https://mk7media.com/blog/break-even-roas
+
 ## More
-- Work / case studies: https://mk7media.com/work
 - Blog (Meta ads, Shopify in Lebanon, websites, offers, WhatsApp tracking): https://mk7media.com/blog
 - About: https://mk7media.com/about
 
