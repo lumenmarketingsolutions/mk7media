@@ -4,6 +4,19 @@ import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF } from "@/lib/site";
 import { COUNTRIES, CITIES, ISO, LABELS, countryPath, cityPath, type Country, type Locale } from "@/lib/countries";
 
+/* Lebanon service pages, linked from the Lebanon city pages. */
+const LEBANON_SERVICES = [
+  { href: "/seo-agency-lebanon", name: "SEO company in Lebanon" },
+  { href: "/social-media-marketing-lebanon", name: "Social media agency in Lebanon" },
+  { href: "/google-ads-agency-lebanon", name: "Google Ads agency in Lebanon" },
+  { href: "/meta-ads-agency-lebanon", name: "Meta ads agency in Lebanon" },
+  { href: "/website-design-lebanon", name: "Website design in Lebanon" },
+  { href: "/ecommerce-website-lebanon", name: "Ecommerce websites in Lebanon" },
+  { href: "/shopify-developer-lebanon", name: "Shopify developer in Lebanon" },
+  { href: "/email-sms-marketing-lebanon", name: "Email and SMS marketing in Lebanon" },
+  { href: "/geo-services-lebanon", name: "AI search (GEO) services in Lebanon" },
+];
+
 /* One template for every country page, in any locale. Content comes from lib/countries/*.json. */
 export function CountryLanding({ c, locale, city = false }: { c: Country; locale: Locale; city?: boolean }) {
   const L = LABELS[locale];
@@ -123,6 +136,21 @@ export function CountryLanding({ c, locale, city = false }: { c: Country; locale
           </div>
         </div>
       </section>
+
+      {city && (
+        <section className="border-t border-line-soft py-14">
+          <div className="wrap">
+            <p className="text-[14px] text-faint">Our services in Lebanon</p>
+            <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[15px]">
+              {LEBANON_SERVICES.map((o) => (
+                <li key={o.href}>
+                  <Link href={o.href} className="text-muted hover:text-text">{o.name}</Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       <section className="border-t border-line-soft py-14">
         <div className="wrap" dir="ltr" lang="en">
