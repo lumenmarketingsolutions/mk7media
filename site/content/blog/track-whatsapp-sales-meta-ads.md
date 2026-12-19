@@ -104,6 +104,24 @@ In all of these, the same CRM can also sort leads by value and send automatic fo
 - **Inconsistent team habits.** If half the team marks sales and half does not, the data is half true. Make the "Paid" step part of the daily routine.
 - **Judging too fast.** Give each change at least a week or two before drawing conclusions.
 
+## Frequently asked questions
+
+### Can the free WhatsApp Business app show which ad a chat came from?
+
+Not reliably. The free app on a phone shows you the chat, but it does not pass the ad details to your systems and it cannot report sales back to Meta. For that you need the WhatsApp Business Platform (the API version), usually through a CRM or inbox provider.
+
+### What is the ctwa_clid?
+
+It is the click ID Meta attaches to a chat that started from a click to WhatsApp ad. On the WhatsApp Business Platform it arrives with the first message. Saving it on the contact lets you send the later sale back to Meta and have it matched to the exact ad.
+
+### Can I track WhatsApp sales without a CRM?
+
+Partly. You can keep a sheet of orders with the customer's phone number, value and date and send them to Meta through the Conversions API, or use a different prefilled message per ad and count orders by hand. Both are less precise than saving click IDs, but much better than tracking nothing.
+
+### When should I send the purchase event to Meta?
+
+Only when money is committed: an order confirmed or paid, a deposit, an enrolment or an attended appointment. If you send a purchase when someone only asks for a price, Meta learns to find more price askers instead of buyers.
+
 ## Want help with this?
 
 As a [Meta ads agency in Lebanon](/meta-ads-agency-lebanon), we set up WhatsApp sales tracking for businesses across Lebanon and the Gulf and can tell you quickly which version fits your setup. [Book a free strategy call](/contact) and we will map it out with you.

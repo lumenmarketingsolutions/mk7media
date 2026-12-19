@@ -35,7 +35,7 @@ export function getPost(slug: string) {
 
 /* Questions under a "## Frequently asked questions" heading (each "### Question" + answer), for FAQPage schema. */
 function extractFaq(md: string): { q: string; a: string }[] {
-  const m = md.match(/^## (?:Frequently asked questions|FAQs?)\s*$([\s\S]*?)(?=^## |(?![\s\S]))/im);
+  const m = md.match(/^## (?:Frequently asked questions|FAQs?|Quick answers[^\n]*)\s*$([\s\S]*?)(?=^## |(?![\s\S]))/im);
   if (!m) return [];
   return m[1]
     .split(/^### /m)
