@@ -24,7 +24,7 @@ const PRICING =
   "Social media management is priced on what you need each month: how many Reels and posts, whether we shoot on location or work with your footage, whether we manage comments and messages, and whether ad creative is part of the package. A café posting a few times a week and a brand launching a new collection every month need different setups. Book a free strategy call and we will suggest a plan that fits your goals and give you a clear quote.";
 const H = {
   h1: ["Social media marketing", { t: "in Lebanon.", accent: true }],
-  intro: ["Likes are nice.", "Sales are better."],
+  intro: ["A social media agency", "built for sales."],
   get: ["What our social team", { t: "handles.", accent: true }],
   steps: ["How we run", { t: "your socials.", accent: true }],
   pricing: ["Social media pricing", "in Lebanon."],
@@ -36,6 +36,7 @@ const INTRO = [
   "In Lebanon, Instagram is the shop window. People discover a brand on Reels, check the page to see if it looks real, then send a DM or a WhatsApp message to order. If your page is quiet or your content looks like everyone else's, that customer scrolls on.",
   "MK7 Media is a social media agency in Beirut that treats content as part of the sales system. We plan formats around what performs, shoot and edit Reels with a hook in the first second, keep a steady posting calendar, and manage comments and messages so nobody waits for an answer. Across client Reels, our content has passed 30 million views.",
   "Because the same team runs paid ads, the content that works organically becomes ad creative, and what we learn from the ads shapes the next round of posts. Each one feeds the other.",
+  "As a social media marketing agency, we work with restaurants and cafés, clinics, fashion and jewellery brands, online stores selling through WhatsApp and cash on delivery, and service businesses across Lebanon, from Beirut and the Metn to Jounieh, Byblos, Tripoli, Saida and Zahle. Content can be in English, Arabic or the mix your customers actually speak.",
 ];
 
 const GET = [
@@ -94,6 +95,22 @@ const FAQ = [
     a: "Yes, page management can include comments and messages. For brands with lots of DMs we can also set up WhatsApp automation so common questions get an instant reply.",
   },
   {
+    q: "What does a social media marketing agency in Lebanon do?",
+    a: "It plans, produces and publishes your content, manages your page, and turns the best pieces into ads. At MK7 that means a monthly content plan, Reels and posts shot and edited for phones, a steady posting calendar, replies to comments and messages, and ad creative for Meta and TikTok, all tied to the sales that come in through DMs and WhatsApp.",
+  },
+  {
+    q: "Do you work with businesses outside Beirut?",
+    a: "Yes. We are based in Beirut and work with businesses across Lebanon, including Jounieh, Byblos, Tripoli, Saida, Zahle and the Metn. Planning, approvals and reporting happen online and on WhatsApp, and shoot days are agreed with you.",
+  },
+  {
+    q: "Can you make content in Arabic?",
+    a: "Yes. We write captions and scripts in English, Arabic or a mix of both, depending on how your customers talk and search.",
+  },
+  {
+    q: "How long before social media brings results?",
+    a: "Organic growth builds over months, not weeks, so a steady calendar matters more than any single post. Ads made from your best content can start bringing messages as soon as they go live, and each month's results shape the next plan.",
+  },
+  {
     q: "Can social media marketing actually bring sales in Lebanon?",
     a: "Yes, when content, ads and follow up work together. We connect the content to paid campaigns and track the sales that come through DMs and WhatsApp, so you can see what the page brings in.",
   },
@@ -114,6 +131,8 @@ const LINKS = [
   { href: "/ecommerce-website-lebanon", n: "Ecommerce websites in Lebanon", l: "A store for your followers to buy from." },
   { href: "/marketing-agency-lebanon", n: "Marketing agency in Lebanon", l: "Everything MK7 does for Lebanese brands." },
   { href: "/work", n: "Our work", l: "Results from MK7 clients." },
+  { href: "/blog/social-media-management-packages-lebanon", n: "Social media management packages in Lebanon", l: "What a package should include and what to ask." },
+  { href: "/blog/instagram-ads-lebanon", n: "Instagram ads in Lebanon", l: "Turning Reels into WhatsApp messages and sales." },
 ];
 
 const jsonLd = {
