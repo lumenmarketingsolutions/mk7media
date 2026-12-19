@@ -106,6 +106,9 @@ export default async function BuildPage({ params }: { params: Promise<{ slug: st
             <li>
               <Link href="/shopify-developer-lebanon" className="text-muted underline decoration-line underline-offset-4 hover:text-text">Shopify developer in Lebanon</Link>
             </li>
+            <li>
+              <Link href="/ecommerce-website-lebanon" className="text-muted underline decoration-line underline-offset-4 hover:text-text">Ecommerce website development in Lebanon</Link>
+            </li>
           </ul>
         </div>
       </section>
