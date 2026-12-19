@@ -79,6 +79,27 @@ export const BUILDS: Build[] = [
     ],
     built: ["Shopify store design and setup", "Cash on delivery checkout", "Launch offer messaging", "Product pages"],
   },
+  {
+    slug: "links-beirut",
+    name: "Links Beirut",
+    url: "https://linksbeirut.com",
+    tag: "Jewellery ecommerce · Shopify, Lebanon",
+    platform: "Shopify",
+    title: "Links Beirut: a Shopify jewellery store for Lebanon",
+    description: "How MK7 built the Links Beirut Shopify store for waterproof, mirror finish jewellery, with free delivery across Lebanon and a lifetime warranty.",
+    summary:
+      "Links Beirut sells waterproof, mirror finish jewellery for men and women: bracelets, necklaces, rings and earrings. MK7 built the Shopify store around the two things that make the brand different, jewellery you can wear every day and a lifetime warranty on every order.",
+    challenge: [
+      "Online jewellery buyers in Lebanon worry about two things: will it tarnish, and what happens if something goes wrong. A new store has to answer both before anyone adds to cart.",
+      "The range is wide, so shoppers need to find the right piece quickly on a phone, whether they browse by type or by style.",
+    ],
+    solution: [
+      "The lifetime warranty, waterproof finish and free delivery all over Lebanon sit in the banner and on the home page, so the main objections are answered on the first screen.",
+      "Clear category navigation for bracelets, necklaces, rings and earrings, plus collections by style, with a wishlist and customer accounts for repeat buyers.",
+      "A slim seasonal offer banner for sales such as buy two, get one free, so promotions can change without redesigning the store.",
+    ],
+    built: ["Shopify store design and setup", "Category and collection structure", "Offer and trust banners", "Wishlist and customer accounts", "Mobile first product pages"],
+  },
 ];
 
 export const getBuild = (slug: string) => BUILDS.find((b) => b.slug === slug);
