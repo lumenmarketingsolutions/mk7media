@@ -30,5 +30,25 @@ export function getPost(slug: string) {
   if (!fs.existsSync(file)) return null;
   const { data, content } = matter(fs.readFileSync(file, "utf8"));
   const html = marked.parse(content, { async: false }) as string;
-  return { slug, ...(data as Omit<Post, "slug">), html };
+  return { slug, ...(data as Omit<Post, "slug">), html, faq: extractFaq(content) };
+}
+
+/* Questions under a "## Frequently asked questions" heading (each "### Question" + answer), for FAQPage schema. */
+function extractFaq(md: string): { q: string; a: string }[] {
+  const m = md.match(/^## (?:Frequently asked questions|FAQs?)\s*$([\s\S]*?)(?=^## |(?![\s\S]))/im);
+  if (!m) return [];
+  return m[1]
+    .split(/^### /m)
+    .slice(1)
+    .map((block) => {
+      const [q, ...rest] = block.split("\n");
+      const a = rest
+        .join(" ")
+        .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+        .replace(/[*_`>]/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
+      return { q: q.trim(), a };
+    })
+    .filter((f) => f.q && f.a);
 }
