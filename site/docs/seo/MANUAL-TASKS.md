@@ -1,6 +1,6 @@
 # MK7 Media: Manual Tasks (MaryKate and the domain/Railway owner)
 
-Last updated: 2026-12-18
+Last updated: 2026-12-19
 
 These are the things Claude cannot do for you. Reasons: they need your login, your client's permission, your phone, a payment decision, or access to the Railway and domain accounts that belong to someone else. Tasks are in priority order. Do them top to bottom.
 
@@ -32,12 +32,12 @@ If a form forces a street address, choose the service-area option if there is on
 
 | # | Task | Who | Time |
 |---|---|---|---|
-| 1 | Fix www DNS | Domain/Railway owner | 20 to 30 min, plus waiting |
+| 1 | ~~Fix www DNS~~ DONE 2026-12-18 (www now 301s to mk7media.com) | Claude | — |
 | 2 | Decide on the second Google profile ("Ghazarian residance") | MaryKate | 10 min |
 | 3 | Fix Sortlist location | MaryKate | 5 min |
 | 4 | Ask 3 to 5 happy clients for Google reviews | MaryKate | 30 min, then 5 min per reply |
 | 5 | Create the LinkedIn company page | MaryKate | 30 min |
-| 6 | Decide on the Linksbeirut case study | MaryKate | 5 min |
+| 6 | ~~Decide on the Linksbeirut case study~~ DONE 2026-12-19 (/work/links-beirut is live) | MaryKate | — |
 | 7 | Bing Places (pending) and Apple Business Connect | MaryKate | 15 min each |
 | 8 | Directory listings | MaryKate | 15 to 30 min each |
 | 9 | Provide real client results for case studies | MaryKate | 20 min per client |
@@ -46,7 +46,9 @@ If a form forces a street address, choose the service-area option if there is on
 | 12 | Backlink plan (ongoing) | MaryKate | 1 hour per week |
 | 13 | Google Business Profile checklist (ongoing) | MaryKate | 20 min per month |
 
-## 1. Fix www DNS (domain/Railway owner)
+## 1. Fix www DNS: DONE 2026-12-18
+
+Done. www.mk7media.com now has a CNAME in Cloudflare plus a 301 redirect rule to https://mk7media.com (path and query kept). Nothing left to do. The notes below are kept for reference only.
 
 **Why:** www.mk7media.com currently resolves to 153.52.255.94, which is not Railway. Anyone who types or follows a link to www.mk7media.com can land on the wrong server or see an error. Links from other sites to the www version are wasted, and Google can see two versions of the site. This is the highest-value fix because it is quick and affects everything.
 
@@ -178,7 +180,7 @@ Hi [Name], a quick reminder in case it got buried. No pressure at all. Here is t
 
 **Time:** 30 minutes.
 
-## 6. Decide on the Linksbeirut case study
+## 6. Linksbeirut case study: DONE 2026-12-19 (live at /work/links-beirut)
 
 **Why:** The Linksbeirut case study is on hold because the store lists luxury brand names. Publishing those names on our site could create trademark or authenticity problems, or imply we have a relationship with those brands. It needs a decision.
 
