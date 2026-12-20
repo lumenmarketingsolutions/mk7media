@@ -131,6 +131,7 @@ const LINKS = [
   { href: "/work/nostalgia-fridge", n: "Case study: Nostalgia Fridge", l: "A Shopify launch for a retro fridge brand in Lebanon." },
   { href: "/work/links-beirut", n: "Case study: Links Beirut", l: "A Shopify jewellery store with free delivery across Lebanon." },
   { href: "/industries/jewellery-lebanon", n: "Jewellery stores in Lebanon", l: "Websites and ads built for jewellery brands." },
+  { href: "/industries/home-decor-lebanon", n: "Home décor and furniture stores in Lebanon", l: "Websites and ads for big-ticket home pieces." },
   { href: "/blog/how-to-sell-online-in-lebanon", n: "How to sell online in Lebanon", l: "Payments, delivery and WhatsApp, step by step." },
 ];
 
