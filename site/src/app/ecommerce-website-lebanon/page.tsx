@@ -132,6 +132,7 @@ const LINKS = [
   { href: "/work/links-beirut", n: "Case study: Links Beirut", l: "A Shopify jewellery store with free delivery across Lebanon." },
   { href: "/industries/jewellery-lebanon", n: "Jewellery stores in Lebanon", l: "Websites and ads built for jewellery brands." },
   { href: "/industries/home-decor-lebanon", n: "Home décor and furniture stores in Lebanon", l: "Websites and ads for big-ticket home pieces." },
+  { href: "/industries/fashion-lebanon", n: "Clothing stores in Lebanon", l: "Websites and ads for fashion brands." },
   { href: "/blog/how-to-sell-online-in-lebanon", n: "How to sell online in Lebanon", l: "Payments, delivery and WhatsApp, step by step." },
 ];
 

@@ -12,6 +12,7 @@ const COLS = [
       { label: "About", href: "/about" },
       { label: "Marketing agency in Lebanon", href: "/marketing-agency-lebanon" },
       { label: "Work", href: "/work" },
+      { label: "White label for agencies", href: "/white-label" },
       { label: "Blog", href: "/blog" },
       { label: "Contact", href: "/contact" },
     ],

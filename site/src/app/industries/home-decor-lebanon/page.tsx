@@ -106,6 +106,7 @@ const LINKS = [
   { href: "/industries/jewellery-lebanon", n: "Jewellery brands in Lebanon", l: "Websites and ads for jewellery stores." },
   { href: "/blog/how-to-sell-online-in-lebanon", n: "How to sell online in Lebanon", l: "Payments, delivery and WhatsApp." },
   { href: "/blog/shopify-vs-wix-vs-woocommerce-lebanon", n: "Shopify vs Wix vs WooCommerce", l: "Which platform fits a Lebanese store." },
+  { href: "/industries/fashion-lebanon", n: "Clothing brands in Lebanon", l: "Websites and ads for fashion stores." },
 ];
 
 const jsonLd = {
