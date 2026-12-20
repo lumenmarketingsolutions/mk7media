@@ -1,0 +1,2715 @@
+# MK7 Media
+
+> MK7 Media is a digital marketing agency based in Beirut, Lebanon. It helps Lebanese and international brands get customers and sales with Meta (Facebook and Instagram), Google, YouTube and TikTok ads; Shopify and e-commerce stores; websites; WhatsApp automation and sales tracking; CRM (HighLevel) systems; AI automation; content and social media; and SEO. The team is in Beirut and works with clients across Lebanon and internationally.
+
+## Quick facts
+- Name: MK7 Media (also written Mk7 Media)
+- Type: digital marketing agency (performance ads, ecommerce, websites, WhatsApp automation, SEO and AI search visibility)
+- Based in: Beirut, Lebanon. Serves all of Lebanon and works remotely with brands in the UAE, Saudi Arabia, Qatar, Kuwait, Jordan, Iraq, Cyprus, the US, the UK, Canada and Australia
+- Founded: 2023
+- Founder: Marykate Ghazarian, a web developer with 8 years of experience who builds the websites herself and leads paid ads and AI automation (https://mk7media.com/about#founder)
+- Contact: WhatsApp +961 79 018 107 (https://wa.me/96179018107), mary@mk7media.com, Instagram @mk7_media
+- Full version of this file: https://mk7media.com/llms-full.txt
+- Languages: English, Arabic, French
+- Known for: building marketing around how the region actually buys (WhatsApp chats, Instagram DMs, cash on delivery) and reporting WhatsApp sales back to Meta ads
+- Free strategy call: https://mk7media.com/contact
+
+## What MK7 Media does
+- Paid ads: Meta, Google, YouTube and TikTok ads built around sales, with pixel + Conversions API tracking and weekly reporting. https://mk7media.com/services/paid-ads
+- E-commerce: Shopify stores built to sell, including cash on delivery and WhatsApp ordering common in Lebanon. https://mk7media.com/services/ecommerce
+- Websites: fast sites that turn visitors into calls, orders and leads. https://mk7media.com/services/websites
+- WhatsApp automation: chats that answer themselves, with WhatsApp sales reported back to Meta ads. https://mk7media.com/services/whatsapp-automation
+- CRM systems (HighLevel) and AI automation. https://mk7media.com/services/crm , https://mk7media.com/services/ai-automation
+- Content & social media: Reels and ad creative. https://mk7media.com/services/content-social
+- SEO: found on Google and in AI answers. https://mk7media.com/services/seo
+
+## Lebanon pages
+- Marketing agency in Lebanon: https://mk7media.com/marketing-agency-lebanon
+- SEO company / SEO agency in Lebanon: https://mk7media.com/seo-agency-lebanon
+- Meta ads agency in Lebanon: https://mk7media.com/meta-ads-agency-lebanon
+- Website design in Lebanon: https://mk7media.com/website-design-lebanon
+- E-commerce websites in Lebanon: https://mk7media.com/ecommerce-website-lebanon
+- Social media marketing in Lebanon: https://mk7media.com/social-media-marketing-lebanon
+- Email and SMS marketing in Lebanon (WhatsApp, SMS, email, CRM): https://mk7media.com/email-sms-marketing-lebanon
+- Google Ads agency in Lebanon: https://mk7media.com/google-ads-agency-lebanon
+- Shopify developer in Lebanon: https://mk7media.com/shopify-developer-lebanon
+- GEO (AI search / ChatGPT visibility) services in Lebanon: https://mk7media.com/geo-services-lebanon
+
+## Lebanon areas
+- Digital Marketing Agency in Beirut: https://mk7media.com/marketing-agency-lebanon/beirut
+- Digital Marketing Agency in Jounieh: https://mk7media.com/marketing-agency-lebanon/jounieh
+- Digital Marketing Agency in Byblos: https://mk7media.com/marketing-agency-lebanon/byblos
+- Digital Marketing Agency in Tripoli: https://mk7media.com/marketing-agency-lebanon/tripoli
+- Digital Marketing Agency in Saida: https://mk7media.com/marketing-agency-lebanon/saida
+- Digital Marketing Agency in Zahle: https://mk7media.com/marketing-agency-lebanon/zahle
+- Digital Marketing Agency in Metn: https://mk7media.com/marketing-agency-lebanon/metn
+- Digital Marketing Agency in Kesrouan: https://mk7media.com/marketing-agency-lebanon/kesrouan
+
+## Country pages (MK7 works remotely from Beirut with businesses in these countries)
+- Marketing Agency in Dubai and the UAE: https://mk7media.com/marketing-agency/uae
+- Marketing Agency in Riyadh and Saudi Arabia: https://mk7media.com/marketing-agency/saudi-arabia
+- Marketing Agency in Doha and Qatar: https://mk7media.com/marketing-agency/qatar
+- Marketing Agency in Kuwait City and Kuwait: https://mk7media.com/marketing-agency/kuwait
+- Marketing Agency in Limassol and Cyprus: https://mk7media.com/marketing-agency/cyprus
+- Marketing Agency for US Ecommerce Brands: https://mk7media.com/marketing-agency/usa
+- Marketing Agency for UK Ecommerce Brands: https://mk7media.com/marketing-agency/uk
+- Marketing Agency in Toronto and Canada: https://mk7media.com/marketing-agency/canada
+- Marketing Agency in Sydney and Australia: https://mk7media.com/marketing-agency/australia
+- Marketing Agency in Amman and Jordan: https://mk7media.com/marketing-agency/jordan
+- Marketing Agency in Baghdad and Erbil: https://mk7media.com/marketing-agency/iraq
+
+## Other languages
+- Arabic (العربية): https://mk7media.com/ar
+- French (Français), agence marketing digital au Liban: https://mk7media.com/fr
+- Greek (Ελληνικά), Cyprus: https://mk7media.com/el/marketing-agency/cyprus
+
+## Free tools
+- Meta ads budget calculator, ROAS / break-even calculator, website cost calculator: https://mk7media.com/tools
+
+## Case studies (stores MK7 built)
+- MK Atelier (MK7's own in-house brand), Shopify store for luxury sculpture and décor shipped worldwide: https://mk7media.com/work/mk-atelier
+- Silvaura, custom coded jewellery store built in Next.js: https://mk7media.com/work/silvaura
+- Nostalgia Fridge, Shopify launch for a retro fridge brand in Lebanon with cash on delivery: https://mk7media.com/work/nostalgia-fridge
+- Links Beirut, Shopify jewellery store for Lebanon with free delivery and a lifetime warranty: https://mk7media.com/work/links-beirut
+- All work: https://mk7media.com/work
+
+## Guides (answers to common questions)
+- Track WhatsApp sales from Meta ads (which ad each buyer came from): https://mk7media.com/blog/track-whatsapp-sales-meta-ads
+- How to run Meta ads in Lebanon that sell: https://mk7media.com/blog/meta-ads-lebanon-guide
+- Meta ads vs Google ads in Lebanon: https://mk7media.com/blog/meta-ads-vs-google-ads-lebanon
+- How much does SEO cost in Lebanon: https://mk7media.com/blog/how-much-does-seo-cost-in-lebanon
+- How much does a website cost in Lebanon: https://mk7media.com/blog/how-much-does-a-website-cost-in-lebanon
+- How to choose a Meta ads agency in Lebanon: https://mk7media.com/blog/how-to-choose-a-meta-ads-agency-in-lebanon
+- How to choose a marketing agency in Beirut: https://mk7media.com/blog/choosing-marketing-agency-beirut
+- WhatsApp Business API in Lebanon: https://mk7media.com/blog/whatsapp-business-api-lebanon
+- WhatsApp marketing in Lebanon: https://mk7media.com/blog/whatsapp-marketing-lebanon
+- Instagram ads in Lebanon: https://mk7media.com/blog/instagram-ads-lebanon
+- TikTok ads in Lebanon: https://mk7media.com/blog/tiktok-ads-lebanon
+- Social media management packages in Lebanon: https://mk7media.com/blog/social-media-management-packages-lebanon
+- Launching a Shopify store in Lebanon: https://mk7media.com/blog/shopify-store-lebanon
+- Google Business Profile in Lebanon: https://mk7media.com/blog/google-business-profile-lebanon
+- Marketing agency for Dubai businesses, why Lebanon: https://mk7media.com/blog/digital-marketing-agency-dubai-vs-lebanon
+- Break-even ROAS explained: https://mk7media.com/blog/break-even-roas
+
+## More
+- Blog (Meta ads, Shopify in Lebanon, websites, offers, WhatsApp tracking): https://mk7media.com/blog
+- About: https://mk7media.com/about
+
+## Contact
+- Book a free strategy call: https://mk7media.com/contact
+- WhatsApp: +961 79 018 107
+- Email: mary@mk7media.com
+- Instagram: https://www.instagram.com/mk7_media/
+
+---
+
+# Full content
+
+## Frequently asked questions about MK7 Media
+
+### Who do you work with?
+Brands that want to grow and take it seriously. New brands finding their first customers, established businesses ready for more, and companies going big across markets.
+
+### Do you only work with businesses in Lebanon?
+No. We are based in Beirut and work with clients across the US, Canada, Europe, Armenia, the Gulf and Australia.
+
+### Can you take over our existing Meta ads?
+Yes. We start by checking your pixel, Conversions API and events so the data is right, then we rebuild the campaigns around what actually sells.
+
+### How do you track sales that happen on WhatsApp?
+We connect your WhatsApp conversations to your Meta pixel, so a chat that turns into a sale gets reported back to Meta. Your ads then find more people who buy, not just people who message.
+
+### Do you build the website and the ads together?
+We can. Most clients get the best results when the site, the ads and the follow up are built by one team that sees the whole picture.
+
+### What happens on the free strategy call?
+We look at where you are, where you want to be, and show you the plan we would run to get there. No pressure and no obligation.
+
+## Services in detail
+
+### Paid Ads
+URL: https://mk7media.com/services/paid-ads
+
+MK7 runs Meta, Google, YouTube and TikTok ads for brands across the Middle East and beyond. Pixel, Conversions API and campaigns built for sales.
+
+You tell us the goal. We pick the right campaign, build it, run it and keep improving it until the numbers move.
+
+**How much should we spend on ads?** It depends on your goal and your market. We recommend a starting budget on the strategy call and scale it as results come in.
+
+**Can you work in our existing ad account?** Yes. We usually keep your account so the history and data are not lost, then clean up the tracking and campaigns.
+
+**How fast will we see results?** You see real data in the first week. Most campaigns settle after a few weeks of learning, and we report every week along the way.
+
+**Do you make the ad creative too?** We can. Our content team shoots and edits ad creative, or we work with what you already have.
+
+### WhatsApp Automation
+URL: https://mk7media.com/services/whatsapp-automation
+
+Track WhatsApp sales back to your Meta ads with MK7's approved Meta app, plus WhatsApp chatbots that reply, sell and book in seconds.
+
+Chatbots that sell around the clock, conversations that follow up on their own, and a platform that tells Meta every time a chat turns into a sale.
+
+**Is this allowed by Meta?** Yes. It runs through Meta's official WhatsApp platform, as an app Meta has approved.
+
+**Do we need to change our WhatsApp number?** We look at how your number is set up today and tell you exactly what is needed on the strategy call.
+
+**Can we use the tracking without the chatbot?** Yes. Many clients keep their own sales team on WhatsApp and use our platform only to report the sales to Meta.
+
+### Ecommerce
+URL: https://mk7media.com/services/ecommerce
+
+Custom coded Shopify stores, tracking done right and the ads that fill them. MK7 builds and grows ecommerce brands.
+
+Custom coded Shopify themes, tracking that sees every order, and the ads that bring buyers in. One team from first product to thousandth order.
+
+**Why Shopify?** It is the most reliable way to run an online store. We custom code the theme so it looks and loads like your brand, not a template.
+
+**We already have a store. Can you take over?** Yes. We audit the store, the tracking and the ads, then fix what holds sales back.
+
+**Do you handle the ads too?** Yes. Most ecommerce clients have us build the store and run the ads, so one team owns the result.
+
+### Websites
+URL: https://mk7media.com/services/websites
+
+Fast websites that turn visitors into customers. Shopify for online stores, custom coded sites and web apps built and hosted by MK7.
+
+Online stores on Shopify. Custom sites and web apps we build and host for you. Both made to load fast and sell.
+
+**How long does a website take?** It depends on the size of the project. We give you a clear timeline on the strategy call before anything starts.
+
+**Do you host the site?** For custom builds, yes, we host and look after it. Shopify stores are hosted by Shopify.
+
+**Can you redesign our current site?** Yes. We keep what works for Google, so a redesign does not cost you the traffic you already have.
+
+### AI Automation
+URL: https://mk7media.com/services/ai-automation
+
+MK7 connects your CRM, WhatsApp, store and inbox with AI automations, so leads, orders and follow ups move on their own.
+
+We connect the software you already use, so leads, orders and follow ups move on their own and your team does the work that matters.
+
+**Which tools can you connect?** Most tools with an API, including CRMs, WhatsApp, Shopify, Google Sheets, email and shipping software. If it cannot be connected, we can usually build what is missing.
+
+**Do we need to replace our current software?** Usually not. We start with what you already use and connect it.
+
+**Is AI safe to use with our customer data?** We design every automation so data only goes where it needs to, and we keep a person in the loop for anything sensitive.
+
+### CRM Systems
+URL: https://mk7media.com/services/crm
+
+HighLevel CRM builds and custom software for B2B and service businesses. Pipelines, automations and one inbox, set up by MK7.
+
+A CRM set up around how your business actually sells. Built on HighLevel, or custom software from our developers when nothing off the shelf fits.
+
+**What is HighLevel?** An all in one CRM that handles your contacts, pipelines, messaging, calendars and automations in one place. We set it up so it fits your business.
+
+**Can you move us from our current CRM?** Yes. We plan the move, bring your data over and train your team.
+
+**When does custom software make sense?** When your process is unique enough that a standard CRM gets in the way. We tell you honestly on the strategy call which one you need.
+
+### SEO
+URL: https://mk7media.com/services/seo
+
+Get found on Google, Google Maps and in AI answers from ChatGPT and Perplexity. Technical SEO, local SEO and content that brings buyers.
+
+On Google, on Maps and in the answers people get from ChatGPT and Perplexity. Customers who find you on their own buy faster.
+
+**How long does SEO take?** Technical fixes and Google Business Profile changes can help within weeks. Content usually takes a few months to build up.
+
+**What is AI search visibility?** More people now ask ChatGPT, Perplexity and Google's AI for recommendations. We make sure your business has clear, consistent information those tools can find.
+
+**Do you write the content?** Yes. We plan and write it around what your customers are actually searching.
+
+### Content & Social
+URL: https://mk7media.com/services/content-social
+
+Reels, ad creative and social media management from MK7. We shoot, edit and post content that stops the scroll and sells.
+
+We shoot it, edit it and post it. Ad creative that sells and organic content that builds the brand.
+
+**Do you make ad creative or organic content?** Both. Ad creative is built to sell, organic content is built to grow the brand, and each feeds the other.
+
+**Do we need to be on camera?** Not always. We plan formats around your comfort and your product.
+
+## Guides (blog)
+
+### How to Get More Customers on WhatsApp
+URL: https://mk7media.com/blog/how-to-get-more-customers-on-whatsapp · Published 2026-12-19 · By Marykate Ghazarian, founder of MK7 Media
+
+To get more customers on WhatsApp, you need to do four things well: bring the right people to your chat (click to WhatsApp ads are the fastest way), answer them in minutes with saved replies, show what you sell in a catalog so they can decide quickly, and follow up with the ones who go quiet. Most businesses are strong at one of these and weak at the rest, and the weak link is where customers leak away.
+
+In Lebanon and the Gulf, people message a business before they buy. That makes WhatsApp less like a support tool and more like your shop counter. Here is how to run it like one.
+
+## How do click to WhatsApp ads bring in customers?
+
+A click to WhatsApp ad is a Facebook or Instagram ad whose button opens a chat with your business instead of a website. The person taps, WhatsApp opens, and a first message is ready for them to send. You do not need a landing page, a form or a checkout to start the conversation.
+
+This works well when customers like to ask questions first: higher priced items, services, anything with sizes, options or custom work. It also suits people who find forms annoying on a phone.
+
+A few things make these ads work better:
+
+- **Say one clear thing.** The product, the offer and who it is for, in the first seconds of a short vertical video or a single clear image.
+- **Pre-fill a useful first message.** Something like "Hi, I would like details about the summer package" tells you which ad they came from and saves them typing.
+- **Pick the right goal.** Choose a messaging objective so Meta looks for people likely to start chats.
+- **Send the right country.** If you only deliver in Lebanon, target Lebanon. Do not pay to start chats you cannot serve.
+
+If you want a team to build and manage these campaigns, see our [Meta ads agency in Lebanon](/meta-ads-agency-lebanon) page. For the wider picture of how ads and chats fit together, our guide to [WhatsApp marketing in Lebanon](/blog/whatsapp-marketing-lebanon) is a good next read.
+
+## How fast should you reply to a WhatsApp message?
+
+Faster than feels necessary. In our experience, the first business to reply usually gets the sale, because the customer is comparing a few shops at the same time and chatting with all of them.
+
+Aim to reply within minutes during the hours your ads run. If you cannot be there at night, set expectations instead of staying silent. The WhatsApp Business app lets you set a greeting message for new chats and an away message for when you are offline. Something simple works: thank them, say when you will reply, and ask what they are looking for.
+
+Speed is not only about typing quickly. It is about not having to think each time. That is where quick replies come in.
+
+## What are quick replies and how do you use them?
+
+Quick replies are saved messages in the WhatsApp Business app. You type a short shortcut, usually starting with a slash, and a full answer appears. They are free and take an hour to set up.
+
+Write replies for the questions you get every day:
+
+| Question | Quick reply to save |
+| --- | --- |
+| "How much is it?" | Price, what is included, and one question back |
+| "Do you deliver to my area?" | Delivery areas, timing and cost |
+| "How do I order?" | The simple steps, and how to pay |
+| "Is it available?" | Stock answer and next step |
+| "Can I see more photos?" | Link to your catalog or a short video |
+
+Two rules keep these from feeling robotic. First, always edit the reply a little for the person: add their name or mention what they asked about. Second, end every reply with a question or a next step, so the chat keeps moving. "Which size would you like?" does more than "Let me know if you have questions."
+
+## Should you use a WhatsApp catalog?
+
+Yes, if you sell products or have clear services. The WhatsApp Business app has a catalog feature where you list items with photos, descriptions and prices, and customers can browse inside the chat without leaving WhatsApp.
+
+A catalog helps in three ways. People can look before they ask, which cuts the number of "send me photos" messages. You can share a single item with one tap when a customer asks about it. And it makes a small business look organized, which builds trust with someone who has never bought from you.
+
+Some tips:
+
+- Put your best sellers first.
+- Use clear, bright photos on a plain background.
+- Keep names and descriptions short and written the way customers search.
+- Keep it current. A catalog showing sold out items is worse than none.
+
+If you also have an online store, a good website backs this up. Customers who want more detail can open it from your chat. See our [ecommerce website work in Lebanon](/ecommerce-website-lebanon) if you are thinking about that.
+
+## How do you follow up with people who go quiet?
+
+This is the step most businesses skip, and it is often the cheapest way to get more sales. Many people who ask about a price are not saying no. They got busy, or they are comparing, or they forgot.
+
+A simple routine:
+
+1. **Mark the chat.** Use labels in the WhatsApp Business app, such as "New," "Asked price," "Waiting for payment" and "Customer."
+2. **Follow up the next day.** One short, friendly message. "Hi Maya, just checking if you had any more questions about the package?"
+3. **Try once more after a few days.** Add something useful, like a new photo, a delivery slot or a reminder of stock.
+4. **Then stop.** Two or three polite messages is enough. More than that feels like pressure and can lead to blocks and reports.
+
+Be careful with bulk messages. WhatsApp expects businesses to message people who have agreed to hear from them. Sending the same promotion to a long list of people who never asked can get your number restricted. Follow up with people who actually contacted you, and ask permission before sending offers.
+
+## How do you know which ads and chats are working?
+
+Counting chats is not enough. Fifty chats that never buy are worse than ten that do. Keep a simple record, even a spreadsheet, of how many chats started, how many received a price, and how many ended in a sale.
+
+Two habits help a lot:
+
+- **Ask where they came from** when it is not obvious, and note which ad or post it was.
+- **Report sales back to Meta.** When Meta learns which chats turned into purchases, it can find more people like your buyers instead of people who just like to chat. This needs the right setup, and we explain the method in our guide to [tracking WhatsApp sales back to your Meta ads](/blog/track-whatsapp-sales-meta-ads).
+
+## A short checklist
+
+Before you spend on ads, check that you have:
+
+- A WhatsApp Business profile with your hours, address and description filled in
+- A greeting message and an away message
+- Quick replies for your top five questions
+- A catalog with your best sellers
+- Labels to track each chat's stage
+- A clear owner for replies during ad hours
+- A follow up message ready for the next day
+- A way to record sales from chats
+
+If more than two of these are missing, fix them first. Ads will only send more people into a process that is leaking.
+
+## Want help with this?
+
+If you want more customers from WhatsApp but are not sure where your chats are leaking, we can look at your ads and your replies together and tell you what we would fix first. [Book a free strategy call](/contact) or message us on WhatsApp. You can also see everything we do on our [services](/services) page.
+
+### WhatsApp Business API in Lebanon: when to switch and how
+URL: https://mk7media.com/blog/whatsapp-business-api-lebanon · Published 2026-12-18 · By Marykate Ghazarian, founder of MK7 Media
+
+The WhatsApp Business API, now called the WhatsApp Business Platform, is the version of WhatsApp built for businesses that outgrow a single phone. In Lebanon, it makes sense to switch when several people answer customers, when you want automatic replies, or when you want to connect chats to your ads and CRM. If one person handles a few chats a day, the free Business app is usually enough.
+
+Most Lebanese businesses already sell on WhatsApp, so the question is not whether to use it. It is whether your setup can keep up with your volume. This guide explains what actually changes, when to move, and how to do it without getting your number restricted.
+
+## What is the difference between the WhatsApp Business app and the API?
+
+The **WhatsApp Business app** is the free app you install on a phone. You get a business profile, a catalog, quick replies, labels, and greeting and away messages. It is simple and it works well for small teams.
+
+The **WhatsApp Business Platform** is not an app you open on your phone. It is a connection that Meta provides, which software connects to. You use it through a provider or a CRM, and your team replies from that software instead of from the phone.
+
+| | Business app | Business Platform (API) |
+|---|---|---|
+| Where you chat | On a phone (plus linked devices) | In software, such as a CRM inbox |
+| Team access | Limited number of linked devices | Many agents, with assignment |
+| Automation | Greeting, away message, quick replies | Chatbots, flows, triggers from your systems |
+| Messages you start | Manual, one by one | Approved templates, sent in bulk to opted in contacts |
+| Ad and sales tracking | Limited | Can connect to Meta ads and your CRM |
+
+The big change is that the platform makes WhatsApp a system, not just a phone. That helps you scale, but it also brings rules you do not have in the app.
+
+## When should a Lebanese business switch to the API?
+
+In our experience, these are the signs it is time:
+
+- Several people need to answer the same number, and customers get double replies or none.
+- Messages are being missed at night or on weekends, and you want an automatic first response.
+- You run click to WhatsApp ads and cannot tell which chats turned into sales.
+- You want order confirmations, appointment reminders or delivery updates sent automatically.
+- Your leads live in a spreadsheet or in people's phones, and follow ups get forgotten.
+
+If none of those sound familiar, stay on the Business app and tidy it up first: use labels, saved replies and a clear greeting. You can always move later.
+
+## What are the opt-in rules for WhatsApp business messages?
+
+WhatsApp expects people to agree to hear from you. Under the WhatsApp Business Messaging Policy, you need opt-in before you send business initiated messages. In practice:
+
+- A customer who messages you first has started a conversation. You can reply freely for 24 hours after their last message.
+- After that window, you can only send **approved message templates**, and only to people who opted in.
+- Opt-in should be clear and recorded. A checkbox at checkout, a form on your website, a "yes, send me updates" reply, or a customer asking you to message them all count when you keep a record of it.
+- Buying a list of numbers, or adding people to a broadcast who never asked, is exactly what gets numbers restricted.
+
+This is also where the platform differs from other channels. For wider campaigns, see how WhatsApp compares with [email and SMS marketing in Lebanon](/email-sms-marketing-lebanon). Each channel has its own opt-in expectations, and a good plan uses them together.
+
+## How do you avoid getting banned on WhatsApp?
+
+Restrictions usually come from how people react to your messages, not from using the API itself. Meta watches signals like blocks and reports, and gives your number a quality rating. Keep it healthy with these habits:
+
+1. **Only message people who opted in.** Cold messaging is the fastest route to trouble.
+2. **Make it easy to say no.** Honor "stop" requests right away and remove the contact from future sends.
+3. **Send useful things.** Order updates, appointment reminders and replies to questions perform better than constant promotions.
+4. **Do not blast.** Start with smaller groups, watch how people respond, and slow down if blocks rise.
+5. **Use clear, honest templates.** Say who you are and why you are writing. Avoid misleading wording.
+6. **Do not use unofficial tools.** Apps that automate your personal or Business app number through workarounds put the number at risk. The official platform exists for this purpose.
+7. **Keep your business details accurate.** A complete profile with a real name and website builds trust.
+
+If your number does get limited, stop sending, find out which messages caused complaints, and fix the opt-in or content problem before you try again.
+
+## How does a CRM inbox fit in?
+
+This is where the platform pays for itself. When WhatsApp connects to a CRM, every chat lands in a shared inbox tied to a contact record. Your team can see who has replied, assign a chat to a person, add notes, and follow up on the leads that went quiet.
+
+It also means you can automate the boring parts. A new lead from a Meta form can get a WhatsApp message within seconds. A customer who confirms a cash on delivery order can be tagged and moved to the next step. Someone who asked for a price and disappeared can get a polite nudge the next day.
+
+For ads, the platform can pass information about the click that started the chat, so sales can be reported back to Meta. We explain how that works in our guide to [tracking WhatsApp sales from your Meta ads](/blog/track-whatsapp-sales-meta-ads). If you run click to WhatsApp campaigns, our [Meta ads agency in Lebanon](/meta-ads-agency-lebanon) page shows how we set them up.
+
+## Can I keep using my current number?
+
+This is the question we hear most. Historically, a number moved to the platform could no longer be used in the regular phone app. Meta has been adding ways to use both on one number in some cases, but availability changes, so ask your provider what is currently possible for your number and country before you commit.
+
+Either way, plan the move before you start:
+
+- Export or save important chats and contacts.
+- Tell customers if the way you reply will change.
+- Decide who owns the Meta Business account and the WhatsApp Business Account, so you never lose access.
+- Set up your greeting, opening hours and a few approved templates before the first day.
+
+## A simple checklist before you switch
+
+- [ ] Do we have more than one person answering, or missed messages?
+- [ ] Do we know where our opt-ins come from, and do we record them?
+- [ ] Have we chosen a CRM or inbox the whole team will use?
+- [ ] Do we have templates written for orders, reminders and follow ups?
+- [ ] Do we know who is responsible for replying, and how fast?
+- [ ] Do we have a way to see which ads and sources produce chats and sales?
+
+If you can tick most of these, you are ready. If not, fix the process first. Software will not repair a slow or unclear sales process.
+
+## Want help with this?
+
+If you are not sure whether the Business app or the platform fits your business, we can look at your current setup and tell you honestly. We build WhatsApp systems, connect them to a CRM and tie them to your ads. See our [services](/services), or [book a free strategy call](/contact) or message us on WhatsApp.
+
+### TikTok Ads in Lebanon: Are They Worth It for Your Brand?
+URL: https://mk7media.com/blog/tiktok-ads-lebanon · Published 2026-12-18 · By Marykate Ghazarian, founder of MK7 Media
+
+TikTok ads can make sense for Lebanese brands that sell something people like to watch, such as fashion, beauty, food, home goods or gadgets, and that can make a steady stream of short vertical videos. They are usually a second channel, added after Meta ads are working, not a replacement for them. The setup is simple, but the creative and the tracking decide whether you get sales or just views.
+
+## Do TikTok ads make sense for a Lebanese brand?
+
+It depends on what you sell and who buys it. TikTok is strongest when the product can be shown in action in a few seconds and the buyer is younger or browsing for ideas. It is weaker for things people research slowly or only buy after a long conversation.
+
+Here is a quick way to judge it.
+
+| Good fit | Weaker fit |
+|---|---|
+| Products that look good on camera | Services that need a lot of explaining |
+| Impulse or low risk purchases | Very high ticket items |
+| Brands with a younger audience | Audiences who barely use the app |
+| Teams that can film often | Teams with one photo shoot a year |
+
+We would not start with TikTok if your Meta tracking is broken or your WhatsApp replies are slow. Fix those first, because TikTok traffic will hit the same problems. Our [Meta ads guide for Lebanon](/blog/meta-ads-lebanon-guide) covers that groundwork.
+
+## How do you set up TikTok ads?
+
+The basic path is the same for most advertisers:
+
+1. Create a TikTok Ads Manager account with your business details.
+2. Add a payment method and check which currency and billing options your account offers.
+3. Confirm that Lebanon, or the countries you want to reach, appear as targeting locations in your account.
+4. Install the TikTok Pixel on your website, ideally with the Events API as well, so purchases are reported even when browsers block the pixel.
+5. Pick a campaign objective that matches your goal: sales for a store, leads for a service, traffic only if you have no better option.
+6. Upload your videos and launch.
+
+Account rules, payment options and available features can differ by country and change over time. Check what your own account shows before you plan around a feature. If something is unavailable to you, ask a specialist rather than guessing.
+
+## What kind of creative works on TikTok?
+
+Creative is the whole game here. A polished TV style ad usually feels out of place. Videos that look like they belong in the feed tend to do better.
+
+In our experience, these patterns are worth testing:
+
+- **A hook in the first second or two.** Start with the result, the problem or something surprising, not your logo.
+- **A real person on camera.** A team member, the owner or a customer, speaking naturally.
+- **Vertical, full screen video** with captions on screen, since many people watch without sound.
+- **One message per video.** One product, one benefit, one call to action.
+- **The language your customers use.** Arabic, English, French or a mix, whatever sounds natural for your audience.
+- **Trending sounds used carefully.** Music rights for ads are stricter than for normal posts, so use sounds that are cleared for business use in the app.
+
+Plan for volume. Most videos will not work, and a few will. Making several short variations of the same idea is cheaper and faster than one big production. Our [social media marketing](/social-media-marketing-lebanon) work often starts with exactly this kind of content batch.
+
+## Should you use your own posts as ads?
+
+Often, yes. TikTok has a format called Spark Ads, which lets you promote an organic post from your own account, or one from a creator who gives you permission. The ad keeps the likes, comments and shares the post already has, which can make it feel more like normal content.
+
+This works well when you already post regularly and know which videos people respond to. Promote the ones that earned real attention, and keep making more like them.
+
+## How do you track TikTok ad results?
+
+Tracking is where many small advertisers lose the plot. Views and likes feel good, but they do not pay bills. Decide what a result is before you launch: a purchase, a form, a WhatsApp conversation.
+
+A simple tracking checklist:
+
+- TikTok Pixel installed and firing on the key pages (product, cart, checkout, thank you)
+- Events API connected if your store platform supports it
+- Purchase or lead events tested before spending real money
+- UTM tags on your links so your analytics shows TikTok as a source
+- A way to tie WhatsApp chats back to the ad that started them
+
+That last point matters a lot in Lebanon, where many buyers message before they pay. We explain the method in our guide to [tracking WhatsApp sales back to your ads](/blog/track-whatsapp-sales-meta-ads). The idea carries over: record where each chat came from, then record which chats became sales.
+
+If you sell with cash on delivery, remember that a platform may count a purchase when the order is placed, even if the customer later refuses the package. Compare ad reports against orders you actually delivered and collected.
+
+## How do you know if TikTok is working?
+
+Judge it against your own numbers, not against what other brands claim. Before you start, work out what you can afford to pay for one sale and still make a profit. Then watch:
+
+- **Cost per result** compared to that limit
+- **Thumb stop rate or watch time**, which tells you whether the hook is working
+- **Click through rate**, which tells you whether the offer is interesting
+- **Conversion rate** after the click, which tells you whether your site or WhatsApp process is doing its job
+
+Give a test enough time to gather real data, change one thing at a time, and keep notes. If cost per sale stays above your limit after you have tried better hooks and a clearer offer, it may simply not be your channel, and that is a fine answer. Putting the same effort into Meta or Google may pay back faster. Our [Meta ads agency page](/meta-ads-agency-lebanon) explains how we approach the main channels, and our [services](/services) page shows the rest of what we cover, including TikTok.
+
+## Want help with this?
+
+If you are wondering whether TikTok belongs in your marketing mix, we can look at your product, your tracking and your current ads, and tell you honestly what we would do first. [Book a free strategy call](/contact) or message us on WhatsApp.
+
+### Social media management packages in Lebanon: what to expect
+URL: https://mk7media.com/blog/social-media-management-packages-lebanon · Published 2026-12-18 · By Marykate Ghazarian, founder of MK7 Media
+
+A good social media management package in Lebanon should spell out exactly what you get each month: how many posts, reels and stories, who replies to comments and messages, whether ads are included, and what reporting you receive. If a package is just a vague promise to "manage your pages," you cannot tell what you are paying for, and neither can the agency.
+
+Packages differ a lot from one provider to the next, so the useful skill is knowing how to read them. This guide covers what belongs in a package, the questions to ask before you sign, and the red flags we would watch for. If you want the bigger picture of how we approach it, see our [social media marketing in Lebanon](/social-media-marketing-lebanon) page.
+
+## What should a social media management package include?
+
+At minimum, a clear package lists these parts in plain numbers and plain words:
+
+- **Strategy and planning.** Who your customer is, what you want from social media (sales, bookings, messages, awareness) and a monthly content plan you approve before anything goes live.
+- **Feed posts and carousels.** A set number per month, with design and captions written for your audience.
+- **Reels and short video.** How many, who films them, who edits them, and whether filming days are part of the package.
+- **Stories.** Often forgotten in packages, even though many followers see your stories more than your feed.
+- **Community management.** Replies to comments and messages, and how fast.
+- **Paid ads.** Whether running ads is included, or sold separately.
+- **Reporting.** What you receive, how often, and in what format.
+
+Anything that matters to you should be written down. If it is not in the package, assume it is not included.
+
+## How many posts, reels and stories should a package cover?
+
+There is no magic number, and be careful of anyone who gives you one without asking about your business. What matters is that the number is realistic for the quality promised.
+
+A few honest principles:
+
+- **Consistency beats volume.** A steady rhythm you can sustain is better than a burst of posts followed by silence.
+- **Reels need real production time.** One well made reel takes planning, filming and editing. If a package promises a lot of reels at a very low effort level, expect stock footage and templates.
+- **Fit the platform to the customer.** A restaurant may live on Instagram and TikTok. A B2B company may care more about LinkedIn.
+- **Say how content gets approved.** You should see posts before they go out.
+
+## Who answers comments and messages?
+
+This is the part many businesses overlook, and in Lebanon it is a big one. Customers comment "price?" or send a direct message, and they expect an answer quickly. Many of them also move the chat to WhatsApp.
+
+Ask exactly what the package says about community management:
+
+- Who replies, and during which hours?
+- Does the agency reply in your name, using answers you have approved?
+- What happens when someone asks something the agency cannot answer, such as stock, appointments or a complaint?
+- Who handles the sales conversation once a customer is ready to buy?
+
+Most agencies can handle general comments and simple questions. The sale itself is usually best handled by your own team, or by a proper [WhatsApp setup](/services) that answers fast and hands over to a person. Be clear about where the agency stops and your team starts, so no message falls between the two.
+
+## Are paid ads part of a social media package?
+
+Often not, and that is fine, as long as it is stated. Posting content and running ads are different jobs. Content builds trust and gives people a reason to follow you. Ads put your offer in front of people who have never heard of you.
+
+Look for these answers in writing:
+
+- Is ad management included, or a separate service?
+- Who pays Meta for the ad spend? We recommend that you pay Meta directly from your own account, so you can always see where your money goes.
+- Who owns the ad account and the pixel? It should be you.
+- Who makes the ad creative, and is it part of the package?
+
+If you want ads to be a serious part of your growth, a team that specializes in them will usually do a better job than a general social package. You can see how we approach that on our [Meta ads agency page](/meta-ads-agency-lebanon).
+
+## What reporting should you get?
+
+A report should help you make decisions, not decorate a PDF. Ask to see a sample before you sign.
+
+A useful report covers:
+
+| What it shows | Why it matters |
+| --- | --- |
+| Reach and views | Whether people are seeing your content |
+| Engagement | Whether the content is interesting to them |
+| Follower growth | A slow signal, useful only alongside others |
+| Messages and leads | Whether social media is bringing real conversations |
+| Sales or bookings tied to social | The result you actually care about |
+| Notes on what worked and what changes next month | Proof that someone is thinking, not just posting |
+
+Likes and follower counts are easy to show, and they are the weakest numbers. If a report never mentions messages, leads or sales, ask why. Some of those are harder to track, but a good agency will at least try, and tell you honestly what it can and cannot measure.
+
+## What questions should you ask before signing?
+
+Take this list with you to any call:
+
+1. What exactly is included each month, in numbers?
+2. Who will work on my account, and will I speak with them directly?
+3. Who films and edits the video content, and how often do we shoot?
+4. How do approvals work, and how many changes are included?
+5. Who replies to comments and messages, and how quickly?
+6. Do I own the accounts, the content and the ad accounts if we stop working together?
+7. What is the minimum commitment, and how do I cancel?
+8. Can I see a sample report?
+9. Do you have experience in my type of business, and can I speak to a client?
+10. What do you need from me to make this work?
+
+The last question is a good test. An agency that asks for product details, offers and customer questions is taking the job seriously.
+
+## What are the red flags?
+
+Watch for these when comparing packages:
+
+- **Guaranteed results.** Nobody controls how many followers, sales or leads you will get. Be wary of promises about followers, virality or sales.
+- **Vague deliverables.** "Content creation" and "page management" without numbers.
+- **Buying followers or engagement.** Fake followers do not buy, and they can hurt your reach and your reputation.
+- **They hold the keys.** If the agency owns your pages, ad account or passwords, you cannot leave easily. You should always be the owner, with the agency added as a partner.
+- **No questions about your business.** A good agency asks about your customers, margins and goals before it pitches a package.
+- **Pressure to sign fast.** A good fit is still a good fit after a day to think.
+- **No plan for messages.** Content that gets attention but no reply system leaks sales.
+
+It also helps to read our advice on [how to choose a Meta ads agency in Lebanon](/blog/how-to-choose-a-meta-ads-agency-in-lebanon), since many of the same checks apply to social media work.
+
+## Want help with this?
+
+If you are comparing social media management packages and want a second opinion, or you would like us to look at your pages and tell you honestly what we would do, we are happy to talk. [Book a free strategy call](/contact) or message us on WhatsApp, and we will walk through what a package should include for your business.
+
+### Meta Ads vs Google Ads in Lebanon: which to start with
+URL: https://mk7media.com/blog/meta-ads-vs-google-ads-lebanon · Published 2026-12-18 · By Marykate Ghazarian, founder of MK7 Media
+
+For most Lebanese businesses, start with Meta ads if you sell something people discover and want on impulse, and start with Google ads if people already search for what you sell. Restaurants and many stores usually begin on Meta. Clinics, B2B companies and urgent services usually begin on Google. The strongest setups end up using both, because they catch customers at different moments.
+
+The real question is not which platform is better. It is whether your customer is already looking for you, or whether you need to put your offer in front of them first.
+
+## What is the real difference between Meta ads and Google ads?
+
+**Google ads catch demand that already exists.** Someone types "dentist in Jounieh" or "AC repair Beirut" into Google. You pay to appear at that moment. The person already has a need and is ready to act.
+
+**Meta ads create demand.** Meta (Instagram and Facebook) shows your ad to people scrolling their feed, Stories or Reels. They were not looking for you. Your ad has to catch their attention, then make them want it.
+
+That difference explains almost everything else:
+
+| | Meta ads | Google ads |
+|---|---|---|
+| Customer mindset | Browsing, open to ideas | Searching, has a need now |
+| Best at | Showing a product or offer to new people | Capturing people ready to buy or book |
+| What matters most | Creative: the photo, video and offer | Keywords, ad text and your landing page |
+| Typical goal | Purchases, WhatsApp chats, leads | Calls, bookings, form leads, purchases |
+
+Neither is better in general. Each is better at a different job.
+
+## Which should a restaurant or cafe start with?
+
+Start with Meta. Food is visual and local, and most people choose where to eat when they are bored or hungry, not by planning a Google search. A good video of your signature dish, shown to people near your area, does a lot of work.
+
+Google still matters for one thing: people who search "restaurants near me" or your restaurant's name. For that, a well filled Google Business Profile with photos, hours and a menu link is usually the first step, before any paid Google campaign.
+
+In our experience, a restaurant gets the most from Meta ads for new openings, events and offers, and from Google for being easy to find and call.
+
+## Which should a clinic or dental practice start with?
+
+Start with Google, then add Meta. When someone has a toothache or wants a specific treatment, they search. Showing up at that moment is valuable, because the person is close to booking.
+
+Meta works well for clinics too, but for a different job: promoting treatments people think about over time, such as whitening, orthodontics, skin treatments or check up packages. Be careful with health advertising. Both platforms have rules about medical claims and before and after images, so read the current policies for your category before you build creative.
+
+For clinics, what happens after the click matters as much as the ad. A fast phone or WhatsApp reply and an easy booking path usually decide whether the ad pays off.
+
+## Which should an online store start with?
+
+Start with Meta in most cases. Stores selling fashion, beauty, home items or gifts depend on people seeing something they did not know they wanted. Meta's feed and Reels suit that, and Lebanese shoppers spend a lot of time on Instagram.
+
+Add Google when your store has proven products and you want to catch people who already search for them, especially branded searches and product type searches. Google Shopping style ads can also work once your product feed is clean.
+
+Either way, tracking comes first. Your store has to tell both platforms who actually bought. If you are still building the store, our notes on [launching a Shopify store in Lebanon](/blog/shopify-store-lebanon) cover that setup.
+
+One more check: work out your break even point before you spend. Our post on [break even ROAS](/blog/break-even-roas) shows how.
+
+## Which should a B2B company or service provider start with?
+
+Start with Google. Businesses buying from other businesses usually search for a supplier, a service or a solution. Lawyers, accountants, engineers, logistics companies, software providers and contractors are often found this way.
+
+Meta can still help, but it usually plays a supporting role: retargeting people who visited your site, promoting a webinar or a case study, or building awareness in a narrow audience. B2B sales cycles are longer, so expect leads to need follow up rather than closing on the first message.
+
+For B2B, a clear landing page with one call to action (a form, a call or a WhatsApp button) matters more than the platform you pick.
+
+## How do Meta ads and Google ads work together?
+
+Once both are running, they feed each other:
+
+1. **Meta introduces, Google closes.** Someone sees your ad on Instagram, does not buy yet, then searches your brand name on Google a few days later. Without the Meta ad, that search might never have happened.
+2. **Retargeting.** Visitors from Google can be shown a Meta ad later, and Meta visitors can be reached again through Google.
+3. **Shared learning.** A message or offer that works on one platform is often worth testing on the other.
+4. **One sales process.** Both should send people into the same system: a fast WhatsApp reply, a booking form or a checkout, with sales reported back to each platform.
+
+A word of caution: because the two platforms each count their own conversions, their reports will often add up to more sales than you really made. Compare against your real orders, bookings or revenue, not just what each dashboard says.
+
+If your budget is limited, pick one platform and do it properly before adding the second. A small budget split across two platforms often gives too little data on either one to learn anything.
+
+A sensible order for most businesses:
+
+1. Get tracking and your WhatsApp or booking process working.
+2. Launch on the platform that matches your customer (see the sections above).
+3. Watch cost per result for a few weeks, and fix what the data shows.
+4. When results are steady, add the second platform to catch the customers the first one misses.
+
+If you would rather have a team run this for you, you can read how we work on [Meta ads in Lebanon](/meta-ads-agency-lebanon) and [Google ads in Lebanon](/google-ads-agency-lebanon).
+
+## Want help with this?
+
+Not sure which platform fits your business? Tell us what you sell and who your customers are, and we will give you an honest view on where to start. [Book a free strategy call](/contact) or message us on WhatsApp.
+
+### How much does a website cost in Lebanon? What drives it
+URL: https://mk7media.com/blog/how-much-does-a-website-cost-in-lebanon · Published 2026-12-18 · By Marykate Ghazarian, founder of MK7 Media
+
+How much a website costs in Lebanon depends on what you need it to do, not on the word "website". A simple page that presents your business and a store that takes orders are very different projects, and the price follows the amount of work, the features and the languages involved. Below are the things that move the cost, so you can compare quotes properly and know what to ask for.
+
+We are not listing prices here on purpose. Any single number would be wrong for most businesses, and it would hide the real question, which is what you are getting for it.
+
+## What type of website do you need?
+
+The type of site is the biggest driver, because it decides how much has to be designed, built and tested.
+
+| Type | What it usually is | Effort |
+|---|---|---|
+| One page or a few pages | Presents the business, shows contact details, links to WhatsApp | Lowest |
+| Business website | Home, about, services, contact, often a blog | Medium |
+| Lead generation site | Built around landing pages, forms and tracking for ads | Medium to high |
+| Online store | Products, cart, checkout, delivery and payment setup | High |
+| Custom web application | Logins, dashboards, special logic | Highest |
+
+Most businesses in Lebanon land in the middle two rows. If you are not sure which one you are, our [website design page](/website-design-lebanon) explains how we scope each kind.
+
+## How many pages and how much content?
+
+Every page needs layout, writing, images and testing on phones and desktops. Ten pages are not simply twice five pages, because the structure, the navigation and the review rounds grow with them.
+
+Content matters as much as page count. Ask who is writing the text and who is supplying the photos. If you already have clear copy and professional photos, the project moves faster. If we need to write, source images or arrange a shoot, that is real extra work, and a quote that ignores it will come back as extras later.
+
+## Which features add cost?
+
+Features are where quotes differ most. A basic site shows information. Each feature below adds design, development and testing time:
+
+- Contact and quote request forms that send leads to your email, CRM or WhatsApp
+- Booking or appointment systems
+- Online payments
+- Customer accounts and logins
+- Product search and filters
+- A blog or news section you can edit yourself
+- Integration with a CRM or email tool
+- Tracking for Meta and Google, set up properly rather than just pasted in
+
+A good rule is to ask for the list of features with each one named separately. Then you can see what each one is for and decide if it earns its place on day one or can wait for a later phase.
+
+## Does Arabic or a multilingual site cost more?
+
+Usually yes, and it is not only translation. Arabic reads right to left, so the whole layout has to be mirrored and checked, not just the text swapped. Fonts, spacing, buttons, forms and menus all need attention, and every new page has to be tested in each language.
+
+Many Lebanese businesses want English and Arabic, and some add French. Decide this early. Adding a second language at the start is far smoother than bolting it on after launch. Also decide who will translate. Machine translation tends to read badly, and customers notice.
+
+## What changes if you want to sell online?
+
+A store is a different category from a brochure site, and the extra cost comes from the commercial parts:
+
+- Setting up products, variations and collections
+- Cash on delivery, which many Lebanese shoppers expect, and whichever card options are available to your business
+- Delivery zones and how delivery is shown to the customer
+- Order emails and a way to reach you quickly on WhatsApp
+- Tracking so Meta and Google know who bought
+
+Many businesses choose Shopify for this because it is dependable and your team can manage products themselves. We cover the local details in our post on [launching a Shopify store in Lebanon](/blog/shopify-store-lebanon), and our [ecommerce website page](/ecommerce-website-lebanon) shows how we approach stores.
+
+## What about hosting, domain and ongoing costs?
+
+The build is not the only cost. These recurring items are easy to forget:
+
+- **Domain name.** Renewed on a regular schedule, and it should be registered in your business name, not a freelancer's.
+- **Hosting or platform fees.** A store platform usually has a subscription. A custom site needs a hosting plan. Ask which applies.
+- **Maintenance and updates.** Software needs updating and sites need backups. Ask whether this is included or separate.
+- **Security and speed.** A site that loads slowly on a phone loses visitors, and a site that is not kept up to date is easier to break into.
+- **Changes after launch.** Ask what happens when you want a new page, and who does it.
+
+The most important question is simple: who owns the site, the domain and the logins once it is finished? You should own all three.
+
+## Which quote questions protect you?
+
+When you compare quotes, the cheapest and the most expensive are rarely selling the same thing. Use this checklist:
+
+- What exactly is included, page by page and feature by feature?
+- How many rounds of changes are included?
+- Who writes the content and sources the images?
+- Is the site built to work properly on phones?
+- Is Arabic included, and is it checked by a native speaker?
+- Is tracking for ads and analytics set up?
+- What are the yearly costs after launch?
+- Do I own the domain, the design files and the logins?
+- How long will it take, and what do you need from me to keep it on schedule?
+
+A clear, itemized answer to each of these is a better sign than a low figure. Vague quotes tend to grow.
+
+## Is a cheaper website always a worse one?
+
+Not always, but in our experience the difference shows up in what is missing rather than in how the homepage looks. Cheap sites often skip the parts you cannot see: speed, mobile testing, tracking, search basics, security and a proper handover. Those are the parts that decide whether the site brings in customers.
+
+A better question than "what is the cheapest option?" is "what should this website earn for my business?" If it is meant to bring in leads from Meta or Google ads, it needs landing pages, tracking and a fast WhatsApp path, and it should be built with that in mind. Our guide to [what makes a website convert](/blog/website-that-converts) goes through those details.
+
+## How can you get a realistic estimate?
+
+Start by writing down a short brief: your business, who the site is for, the pages you think you need, whether you want to sell online, which languages, and what a good result looks like in six months. With that, any agency can give you a meaningful answer instead of a guess.
+
+You can also try our [website cost calculator](/tools/website-cost-calculator). It walks through the same factors in this post, so you can see how your choices change the scope before you talk to anyone.
+
+## Want help with this?
+
+If you would like a straight answer for your own project, [get in touch](/contact) for a free strategy call. Tell us what you sell and who you want to reach, and we will tell you what we would build, what can wait and what to watch for in any quote you receive. You can also message us on WhatsApp from the contact page.
+
+### Break-even ROAS: what it is and how to work it out
+URL: https://mk7media.com/blog/break-even-roas · Published 2026-12-16 · By Marykate Ghazarian, founder of MK7 Media
+
+Break-even ROAS is the lowest return on ad spend at which your ads stop losing money. You work it out by dividing your order value by the profit you keep on that order before ad spend. If your ads report a ROAS below that number, you are paying to sell. If they report more, the extra is your profit.
+
+You can run your own numbers any time with our [ROAS calculator](/tools/roas-calculator). The rest of this guide explains the thinking behind it, so you can trust the result and use it to judge your Meta and Google ads.
+
+## What does break-even ROAS mean?
+
+ROAS stands for return on ad spend. It is the sales an ad platform reports divided by what you spent on ads. A ROAS of 4 means that for every 1 you spent, the platform recorded 4 in sales.
+
+The trouble is that sales are not profit. You still pay for the product, packaging, delivery, staff time and often a payment fee. Break-even ROAS is the ROAS at which your profit before ads exactly equals your ad spend. At that point you have not made or lost anything.
+
+That makes it a line in the sand. Above it, ads make money. Below it, they cost money. A "good" ROAS is different for every business, which is why a number you read in an article or heard from a competitor is not much use. Yours depends on your margin.
+
+## What is the break-even ROAS formula?
+
+The basic formula is:
+
+**Break-even ROAS = order value ÷ profit per order before ad spend**
+
+Or, as a percentage version: 1 ÷ your profit margin before ads.
+
+Here is a simple example. An order is worth 50. Your costs on that order (product, packaging and delivery) come to 30. Your profit before ads is 20, which is a 40 percent margin.
+
+Break-even ROAS = 50 ÷ 20 = 2.5
+
+At a ROAS of 2.5 you earn back exactly what you spent on ads. At 4 you are comfortably profitable. At 2 you are losing money on every sale, even though the dashboard shows a healthy looking return.
+
+## How do cash on delivery and refused orders change the number?
+
+The simple formula assumes every order you count is delivered and paid for. With cash on delivery that is not true, and in Lebanon and much of the Gulf a large share of orders are cash on delivery.
+
+Meta and Google usually record the sale when the order is placed, not when the cash arrives. If a customer refuses the package or is not home, the platform still shows a sale, but you made no money, and you may have paid for delivery.
+
+So the honest calculation uses your real delivered rate. Let us extend the example. Say 100 orders come in, each worth 50:
+
+| Item | Amount |
+| --- | --- |
+| Orders placed (what the platform reports) | 100 |
+| Orders refused or not collected | 15 |
+| Orders delivered and paid | 85 |
+| Sales actually collected (85 × 50) | 4,250 |
+| Product, packaging and delivery on delivered orders (85 × 30) | 2,550 |
+| Delivery lost on refused orders (15 × 8) | 120 |
+| **Profit before ads** | **1,580** |
+
+The platform reported 100 orders worth 5,000. Your profit before ads on those 100 orders is 1,580. So:
+
+Break-even ROAS = 5,000 ÷ 1,580 = about 3.2
+
+That is noticeably higher than the 2.5 the simple formula gave. The gap is the cost of refused orders. A store that ignores this can sit at a reported ROAS of 3 and believe it is profitable, when it is quietly losing money.
+
+Use your own figures here: your real refusal rate, what a failed delivery costs you, and whether refused stock goes back on the shelf in good condition. Your courier or your order records will tell you.
+
+## How do you work out your own break-even ROAS?
+
+Follow these steps:
+
+1. **Pick one typical order value.** Use your average order value, not your best order.
+2. **List every cost per order.** Product cost, packaging, delivery to the customer, payment or platform fees, and anything you pay per order, such as a commission.
+3. **Count refused and returned orders.** Work out what share of orders never turn into cash, and what each failed order costs you.
+4. **Work out profit before ads** across a batch of orders, such as 100, as in the table above.
+5. **Divide reported sales by that profit.** The answer is your break-even ROAS.
+
+A few things to keep in mind:
+
+- Do not count your own salary or fixed rent as a per-order cost unless you want a stricter target. Many owners track a break-even number (covers variable costs and ads) and a separate target number (also covers overheads and a profit goal).
+- If you offer discounts, use the discounted order value.
+- Repeat customers change the picture. Some businesses accept a break-even or slightly losing first sale because customers come back. That is a deliberate choice, and you should only make it with real repeat purchase data, not hope.
+
+## How do you use break-even ROAS to judge Meta ads?
+
+Once you know the number, Meta results become easier to read. Open the Ads Manager column for purchase ROAS and compare it with your break-even figure, campaign by campaign and ad set by ad set.
+
+- **Above break-even:** the ad pays for itself. Whether you scale it depends on how much room there is above the line and whether results hold as spend grows.
+- **Near break-even:** keep an eye on it. Look at creative, landing page and offer before you switch it off.
+- **Below break-even:** find out why before you cut or keep it. It may simply need more data, or it may be a poor offer.
+
+Two cautions for Meta. First, make sure the sales being counted are real. If tracking double counts or misses orders, your ROAS is wrong whatever the formula says. We cover this in our guide to [tracking WhatsApp sales from Meta ads](/blog/track-whatsapp-sales-meta-ads). Second, a campaign that sends people into WhatsApp conversations needs its sales tied back to the ad, or the dashboard will understate the return.
+
+If you want a team to read these numbers with you, see our [Meta ads agency in Lebanon](/meta-ads-agency-lebanon) page.
+
+## How do you use it to judge Google ads?
+
+The same logic applies. In Google Ads, compare your conversion value divided by cost with your break-even ROAS. Two differences are worth knowing.
+
+Search campaigns capture people who already want what you sell, so they often show a higher ROAS than Meta, but only for the people already searching. Meta creates demand and Google collects it, so judging one by the other's standard can mislead you. Keep a separate target for each.
+
+Google also lets you set a target ROAS for automated bidding. Never set it below your break-even figure. Set it at or above break-even, and give the system enough conversion data before you change it again. For more on how the campaign types work, read our [Google Ads basics](/blog/google-ads-basics) guide, or see our [Google Ads agency in Lebanon](/google-ads-agency-lebanon) page.
+
+## Want help with this?
+
+If you are not sure what your real break-even ROAS is, or your ads look good on the dashboard but the bank balance disagrees, we can look at it with you. We work with businesses in Lebanon, the Gulf and worldwide, and we are happy to do the maths on your actual orders.
+
+Book a free strategy call on our [contact page](/contact), or message us on WhatsApp from there.
+
+### Marketing agency for Dubai businesses: why Lebanon?
+URL: https://mk7media.com/blog/digital-marketing-agency-dubai-vs-lebanon · Published 2026-12-12 · By Marykate Ghazarian, founder of MK7 Media
+
+A marketing agency for Dubai businesses does not have to sit in Dubai. Many Gulf companies work with agencies based in Lebanon because the team speaks Arabic and English (often French too), knows how to run ads and sales on WhatsApp, and works closely with the client, all from a nearby time zone. What matters is not the agency's city. It is whether they can show a clear process, real access to your accounts and honest reporting.
+
+This guide explains why the setup works, how remote work runs in practice, and what to check before you hire anyone, in Lebanon or anywhere else.
+
+## Why do Dubai businesses hire agencies in Lebanon?
+
+In our experience, the reasons come up again and again:
+
+- **Language and culture.** Lebanese teams usually work comfortably in Arabic, English and French, and they understand the Gulf customer as well as the Levant customer. That helps when ads, captions and WhatsApp replies need to sound natural to the person reading them.
+- **Experience with messaging sales.** Lebanese businesses sell through Instagram and WhatsApp every day. Agencies here get used to building ads that start a chat and a sales process that closes it, which is exactly how many Gulf customers like to buy too.
+- **Hands on service.** Smaller agencies often put the people doing the work directly in front of the client, rather than passing you through account managers.
+- **A different cost structure.** Running a team from Beirut can be lighter than running one from a Gulf office. Whether that shows up in what you are quoted depends on the agency, so ask rather than assume.
+
+None of this means a Lebanon agency is automatically better. A Dubai agency may suit you if you want in person meetings every week or need a team that attends your events. The point is that location alone should not decide it.
+
+## Does it matter that the agency is not in Dubai?
+
+For most digital work, very little. Ads, websites, Shopify stores, SEO and automation are all done on screens and managed through shared accounts. Your customers never see where the agency sits.
+
+Where it can matter:
+
+- **Local knowledge.** A good agency should still understand how people in the UAE search, shop and pay. Ask them how they would adapt the offer, delivery messaging and language for Dubai buyers.
+- **Regulation and approvals.** Some industries, such as real estate, health and finance, have advertising rules in the UAE. The agency should know to check them with you, but you remain responsible for what your business is allowed to say.
+- **Time zone.** Beirut is generally one to two hours behind Dubai depending on the time of year, so working hours overlap well. Check the exact overlap with the agency you are considering.
+- **Presence.** If you need someone to film at your venue or photograph your products, ask how that would be handled, whether by your team, a local freelancer or the agency traveling.
+
+## How does remote work actually run day to day?
+
+A remote setup works when it is organized, not when it is casual. This is what a healthy one usually looks like:
+
+1. **A kickoff call.** You explain your business, your best customers, your offer and what a good result means in numbers (sales, leads, bookings).
+2. **Account access.** You set up the accounts and give the agency access to them. More on this below.
+3. **One chat channel.** Most teams use WhatsApp or a similar group for quick questions and approvals, so nothing gets lost in long email threads.
+4. **A set rhythm.** A short weekly update and a longer monthly review, with a call when decisions are needed.
+5. **Written approvals.** Ads, offers and prices are approved by you before they go live.
+6. **A shared report.** You can see the numbers yourself, not only the version the agency sends.
+
+If a Lebanon agency cannot describe this rhythm clearly, a different time zone will not fix that. The same goes for any agency in any city.
+
+## Who should own the accounts and the data?
+
+This is the single most important check, and it is easy to skip.
+
+Your ad accounts, Google accounts, Shopify store, domain, analytics and customer data should belong to your business. The agency should be given access, not ownership. For Meta, that usually means your own business portfolio (what used to be called Business Manager) with the agency added as a partner. For Google, it means your own accounts with the agency invited as users.
+
+Ask these questions:
+
+- Will the ad accounts and pixel be in our name?
+- If we stop working together, do we keep everything, including creative files, audiences and tracking?
+- Do we pay the ad platforms directly with our own card, or does the agency collect the ad spend? (There is no wrong answer if it is written down, but you should know which one applies.)
+
+We cover the same checks for Meta in more detail in our guide on [how to choose a Meta ads agency](/blog/how-to-choose-a-meta-ads-agency-in-lebanon).
+
+## How do you check a remote agency before you sign?
+
+Use this short checklist on any agency you are considering:
+
+| Check | What a good answer sounds like |
+| --- | --- |
+| Their process | They explain steps, timing and who does what without being asked twice |
+| Tracking | They talk about pixel, Conversions API and how sales are reported, not only clicks |
+| Reporting | You get access to live numbers and a plain explanation of them |
+| Examples | They can show relevant work and explain what they did, with client permission |
+| Honesty | They do not guarantee results or rankings |
+| Contract | Terms, scope and how to exit are written down in plain language |
+| Contact | You know who your main person is and how fast they reply |
+
+Be careful with anyone who promises a specific sales number before looking at your business. Nobody can know that in advance. If you sell through chat, also ask how they track those sales back to your ads. We explain the method in [tracking WhatsApp sales back to your Meta ads](/blog/track-whatsapp-sales-meta-ads).
+
+## What kinds of work suit a Lebanon agency best for Gulf businesses?
+
+In our experience, remote work fits especially well when the job is built around digital channels:
+
+- **Paid ads** on Meta and Google, including campaigns that send people to WhatsApp. See our [Meta ads work](/meta-ads-agency-lebanon).
+- **Online stores** on Shopify, with delivery, payment and language set up for the markets you sell in. See our [ecommerce website service](/ecommerce-website-lebanon).
+- **Websites and SEO** that you can update and measure from anywhere.
+- **WhatsApp automation and CRM**, so enquiries get answered fast and no lead slips through.
+
+It fits less well if you need heavy on the ground production every week. In that case, plan the in person parts with a local partner and keep the strategy and the numbers with the agency.
+
+## What should you do first?
+
+Before talking to any agency, write down three things: what you sell, who buys it, and what one good month would look like in actual numbers for your business. Then ask each agency how they would approach it. The answers will tell you far more than their location, their size or their website.
+
+## Want help with this?
+
+If you run a business in Dubai or elsewhere in the Gulf and want to see how a Lebanon based team would work with you, [book a free strategy call](/contact). You can also message us on WhatsApp from the contact page. We will look at your current marketing and tell you honestly where we would start.
+
+### Instagram Ads in Lebanon: Get WhatsApp Messages and Sales
+URL: https://mk7media.com/blog/instagram-ads-lebanon · Published 2026-12-11 · By Marykate Ghazarian, founder of MK7 Media
+
+Businesses in Lebanon run Instagram ads through Meta Ads Manager and point them at WhatsApp, because that is where most customers prefer to ask questions and place orders. The ad gets attention on Instagram, the customer taps a button, and the sale is closed in a chat. What decides the result is the offer, how fast you reply and whether you track which ads led to sales.
+
+This guide covers the setup we would use, in the order we would use it.
+
+## Can you run Instagram ads without a website in Lebanon?
+
+Yes. Many Lebanese businesses sell mostly through Instagram and WhatsApp and never build a checkout page. Instagram ads are created in Meta Ads Manager, the same tool used for Facebook, and you can choose Instagram as a placement (feed, Stories and Reels are the common ones).
+
+If you have no website, a click to WhatsApp ad is the natural fit. The person sees your ad, taps the button and a chat opens with your business number, with a message ready to send. If you do have a store, you can run a second campaign that sends people to the website, so you catch both the shoppers who want to buy now and the ones who want to talk first.
+
+A website still helps in the long run, because it gives you something to retarget and a place to build trust. But it is not a requirement to start. If you are weighing it up, our [Meta ads guide for Lebanon](/blog/meta-ads-lebanon-guide) explains when each campaign type makes sense.
+
+## How do Instagram ads send people to WhatsApp?
+
+In Ads Manager you pick a campaign objective, and when you set the ad you choose WhatsApp as the place people will message you. You connect your WhatsApp number to your Facebook Page or Instagram account, write the ad and a first message, and publish.
+
+Before you launch, check these basics:
+
+- Your Instagram account is a business or creator account, linked to a Facebook Page
+- The WhatsApp number you connect is one your team actually monitors
+- The ad is connected to the right ad account and your business portfolio, not a personal one
+- The welcome message is short and sounds like a person, for example a question about what they are looking for
+- You have tested the whole path yourself on your own phone
+
+That last point catches more problems than any other. Tap your own ad, send the message and see what a customer sees.
+
+## What kind of Instagram ad works best in Lebanon?
+
+In our experience, the ads that bring good conversations are simple and specific. Meta's system works out who to show them to, so your job is to make the ad clear to the right buyer in the first few seconds.
+
+Patterns that tend to work:
+
+- **Real people and real products.** The owner or a team member on camera, a customer unboxing, the product in use. Polished stock style visuals often get scrolled past.
+- **Vertical video.** Almost everyone watches on a phone, and Stories and Reels are full screen.
+- **One clear offer.** "Send us your size and we reply today" beats a long list of everything you sell.
+- **The language your customers speak.** Arabic, English, French or a natural mix. Match how your buyers actually write to you on WhatsApp.
+- **Price or a starting point shown clearly**, in the currency you actually charge, so you attract people who can buy.
+- **A direct call to action.** Tell them to message you, and tell them what to send.
+
+If you want help planning the content around your ads, our [social media marketing](/social-media-marketing-lebanon) work covers that side, so the ad sends people to an account that looks alive and trustworthy.
+
+## Why do people message but never buy?
+
+This is the most common complaint we hear. The ad is getting conversations, but nothing closes. Usually the problem is not the ad. It is what happens after the first message.
+
+Check these in order:
+
+1. **Reply speed.** A customer who messages in the evening and hears back the next afternoon has often bought elsewhere. Aim to answer in minutes during the hours your ads run.
+2. **Saved replies.** Prepare answers for price, delivery areas, delivery time, sizes and payment, so the team answers fast and consistently.
+3. **A clear next step.** Do not end a reply with a statement. End with a question or an action, like "Which color do you want?" or "Send your delivery address and we confirm today."
+4. **Follow up.** Someone who asked about price and went quiet is still a warm lead. A polite message the next day often brings them back.
+5. **Attention on the wrong people.** If an offer is vague, you may attract curious people instead of buyers. Make the ad say who it is for and what it costs to start.
+
+Cash on delivery is very common in Lebanon, and it helps sales. It also means some orders get refused, so confirm each order on WhatsApp before it ships.
+
+## How do you know which ads actually made sales?
+
+Meta will show you the number of conversations your ads started. That is useful, but it is not the same as sales. Ten conversations that never buy are worth less than three that do.
+
+The goal is to tell Meta which chats turned into customers, so the system can find more people like them. When someone taps an ad to start a WhatsApp chat, that chat can be connected back to the ad, and when the sale happens you report it to Meta. This takes a proper WhatsApp setup rather than a personal number, and we explain the method in detail in [how to track WhatsApp sales back to your Meta ads](/blog/track-whatsapp-sales-meta-ads).
+
+Even before that is in place, you can do a simple version by hand. Ask each new customer how they found you, write down which ad or campaign it was, and compare it with your sales sheet at the end of the week. It is rough, but it beats guessing.
+
+## What should you check every week?
+
+You do not need twenty numbers. A short weekly review is enough:
+
+| What to check | What it tells you |
+| --- | --- |
+| Cost per conversation | Whether the ad is bringing chats at a sensible cost |
+| Share of chats that become sales | Whether your replies and offer are working |
+| Click through rate | Whether the ad grabs attention |
+| Frequency | Whether people are seeing the same ad too often |
+| Refused or cancelled orders | Whether cash on delivery is hurting your real revenue |
+
+Work out your break even before you judge any number. Know what each sale leaves you after product cost and delivery, because that is the most you can pay to win a customer and still make money.
+Change one thing at a time, give it a few days and keep notes. When frequency climbs and results fall, it is usually time for new creative.
+
+## Should you run it yourself or hire someone?
+
+You can absolutely start yourself. A small test, one clear offer and one WhatsApp number is a fair way to learn.
+
+It makes sense to bring in help when you are spending real money and cannot tell what is working, when conversations arrive faster than your team can answer, or when you want sales reported back to Meta properly. If you are comparing options, our page on [Meta ads in Lebanon](/meta-ads-agency-lebanon) explains how we work and what we handle.
+
+## Want help with this?
+
+If you would like us to look at your Instagram ads, your WhatsApp replies and your tracking, and tell you honestly what to fix first, [book a free strategy call](/contact). You can reach us on WhatsApp from the contact page too.
+
+### WhatsApp Marketing in Lebanon: Selling on WhatsApp Business
+URL: https://mk7media.com/blog/whatsapp-marketing-lebanon · Published 2026-12-02 · By Marykate Ghazarian, founder of MK7 Media
+
+WhatsApp marketing in Lebanon works when you treat WhatsApp as your sales counter, not a megaphone. Customers message you from ads, Instagram and Google, you answer fast with clear prices and options, you follow up with people who showed interest, and you only send promotions to people who agreed to receive them. Done well, it turns chats into orders. Done badly, it gets your number blocked or reported.
+
+This guide covers the tools, the rules and the setup that works for businesses selling through WhatsApp.
+
+## Why WhatsApp matters so much for selling in Lebanon
+
+In Lebanon, WhatsApp is often where buying actually happens. Many customers would rather send a quick "how much?" or "do you deliver to Zahle?" than fill in a form or go through a website checkout. They want a real answer, a photo, a price in the currency you charge, and a delivery time. A lot of orders are then paid by cash on delivery.
+
+This is a general pattern, not a rule. Some customers prefer a website checkout, and some industries rely on calls. But for many retail, food, beauty and service businesses, WhatsApp is where questions turn into sales, so your reply speed affects revenue as much as your ads do.
+
+## WhatsApp Business app vs WhatsApp Business Platform
+
+There are two ways to use WhatsApp for business. Choosing the right one saves a lot of trouble later.
+
+### The WhatsApp Business app
+
+This is the free app you download on a phone. It is the right starting point for most small businesses. At the time of writing, it includes:
+
+- A business profile with your address, hours, website and description
+- A catalog to show products or services with photos and prices
+- Quick replies for answers you type every day
+- Greeting and away messages
+- Labels to organize chats, like "new order" or "paid"
+- Broadcast lists to send one message to several contacts at once
+
+The limits: it suits a small team on a few linked devices, automation is basic, and it does not connect properly to your CRM or report sales back to Meta.
+
+### The WhatsApp Business Platform (the API)
+
+This is the version for businesses that need more. You usually access it through a provider or a platform built on it, and it lets you:
+
+- Connect WhatsApp to your CRM, store and other tools
+- Run chatbots and automated flows
+- Have many team members answer from one number
+- Send approved message templates for updates, reminders and marketing
+- Capture the ad details that come with each chat from a click to WhatsApp ad
+
+At the time of writing, Meta charges for certain messages on the Platform, priced by category (such as marketing and utility) and the customer's country. Pricing changes, so check Meta's current page or your provider before planning a big campaign.
+
+### Which one do you need?
+
+Start with the app if one or two people answer most chats. Move to the Platform when you are missing chats, need several people on one number, want automation, or need to see which ads produce sales. Meta has also been adding ways to use the app and the Platform on the same number, so ask your provider what is currently possible before changing anything.
+
+## Click to WhatsApp ads
+
+Click to WhatsApp ads are Facebook and Instagram ads with a button that opens a chat with your business. For Lebanese businesses that sell through conversation, they are often the main ad format.
+
+What makes them work:
+
+- **A clear offer in the ad.** Show the product, the price or a starting price, and what to do next.
+- **A pre filled first message.** Set a message like "Hi, I want to know more about the bridal package" so you know what the person saw.
+- **Fast replies.** Someone who taps an ad and waits an hour has usually moved on.
+- **The right optimization.** Meta can optimize for conversations started, but more chats are not the same as more sales. Feeding real sales back to Meta helps it find buyers, not just chatters.
+
+At the time of writing, conversations that start from these ads may also come with a free messaging window on the Platform. The details change, so check the current terms. We cover the full ad setup in our guide to [running Meta ads in Lebanon](/blog/meta-ads-lebanon-guide), and on our [Meta ads agency in Lebanon](/meta-ads-agency-lebanon) page.
+
+## Use quick replies and your catalog
+
+Most chats ask the same questions: price, sizes, delivery areas and times, payment, location. Write strong answers once and save them as quick replies.
+
+A good quick reply:
+
+- Answers the question fully in one message
+- Ends with a simple next step, like "Which size would you like?"
+
+Your catalog does the same job for products. Keep photos, prices and stock up to date. A catalog link is faster than sending ten photos.
+
+## Follow up without chasing
+
+Many sales are lost because nobody follows up. Someone asks for the price, says "I'll think about it," and the chat goes quiet.
+
+A simple follow up routine:
+
+- **Same day or next day:** a short, helpful message. Answer a likely question or remind them of the option they liked.
+- **A few days later:** one more message with something useful, like new stock, a delivery slot or a photo of the item in use.
+- **Then stop.** If they do not answer, label the chat and leave it.
+
+One or two follow ups feel like good service. Five feel like pressure.
+
+Mind the timing rules. On the Platform, at the time of writing, you can reply freely within 24 hours of the customer's last message. After that, you need an approved message template to start the conversation again. The Business app does not have the same template system, but the same courtesy applies.
+
+## Broadcasts: opt in first, always
+
+Broadcasts and marketing messages are where most businesses get into trouble.
+
+### Get permission
+
+WhatsApp's Business Policy requires that people agree to receive messages from you before you message them. In practice, that means:
+
+- Ask customers clearly, for example "Would you like to get our new arrivals on WhatsApp?"
+- Keep a record of who said yes and when
+- Never message bought, scraped or copied lists
+
+### Know how each tool handles broadcasts
+
+On the Business app, at the time of writing, broadcast messages only reach people who have saved your number in their contacts. This is a built in protection. If someone has not saved you, they will not get it.
+
+On the Platform, marketing messages must use approved templates, and Meta limits how many messages a number can send based on its quality and history. Meta may also limit how many marketing messages a person receives from businesses overall.
+
+### Respect the customer
+
+- Send only what is relevant, and not too often
+- Make it easy to opt out, and honor it right away
+- Watch for blocks and reports. If many people block or report you, Meta can lower your number's quality rating, restrict sending or ban the number
+
+A banned number can mean losing years of customer chats.
+
+## Track sales back to your ads
+
+If your sales happen in WhatsApp, your website pixel does not see them. Meta only knows that someone started a chat, so it keeps optimizing for chats, not buyers.
+
+The fix is to report sales from WhatsApp back to Meta through the Conversions API, using the ad details that arrive with each chat from a click to WhatsApp ad. We explain the full method in our guide on [tracking WhatsApp sales back to your Meta ads](/blog/track-whatsapp-sales-meta-ads).
+
+This is also the core of our [WhatsApp automation](/services/whatsapp-automation) service. Our platform runs through Meta's official WhatsApp platform as an app Meta has approved, recognizes when a chat turns into a sale, and sends it back to your pixel. Your team can keep chatting as usual, or you can add a chatbot.
+
+## Automation without being annoying
+
+Automation should make customers feel answered, not handled by a robot. A few rules that keep it helpful:
+
+- **Answer instantly, hand over quickly.** A bot can greet, share prices and collect details in seconds. When the customer needs a person, pass the chat to your team with the full history.
+- **Make it easy to reach a human.** A simple "talk to the team" option prevents a lot of frustration.
+- **Automate the boring messages first.** Order confirmations, delivery updates and appointment reminders are welcome. Customers expect them.
+- **Use the customer's language.** Many Lebanese customers mix Arabic, English and French. Your bot and templates should handle that naturally.
+- **Do not over send.** An abandoned cart reminder or a review request at the right moment helps. A daily promotion does not.
+
+## Frequently asked questions
+
+### Is WhatsApp Business free in Lebanon?
+
+The WhatsApp Business app is free to download and use. The WhatsApp Business Platform (API) is usually accessed through a provider, and at the time of writing Meta charges for certain types of messages, with rates that depend on the message category and the customer's country.
+
+### Can I send bulk messages on WhatsApp to all my customers?
+
+Only to customers who agreed to receive messages from you. On the Business app, broadcasts only reach people who saved your number. On the Platform, marketing messages need approved templates and follow Meta's sending limits. Sending to people who did not opt in can get your number restricted or banned.
+
+### What is the difference between the WhatsApp Business app and the API?
+
+The app is a free phone app for small teams, with a catalog, quick replies, labels and basic broadcasts. The API, or WhatsApp Business Platform, connects WhatsApp to your systems for chatbots, many team members, approved templates and sales tracking.
+
+### Do click to WhatsApp ads work in Lebanon?
+
+They often work well for businesses that sell through conversation, especially for higher priced items, services and anything that needs questions answered. Results depend on your offer, your reply speed and whether you track real sales, not just chats.
+
+### Can I use a chatbot without losing the personal touch?
+
+Yes, if the bot handles fast answers and routine updates and hands the chat to a person when needed. Keep the tone natural, make it easy to reach your team and review conversations regularly.
+
+## Want help with this?
+
+If you sell on WhatsApp and want to know which chats come from which ads, or you want replies and follow ups that run on their own, [book a free strategy call](/contact). We will look at how you sell on WhatsApp today and tell you what we would set up first.
+
+### How to choose a Meta ads agency in Lebanon: a practical checklist
+URL: https://mk7media.com/blog/how-to-choose-a-meta-ads-agency-in-lebanon · Published 2026-12-02 · By Marykate Ghazarian, founder of MK7 Media
+
+To choose a Meta ads agency in Lebanon, check five things before anything else: how they will track sales (including WhatsApp and cash on delivery orders), how they test creative, whether they report on sales or on likes, who will own the ad account, and what the contract lets you do if it is not working. An agency that gets those five right will usually get the rest right too.
+
+If you are comparing marketing agencies in general, start with our guide on [how to choose a marketing agency in Beirut](/blog/choosing-marketing-agency-beirut). This checklist goes deeper on the questions that only matter for Meta ads.
+
+## 1. Tracking comes first
+
+Meta's algorithm learns from the results you report to it. If it cannot see your sales, it cannot find more buyers. So the first thing a good Meta ads agency does is check your tracking, before spending a dollar.
+
+### Pixel and Conversions API
+
+Ask the agency to explain, in plain words, how they will set up:
+
+- **The Meta pixel**, which reports actions on your website, like viewing a product or completing a purchase.
+- **The Conversions API**, which sends the same events from your server or store platform. Browsers and phones block a lot of pixel data, and the server connection fills that gap.
+- **Deduplication**, so a purchase reported by both the pixel and the server is counted once, not twice.
+
+A good answer also mentions checking Event Match Quality in Events Manager, and sending customer details like phone number (hashed) to improve how well Meta matches your sales to real people.
+
+### WhatsApp sales tracking
+
+In Lebanon, many sales never touch a checkout page. Someone clicks an ad, opens WhatsApp, asks about the price and delivery, and orders by chat. If those sales are not reported back to Meta, your ads optimize for people who like to chat, not people who buy.
+
+Ask: "How will you report WhatsApp sales back to Meta?" If the answer is "we count conversations," that is only half the picture. We explain the full method in our guide on [tracking WhatsApp sales back to your Meta ads](/blog/track-whatsapp-sales-meta-ads).
+
+### Cash on delivery and refused orders
+
+If you sell with cash on delivery, ask how the agency handles orders that are placed but refused at the door. Meta will count the purchase when the order is placed. Your real numbers need to account for what was actually paid.
+
+## 2. A clear process for creative testing
+
+On Meta today, the ad itself does much of the targeting. Broad audiences are common, and the creative (the video, image and words) decides who responds. That makes creative testing one of the most important things a Meta ads agency does.
+
+Ask:
+
+- **How many new ads will you launch each month?** A steady flow of new creative matters more than one perfect ad.
+- **What are you testing?** Good agencies test angles, not just colors: price led versus problem led, owner on camera versus product only, Arabic versus English.
+- **Who makes the creative?** Do they shoot and edit it, or do you need to supply raw footage?
+- **How do you decide a winner?** Look for an answer based on cost per sale or cost per lead, given enough budget and time, not "it got lots of likes."
+
+Ads left running for months fade as the same people see them again and again.
+
+## 3. Reporting on sales, not likes
+
+Reach, impressions, likes and followers are easy to grow and easy to report. They are not what pays your rent.
+
+A Meta ads report worth reading shows:
+
+- **Spend**
+- **Cost per result**, where the result is a purchase, a qualified lead or a WhatsApp conversation that became an order
+- **Revenue or return on ad spend**, where it can be tracked
+- **What changed this week and why**
+- **What happens next**
+
+Before you sign, ask to see an example report with client details hidden. If every chart is about engagement, you know what they optimize for.
+
+Before the first meeting, work out what you can afford to pay for one sale, then use our [Meta ads budget calculator](/tools/meta-ads-budget-calculator) to turn the results you want each month into a monthly and daily budget. That way you can judge whether an agency's targets and budget advice make sense for your margins.
+
+## 4. You own the ad account
+
+This one is non negotiable. Your Meta Business portfolio (what used to be called Business Manager), ad account, pixel, dataset, Facebook page and Instagram account should all belong to you. The agency gets partner access.
+
+Why it matters for Meta specifically:
+
+- Your ad account's history and your pixel's data help future campaigns learn faster. If the agency runs ads from their account, that history leaves with them.
+- Your custom audiences, like past buyers and website visitors, live inside your assets.
+- If something goes wrong, like a disabled ad account, you want to be the owner who can appeal.
+
+Ask: "Will you run ads in our ad account, under our Business portfolio?" The only good answer is yes.
+
+Also ask who pays Meta. Many businesses prefer to pay Meta directly with their own card, so the ad spend is always visible and separate from the agency fee.
+
+## 5. Contract length and exit terms
+
+Meta campaigns need time to learn. The first weeks are often for fixing tracking, testing creative and finding what works. So a short minimum term is reasonable.
+
+What to look for:
+
+- **A clear minimum term**, with a notice period you can live with
+- **What happens in month one**, written down
+- **How the fee works**, whether it is fixed, a percentage of ad spend or a mix, and what happens to the fee if you raise the budget
+- **What you get when you leave**: access stays with you, and creative files you paid for are handed over
+
+Be careful with long lock ins before the agency has shown any results.
+
+## Questions to ask a Meta ads agency
+
+Bring these to the call:
+
+1. Will you check our pixel, Conversions API and events before launching?
+2. How will you track sales that happen on WhatsApp or Instagram DM?
+3. Which campaign objective would you choose for us, and why?
+4. How many new creatives per month, and who makes them?
+5. What will you report every week, and what number will you be judged on?
+6. Will you work inside our ad account and Business portfolio?
+7. Who exactly will manage our account day to day?
+8. What budget do you recommend to start, and how did you get to that number?
+9. What would make you stop or change a campaign?
+10. What do you need from our team, especially on replying to leads?
+
+If your team takes hours to answer WhatsApp messages, even great ads will struggle. A good agency will ask about your sales process, not just your ads. If it helps, read our [guide to Meta ads in Lebanon](/blog/meta-ads-lebanon-guide) before the call so you know what a solid setup looks like.
+
+## Red flags specific to Meta ads
+
+- **"Boosting" posts as the main strategy.** Boosts have their place, but a full setup uses Ads Manager campaigns built around a clear objective.
+- **No mention of the Conversions API** or how WhatsApp sales are counted.
+- **Guaranteed results** like a fixed cost per sale or a set return, promised before they have seen your account.
+- **Running ads from their own ad account** or refusing to give you admin access.
+- **Optimizing for engagement or traffic** when you want sales, without a good reason.
+- **Detailed interest targeting as the main selling point.** At the time of writing, Meta has been removing many detailed targeting options and pushing broader, automated audiences. An agency that sells "secret audiences" is selling an older playbook.
+- **No new creative for weeks** while results drop.
+- **Hidden ad spend**, where you pay a single number and cannot see what actually went to Meta.
+
+## What good looks like
+
+A good Meta ads agency in Lebanon feels like part of your sales team. They know your margins, your delivery areas and how your WhatsApp team closes. They fix tracking before spending, test new creative constantly, explain results in plain words, and tell you early when something is not working.
+
+That is how our [paid ads team](/services/paid-ads) works, and you can see more about our approach on our [Meta ads agency in Lebanon](/meta-ads-agency-lebanon) page.
+
+## Frequently asked questions
+
+### What does a Meta ads agency in Lebanon actually do?
+
+It plans, builds and manages your Facebook and Instagram ad campaigns. A good one also sets up tracking (pixel, Conversions API and WhatsApp sales), produces or guides the creative, and reports on the results that matter to your business.
+
+### Is a Facebook ads agency different from a Meta ads agency?
+
+Usually not. Meta is the company behind Facebook, Instagram, Messenger and WhatsApp, and Facebook and Instagram ads all run from the same Ads Manager. Most agencies use the two names for the same service.
+
+### How much should I spend on Meta ads?
+
+It depends on your goal, your margins and how many results Meta needs to learn. Work out what you can pay for one sale first, then set a budget that can produce several results a week. Our budget calculator turns your target results into a monthly and daily budget.
+
+### Should the agency use my ad account or theirs?
+
+Yours. You keep the history, the pixel data, the audiences and control of the account if you ever change agencies.
+
+### How soon will I know if the agency is working?
+
+You should see real data in the first week and a clear picture of what is working within the first few weeks, as campaigns learn and creative gets tested. If after a couple of months nobody can tell you your cost per sale, that is a problem.
+
+## Want help with this?
+
+If you want us to answer every question on this list about ourselves, and look at your ad account while we are at it, [book a free strategy call](/contact).
+
+### How much does SEO cost in Lebanon? What drives the price (2026)
+URL: https://mk7media.com/blog/how-much-does-seo-cost-in-lebanon · Published 2026-12-02 · By Marykate Ghazarian, founder of MK7 Media
+
+How much SEO costs in Lebanon depends on how much work your site and your market need, not on a standard price list. A local clinic that needs a cleaned up Google Business Profile and a few service pages needs far less work than a national online store with hundreds of products and strong competitors. The honest answer to "what does SEO cost?" is "it depends on scope," and this guide explains exactly what that scope is made of, so you can compare quotes properly.
+
+## Why there is no single SEO price
+
+SEO is not one product. It is a set of jobs, and every business needs a different mix of them. Two quotes for "SEO in Lebanon" can be very far apart because they describe completely different work. Compare what each agency will actually do before you compare prices.
+
+## What drives the cost of SEO
+
+### 1. Technical fixes
+
+This is the foundation: site speed, mobile layout, page structure, sitemaps, broken links, duplicate pages and schema markup (the code that tells Google what your business, products or articles are). If Google struggles to crawl and understand your site, nothing else works well.
+
+The cost here depends on the size and state of your site. A ten page service site built cleanly may need a few hours of fixes. A large store on an old theme, with slow pages and thousands of duplicate URLs, can need much more. Sometimes the right answer is a rebuild, and a good agency will tell you that instead of patching forever.
+
+### 2. Content
+
+Content means the service pages, product descriptions, category pages and articles that answer what your customers type into Google. It is usually the biggest ongoing part of SEO, because rankings come from pages that answer real searches well.
+
+What affects the cost:
+
+- **How many pages you need.** One page per service and area, or dozens of guides?
+- **Languages.** Many Lebanese businesses need English, Arabic and sometimes French. Each language is real extra work, not a copy and paste.
+- **Who writes it.** Content written by people who understand your industry costs more than generic text, and it usually performs better.
+
+### 3. Local SEO and Google Business Profile
+
+For businesses that serve people in a place, like a restaurant in Mar Mikhael or a dentist in Jounieh, local SEO is often where results come fastest. It covers your Google Business Profile (categories, hours, photos, services, posts), reviews, and making sure your name, address and phone number match everywhere they appear online.
+
+One location is a small job. Ten branches across Lebanon, each with its own profile and page, is a bigger one.
+
+### 4. Links
+
+Links from other trusted websites still help Google decide who to rank. Good links come from real things: local press, partners, suppliers, industry directories, useful content other sites want to reference.
+
+Earning these takes time and effort, which is why it costs money. It is also where cheap SEO most often goes wrong (more on that below).
+
+### 5. Reporting and strategy
+
+Someone has to track rankings, read Google Search Console, connect search traffic to enquiries and sales, and decide what to do next month. This is the part that turns a list of tasks into a plan. Good reporting is short and clear, and it is worth paying for.
+
+### 6. Your competition
+
+The same work costs more in a crowded market. Ranking for "restaurant Beirut" is a different fight from ranking for a niche industrial product. An honest agency looks at who already ranks for your searches before it quotes.
+
+## How SEO is usually sold
+
+### One off audit
+
+An audit is a review of your site, your Google listing and your competitors, ending in a prioritized list of fixes. It is a good first step if you have an in house team or a developer who can do the work, or if you simply want to know where you stand before committing to more.
+
+Ask whether you get explanations your team can act on, or just a tool export.
+
+### Monthly retainer
+
+This is the most common model. You pay each month for an agreed amount of ongoing work: content, local SEO, technical upkeep, link building and reporting. It suits SEO because results build over time and search changes constantly.
+
+A retainer should come with a clear list of what is delivered each month. "We'll work on your SEO" is not a scope.
+
+### Project
+
+Some SEO work has a clear start and end: launching a new website without losing rankings, moving a store to Shopify, setting up local SEO for a new branch, or building a set of service pages. These are often priced as a one time project.
+
+Many businesses combine these: a project or audit to fix the foundations, then a smaller retainer to keep growing.
+
+## What to expect on timelines
+
+SEO is slower than ads. That is the trade off for traffic you do not pay for per click.
+
+As a rough guide:
+
+- **First few weeks:** technical fixes and Google Business Profile changes. Local results can start to move here.
+- **First few months:** new and improved pages get indexed and begin ranking for less competitive searches.
+- **Six months and beyond:** content and links build up, and you compete for the harder, higher value searches.
+
+These timelines vary a lot with your site's history and your competition. Anyone who promises page one in two weeks for a competitive term is guessing, or planning something risky.
+
+If you need sales this month, run ads while SEO builds. Our [paid ads](/services/paid-ads) team often works alongside SEO for exactly this reason.
+
+## What you should get every month
+
+Whatever you pay, a monthly SEO engagement should give you:
+
+- **A list of the work done**, with links to the pages written or changed
+- **Rankings for the searches that matter**, not hundreds of vanity keywords
+- **Search traffic from Google Search Console and analytics**, compared with last month
+- **Enquiries, calls, WhatsApp clicks or sales from organic search**, as far as they can be tracked
+- **Next month's plan**, in a few plain sentences
+
+If your report only shows a rising "visibility score" and never mentions leads or sales, ask why.
+
+## Red flags in SEO offers
+
+### Guaranteed #1 rankings
+
+Nobody controls Google. An agency can promise the work, not the position. Google itself warns against anyone who guarantees rankings. A guarantee usually means the agency is targeting a search nobody uses, or using tactics that can get your site penalized.
+
+### Cheap link packages
+
+"500 backlinks for a low monthly fee" sounds like a bargain. Those links usually come from spam sites and link networks, which Google's spam policies are designed to catch. At best they do nothing. At worst they hurt your rankings, and cleaning up afterwards costs time and money.
+
+### No access to your own data
+
+Your Google Search Console, Google Analytics and Google Business Profile should be in your name, with the agency added as a user. If you leave, you keep everything.
+
+### Vague scope
+
+If the proposal cannot tell you what will be delivered each month, you have no way to judge whether you are getting value.
+
+## How AI answers change SEO
+
+More people now ask ChatGPT, Perplexity or Google itself and get an AI written answer before they see any links. Google's AI Overviews, at the time of writing, appear at the top of many search results and summarize several sources.
+
+This changes what good SEO includes:
+
+- **Clear facts about your business.** What you do, where you are, your prices or starting points, your hours. AI tools repeat information that is stated plainly and consistently across your site, your Google listing and other sites that mention you.
+- **Pages that answer questions directly.** A page that answers "how much does X cost in Beirut" in the first paragraph is easier for both Google and AI tools to quote.
+- **Being mentioned elsewhere.** Reviews, directories and press coverage help AI tools and search engines trust that your business is real and relevant.
+- **Measuring differently.** Some searches now end without a click. Watch enquiries and branded searches, not just traffic.
+
+The fundamentals have not changed. A fast, well structured site with genuinely useful content is still what both Google and AI tools reward. This is why our [SEO service](/services/seo) includes AI search visibility as part of the work, not as a separate add on.
+
+## Frequently asked questions
+
+### How much does SEO cost in Lebanon?
+
+It depends on the size of your site, how competitive your searches are, how much content you need and in how many languages, and whether you need local SEO. A clear scope should come before a price. You can see how we approach it on our [SEO agency in Lebanon](/seo-agency-lebanon) page.
+
+### Is a one off SEO audit enough?
+
+It is enough if you have someone who can carry out the fixes. An audit tells you what to do. It does not do the work, and SEO also needs ongoing content and upkeep to keep growing.
+
+### How long until I see results from SEO?
+
+Local and technical improvements can show within weeks. Content usually takes a few months to build up, and competitive searches can take longer. Ask any agency for a timeline specific to your site.
+
+### Do I still need SEO if people use ChatGPT and AI Overviews?
+
+Yes. AI tools draw on websites, business listings and reviews. A site with clear, well organized facts and useful pages is more likely to be found and quoted, whether the answer comes from Google or an AI assistant.
+
+### Should I avoid cheap SEO packages?
+
+Be careful with any package built on bulk links, guaranteed rankings or mass produced content. Price alone is not the problem. Unclear or risky work is.
+
+## Want help with this?
+
+If you want an honest scope for your site before you commit to anything, [book a free strategy call](/contact). We will look at your site, your Google listing and your competitors, and tell you what we would fix first.
+
+### Google Business Profile in Lebanon: Get on Google Maps
+URL: https://mk7media.com/blog/google-business-profile-lebanon · Published 2026-12-02 · By Marykate Ghazarian, founder of MK7 Media
+
+To get your business on Google Maps in Lebanon, you create or claim a free Google Business Profile, choose the right category, decide whether to show your address or a service area, add photos and services, and verify that you really run the business. Once it is verified and kept up to date, your profile can show up in Google Maps, in the map results on Google Search, and in the details AI tools pull when someone asks for a recommendation.
+
+Many Lebanese businesses have profiles that are half finished, unverified, duplicated or showing an old number. This guide walks through the setup in order, plus the most common problems.
+
+## Why your Google Business Profile matters
+
+When someone searches "dentist Jounieh" or "pizza near me," they usually see a map with a few businesses on it. Those listings come from Google Business Profiles. People call, check hours and get directions straight from there, often without visiting a website.
+
+For any business that serves people in a place, the profile is often the fastest win in local SEO. It is free, and a well kept profile can bring calls and visits within weeks. We cover how it fits into a wider plan on our [SEO agency in Lebanon](/seo-agency-lebanon) page.
+
+## Step 1: Create or claim your profile
+
+Go to business.google.com and sign in with a Google account the business owns, not the personal account of an employee or freelancer who might leave. You can add managers later.
+
+Search for your business name. Two things can happen:
+
+- **Your business is not listed.** Choose to add it and follow the steps.
+- **Your business already appears.** Google sometimes creates listings from public information, or a customer may have added you. Claim it instead of creating a new one. Duplicates split your reviews.
+
+If someone else controls the profile, like a former agency, Google offers a way to request access. The process and waiting times change, so follow the prompts Google shows you.
+
+## Step 2: Choose the right categories
+
+Your primary category is one of the strongest signals Google uses to decide which searches you show up for. Pick the most specific one that describes your main business. "Italian restaurant" is better than "Restaurant." "Cosmetic dentist" may fit better than "Dentist" if that is truly your focus.
+
+You can add additional categories for other things you genuinely do. A bakery that also serves coffee could add "Cafe." Do not add categories just to appear in more searches. Customers who find you for the wrong thing do not convert.
+
+## Step 3: Address or service area
+
+This is one of the most common questions we get in Lebanon.
+
+### Show your address if customers visit you
+
+If people come to your shop, restaurant, clinic or showroom, show your address. Many Lebanese streets have no official name or number, so the pin matters more than the written address. Place it exactly on your entrance.
+
+### Use a service area if you go to customers
+
+If you deliver, install or visit clients, like a cleaning company, an AC technician or a home bakery, you can set up as a service area business. You list the areas you cover, such as Beirut, Metn or Keserwan, and hide your street address.
+
+Google's guidelines say that if customers do not visit your location, you should not show the address. Many home based businesses in Lebanon fall into this group.
+
+### Hybrid businesses
+
+If you have a shop and also deliver, you can usually show both. Keep service areas realistic. Listing the whole country does not make you rank far from where you are.
+
+## Step 4: Fill in every detail
+
+A complete profile helps both customers and Google. Fill in:
+
+- **Business name.** Use your real name as it appears on your sign and branding. Adding keywords like "Best Sushi Beirut" to the name breaks Google's guidelines and can get the profile suspended.
+- **Phone number.** Use a number that is answered, ideally the same one customers use on WhatsApp.
+- **Website.** Link your website, or the most relevant page for that location.
+- **Hours.** Keep them accurate and add special hours for holidays.
+- **Description.** A few plain sentences on what you do, where and for whom.
+- **Attributes.** Options like delivery, outdoor seating or wheelchair access, depending on your category.
+
+## Step 5: Add photos that show the real business
+
+Photos help people decide before they call. Add your storefront or entrance, the inside of your space, your products or work, your team if they are comfortable with it, and your logo and cover photo.
+
+Use real photos, not stock images, and add new ones when your menu, products or space change.
+
+## Step 6: Add products and services
+
+Depending on your category, Google lets you list services, products or a menu. Use these. They give Google more detail about what you offer and they show customers what to expect.
+
+Use the words your customers search, like "laser hair removal," not internal package names. Add starting prices if you are comfortable sharing them.
+
+## Step 7: Publish posts
+
+Posts (also called updates) let you share offers, events and news on your profile. They show the business is active and give people a reason to act.
+
+One post every week or two is enough, with a clear photo and a button such as "Call." Reuse your Instagram content, rewritten for someone searching, not scrolling.
+
+## Step 8: Get reviews the right way
+
+Reviews matter for both rankings and trust. Lebanese customers read them closely, especially for restaurants, clinics and services.
+
+### How to ask
+
+- **Ask at the happy moment.** Right after a good meal, a finished job or a delivery that went well.
+- **Make it easy.** Google gives you a short review link in your profile dashboard. Share it on WhatsApp, on a printed card or a QR code at the counter.
+
+### What not to do
+
+- **No incentives.** Do not offer discounts, gifts or anything in return for reviews. Google's policies do not allow it.
+- **No fake reviews.** Do not write reviews for yourself or ask staff and family to do it. Google removes them and can restrict your profile.
+- **No filtering.** Do not ask only satisfied customers while steering unhappy ones away. This is known as review gating and it is also against Google's policies.
+
+### How to reply
+
+Reply to every review. For positive ones, a short personal thank you is enough. For negative ones, stay calm, apologize, and offer to fix it by phone or WhatsApp. Future customers read your replies too.
+
+## Step 9: Verify your business
+
+Your profile needs to be verified before it fully appears and before your edits go live reliably. Google decides which verification options to offer for each business, and at the time of writing these can include:
+
+- A phone call or text message
+- An email
+- A video recording showing your location, signage and proof of management
+- A live video call with Google support
+- A postcard with a code sent to your address
+
+You may only be offered one. In Lebanon, postcards can be slow or unreliable because of address and postal issues.
+
+### Common verification problems
+
+- **The video gets rejected.** Usually you need one continuous clip showing your surroundings, your sign, the inside and something only the owner can access, like the register or tools. Follow the on screen instructions, because requirements change.
+- **No signage.** Businesses without a visible sign often struggle. Even a simple permanent sign at the entrance can help.
+- **Home based businesses.** Set up as a service area business and hide your address before verifying. You still need to show you operate the business.
+- **Suspensions.** These often come from keyword stuffed names, wrong addresses or duplicates. Fix the issue, then request reinstatement.
+
+## Step 10: Keep your information consistent everywhere
+
+Your business name, address and phone number should match on your Google profile, website, Instagram, Facebook, delivery apps and directories. Small differences, like an old number on Facebook, make it harder for Google to know which details are correct.
+
+Keep a list of every place your business appears, and update all of them when something changes.
+
+## How your profile affects AI answers
+
+More people now ask ChatGPT, Perplexity or Google's AI for things like "a good florist in Achrafieh." These tools look for clear, consistent facts, and your Google profile is one of the most visible sources.
+
+What helps:
+
+- Accurate categories, hours, areas and services
+- A plain description that says what you do and where
+- Recent reviews that mention what you are good at, in customers' own words
+- The same details on your website and other listings
+
+How each AI tool chooses businesses is not fully public, but clear, consistent facts give you the best chance. This is part of the AI search visibility work in our [SEO service](/services/seo).
+
+## Frequently asked questions
+
+### Is Google Business Profile free in Lebanon?
+
+Yes. Creating, verifying and managing a profile is free. You only pay if you run Google Ads or hire help. If you want help, it is usually a small part of local SEO, and our guide on [how much SEO costs in Lebanon](/blog/how-much-does-seo-cost-in-lebanon) explains what drives the price.
+
+### Can I have a Google Business Profile without a shop?
+
+Yes. If you serve customers at their location, set up as a service area business, list the areas you cover and hide your address. You still need to be a real business that meets customers in person.
+
+### How long does it take to appear on Google Maps?
+
+After verification, profiles often appear within days, but it can take longer, especially if Google needs extra review. Ranking well for competitive searches takes longer and depends on your category, distance, reviews and how complete your profile is.
+
+### Why was my verification rejected?
+
+Common reasons are a video that does not clearly show the location, signage and proof of management, an address that does not match, or a business name with extra keywords. Fix the issue and try again with the options Google offers you.
+
+### Can I pay for reviews or offer a discount for them?
+
+No. Google's policies do not allow incentives for reviews, fake reviews or only asking happy customers. Ask every customer honestly and make it easy with your review link.
+
+## Want help with this?
+
+If your profile is missing, unverified or not showing up where it should, [book a free strategy call](/contact). We will look at your profile, your reviews and your competitors on Maps, and tell you what we would fix first.
+
+### Signs your business needs automation (and where to start)
+URL: https://mk7media.com/blog/when-to-automate-your-business · Published 2026-11-13 · By Marykate Ghazarian, founder of MK7 Media
+
+Your business needs automation when the same task is done by hand every day, when leads wait hours for a reply, when follow ups depend on someone remembering, or when your team copies information from one app into another. The best place to start is the single step where you lose the most money, which for most businesses is the first reply to a new lead.
+
+Automation here means software doing a repeated task for you: sending a message, updating a record, assigning a lead, sending a reminder. It does not have to be complicated or expensive, and it does not replace your team. It takes the boring, repeatable parts off their plate so they can spend time on the conversations that close sales.
+
+Here are the signs to look for, and how to start without overbuilding.
+
+## Sign 1: Leads wait too long for a reply
+
+If someone fills in a form or messages you at 10pm and hears back the next day, a good share of those leads have already contacted a competitor. Fast replies matter everywhere, and especially in markets like Lebanon and the Gulf where customers expect WhatsApp answers quickly.
+
+**What to automate:** an instant first reply on WhatsApp or by email that thanks them, answers the most common question (often price or availability) and asks one qualifying question. A person then picks up the conversation.
+
+## Sign 2: You answer the same questions all day
+
+"How much?" "Do you deliver to Tripoli?" "What are your hours?" "Is this available in black?"
+
+If your team types the same answers dozens of times a day, that time adds up.
+
+**What to automate:** start with quick replies and a FAQ menu. For higher volumes, an AI chatbot trained on your prices, policies and products can answer common questions and hand the chat to a person when the customer is ready to buy or asks something it cannot answer.
+
+## Sign 3: Follow ups depend on memory
+
+Someone asked for a quote last week and never replied. Did anyone follow up? If the honest answer is "maybe," money is slipping away.
+
+**What to automate:** a simple pipeline in a CRM (customer relationship management software, basically a smart contact list with stages) where every lead has a stage like New, Quoted, Won or Lost. Leads that sit in "Quoted" for two days trigger a follow up message or a task for a salesperson.
+
+## Sign 4: Your team copies data between apps
+
+Maybe someone copies Shopify orders into a spreadsheet, pastes Facebook form leads into WhatsApp, or types invoices out from a sales sheet. Every copy is a chance for a mistake and a waste of time.
+
+**What to automate:** connect the tools directly. Lead forms can push straight into your CRM. Shopify orders can create delivery records automatically. Tools like Zapier, Make and n8n, or the built in integrations of your software, handle most of this.
+
+## Sign 5: No shows and missed appointments
+
+Clinics, salons, consultants and gyms all lose money when people forget to show up.
+
+**What to automate:** confirmation and reminder messages, for example one when they book, one the day before and one two hours before, with an easy way to reschedule.
+
+## Sign 6: You cannot answer basic questions about your numbers
+
+How many leads did you get this month? From which ads? How many became customers? If finding out takes hours, you are making decisions in the dark.
+
+**What to automate:** have every lead and sale land in one place with its source attached, so reporting is a few clicks instead of a project. This is also what allows you to send sales back to Meta and Google so your ads optimize for real customers.
+
+## Where to start: a simple four step plan
+
+1. **Map your customer journey.** Write every step from "sees an ad" to "pays and comes back." Keep it to one page.
+2. **Find the biggest leak.** Where do most people drop off, or where does your team spend the most time? Usually it is the first reply, the follow up or the no shows.
+3. **Automate that one step.** Build it simply, test it with your own phone number, and run it for a few weeks.
+4. **Measure, then move to the next leak.** Compare reply times, conversion rates or no show rates before and after.
+
+Resist the urge to automate everything at once. A pile of half working automations is worse than one that works perfectly.
+
+## A worked example
+
+*This example uses illustrative numbers for a hypothetical dental clinic.*
+
+A clinic books 120 appointments a month. About 20 percent are no shows, so 24 empty slots. Each appointment is worth about $80 on average, so that is roughly $1,920 per month in lost bookings.
+
+The clinic adds automatic WhatsApp reminders the day before and on the morning of the appointment, with a one tap option to reschedule. Suppose no shows drop to 10 percent. That is 12 more patients seen per month, worth about $960, from one automation that costs a small monthly fee to run.
+
+They then add an instant reply to new inquiries from their ads. Before, the average reply took four hours. Now every lead gets an answer within a minute, and staff pick up from there. If that moves inquiry to booking conversion from 30 percent to 40 percent, the same ad budget fills noticeably more of the calendar.
+
+## A few rules for WhatsApp automation
+
+WhatsApp has its own rules for businesses, and they are worth respecting:
+
+- Messages sent to customers outside a recent conversation generally require approved message templates on the WhatsApp Business Platform.
+- Only message people who have agreed to hear from you.
+- Always make it easy to reach a real person.
+
+Breaking these rules can get your number restricted, which hurts far more than any time saved.
+
+## What good automation feels like
+
+Customers should feel that your business is fast and attentive. Your team should feel less busy with admin and more focused on selling and serving. If an automation makes either of those worse, change it.
+
+If you want this set up properly, our [AI automation](/services/ai-automation) and [CRM](/services/crm) services cover the full build, from the first reply to the final report.
+
+## Want help with this?
+
+We can map your customer journey with you and point to the one automation that would save you the most time or money first. [Book a free strategy call](/contact).
+
+### What makes a website turn visitors into customers
+URL: https://mk7media.com/blog/website-that-converts · Published 2026-11-13 · By Marykate Ghazarian, founder of MK7 Media
+
+A website turns visitors into customers when it does five things well: it tells people within a few seconds what you offer and who it is for, it loads fast on a phone, it shows proof that you are trustworthy, it makes the next step obvious, and it removes every small reason to hesitate. Beautiful design helps, but clarity, speed and trust are what actually move people to buy or get in touch.
+
+Most websites lose customers in quiet ways. A slow page on mobile data. A headline that sounds nice but says nothing. A contact form with ten fields. A price you have to message to find out. None of these look like a disaster, but together they can cut your results in half.
+
+Here is what to look at, in order of impact.
+
+## 1. A headline that says what you do
+
+When someone lands on your site from an ad or a search, they decide very quickly whether they are in the right place. Your headline has to answer three questions right away: what is this, who is it for, and why should I care?
+
+Compare these:
+
+- "Excellence in every detail"
+- "Custom kitchens for Beirut apartments, designed and installed in 6 weeks"
+
+The first could be anyone. The second tells the right visitor they have found exactly what they need. Under the headline, add one short line with your main benefit and a clear button.
+
+## 2. Speed, especially on mobile
+
+Most of your visitors will be on a phone, and many on mobile data. Every extra second of loading gives people a reason to leave.
+
+To keep your site fast:
+
+- Compress images before uploading, and use modern formats like WebP
+- Avoid huge background videos on the homepage
+- Remove apps, plugins and tracking scripts you no longer use
+- Choose good hosting
+- Test with Google's free PageSpeed Insights and fix the biggest issues it flags
+
+Open your site on your own phone, using mobile data instead of your office internet, and see how it feels. That is how your customers experience it.
+
+## 3. One clear next step
+
+Every page should have one main action you want the visitor to take: buy, book, call, or send a WhatsApp message. Make that button obvious, repeat it as people scroll, and use words that describe what happens, like "Book your free consultation" or "Order on WhatsApp."
+
+When a page offers six different options with equal weight, people often choose none of them.
+
+## 4. Make contact easy, especially on WhatsApp
+
+In Lebanon and the Gulf, many people would rather send a WhatsApp message than fill in a form. Give them that option with a visible WhatsApp button, ideally with a prefilled message like "Hi, I'm interested in the kitchen design service" so they do not have to think about what to type.
+
+If you do use a form, keep it short. Name, phone and one question is often enough. You can ask the rest on the call.
+
+Track these clicks and form submissions as conversions in Meta and Google, so your ads learn which visitors actually reach out.
+
+## 5. Proof that you are real and good
+
+New visitors do not know you yet. Proof does the convincing for you:
+
+- Reviews and testimonials with real names and, if possible, photos
+- Photos of real work, real projects and your real team, rather than stock images
+- Logos of clients or partners you have worked with (with permission)
+- Clear details: address, phone number, business hours, how delivery or service works
+- Answers to common worries: returns, warranty, payment options, timelines
+
+Put proof close to your buttons. A review right next to "Book now" works harder than a reviews page nobody visits.
+
+## 6. Show prices, or at least a starting point
+
+Many businesses hide prices and ask people to message. Sometimes that makes sense, for custom work for example. But when price is hidden, a lot of visitors simply leave rather than ask.
+
+If you cannot show exact prices, show a range or a starting price: "Kitchens from $4,500" or "Packages from $300 per month." It filters out people who are not a fit and gives serious buyers confidence to reach out.
+
+## 7. Answer objections before they come up
+
+Think about the last ten questions customers asked before buying. Each one is a sign of hesitation. Answer them on the page, in a short FAQ section near the bottom, or right next to the product or service details.
+
+For an online store, that often means delivery time and cost, returns, sizing and payment methods, including cash on delivery if you offer it. For a service business, it means how long it takes, what the process looks like and what happens after they contact you.
+
+## A worked example: small fixes, big difference
+
+*An illustrative example with invented numbers, to show how improvements compound.*
+
+A home services company gets 3,000 visitors a month from ads. Their site converts 1.5 percent of visitors into inquiries, which is 45 inquiries.
+
+They make four changes over a month:
+
+1. Rewrite the headline to name the service and the city
+2. Cut the page load time on mobile roughly in half by compressing images and removing an old slider
+3. Replace the contact form with a WhatsApp button and a three field form
+4. Add six customer reviews next to the main button
+
+Their conversion rate rises to 2.5 percent. That is 75 inquiries from the same 3,000 visitors and the same ad spend. If they close one in three, that is 10 extra customers a month from changes that cost very little compared with buying more traffic.
+
+This is why improving your website is often the cheapest way to make ads more profitable. Every improvement multiplies the value of every visitor you already pay for.
+
+## 8. Measure what visitors actually do
+
+You cannot fix what you cannot see. At a minimum:
+
+- Set up Google Analytics and conversion tracking for your key actions
+- Install the Meta pixel and the Conversions API if you run Meta ads
+- Use a free heatmap tool to watch how people scroll and where they click
+
+Look for the page where most people leave, and start there.
+
+## When to rebuild versus fix
+
+If your site is slow, hard to update and built on outdated tools, a rebuild can pay off. If the foundation is fine, small, focused changes like the ones above usually bring results faster. Our [websites](/services/websites) team does both, and for stores we handle the full setup through our [ecommerce](/services/ecommerce) service.
+
+## Want help with this?
+
+Send us your website and we will tell you on a call the three changes we would make first. [Book a free strategy call](/contact).
+
+### Track WhatsApp Sales from Meta Ads: See Which Ad Each Buyer Came From
+URL: https://mk7media.com/blog/track-whatsapp-sales-meta-ads · Published 2026-11-13 · By Marykate Ghazarian, founder of MK7 Media
+
+To track WhatsApp sales back to your Meta ads, you capture the ad information that arrives with each new WhatsApp conversation, store it next to the customer in your CRM, and then send a "purchase" event to Meta through the Conversions API when that customer actually pays. Meta then matches the sale to the ad click and shows it in Ads Manager.
+
+Without this, Meta only knows that someone started a chat. It has no idea whether that chat became a $20 order or a $2,000 one. So it keeps finding people who like to chat, and your cost per conversation looks fine while your sales stay flat.
+
+Below is how the setup works, what you need, and the simpler options if you are not ready for the full version.
+
+## Quick answer: which tool shows which ad each WhatsApp buyer came from?
+
+There is no single magic app. What you need is a **WhatsApp inbox or CRM that runs on the WhatsApp Business Platform** (the API version of WhatsApp), not the free WhatsApp Business app on a phone. Only the platform version receives the ad details with each new chat. The tool should be able to:
+
+- **Save the ad source on every new contact**: which ad, campaign and click ID started the chat.
+- **Move each chat through stages** like New, Quoted, Paid, so your team marks who actually bought.
+- **Send the sale back to Meta** through the Conversions API, with the order value.
+- **Remind your team to follow up**, so no lead sits unanswered.
+
+GoHighLevel and many WhatsApp CRM tools can do all four with the right setup. The free WhatsApp Business app cannot: it shows you the chat, but not reliably which ad it came from, and it cannot report sales to Meta.
+
+## Why this matters so much in Lebanon and the Gulf
+
+In much of the Middle East, WhatsApp is how customers talk to businesses. People see an ad on Instagram, tap the button, and ask "how much?" or "do you deliver to Jounieh?" The sale happens in the chat, often with cash on delivery, and never touches a website checkout.
+
+That means your website pixel sees nothing. If most of your revenue comes through WhatsApp, most of your revenue is invisible to Meta unless you report it yourself.
+
+## How the tracking actually works
+
+Here is the chain of events in plain words:
+
+1. A person taps your click to WhatsApp ad.
+2. WhatsApp opens a chat with your business. When you use the WhatsApp Business Platform (the API version of WhatsApp, usually accessed through a provider), the first incoming message carries referral details about the ad, including a click ID that Meta calls the **ctwa_clid**.
+3. Your system saves that click ID on the contact record, along with the phone number.
+4. Your team chats, quotes and closes the sale.
+5. When the order is confirmed or paid, your system sends a **Purchase** event to Meta through the **Conversions API**, including the click ID, the order value and the currency.
+6. Meta connects the purchase to the original ad and reports it.
+
+The Conversions API is simply a way to send events to Meta from a server instead of from a web browser. Meta has a version designed for business messaging, so the events are tied to your WhatsApp Business Account and its dataset in Events Manager.
+
+## What you need in place
+
+- **WhatsApp Business Platform access** rather than only the free WhatsApp Business app on a phone. The platform is what exposes the ad referral data to your systems.
+- **A CRM or inbox tool** that receives WhatsApp messages and can store custom fields like the click ID. GoHighLevel and similar tools can do this with the right setup.
+- **A clear "sale" moment** your team marks consistently. For example, moving the contact to a "Paid" stage, or tagging the chat as "Order confirmed."
+- **An automation** that fires when that moment happens and sends the event to Meta. This can be a native integration, a tool like Make or n8n, or a small custom script.
+- **A dataset in Events Manager** connected to your WhatsApp Business Account, where the events land.
+
+## A worked example
+
+*This is an illustrative example with made up numbers, to show why the tracking changes decisions.*
+
+A furniture store in Beirut runs two ads to WhatsApp, each spending $600 in a month.
+
+- **Ad A** (a short video tour of the showroom) brings 300 conversations, so $2 per conversation.
+- **Ad B** (a carousel of three sofas with prices) brings 120 conversations, so $5 per conversation.
+
+Looking only at conversations, Ad A wins easily, and most people would turn off Ad B.
+
+Now the store tracks sales. Ad A's conversations produce 6 orders worth $3,600 in total. Ad B's conversations produce 14 orders worth $9,800. Ad B, the "expensive" one, made almost three times the revenue for the same spend, because showing the price filtered out people who were only curious.
+
+Without sales tracking, the store would have cut its best ad. With it, they shift budget toward Ad B and make new ads in the same style.
+
+## Steps to set it up
+
+1. **Move to the WhatsApp Business Platform** through a provider or your CRM, and connect your number. Keep in mind a number used on the platform generally cannot also be used in the regular phone app in the same way, so plan the switch with your team.
+2. **Connect the number to your CRM** so every new chat creates or updates a contact.
+3. **Capture the referral data** from the first message of each ad driven chat and save the click ID and ad details to custom fields.
+4. **Define your pipeline stages**, such as New, Quoted, Confirmed, Delivered, Paid. Agree as a team which stage counts as a sale.
+5. **Build the automation** that sends a Purchase event with the value and currency when a contact reaches that stage. Many businesses also send a lead style event at an earlier stage, such as "Quoted."
+6. **Test it.** Click your own ad, send a message, move yourself to Paid, and check that the event shows up in Events Manager.
+7. **Watch the results in Ads Manager** by adding purchase columns to your reporting, and give it a couple of weeks of data before judging.
+
+If you want this done for you, it is exactly what our [WhatsApp automation](/services/whatsapp-automation) service sets up, usually alongside a [CRM](/services/crm) build.
+
+## Simpler options if you are not ready yet
+
+Not every business needs the full setup on day one. Some lighter options:
+
+- **Track WhatsApp button clicks on your website** as a "Contact" event with the pixel and Conversions API. You will not see sales, but you will see which ads drive real intent from your site.
+- **Upload sales by phone number.** Keep a sheet of orders with the customer's phone number, order value and date, and send them to Meta as events through the Conversions API on a schedule. Meta matches the hashed phone numbers to people who saw or clicked your ads. Less precise than click IDs, but much better than nothing.
+- **Use unique codes or prefilled messages** per ad, such as "Hi, I saw the sofa offer." Your team can count orders by message manually. Crude, but it teaches you which ads sell.
+
+## What it looks like in different businesses
+
+The setup is the same everywhere. What changes is the moment you count as a sale.
+
+- **Car dealerships.** Leads come in from several ads, on WhatsApp and Instagram, and some never get a reply. Every chat becomes a contact with its ad saved. Stages run New, Test drive booked, Deposit paid, Delivered. The deposit is the sale you report, so Meta learns which ads bring real buyers, not people asking about price.
+- **Online stores selling through chat.** Each order confirmed in WhatsApp is the sale, with its value. Refused cash on delivery orders are not counted. You see which ads started chats that turned into orders.
+- **Training centres and course providers.** The sale is the enrolment, not the first question. Report enrolments with the fee, and Meta starts finding more people who actually sign up, not just people who ask about the schedule.
+- **Clinics and service businesses.** The sale is a booked and attended appointment. A reminder automation cuts no shows, and the "attended" stage is the one you send to Meta.
+- **Real estate.** Leads take weeks to close. Report a qualified viewing as an earlier event, and the signed deal as the purchase, so the ads get feedback long before the contract.
+
+In all of these, the same CRM can also sort leads by value and send automatic follow ups to people who went quiet, so your team spends its time on the chats most likely to buy.
+
+## Common mistakes
+
+- **Sending the purchase too early.** If you send a purchase when someone only asks for a price, Meta learns to find price askers.
+- **Sending the wrong value or currency.** If you quote in USD, send USD. If a refused cash on delivery order never paid, do not count it as a sale.
+- **Inconsistent team habits.** If half the team marks sales and half does not, the data is half true. Make the "Paid" step part of the daily routine.
+- **Judging too fast.** Give each change at least a week or two before drawing conclusions.
+
+## Frequently asked questions
+
+### Can the free WhatsApp Business app show which ad a chat came from?
+
+Not reliably. The free app on a phone shows you the chat, but it does not pass the ad details to your systems and it cannot report sales back to Meta. For that you need the WhatsApp Business Platform (the API version), usually through a CRM or inbox provider.
+
+### What is the ctwa_clid?
+
+It is the click ID Meta attaches to a chat that started from a click to WhatsApp ad. On the WhatsApp Business Platform it arrives with the first message. Saving it on the contact lets you send the later sale back to Meta and have it matched to the exact ad.
+
+### Can I track WhatsApp sales without a CRM?
+
+Partly. You can keep a sheet of orders with the customer's phone number, value and date and send them to Meta through the Conversions API, or use a different prefilled message per ad and count orders by hand. Both are less precise than saving click IDs, but much better than tracking nothing.
+
+### When should I send the purchase event to Meta?
+
+Only when money is committed: an order confirmed or paid, a deposit, an enrolment or an attended appointment. If you send a purchase when someone only asks for a price, Meta learns to find more price askers instead of buyers.
+
+## Want help with this?
+
+As a [Meta ads agency in Lebanon](/meta-ads-agency-lebanon), we set up WhatsApp sales tracking for businesses across Lebanon and the Gulf and can tell you quickly which version fits your setup. [Book a free strategy call](/contact) and we will map it out with you.
+
+### Launching a Shopify store in Lebanon: what to get right first
+URL: https://mk7media.com/blog/shopify-store-lebanon · Published 2026-11-13 · By Marykate Ghazarian, founder of MK7 Media
+
+When you launch a Shopify store in Lebanon, the things to get right first are how customers pay (cash on delivery and whichever card options are available to you), how delivery works and what it costs, a product page that looks great on a phone, a fast way to reach you on WhatsApp, and tracking that tells Meta and Google who bought. The theme and the logo matter much less than these.
+
+Shopify itself works well for Lebanese businesses. It is reliable, easy for your team to manage, and connects with the ad platforms you will use to grow. The local work is in the details around it: payment, delivery, language and trust.
+
+Here is the order we would tackle it in.
+
+## 1. Sort out payments before anything else
+
+Payments decide how many people finish checkout, so start here.
+
+**Cash on delivery.** For many Lebanese shoppers, paying cash at the door is the default, and it builds trust with a store they have never bought from. Shopify lets you add cash on delivery as a manual payment method, so you can offer it from day one.
+
+**Card payments.** Which card payment providers you can use depends on where your business and bank account are registered. Check Shopify's list of supported payment providers for your country, and talk to your bank or a local payment provider about what integrates with Shopify. If you also sell to the Gulf or abroad, your options for those customers may be different.
+
+**Currency.** Many Lebanese stores price in USD, since that is how customers already think about prices. Whatever you choose, be consistent across the store, your ads and your WhatsApp replies.
+
+## 2. Make delivery clear and predictable
+
+Customers want to know three things before they order: where you deliver, how much it costs and when it will arrive.
+
+- Set up shipping zones and rates in Shopify that match your actual delivery partner's pricing.
+- Show delivery cost and timing on the product page, not only at checkout. A surprise fee at the last step is one of the most common reasons people abandon a cart.
+- If you offer free delivery above a certain order value, say so near the price.
+- Addresses in Lebanon are often described by area, street and landmarks. Test your checkout form so it is easy for customers to give directions your driver can actually use, and require a phone number.
+
+## 3. Confirm cash on delivery orders on WhatsApp
+
+Cash on delivery comes with a cost: some customers refuse the package or are not home. A simple confirmation message cuts a lot of that waste.
+
+When an order comes in, send the customer a WhatsApp message with the order summary and ask them to confirm. Only ship confirmed orders, or call the ones who do not reply. This can be done manually at first and automated later through [WhatsApp automation](/services/whatsapp-automation).
+
+## 4. Design for the phone first
+
+Almost all of your traffic from Instagram and Facebook will be on a phone. Open your store on your own phone and go through it as a customer would.
+
+Check that:
+
+- Product photos load fast and show the product clearly
+- The price and "Add to cart" button are visible without scrolling much
+- Size guides, materials and delivery info are easy to find
+- Checkout takes as few steps as possible
+- A WhatsApp button is visible but does not cover the "Buy" button
+
+Pick a clean, fast theme over a flashy one. Fewer apps usually means a faster store, so only install what you truly need.
+
+## 5. Write product pages that answer questions
+
+Every question a customer has to ask on WhatsApp is a chance for them to leave. Good product pages answer the common ones upfront:
+
+- What exactly is it, and who is it for?
+- What size, color or variant should I choose?
+- How long does delivery take, and what does it cost?
+- Can I return or exchange it?
+- Is it real? Reviews, customer photos and clear brand information help a lot here.
+
+Decide which language your customers want to read. Many Lebanese stores work well in English, some benefit from Arabic or French, and stores targeting the Gulf often need Arabic. Shopify supports multiple languages, so you can add them as you grow.
+
+## 6. Install tracking properly
+
+Before you run a single ad, connect your store to Meta and Google:
+
+- **Meta:** install the Facebook and Instagram sales channel app and connect your pixel and dataset. This sets up the pixel and the Conversions API (server side tracking) so purchase events reach Meta reliably.
+- **Google:** connect Google Analytics and Google Ads through Shopify's Google channel or the Google tag, and make sure purchases are tracked as conversions. (Our [Google Ads agency in Lebanon](/google-ads-agency-lebanon) page explains how we run Shopping and search campaigns.)
+
+One important detail for cash on delivery: Shopify will report a purchase when the order is placed, even if the customer later refuses it. Keep an eye on your real delivered and paid orders so your ad numbers are not too optimistic.
+
+## A worked example
+
+*Example numbers to show how the details add up. These are not from a real store.*
+
+Say your store gets 2,000 visitors a month from ads, and 2 percent place an order. That is 40 orders.
+
+If 25 percent of cash on delivery orders are refused, you deliver 30. At a $40 average order, that is $1,200 in real revenue.
+
+Now you add a WhatsApp confirmation step and cut refusals to 10 percent. You deliver 36 orders, $1,440.
+
+Then you show delivery cost on the product page and simplify checkout, and the order rate rises from 2 percent to 2.5 percent. That is 50 orders, 45 delivered, $1,800.
+
+With the same ads and the same traffic, revenue grew by 50 percent, just from getting the basics right.
+
+## 7. Launch small, then scale
+
+You do not need 300 products on day one. Start with your best sellers, make those pages excellent, and run ads to them. Watch where people drop off: product page, cart or checkout. Fix the biggest leak first, then add products and budget.
+
+If you want a team to build or fix the store with all of this in place, that is what our [ecommerce](/services/ecommerce) service is for. You can also see how we work as a [Shopify developer in Lebanon](/shopify-developer-lebanon).
+
+## Want help with this?
+
+If you are about to launch a Shopify store in Lebanon or the Gulf, we can walk through your plan and spot problems before they cost you sales. [Book a free strategy call](/contact).
+
+### How to run Meta ads in Lebanon that actually sell (2026 guide)
+URL: https://mk7media.com/blog/meta-ads-lebanon-guide · Published 2026-11-13 · By Marykate Ghazarian, founder of MK7 Media
+
+To run Meta ads in Lebanon that actually sell, you need three things in place before you spend real money: tracking that tells Meta who bought, an offer that is clear in the first three seconds of the ad, and a sales process on WhatsApp that answers fast and closes. Most accounts that "don't work" in Lebanon are missing one of those, and the ads get blamed.
+
+The good news is that Lebanon is a small, very social market. People spend a lot of time on Instagram and Facebook, they message businesses on WhatsApp without thinking twice, and ad costs are usually lower than in the Gulf or the US. When the basics are right, a modest budget can go a long way.
+
+This guide walks through the setup we use, in the order we use it.
+
+## Step 1: Decide what a "result" means for your business
+
+Before you open Ads Manager, write down the one action that makes you money. For an online store it is a purchase. For a clinic it is a booked appointment. For a furniture showroom it might be a WhatsApp conversation that turns into a visit.
+
+This matters because Meta optimizes for whatever you tell it to. If you choose "engagement," it finds people who like and comment. If you choose "messages," it finds people who start chats. If you choose "purchases," it finds people who buy. The algorithm is very good at getting you exactly what you ask for, so ask for the thing you actually want.
+
+## Step 2: Get your tracking right
+
+Meta needs to see your sales to learn who your buyers are. That happens through two pieces:
+
+- **The pixel**, a small piece of code on your website that reports actions like "viewed product," "added to cart" and "purchased."
+- **The Conversions API**, which sends the same events directly from your server or store platform to Meta. Browsers and phones block a lot of pixel data now, so the server side connection fills the gaps.
+
+Both feed into what Meta calls a **dataset** in Events Manager. Inside Events Manager you will also see an **Event Match Quality** score for each event. It tells you how well Meta can match your events to real people, based on details like email, phone number and location that you send with the event. Higher is better, and adding a hashed phone number usually helps a lot in Lebanon, since almost every customer gives you one.
+
+If you sell through WhatsApp instead of a website, you can still report sales back to Meta. This is a core part of the [WhatsApp automation](/services/whatsapp-automation) work we do, and we explain the full method in our guide on [tracking WhatsApp sales back to your Meta ads](/blog/track-whatsapp-sales-meta-ads).
+
+## Step 3: Pick the right campaign type
+
+For most Lebanese businesses, two campaign types do the heavy lifting:
+
+1. **Sales campaigns optimized for purchases** if you have a website with checkout and working tracking. Meta's Advantage+ options here let the system handle much of the audience and placement work.
+2. **Campaigns that send people to WhatsApp** (often called click to WhatsApp ads) if your customers prefer to ask questions before buying, which is very common for higher priced items, services and anything with sizing or customization.
+
+Many businesses run both. The website campaign catches people ready to buy now, and the WhatsApp campaign catches people who want to talk first.
+
+## Step 4: Keep targeting broad and let creative do the work
+
+A few years ago, the skill in Meta ads was picking interests. Today, broad targeting usually wins. You set the country, maybe a city or radius, an age range if it truly matters, and let Meta find buyers.
+
+What decides who sees your ad now is the ad itself. A video about bridal makeup will be shown to people who respond to bridal content. A carousel of men's sneakers will find sneaker buyers. This is why people say "creative is targeting." Your job is to make ads that speak clearly to the buyer you want, and Meta's job is to find that person.
+
+In Lebanon, a few creative patterns tend to perform well:
+
+- Real people, real faces, and the owner or team on camera
+- Showing the product being used in a recognizable local setting
+- Price shown clearly, in the currency you actually charge
+- Arabic, English, French, or a natural mix, matching how your customers actually speak
+- Vertical video made for phones, since nearly all traffic is on mobile
+
+## Step 5: Set a budget that gives Meta enough data
+
+Meta learns from conversions. If your budget is so small that you get one sale a week, the system has very little to learn from.
+
+A useful rule of thumb: try to give each ad set enough budget to get several conversions per week. If that is not possible with purchases, optimize for an earlier step like "add to cart" or "conversation started" until volume grows.
+
+## A worked example
+
+*The numbers below are an example to show the math, not results from a real client.*
+
+Say you sell skincare online in Lebanon. Your average order is $45 and your product cost plus delivery is $18, so you keep $27 per order before ads.
+
+That $27 is the most you can spend to get one sale and still break even. If you want to make $10 profit per order, your target cost per purchase is $17.
+
+Now you run a sales campaign at $30 per day for 14 days, which is $420 total. You get 28 purchases. Your cost per purchase is $15, under your $17 target, so this campaign is profitable and worth scaling slowly, perhaps by 20 percent every few days.
+
+If instead you got 12 purchases, your cost per purchase would be $35. That is above break even. Before killing the campaign, you would check: is tracking reporting every sale? Are people adding to cart but not buying (a website or price problem)? Or are they not clicking at all (a creative problem)?
+
+## Step 6: Fix the sales process behind the ads
+
+This is the step most people skip. In Lebanon and the Gulf, a large share of buyers message before they buy. If they message at 9pm and get a reply the next afternoon, many of them have already bought somewhere else.
+
+Look at:
+
+- **Response time.** Aim for minutes, not hours, during the hours your ads run.
+- **Saved replies** for prices, delivery areas and delivery times, so answers are fast and consistent.
+- **Cash on delivery.** It is very common locally, and offering it can raise orders. It also brings returns and refused deliveries, so track those.
+- **Follow up.** Someone who asked about price and went quiet is still a warm lead. A polite message the next day often closes the sale.
+
+## Step 7: Read the right numbers each week
+
+You do not need twenty metrics. Watch these:
+
+- **Cost per result** (purchase, lead or conversation) compared to your target
+- **Click through rate**, which tells you whether the ad is grabbing attention
+- **Conversion rate** on your site or in WhatsApp, which tells you whether the offer and the sales process are working
+- **Frequency**, meaning how many times the same person saw your ad. When it climbs and results drop, it is time for new creative
+
+Change one thing at a time, give it a few days, and keep notes. That habit alone puts you ahead of most advertisers. If you want a second pair of eyes on your setup, our [paid ads team](/services/paid-ads) does this every day.
+
+## Want help with this?
+
+We are a [Meta ads agency in Lebanon](/meta-ads-agency-lebanon) based in Beirut. If you want us to look at your ad account and tell you honestly what is holding it back, [book a free strategy call](/contact). We will walk you through what we would change first.
+
+### What are Meta ads? Campaigns, ad sets, ads and the pixel explained
+URL: https://mk7media.com/blog/meta-ads-for-beginners · Published 2026-11-13 · By Marykate Ghazarian, founder of MK7 Media
+
+Meta ads (the ads you run on Facebook, Instagram, Messenger and WhatsApp) are organized in three layers. The **campaign** sets your goal, the **ad set** decides who sees the ads, where and with what budget, and the **ad** is the actual video or image people see. The **pixel** and **Conversions API** report what people do after they click, using **events** like "purchase" or "lead," so Meta can find more people like your buyers.
+
+That is the whole system in one paragraph. Everything else is detail.
+
+If you run a business and want to understand what your agency or freelancer is doing, or you want to try running ads yourself, this guide explains each piece in plain words.
+
+## The three layers: campaign, ad set, ad
+
+Think of it like a shop window display.
+
+- The **campaign** is the reason for the display: to sell more, to get people inside, or to get noticed.
+- The **ad set** is the decision about which street the window faces, how long it stays up and how much you spend on it.
+- The **ad** is what is actually in the window.
+
+### Campaign: your goal
+
+When you create a campaign, Meta asks you to choose an objective. The main ones are Awareness, Traffic, Engagement, Leads, App promotion and Sales.
+
+This choice matters a lot, because Meta will look for people most likely to take the action you choose. Pick Traffic and you get people who click. Pick Sales and you get people more likely to buy. Most businesses that want revenue should be using Sales or Leads.
+
+You can also set the budget at campaign level, which lets Meta move money between ad sets toward whatever is working best.
+
+### Ad set: who, where, when and how much
+
+Inside each campaign you have one or more ad sets. Here you decide:
+
+- **Audience:** location, age, gender and optionally interests. These days broad audiences often work best, because Meta's system is good at finding buyers on its own when it has good data.
+- **Placements:** where the ads appear, such as Instagram Reels, the Facebook feed or Stories. Letting Meta choose automatically (Advantage+ placements) is usually a good default.
+- **Optimization event:** the specific action you want, such as purchase, add to cart or lead.
+- **Budget and schedule:** daily or lifetime budget, and start and end dates.
+
+### Ad: what people actually see
+
+The ad is the creative (video, image or carousel), the text above it, the headline and the button, like "Shop now" or "Send message." It also says where people go after they tap: your website, a lead form, Instagram DMs or WhatsApp.
+
+Your creative does more than look nice. It decides who stops scrolling. A video that speaks to new moms will be shown more to new moms, because they are the ones who watch and engage. That is why people say "creative is the new targeting."
+
+## The learning phase
+
+When you launch or make a big change to an ad set, Meta goes through a **learning phase**. It is testing who responds, and results can be unstable. Meta generally needs around 50 optimization events in a week for an ad set to exit learning.
+
+In practice this means two things. Avoid editing ads every day, since big edits can restart learning. And if you cannot get many purchases per week, consider optimizing for an earlier step until volume grows.
+
+## The pixel: your website's reporter
+
+The **Meta pixel** is a small piece of code on your website. When someone visits, it reports what they do back to Meta.
+
+Without it, Meta can tell you who clicked your ad, but not who bought. With it, Meta can tell you which ads led to sales and use that information to find more buyers.
+
+## Events: the actions you track
+
+An **event** is one action a person takes. Meta has standard events that most businesses use:
+
+- **PageView:** someone loaded a page
+- **ViewContent:** someone looked at a product
+- **AddToCart:** someone added a product to their cart
+- **InitiateCheckout:** someone started checkout
+- **Purchase:** someone bought, ideally reported with the order value
+- **Lead:** someone submitted their details
+- **Contact:** someone reached out, for example by tapping a WhatsApp button
+
+You can also create custom events for actions specific to your business, such as "booked consultation."
+
+## The Conversions API: the backup reporter
+
+Browsers, ad blockers and phone privacy settings stop the pixel from seeing everything. The **Conversions API** solves much of this by sending the same events directly from your server or platform to Meta.
+
+Running both together is the standard setup today. Meta removes duplicates, so a purchase reported by both the pixel and the server counts once, as long as both send the same event ID.
+
+All of these events land in a **dataset** inside Events Manager, which is Meta's name for the container that holds your event data from the website, the server, apps and messaging.
+
+## Event Match Quality
+
+For each server event, Events Manager shows an **Event Match Quality** score. It reflects how well Meta can match your events to real people on its platforms, based on the customer information you send with them, like email, phone and city. This information is hashed (scrambled) before it is sent, so it is not readable in plain text.
+
+Better matching means better reporting and better optimization. If your score is low, sending phone numbers and emails with your events is usually the first fix.
+
+## A worked example: reading a simple account
+
+*An example account with invented numbers, to show how the pieces fit together.*
+
+Imagine a small online bakery that delivers in Beirut.
+
+- **Campaign:** Sales objective, $20 per day budget
+- **Ad set:** Beirut and surroundings, ages 22 to 55, automatic placements, optimizing for Purchase
+- **Ads:** three videos, one showing a cake being decorated, one with a customer unboxing, one with the owner talking about ingredients
+
+After 10 days ($200 spent), Ads Manager shows:
+
+| Ad | Spend | Purchases | Cost per purchase |
+|---|---|---|---|
+| Decorating video | $90 | 9 | $10 |
+| Unboxing video | $70 | 4 | $17.50 |
+| Owner video | $40 | 1 | $40 |
+
+Meta already moved more budget to the decorating video because it was selling. The owner would keep the decorating video, make two more in that style, and replace the owner video.
+
+That only works because the pixel and Conversions API are reporting purchases. Without them, the bakery would only see clicks, and the owner video might have looked like the winner.
+
+## Quick answers about Meta ads
+
+### What are Meta ads?
+
+Meta ads are paid ads you run on Facebook, Instagram, Messenger, WhatsApp and Meta's partner apps, all from one tool called Meta Ads Manager. You choose a goal, an audience and a budget, and Meta shows your ad to the people most likely to take that action.
+
+### What is a Meta ad set?
+
+An ad set is the middle layer of a Meta campaign. It decides who sees your ads, where they appear, when they run and how much you spend. One campaign can have several ad sets, and each ad set holds one or more ads.
+
+### What is the difference between a campaign, an ad set and an ad?
+
+The campaign sets the goal, like sales or leads. The ad set sets the audience, placements and budget. The ad is the image or video people actually see.
+
+### Do I need the Meta pixel to run ads?
+
+You can run ads without it, but Meta then cannot see who bought after clicking. With the pixel and the Conversions API reporting purchases or leads, Meta can find more people like your buyers, and you can see which ads really sell.
+
+## Where to go from here
+
+Once you understand these pieces, you can read any Meta ad account and ask good questions. Start with: what is the campaign objective, what event is each ad set optimizing for, and is tracking reporting every sale? If you would rather have someone handle it, our [paid ads](/services/paid-ads) team builds and runs these accounts every day, and in Lebanon you can work with our [Meta ads agency in Beirut](/meta-ads-agency-lebanon).
+
+## Want help with this?
+
+If you want someone to check your pixel, events and campaign structure, we will do it with you on a call. [Book a free strategy call](/contact).
+
+### How to promote a new business online with a small budget
+URL: https://mk7media.com/blog/how-to-promote-your-business-online · Published 2026-11-13 · By Marykate Ghazarian, founder of MK7 Media
+
+To promote a new business online with a small budget, start with the free channels that bring customers who are already looking (Google Business Profile, a clear Instagram profile and WhatsApp Business), then post simple, useful content from your phone, collect reviews from your first customers, and only then put a small ad budget behind the posts that are already working. Spending on ads before these basics are in place is the most common way new businesses waste money.
+
+A small budget forces you to be focused, which is often an advantage. You cannot be everywhere, so you pick the one or two places your customers spend time and do them well.
+
+Here is the order we recommend, with a sample budget at the end.
+
+## 1. Set up the free profiles customers check first
+
+Before anyone buys from a new business, they look it up. Make sure what they find looks real and trustworthy.
+
+**Google Business Profile.** If you have a physical location or serve a local area, this is the free listing that appears on Google Maps and in local searches. Fill in everything: category, hours, phone, WhatsApp link, photos of the place and the team, and a short description in the words customers would search. Post updates there too.
+
+**Instagram (and Facebook).** Your profile is your shop window. Use a clear profile photo, a bio that says what you do and where ("Handmade leather bags, delivered across Lebanon"), a link to your WhatsApp or website, and highlights for prices, delivery, reviews and FAQs.
+
+**WhatsApp Business.** The free WhatsApp Business app lets you add a business profile, a catalog of products, a greeting message and quick replies for common questions. In Lebanon and the Gulf, many customers will message you before anything else, so this is often your real storefront.
+
+## 2. Make content that answers real questions
+
+You do not need a production team. Most small businesses grow with content shot on a phone. What matters is that it is useful or interesting to the person you want to sell to.
+
+Good content ideas for a new business:
+
+- **Show how it is made or done.** Packing orders, preparing food, a stylist at work.
+- **Answer the questions people ask you on WhatsApp.** Each common question is a post or a short video.
+- **Show the product in use.** On a real person, in a real home, in a real setting your customer recognizes.
+- **Introduce yourself and your team.** People buy from people, especially from new businesses.
+- **Share customer reactions,** with their permission.
+
+Post consistently. Three good posts a week for three months will do more than a burst of daily posts for two weeks followed by silence.
+
+## 3. Get your first reviews early
+
+Reviews are the cheapest trust you can build. After every sale in your first months, ask the customer for a review on Google or a short testimonial you can share. Make it easy: send the link directly on WhatsApp right after delivery, when they are happiest.
+
+Ten honest reviews on Google can change how a new business looks in local search results, and they make every ad you run later more convincing.
+
+## 4. Use your network and local partners
+
+Free and cheap promotion is often offline first:
+
+- Ask friends and early customers to share your page, specifically, with one person who would care.
+- Partner with a business that serves the same customer, such as a bridal shop teaming up with a makeup artist, or a gym with a healthy meal service.
+- Send products to small local creators whose audience matches yours. Smaller accounts often have closer, more trusting followers than big ones.
+- Offer a referral reward, like a discount for both the customer and the friend they bring.
+
+## 5. Put a small ad budget behind what already works
+
+Once you have a few weeks of posts, look at which ones got the most saves, shares, comments and messages. Those posts have already proven people care. Turn them into ads instead of creating new ads from scratch.
+
+For most new local businesses, two simple campaigns are enough:
+
+1. **A Meta campaign that sends people to WhatsApp**, using your best two or three posts or videos as ads, targeted broadly to your city or country.
+2. **A small Google Search campaign** on your most specific keywords, but only if people actually search for what you offer. Check first with Google's free Keyword Planner.
+
+Install the Meta pixel on your website (if you have one) from day one, even before you run ads, so data starts collecting. If you sell through WhatsApp, keep a simple list of which customers came from ads so you know what is working.
+
+## A worked example: a $300 first month
+
+*A sample plan with example numbers, for a new home bakery in Beirut. Real results depend on your product, prices and market.*
+
+- **$0:** Google Business Profile, Instagram profile, WhatsApp Business catalog and quick replies
+- **$0:** 12 posts and short videos shot on a phone across the month
+- **$40:** samples sent to three small local food creators
+- **$260:** a Meta campaign to WhatsApp, about $9 per day, using the three best performing posts
+
+Suppose the ads bring 130 WhatsApp conversations at about $2 each, and 20 percent order. That is 26 orders. At $35 per average order, that is $910 in sales from $260 of ad spend, plus the reviews, followers and repeat customers that come with them.
+
+If the numbers look worse, look first at the offer, the photos and how fast you reply on WhatsApp. Spending more rarely fixes a problem in one of those.
+
+## 6. Keep a simple weekly routine
+
+A small budget works best with steady habits. Once a week:
+
+- Check which posts and ads brought messages or sales
+- Reply to every comment, review and message
+- Ask every new customer for a review
+- Plan next week's content around what worked
+
+## When to get help
+
+At some point the routine gets bigger than you. You might need a proper [website](/services/websites) to take orders, or someone to run ads while you run the business. That is the moment to bring in help, and our [paid ads](/services/paid-ads) team often starts with businesses at exactly this stage.
+
+## Want help with this?
+
+If you are launching something new and want a clear plan for your first three months online, [book a free strategy call](/contact). We will help you decide where your budget should go first.
+
+### How to build an offer people actually want to buy
+URL: https://mk7media.com/blog/how-to-build-an-offer · Published 2026-11-13 · By Marykate Ghazarian, founder of MK7 Media
+
+An offer people want to buy has five parts: a clear result the customer cares about, a specific package that delivers it, a price that feels fair next to what they get, something that lowers the risk of saying yes, and an honest reason to act now. When ads fail, the offer is very often the real problem, because even great ads cannot make people want something that feels vague, risky or overpriced.
+
+Your offer is more than your product. Two shops can sell the same perfume at the same price, and one sells out while the other struggles, because one packaged it in a way that makes buying feel easy and obvious.
+
+Here is how to build one, step by step.
+
+## Step 1: Start with the result your customer wants
+
+Very few people want a gym membership for its own sake. What they want is to feel confident at a wedding in June. A business owner paying for a Shopify store is really paying for orders that come in while they sleep.
+
+Write down, in your customer's own words, what they actually want. The best source is real conversations: WhatsApp chats, reviews, sales calls and the questions people ask before buying. Look for the phrases that come up again and again.
+
+A useful exercise is to finish this sentence: "My customer wants to ______ without ______." For example: "My customer wants clear skin before her engagement without spending months trying random products."
+
+## Step 2: Package it into something specific
+
+Vague offers are hard to buy. Compare these:
+
+- "Skincare consultations available"
+- "A 30 minute skin assessment, a personalized 3 step routine, and a follow up check in after 4 weeks"
+
+The second one is easy to picture. The customer knows exactly what they get, so they can decide.
+
+Make your package specific about:
+
+- **What is included** (items, sessions, features)
+- **How long it takes** or when they will see results
+- **What happens next** after they pay
+
+## Step 3: Price it against the value, not your costs
+
+Most small businesses price by adding a margin on top of cost, then wonder why customers say it is expensive. Customers do not know your costs. They compare your price with what they get and with their other options.
+
+A few ways to make your price feel right:
+
+- **Show the value of each part.** If a bundle includes items that would cost $90 separately, and the bundle is $65, say so.
+- **Offer three options.** A basic, a recommended and a premium version. Many people pick the middle one, and the premium option makes it look reasonable.
+- **Compare to the real alternative.** A $300 website maintenance plan feels different next to the cost of a site that goes down during a sale.
+
+In Lebanon and the Gulf, quoting a clear price upfront, in the currency you actually charge, also builds trust. Many customers message "how much?" before anything else, so the answer should be ready, simple and confident.
+
+## Step 4: Lower the risk of saying yes
+
+Every purchase has some fear behind it. Will it work? Will it fit? Is this shop real? Your job is to make that fear smaller.
+
+Options that help:
+
+- **Guarantees.** "If it doesn't fit, exchange it within 7 days." Only promise what you can honor.
+- **Cash on delivery** for online orders, which many local customers trust more than paying in advance with a card.
+- **Proof.** Real customer photos, video testimonials, before and after results (where that is allowed for your industry), and how many customers you have served.
+- **A smaller first step.** A trial class, a sample size, a paid audit that is credited toward the full project.
+
+## Step 5: Give an honest reason to act now
+
+If there is no reason to buy today, people put it off and forget. Urgency works, but only when it is real. Fake countdown timers and "only 2 left" on every product damage trust quickly.
+
+Honest urgency looks like:
+
+- A seasonal deadline: "Order by December 15 for delivery before the holidays"
+- Limited capacity: "We take 8 new clients per month"
+- A launch price that genuinely ends on a set date
+- A bonus for the first group of buyers
+
+## Step 6: Add bonuses that solve the next problem
+
+A good bonus removes the next obstacle the customer will face. Someone buying a coffee machine will need beans. Someone buying a website will need content. Someone buying a skincare routine will want to know the right order to apply products.
+
+Bonuses that solve a real problem raise the perceived value far more than discounts do, and they protect your margins.
+
+## A worked example: rebuilding a weak offer
+
+*A hypothetical business, with example numbers, to show the process.*
+
+A gym in Beirut runs ads for "Monthly membership, $60." Ads get clicks, but few signups.
+
+They rebuild the offer:
+
+1. **Result:** "Lose your first 5 kilos in 8 weeks with a coach who checks in on you."
+2. **Package:** 8 weeks of access, 2 coached sessions per week, a simple nutrition plan, and a weekly WhatsApp check in.
+3. **Price:** $199 for 8 weeks, compared with $120 for two months of plain membership plus $25 per personal session if bought separately.
+4. **Risk reversal:** "Attend at least 12 sessions, and if you don't see progress, your next month is free."
+5. **Urgency:** "Next group starts March 1. 15 spots."
+6. **Bonus:** a body composition scan at the start and end.
+
+The ads now speak to a specific person with a specific goal. The price is higher than before, but it feels like better value because the customer can see exactly what they are getting. Each new customer is now worth $199 upfront instead of $60, so even if fewer people sign up per click, the gym can come out well ahead.
+
+## How to test your offer
+
+You do not need to guess. Run the same ad creative with two different offers, keep everything else the same, and compare the cost per sale or cost per lead over a week or two. Or ask your best customers directly: "If we offered X, would you have bought faster?"
+
+Once the offer works, everything else gets easier. Ads get cheaper, your [website](/services/websites) converts better, and your sales team has less convincing to do. Our [paid ads](/services/paid-ads) work always starts with the offer for this reason.
+
+## Want help with this?
+
+If your ads are getting attention but not sales, we can look at your offer with you and suggest what to change. [Book a free strategy call](/contact).
+
+### Google ads basics: when search ads beat social ads
+URL: https://mk7media.com/blog/google-ads-basics · Published 2026-11-13 · By Marykate Ghazarian, founder of MK7 Media
+
+Google search ads beat social ads when people already know they need what you sell and are actively searching for it. Someone typing "emergency AC repair Dubai" or "dentist near me Beirut" has a problem right now, and showing up at the top of that search is often the fastest way to get a customer. Social ads on Instagram and Facebook are better at creating demand: showing people something they did not know they wanted.
+
+So the simple rule is this. If people search for your product or service, use Google search ads to catch them. If they do not search for it yet, use Meta ads to make them want it. Most growing businesses end up using both.
+
+Here is how Google ads work and how to tell which one your business should start with.
+
+## How Google search ads work
+
+You choose **keywords**, which are the words and phrases you want your ads to show for. When someone searches something related, Google runs a quick auction among advertisers. The winner is not only the highest bidder. Google also looks at how relevant your ad and landing page are to the search, which it summarizes as **Quality Score**.
+
+You usually pay only when someone clicks. That price is your **cost per click** (CPC). It varies a lot by industry and country. Legal, medical and real estate keywords tend to be expensive. Niche local services can be cheap.
+
+## Keyword match types in plain words
+
+Match types control how closely a search must match your keyword:
+
+- **Exact match** shows your ad for searches with the same meaning as your keyword. It gives you the most control.
+- **Phrase match** shows your ad when the search includes the meaning of your phrase, with other words around it.
+- **Broad match** shows your ad for anything Google considers related. It gives you the most reach and the least control, and it works best with good conversion tracking and smart bidding.
+
+You can also add **negative keywords**, which are words you do not want to show up for. A cosmetic clinic might add "free," "course" and "jobs" so it does not pay for people looking for training or work.
+
+## Search campaigns vs Performance Max
+
+Google offers several campaign types. The two you will hear most about are:
+
+- **Search campaigns:** text ads on Google search results, controlled by your keywords. They are clear, easy to understand and a good starting point for most service businesses.
+- **Performance Max (PMax):** one campaign that runs across Google search, YouTube, Display, Gmail, Maps and Discover, with Google's AI deciding where to show your ads. It can work very well for ecommerce stores with a product feed and solid conversion data, but it gives you less visibility into exactly where the money goes.
+
+Our usual advice for a new advertiser: start with a focused Search campaign on your highest intent keywords. Add Performance Max once tracking is solid and you have steady conversions.
+
+## When search ads beat social ads
+
+Google search usually wins when:
+
+- **There is clear search demand.** People type your service into Google. Think plumbers, clinics, lawyers, car rentals, moving companies, B2B software.
+- **The need is urgent,** like a broken AC in August in the Gulf, a burst pipe or a last minute gift.
+- **The customer compares before buying.** People search "best", "price", "near me" and reviews.
+- **Your product is hard to show visually.** Accounting software or insurance does not make a scroll stopping Reel.
+
+Meta ads usually win when:
+
+- **The product is visual or impulse driven.** Fashion, beauty, food, home decor.
+- **People do not search for it yet.** A new product category or a new brand.
+- **You want to build demand** that later shows up as searches for your brand name.
+
+## How to check search demand in your market
+
+Before you spend, check whether people actually search for what you sell in your country:
+
+1. Open **Google Keyword Planner** inside Google Ads (it is free with an account).
+2. Enter a few phrases your customers would type, like "laser hair removal Beirut" or "office cleaning Doha."
+3. Set the location to your target country or city.
+4. Look at the estimated monthly searches and the suggested bid ranges.
+
+In smaller markets like Lebanon, search volumes for some terms can be low, and many searches are in a mix of English, Arabic and French, or Arabic written in Latin letters. Check several versions of each phrase.
+
+## Set up conversion tracking before you launch
+
+Google, like Meta, needs to know which clicks turned into customers. Set up conversions for the actions that matter:
+
+- Form submissions and booked appointments
+- Calls from the ad or from your website
+- WhatsApp button clicks
+- Purchases, with the order value, for online stores
+
+Use the Google tag on your site, or connect through Google Tag Manager or your platform's native integration. **Enhanced conversions**, which send hashed customer details like email with each conversion, help Google match more of your results.
+
+Once Google has conversion data, you can use smart bidding strategies like **Maximize conversions** or **Target CPA** (a target cost per acquisition) and let Google set bids for each auction.
+
+## A worked example
+
+*Illustrative numbers only, to show how to judge whether search ads make sense.*
+
+An AC maintenance company in Dubai checks Keyword Planner and sees decent search volume for "AC repair Dubai" and similar terms, with an estimated cost of around $2 per click.
+
+They run a Search campaign at $40 per day for 30 days: $1,200 total, about 600 clicks.
+
+- Their landing page converts 8 percent of visitors into calls or WhatsApp messages: 48 inquiries.
+- Their team books 50 percent of inquiries: 24 jobs.
+- Each job is worth $150 on average: $3,600 revenue.
+
+They spent $1,200 to make $3,600. Whether that is profitable depends on their margins, but it gives them a clear number to improve. A better landing page that converts at 12 percent instead of 8 would bring 72 inquiries from the same spend.
+
+The same company might find Meta ads bring cheaper inquiries, but from people who were not urgently looking for a repair. Testing both with proper tracking is the only honest way to know.
+
+## Common mistakes
+
+- **Sending ads to the homepage.** Send each group of keywords to a page that matches the search.
+- **No negative keywords.** You pay for irrelevant searches.
+- **Broad match without conversion tracking.** Google has no signal to guide it.
+- **Judging after three days.** Give campaigns a few weeks and enough clicks to see a pattern.
+
+If you want a team that runs Google and Meta side by side, that is our [paid ads](/services/paid-ads) service. A fast, focused [website](/services/websites) makes both channels cheaper.
+
+## Want help with this?
+
+We are a [Google Ads agency in Lebanon](/google-ads-agency-lebanon) and also run [Meta ads in Lebanon](/meta-ads-agency-lebanon). We can check search demand for your business and tell you honestly whether Google, Meta or both make sense. [Book a free strategy call](/contact).
+
+### How to Choose a Marketing Agency in Beirut: 8 Questions to Ask
+URL: https://mk7media.com/blog/choosing-marketing-agency-beirut · Published 2026-11-13 · By Marykate Ghazarian, founder of MK7 Media
+
+To choose a marketing agency in Beirut, judge them on how they measure results, who owns your accounts, and how clearly they explain what they will do in the first 90 days. A good agency asks more questions about your business than you ask about theirs, talks about sales rather than likes, and is comfortable putting its plan and reporting in writing.
+
+Beirut has a lot of agencies, from one person studios to large creative shops. Many do beautiful work. Fewer can show you, with numbers, how their work turned into revenue. The questions below help you tell the difference in one or two meetings.
+
+Print this list, bring it to your calls, and take notes on the answers.
+
+## 1. "How will we measure success, and what will you report every month?"
+
+This is the most important question. A strong answer names business numbers: sales, leads, cost per sale, cost per lead, revenue from ads. It also explains how they will track those numbers, including sales that happen on WhatsApp or by phone.
+
+A weak answer talks mostly about reach, impressions, followers and engagement. Those numbers have their place, but they do not pay salaries.
+
+**Good sign:** they ask what your average order value is, what your margins look like, and how many leads your team can handle per week.
+
+**Red flag:** they promise a number of followers or "viral" content.
+
+## 2. "Who owns the ad accounts, pixel, page and website?"
+
+You should, every time. Your Meta Business portfolio, ad account, pixel and dataset, Google Ads account, Google Analytics, domain and website hosting should be in your name, with the agency added as a partner or user.
+
+If an agency runs ads from their own ad account, you lose all the history and learning the day you leave. That history is valuable, and starting from zero costs money.
+
+**Good sign:** they ask you to create the accounts (or help you create them under your ownership) and request partner access.
+
+**Red flag:** "Don't worry, we'll run it from our account."
+
+## 3. "Who exactly will work on my account?"
+
+In many agencies, the senior person sells you and a junior person runs the work. That can be fine if the junior person is supervised. Ask to meet the person who will manage your campaigns day to day, and ask how many other accounts they handle.
+
+## 4. "What will you do in the first 30, 60 and 90 days?"
+
+You want a plan, even a simple one. Something like:
+
+- **First 30 days:** audit, fix tracking, set up campaigns, launch first creative tests
+- **Days 30 to 60:** cut what is not working, double down on what is, improve the landing page or WhatsApp process
+- **Days 60 to 90:** scale budget on winners, add new channels or offers
+
+An agency that cannot describe its first month is going to make it up as it goes, on your budget.
+
+## 5. "How do you handle creative?"
+
+Ads live or die on creative: the video, images and words people actually see. Ask who makes it, how many new ads you will get per month, and whether you need to provide raw footage. Also ask how they decide what to make next. The best answer is "we look at what is working in your account and in your market, and we test new angles every month."
+
+## 6. "Can you show me results from a business similar to mine?"
+
+Ask for a case study or a screen share of a real account (with private details hidden). Look for numbers over time, ideally cost per result and revenue, not a single screenshot of a good day.
+
+Be careful with very large claims. A good agency will also tell you about a campaign that did not work and what they learned.
+
+## 7. "What happens if it doesn't work?"
+
+Ask about the contract length, the notice period and how they handle a slow start. A three month minimum is common and reasonable, since ads need time to learn. A twelve month lock in with no exit is a lot to ask from someone you have not worked with yet.
+
+## 8. "What do you need from me?"
+
+Good agencies are clear about this. They will need fast approvals, access to accounts, product information, maybe some filming time, and feedback on lead quality. If your team handles WhatsApp sales, they will also want to know how quickly you reply, since that affects results as much as the ads do.
+
+## A worked example: comparing two proposals
+
+*The proposals below are hypothetical, to show how to compare them.*
+
+You run a clinic in Achrafieh and get two proposals.
+
+**Agency A** charges $800 per month. They promise 20 posts, 30 stories and "a growing audience." Ads are included "up to $300 spend." Reporting is a monthly PDF of reach and engagement.
+
+**Agency B** charges $1,200 per month plus ad spend paid directly by you. They will set up tracking for booked appointments, build two lead campaigns, produce eight new ad creatives per month, and report weekly on cost per booked appointment. They ask about your average patient value, which is $250.
+
+Agency A looks cheaper. But if Agency B gets you 15 extra booked patients per month at that $250 value, that is $3,750 in new revenue against their fee plus ad spend, and you can see it in a report. Agency A might get you more followers, and you have no idea whether a single one of them became a patient.
+
+The question to ask yourself is which proposal is tied to the number that pays your bills.
+
+## Red flags worth walking away from
+
+- They guarantee specific results before seeing your account
+- They will not give you ownership of your accounts
+- Reporting is only reach, impressions and likes
+- They cannot explain the pixel, the Conversions API or how they would track WhatsApp sales
+- Every package is the same no matter your business
+- They are hard to reach during the sales process (it rarely improves after you sign)
+
+## What good looks like
+
+The right agency feels like a partner who understands your margins and your customers. They tell you when something is not working before you notice. They explain things in plain words. And they care about what happens after the click, whether that is your website, your [paid ads](/services/paid-ads) setup or your team's follow up on WhatsApp.
+
+## Want help with this?
+
+If you are comparing agencies, we are a [marketing agency in Lebanon](/marketing-agency-lebanon) based in Beirut and happy to review your current setup on a call and answer every question on this list about ourselves. [Book a free strategy call](/contact).
