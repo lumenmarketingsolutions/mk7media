@@ -7,7 +7,7 @@ const PATH = "/ar/meta-ads-agency-lebanon";
 const EN = "/meta-ads-agency-lebanon";
 
 export const metadata = arMetadata({
-  title: "شركة إعلانات فيسبوك وانستغرام في لبنان | MK7 Media",
+  title: "مكتب إعلانات فيسبوك وانستغرام في لبنان | MK7 Media بيروت",
   description:
     "MK7 Media شركة إعلانات Meta في بيروت. إعلانات Facebook وInstagram للعلامات اللبنانية مع إعداد البيكسل وConversions API وتتبّع مبيعات WhatsApp.",
   path: PATH,

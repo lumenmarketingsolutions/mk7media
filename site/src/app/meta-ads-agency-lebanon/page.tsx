@@ -11,9 +11,9 @@ import type { Part } from "@/lib/services";
 const PATH = "/meta-ads-agency-lebanon";
 
 export const metadata: Metadata = {
-  title: "Meta Ads Agency in Lebanon: Facebook, Instagram",
+  title: { absolute: "Meta Ads Agency in Lebanon | Facebook & Instagram Ads, Beirut" },
   description:
-    "MK7 Media is a Meta ads agency in Beirut. Facebook and Instagram ads for Lebanese brands, with pixel, Conversions API and WhatsApp sales tracking built in.",
+    "Meta ads agency in Beirut, Lebanon: Facebook and Instagram ads that bring WhatsApp chats and sales, with the pixel, Conversions API and WhatsApp sales tracking built in.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, fr: `/fr${PATH}`, "x-default": PATH } },
 };
 
@@ -105,6 +105,10 @@ const FAQ = [
   {
     q: "What does a Meta ads agency in Lebanon do?",
     a: "A Meta ads agency plans, builds and manages your Facebook and Instagram ads. At MK7 Media, a digital marketing agency in Beirut, that covers strategy, ad creative, audiences, the pixel and Conversions API, WhatsApp and DM tracking, daily checks and a clear monthly report.",
+  },
+  {
+    q: "How do I choose the best Meta ads agency in Lebanon?",
+    a: "Look past the cost per message. Most sales in Lebanon close on WhatsApp or in Instagram DMs, so ask whether the agency tracks which ads turn into paid orders, not just chats. Also ask who owns the ad account (it should be you), who makes the ad creative, and what a monthly report shows. Our guide on how to choose a Meta ads agency in Lebanon lists the questions to ask.",
   },
   {
     q: "Do you run Facebook and Instagram ads in Arabic?",

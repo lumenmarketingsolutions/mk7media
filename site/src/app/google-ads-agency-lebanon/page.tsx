@@ -11,9 +11,9 @@ import type { Part } from "@/lib/services";
 const PATH = "/google-ads-agency-lebanon";
 
 export const metadata: Metadata = {
-  title: "Google Ads Agency in Lebanon: PPC Management",
+  title: { absolute: "Google Ads Agency in Lebanon | PPC Management in Beirut" },
   description:
-    "Google Ads and PPC management in Lebanon from MK7 Media, Beirut: Search, Shopping, Performance Max and YouTube campaigns tracked to sales.",
+    "Google Ads agency in Beirut, Lebanon: Search, Shopping, Performance Max and YouTube campaigns, with conversion tracking set up first so every dollar is judged on sales.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, fr: `/fr${PATH}`, "x-default": PATH } },
 };
 
@@ -106,6 +106,10 @@ const FAQ = [
     a: "A Google Ads agency plans, builds and manages your campaigns on Google Search, Shopping, Performance Max and YouTube. At MK7 Media, a digital marketing agency in Beirut, that means keyword research, ad copy, landing page advice, conversion tracking and a monthly report on what the ads brought in.",
   },
   {
+    q: "How do I choose the best Google Ads agency in Lebanon?",
+    a: "Ask four things. Will they set up conversion tracking (calls, WhatsApp clicks, forms, purchases) before spending your budget? Will the ad account stay in your name, so you keep the data if you leave? Will they report what the ads brought in, not just clicks and impressions? And can they fix the landing page the ads send people to? An agency that says yes to all four is worth a call. Our guide to digital marketing agencies in Beirut compares the main options fairly.",
+  },
+  {
     q: "Do you write Google ads in Arabic?",
     a: "Yes. We write and run ads in English, Arabic and French, and we often run separate Arabic and English campaigns because people in Lebanon search in both.",
   },
@@ -136,6 +140,7 @@ const LINKS = [
   { href: "/blog/google-ads-basics", n: "Google Ads basics", l: "When search ads beat social ads, in plain words." },
   { href: "/blog/meta-ads-vs-google-ads-lebanon", n: "Meta ads vs Google Ads in Lebanon", l: "Where to start with your budget." },
   { href: "/blog/track-whatsapp-sales-meta-ads", n: "Track WhatsApp sales from your ads", l: "See which ad each buyer came from." },
+  { href: "/blog/digital-marketing-agencies-beirut", n: "Digital marketing agencies in Beirut, compared", l: "A fair look at your options before you hire." },
 ];
 
 const jsonLd = {
