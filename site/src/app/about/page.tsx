@@ -112,6 +112,26 @@ export default function About() {
               </dd>
             </div>
             <div className="grid gap-1 py-4 sm:grid-cols-[200px_1fr] sm:gap-6">
+              <dt className="text-faint">Profiles</dt>
+              <dd className="text-text">
+                {[
+                  ["LinkedIn", "https://www.linkedin.com/company/mk7-media-beirut/"],
+                  ["Clutch", "https://clutch.co/profile/mk7-media"],
+                  ["Sortlist", "https://www.sortlist.com/agency/mk7-media"],
+                  ["GoodFirms", "https://www.goodfirms.co/company/mk7-media"],
+                  ["DesignRush", "https://www.designrush.com/agency/profile/mk7-media"],
+                ].map(([n, u]) => (
+                  <span key={n}>
+                    <a href={u} target="_blank" rel="noopener" className="underline decoration-line underline-offset-4 hover:decoration-text">{n}</a>
+                    {" · "}
+                  </span>
+                ))}
+                <a href="https://techbehemoths.com/company/mk7-media" target="_blank" rel="noopener" data-techbehemoths-verification className="underline decoration-line underline-offset-4 hover:decoration-text">
+                  Verified on TechBehemoths
+                </a>
+              </dd>
+            </div>
+            <div className="grid gap-1 py-4 sm:grid-cols-[200px_1fr] sm:gap-6">
               <dt className="text-faint">Contact</dt>
               <dd className="text-text">
                 WhatsApp <a href={`https://wa.me/${SITE.whatsapp}`} className="underline decoration-line underline-offset-4">{SITE.whatsappPretty}</a> ·{" "}
