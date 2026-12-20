@@ -72,6 +72,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...SERVICE_DEFS.map((s) => ({ url: `${BASE}/services/${s.slug}`, lastModified: changed(...SVC_FILES), priority: 0.9 })),
     { url: `${BASE}/work`, lastModified: at("/work", ["src/lib/builds.ts"]), priority: 0.8 },
     ...BUILDS.map((b) => ({ url: `${BASE}/work/${b.slug}`, lastModified: changed("src/lib/builds.ts", "src/app/work/[slug]/page.tsx"), priority: 0.7 })),
+    { url: `${BASE}/industries/jewellery-lebanon`, lastModified: at("/industries/jewellery-lebanon"), priority: 0.8 },
     { url: `${BASE}/about`, lastModified: at("/about"), priority: 0.7 },
     { url: `${BASE}/contact`, lastModified: at("/contact"), priority: 0.7 },
     { url: `${BASE}/blog`, lastModified: changed("content/blog"), priority: 0.7 },
