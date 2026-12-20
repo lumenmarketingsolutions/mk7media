@@ -11,21 +11,23 @@ import type { Part } from "@/lib/services";
 const PATH = "/social-media-marketing-lebanon";
 
 export const metadata: Metadata = {
-  title: { absolute: "Social Media Agency in Lebanon: Social Media Marketing" },
+  title: { absolute: "Social Media Agency in Lebanon | Social Media Marketing, Beirut" },
   description:
-    "Social media marketing in Lebanon from MK7 Media, a social media agency in Beirut. Reels, ad creative and page management that build a brand and sell.",
+    "Social media agency in Beirut, Lebanon: social media management, Reels, content creation and ad creative that build your brand and bring DMs and WhatsApp orders.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, fr: `/fr${PATH}`, "x-default": PATH } },
 };
 
+const UPDATED = "20 December 2026";
 const EYEBROW = "Social media · Beirut, Lebanon";
 const LEDE =
   "Social media marketing in Lebanon that does more than fill a feed. We shoot, edit and post content people stop for, and turn the best of it into ads that sell.";
 const PRICING =
   "Social media management is priced on what you need each month: how many Reels and posts, whether we shoot on location or work with your footage, whether we manage comments and messages, and whether ad creative is part of the package. A café posting a few times a week and a brand launching a new collection every month need different setups. Book a free strategy call and we will suggest a plan that fits your goals and give you a clear quote.";
 const H = {
-  h1: ["Social media marketing", { t: "in Lebanon.", accent: true }],
+  h1: ["Social media agency", { t: "in Lebanon.", accent: true }],
   intro: ["A social media agency", "built for sales."],
   get: ["What our social team", { t: "handles.", accent: true }],
+  month: ["What a month", "with us", { t: "looks like.", accent: true }],
   steps: ["How we run", { t: "your socials.", accent: true }],
   pricing: ["Social media pricing", "in Lebanon."],
   faq: ["Social media in Lebanon,", { t: "answered.", accent: true }],
@@ -60,6 +62,15 @@ const GET = [
     n: "Ad creative",
     l: "The strongest pieces cut into ads for Meta and TikTok, built to sell and tested against each other.",
   },
+];
+
+const MONTH = [
+  { n: "Planning call", l: "We agree the month's offers, launches and dates, and the formats and hooks we will test." },
+  { n: "Shoot", l: "Content shot in batches at your location or with your footage, so one session covers weeks of posts." },
+  { n: "Reels, Stories and posts", l: "Edited for phones with captions and a hook in the first second, then scheduled on a steady calendar." },
+  { n: "Comments and messages", l: "Replies to comments and DMs so questions turn into orders, with WhatsApp handover when needed." },
+  { n: "Ad creative", l: "The best performing pieces cut into ads for Meta and TikTok, ready to test." },
+  { n: "Monthly report", l: "What we posted, what performed, what came in through DMs and WhatsApp, and the plan for next month." },
 ];
 
 const STEPS = [
@@ -114,6 +125,22 @@ const FAQ = [
     q: "Can social media marketing actually bring sales in Lebanon?",
     a: "Yes, when content, ads and follow up work together. We connect the content to paid campaigns and track the sales that come through DMs and WhatsApp, so you can see what the page brings in.",
   },
+  {
+    q: "Who can manage my Instagram in Lebanon?",
+    a: "A social media agency like MK7 Media in Beirut can run your Instagram for you: planning, shooting and editing Reels, posting on a steady calendar, replying to comments and DMs, and turning the best content into ads. You approve the plan each month and keep full ownership of your account.",
+  },
+  {
+    q: "How do I choose the best social media agency in Lebanon?",
+    a: "Look at work they have made for brands like yours, not just their own page. Ask who shoots and edits the content, how many rounds of changes you get, who answers comments and DMs, and how they report results. The best sign is an agency that ties content to sales coming in through DMs and WhatsApp, not only to likes and followers.",
+  },
+  {
+    q: "What is the difference between social media management and social media marketing?",
+    a: "Social media management is running the page: planning, posting and replying to comments and messages. Social media marketing is the wider job of using social media to grow sales, which adds content strategy, ad creative and paid campaigns. We do both, so the posts and the ads work from the same plan.",
+  },
+  {
+    q: "Do you do social media for restaurants and cafés in Lebanon?",
+    a: "Yes. For restaurants and cafés we plan food and behind the scenes Reels, menu and offer launches, and Stories that drive bookings and delivery orders, with WhatsApp or DM ordering made easy from the page.",
+  },
 ];
 
 const SVC = {
@@ -124,6 +151,10 @@ const SVC = {
 };
 
 const LINKS = [
+  { href: "/industries/fashion-lebanon", n: "Marketing for fashion brands in Lebanon", l: "Content, ads and a store built for drops." },
+  { href: "/industries/jewellery-lebanon", n: "Marketing for jewellery brands in Lebanon", l: "Content that shows the detail and builds trust." },
+  { href: "/industries/home-decor-lebanon", n: "Marketing for home décor brands in Lebanon", l: "Showing products in real rooms, then selling them." },
+  { href: "/blog/digital-marketing-agencies-beirut", n: "Digital marketing agencies in Beirut, compared", l: "A fair look at your options before you hire." },
   { href: "/services/content-social", n: "Content and social services", l: "Reels and ad creative people stop scrolling for." },
   { href: "/meta-ads-agency-lebanon", n: "Meta ads agency in Lebanon", l: "Turn your best content into ads that sell." },
   { href: "/blog/how-to-promote-your-business-online", n: "How to promote a new business online", l: "Content, reviews and your first ad dollars." },
@@ -177,6 +208,9 @@ export default function SocialMediaMarketingLebanon() {
             <p className="lede mt-6 max-w-[48ch]">
               {LEDE}
             </p>
+            <p className="mt-5 text-[13.5px] text-faint">
+              By <Link href="/about#founder" className="underline decoration-line underline-offset-4 hover:text-text">Marykate Ghazarian</Link>, founder of MK7 Media · Updated {UPDATED}
+            </p>
           </FadeUp>
           <FadeUp instant delay={0.55} className="mt-10 w-full max-w-[340px] md:w-auto md:max-w-none">
             <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
@@ -219,6 +253,21 @@ export default function SocialMediaMarketingLebanon() {
               </FadeUp>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* A TYPICAL MONTH */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap">
+          <RevealHeading as="h2" className="h-section max-w-[18ch]" parts={H.month} />
+          <ul className="mt-12 grid gap-8 sm:grid-cols-2 md:mt-16 lg:grid-cols-3">
+            {MONTH.map((m, i) => (
+              <FadeUp as="li" key={m.n} delay={i * 0.05} className="border-t border-line pt-6">
+                <h3 className="text-[19px] font-semibold tracking-[-0.025em] md:text-[21px]">{m.n}</h3>
+                <p className="mt-2 text-[15px] leading-relaxed text-muted">{m.l}</p>
+              </FadeUp>
+            ))}
+          </ul>
         </div>
       </section>
 
