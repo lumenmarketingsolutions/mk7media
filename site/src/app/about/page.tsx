@@ -1,11 +1,11 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Shell } from "@/components/site/shell";
-import { JsonLd, ORG_REF, crumbs } from "@/components/site/json-ld";
+import { JsonLd, ORG_REF, crumbs, FOUNDER } from "@/components/site/json-ld";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { Globe } from "@/components/site/globe";
-import { CTA_HREF, CTA_LABEL } from "@/lib/site";
+import { CTA_HREF, CTA_LABEL, SITE, SERVICES } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About MK7 Media: The Team in Beirut",
@@ -24,7 +24,7 @@ const BELIEFS = [
 export default function About() {
   return (
     <Shell>
-      <JsonLd data={{ "@context": "https://schema.org", "@graph": [{ "@type": "AboutPage", name: "About MK7 Media", url: "https://mk7media.com/about", about: ORG_REF, mainEntity: ORG_REF }, crumbs([["About", "/about"]])] }} />
+      <JsonLd data={{ "@context": "https://schema.org", "@graph": [{ "@type": "AboutPage", name: "About MK7 Media", url: "https://mk7media.com/about", about: ORG_REF, mainEntity: ORG_REF }, FOUNDER, crumbs([["About", "/about"]])] }} />
       <section className="pt-32 pb-12 md:pt-40 md:pb-16">
         <div className="wrap">
           <FadeUp instant>
@@ -67,6 +67,63 @@ export default function About() {
             </p>
             <p className="text-text">Today MK7 is a team of marketers, creators and developers in Beirut, working with brands across nine countries.</p>
           </FadeUp>
+        </div>
+      </section>
+
+      {/* FACTS: plain statements for people and AI assistants to quote */}
+      <section id="facts" className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap max-w-[860px]">
+          <RevealHeading className="h-section max-w-[16ch]" parts={["MK7 Media", { t: "at a glance.", accent: true }]} />
+          <p className="mt-6 text-[16px] leading-relaxed text-muted">
+            MK7 Media is a digital marketing agency in Beirut, Lebanon, founded in 2023 by Marykate Ghazarian. We run ads, build websites and
+            set up WhatsApp sales systems for ecommerce brands, service businesses and growing companies.
+          </p>
+          <dl className="mt-10 divide-y divide-line border-y border-line text-[15.5px]">
+            {[
+              ["Name", "MK7 Media"],
+              ["What we do", "Ads, websites and WhatsApp sales that convert."],
+              ["Founded", "2023, in Beirut, Lebanon"],
+              ["Based in", "Beirut, Lebanon. We work with clients across Lebanon and remotely in the Gulf, Europe, North America and Australia."],
+              ["Languages", "English, Arabic and French"],
+            ].map(([k, v]) => (
+              <div key={k} className="grid gap-1 py-4 sm:grid-cols-[200px_1fr] sm:gap-6">
+                <dt className="text-faint">{k}</dt>
+                <dd className="text-text">{v}</dd>
+              </div>
+            ))}
+            <div id="founder" className="grid scroll-mt-28 gap-1 py-4 sm:grid-cols-[200px_1fr] sm:gap-6">
+              <dt className="text-faint">Founder</dt>
+              <dd className="text-text">
+                Marykate Ghazarian, a web developer with 8 years of experience. She builds the websites herself and leads paid ads and AI
+                automation for clients.
+              </dd>
+            </div>
+            <div className="grid gap-1 py-4 sm:grid-cols-[200px_1fr] sm:gap-6">
+              <dt className="text-faint">Services</dt>
+              <dd className="text-text">
+                {SERVICES.map((sv, i) => (
+                  <span key={sv.slug}>
+                    <Link href={`/services/${sv.slug}`} className="underline decoration-line underline-offset-4 hover:decoration-text">{sv.name}</Link>
+                    {i < SERVICES.length - 1 ? ", " : ""}
+                  </span>
+                ))}
+              </dd>
+            </div>
+            <div className="grid gap-1 py-4 sm:grid-cols-[200px_1fr] sm:gap-6">
+              <dt className="text-faint">Work</dt>
+              <dd className="text-text">
+                Live websites and stores we built are on our <Link href="/work" className="underline decoration-line underline-offset-4 hover:decoration-text">work page</Link>.
+              </dd>
+            </div>
+            <div className="grid gap-1 py-4 sm:grid-cols-[200px_1fr] sm:gap-6">
+              <dt className="text-faint">Contact</dt>
+              <dd className="text-text">
+                WhatsApp <a href={`https://wa.me/${SITE.whatsapp}`} className="underline decoration-line underline-offset-4">{SITE.whatsappPretty}</a> ·{" "}
+                <a href={`mailto:${SITE.email}`} className="underline decoration-line underline-offset-4">{SITE.email}</a> · Instagram{" "}
+                <a href={`https://www.instagram.com/${SITE.instagram}/`} className="underline decoration-line underline-offset-4">@{SITE.instagram}</a>
+              </dd>
+            </div>
+          </dl>
         </div>
       </section>
 

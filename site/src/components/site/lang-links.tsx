@@ -1,0 +1,36 @@
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+
+/* Footer links to the Arabic and French versions of the Lebanon service pages, shown only on pages that have them. */
+const TRANSLATED = [
+  "/marketing-agency-lebanon",
+  "/seo-agency-lebanon",
+  "/meta-ads-agency-lebanon",
+  "/google-ads-agency-lebanon",
+  "/website-design-lebanon",
+  "/ecommerce-website-lebanon",
+  "/shopify-developer-lebanon",
+  "/social-media-marketing-lebanon",
+  "/email-sms-marketing-lebanon",
+  "/geo-services-lebanon",
+];
+
+export function LangLinks() {
+  const path = (usePathname() || "/").replace(/\/$/, "") || "/";
+  if (!TRANSLATED.includes(path)) return null;
+  const ar = path === "/marketing-agency-lebanon" ? "/ar" : `/ar${path}`;
+  const fr = path === "/marketing-agency-lebanon" ? "/fr" : `/fr${path}`;
+  return (
+    <p className="text-[13px] text-muted">
+      <Link href={ar} lang="ar" dir="rtl" hrefLang="ar" className="underline decoration-line underline-offset-4 hover:text-text">
+        اقرأ هذه الصفحة بالعربية
+      </Link>
+      {" · "}
+      <Link href={fr} lang="fr" hrefLang="fr" className="underline decoration-line underline-offset-4 hover:text-text">
+        Lire cette page en français
+      </Link>
+    </p>
+  );
+}

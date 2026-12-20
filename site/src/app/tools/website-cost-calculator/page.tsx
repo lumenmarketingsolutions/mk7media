@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title: "Website Cost Calculator: Plan Your Site Scope (Free)",
   description: DESC,
   alternates: { canonical: PATH },
-  openGraph: { title: "Website Cost Calculator", description: DESC, url: PATH },
+  openGraph: { title: "Website Cost Calculator", description: DESC, url: PATH, images: ["/static/og-image.png"] },
 };
 
 const FAQ: Faq[] = [

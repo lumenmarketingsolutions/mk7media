@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title: { absolute: "Meta Ads Budget Calculator (Free): Monthly and Daily Budget" },
   description: DESC,
   alternates: { canonical: PATH },
-  openGraph: { title: "Meta Ads Budget Calculator", description: DESC, url: PATH },
+  openGraph: { title: "Meta Ads Budget Calculator", description: DESC, url: PATH, images: ["/static/og-image.png"] },
 };
 
 const FAQ: Faq[] = [

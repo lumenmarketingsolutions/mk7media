@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title: { absolute: "ROAS Calculator and Break-even ROAS Calculator (Free)" },
   description: DESC,
   alternates: { canonical: PATH },
-  openGraph: { title: "ROAS and Break-even ROAS Calculator", description: DESC, url: PATH },
+  openGraph: { title: "ROAS and Break-even ROAS Calculator", description: DESC, url: PATH, images: ["/static/og-image.png"] },
 };
 
 const FAQ: Faq[] = [

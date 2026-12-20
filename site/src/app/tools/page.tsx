@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   title: { absolute: "Free Marketing Calculators: ROAS, Ad Budget, Website Cost" },
   description: DESC,
   alternates: { canonical: "/tools" },
-  openGraph: { title: "Free Marketing Tools and Calculators", description: DESC, url: "/tools" },
+  openGraph: { title: "Free Marketing Tools and Calculators", description: DESC, url: "/tools", images: ["/static/og-image.png"] },
 };
 
 const TOOLS = [

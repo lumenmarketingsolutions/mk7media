@@ -3,6 +3,7 @@
 import { AnimatePresence, motion } from "motion/react";
 import { useRef, useState } from "react";
 import { SITE } from "@/lib/site";
+import { trackFormSubmit } from "./analytics";
 
 const NEEDS = ["Paid ads", "Ecommerce", "Website", "WhatsApp", "CRM", "Automation", "Content", "SEO", "Not sure yet"];
 const STEPS = ["Your details", "What you need", "Your goal"];
@@ -62,6 +63,7 @@ export function ContactForm() {
         eventId.current = crypto.randomUUID();
         await post({ event_id: eventId.current, source: "website_contact" });
         window.fbq?.("track", "Lead", {}, { eventID: eventId.current });
+        trackFormSubmit();
       } catch {
         setSending(false);
         return setErr("send");

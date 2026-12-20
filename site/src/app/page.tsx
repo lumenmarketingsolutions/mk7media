@@ -13,6 +13,7 @@ import { Faq } from "@/components/site/faq";
 import { FAQS } from "@/lib/faqs";
 import { Footer } from "@/components/site/footer";
 import { CTA_HREF, CTA_LABEL, SITE } from "@/lib/site";
+import { FOUNDER_REF } from "@/components/site/json-ld";
 
 /* Canonical for the home page (other pages set their own). */
 export const metadata: Metadata = { alternates: { canonical: "/" } };
@@ -53,6 +54,7 @@ const jsonLd = {
         "https://www.sortlist.com/agency/mk7-media",
       ],
       foundingDate: "2023",
+      founder: FOUNDER_REF,
       knowsAbout: ["Meta Ads", "Google Ads", "Shopify", "WhatsApp automation", "GoHighLevel CRM", "SEO", "AI automation"],
     },
     {

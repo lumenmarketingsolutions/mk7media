@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: seoTitle(s.seoTitle),
     description: s.seoDescription,
     alternates: { canonical: `/services/${s.slug}` },
-    openGraph: { title: `${s.seoTitle} | MK7 Media`, description: s.seoDescription, url: `/services/${s.slug}` },
+    openGraph: { title: `${s.seoTitle} | MK7 Media`, description: s.seoDescription, url: `/services/${s.slug}`, images: ["/static/og-image.png"] },
   };
 }
 

@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Inter_Tight, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { MetaPixel } from "@/components/site/pixel";
+import { Analytics } from "@/components/site/analytics";
+import { WhatsAppFloat } from "@/components/site/whatsapp-float";
 
 const tight = Inter_Tight({ variable: "--font-tight", subsets: ["latin"] });
 const mono = Geist_Mono({ variable: "--font-mono-face", subsets: ["latin"] });
@@ -26,7 +28,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="en" className="dark">
       <body className={`${tight.variable} ${mono.variable} antialiased`}>
         {children}
+        <WhatsAppFloat />
         <MetaPixel />
+        <Analytics />
       </body>
     </html>
   );

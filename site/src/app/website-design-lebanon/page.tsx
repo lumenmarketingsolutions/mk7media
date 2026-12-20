@@ -13,7 +13,7 @@ const PATH = "/website-design-lebanon";
 export const metadata: Metadata = {
   title: { absolute: "Website Design in Lebanon: Website Development in Beirut" },
   description:
-    "Website design in Lebanon by MK7 Media, a web design company in Beirut. Fast, mobile first sites, Shopify stores and web apps built to bring in leads and sales.",
+    "Website design in Lebanon by MK7 Media, a web design company in Beirut. Fast, mobile first sites and Shopify stores built for leads and sales.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, fr: `/fr${PATH}`, "x-default": PATH } },
 };
 

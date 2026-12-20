@@ -36,5 +36,12 @@ export const NAV = [
 export const CTA_HREF = "/contact";
 export const CTA_LABEL = "Book a free strategy call";
 
-/* Long titles drop the " | MK7 Media" suffix so Google does not cut them off (about 60 characters fit). */
-export const seoTitle = (t: string) => (t.length > 52 ? { absolute: t } : t);
+/* Long titles drop the " | MK7 Media" suffix so Google does not cut them off (about 60 characters fit; 48 + 12-character suffix = 60). */
+export const seoTitle = (t: string) => (t.length > 48 ? { absolute: t } : t);
+
+/* Google tracking (GA4 + Google Ads). Empty values = the tag is not loaded. */
+export const TRACKING = {
+  gaId: "G-8FMRK14CVZ", // GA4 property "mk7media.com" (564339247)
+  adsId: "",
+  adsLabels: { whatsapp: "", form: "", call: "" },
+};

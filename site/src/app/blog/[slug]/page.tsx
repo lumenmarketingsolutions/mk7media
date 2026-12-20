@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { Shell } from "@/components/site/shell";
 import { Cta } from "@/components/site/cta";
 import { getPost, getPosts } from "@/lib/blog";
+import { FOUNDER_REF } from "@/components/site/json-ld";
 import { CTA_HREF, CTA_LABEL, SITE } from "@/lib/site";
 
 export function generateStaticParams() {
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: seoTitle(p.title),
     description: p.description,
     alternates: { canonical: `/blog/${p.slug}` },
-    openGraph: { type: "article", title: p.title, description: p.description, url: `/blog/${p.slug}` },
+    openGraph: { type: "article", title: p.title, description: p.description, url: `/blog/${p.slug}`, images: ["/static/og-image.png"] },
   };
 }
 
@@ -38,7 +39,7 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
     description: p.description,
     datePublished: p.date,
     dateModified: p.date,
-    author: { "@type": "Organization", name: SITE.name, url: SITE.url },
+    author: FOUNDER_REF,
     publisher: { "@id": `${SITE.url}/#org` },
     mainEntityOfPage: `${SITE.url}/blog/${p.slug}`,
   };
@@ -72,11 +73,18 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
           </p>
           <h1 className="mt-5 text-[34px] leading-[1.08] font-bold tracking-[-0.04em] md:text-[52px]">{p.title}</h1>
           <p className="mt-6 text-[14px] text-faint">
-            {new Date(p.date).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })} · {p.readMinutes} min read · MK7 Media
+            {new Date(p.date).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })} · {p.readMinutes} min read · By{" "}
+            <Link href="/about#founder" className="underline decoration-line underline-offset-4 hover:text-text">
+              Marykate Ghazarian
+            </Link>
+            , founder of MK7 Media
           </p>
         </header>
         <div className="wrap mt-14 max-w-[760px] border-t border-line pt-12">
           <div className="prose-mk" dangerouslySetInnerHTML={{ __html: p.html }} />
+          <p className="mt-12 border-t border-line pt-6 text-[14px] text-faint">
+            Written by <Link href="/about#founder" className="text-text underline decoration-line underline-offset-4">Marykate Ghazarian</Link>, founder of MK7 Media, a digital marketing agency in Beirut, Lebanon. She is a web developer with 8 years of experience who builds the sites herself and runs paid ads and AI automation for clients.
+          </p>
         </div>
       </article>
 

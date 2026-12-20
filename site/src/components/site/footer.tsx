@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { LangLinks } from "./lang-links";
 import { Logo } from "./logo";
 import { Cta } from "./cta";
 import { SERVICES, SITE, CTA_HREF } from "@/lib/site";
@@ -110,7 +111,10 @@ export function Footer() {
             ))}
           </div>
 
-          <div className="mt-16 flex flex-col gap-3 text-[12px] text-faint md:flex-row md:justify-between">
+          <div className="mt-12">
+            <LangLinks />
+          </div>
+          <div className="mt-6 flex flex-col gap-3 text-[12px] text-faint md:flex-row md:justify-between">
             <p>© {new Date().getFullYear()} MK7 Media · Beirut, Lebanon</p>
             <p>Google Partner · Shopify Partner · Meta certified</p>
           </div>

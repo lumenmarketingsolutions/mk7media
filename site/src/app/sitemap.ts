@@ -1,5 +1,7 @@
 import type { MetadataRoute } from "next";
 export const dynamic = "force-static";
+import { execFileSync } from "node:child_process";
+import { existsSync } from "node:fs";
 import { SERVICE_DEFS } from "@/lib/services";
 import { getPosts } from "@/lib/blog";
 import { BUILDS } from "@/lib/builds";
@@ -12,32 +14,67 @@ const LANDING = ["/seo-agency-lebanon", "/meta-ads-agency-lebanon", "/website-de
 const LANDING_EN = ["/google-ads-agency-lebanon", "/shopify-developer-lebanon", "/geo-services-lebanon"];
 const TOOLS = ["/tools", "/tools/meta-ads-budget-calculator", "/tools/roas-calculator", "/tools/website-cost-calculator"];
 
+/* Real last-modified dates: the latest git commit that touched the files a page is built from.
+   Falls back to the build time if git history is not available. */
+const BUILD_TIME = new Date();
+const cache = new Map<string, Date>();
+// CI checks out a shallow clone (one commit); fetch the full history once so dates are real.
+try {
+  if (execFileSync("git", ["rev-parse", "--is-shallow-repository"], { encoding: "utf8" }).trim() === "true") {
+    execFileSync("git", ["fetch", "--unshallow", "--quiet"], { stdio: "ignore", timeout: 60_000 });
+  }
+} catch {
+  /* offline or no git: dates fall back to the build time */
+}
+function changed(...files: string[]): Date {
+  const list = files.filter((f) => existsSync(f));
+  const key = list.join("|");
+  if (cache.has(key)) return cache.get(key)!;
+  let d = BUILD_TIME;
+  if (list.length) {
+    try {
+      const out = execFileSync("git", ["log", "-1", "--format=%cI", "--", ...list], { encoding: "utf8" }).trim();
+      if (out) d = new Date(out);
+    } catch {
+      /* no git: keep build time */
+    }
+  }
+  cache.set(key, d);
+  return d;
+}
+const page = (route: string) => `src/app${route === "/" ? "" : route}/page.tsx`;
+const SVC_FILES = ["src/lib/services.ts", "src/lib/service-guides.json", "src/app/services/[slug]/page.tsx"];
+const COUNTRY_TEMPLATE = "src/components/site/country-landing.tsx";
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const now = new Date();
+  const at = (route: string, extra: string[] = []) => changed(page(route), ...extra);
   return [
-    { url: `${BASE}/`, lastModified: now, priority: 1 },
-    { url: `${BASE}/marketing-agency-lebanon`, lastModified: now, priority: 0.9 },
-    ...LANDING.map((p) => ({ url: `${BASE}${p}`, lastModified: now, priority: 0.9 })),
-    ...LANDING_EN.map((p) => ({ url: `${BASE}${p}`, lastModified: now, priority: 0.9 })),
-    { url: `${BASE}/email-sms-marketing-lebanon`, lastModified: now, priority: 0.9 },
-    { url: `${BASE}/ar/email-sms-marketing-lebanon`, lastModified: now, priority: 0.8 },
-    ...TOOLS.map((p) => ({ url: `${BASE}${p}`, lastModified: now, priority: 0.7 })),
+    { url: `${BASE}/`, lastModified: at("/", ["src/lib/faqs.ts"]), priority: 1 },
+    { url: `${BASE}/marketing-agency-lebanon`, lastModified: at("/marketing-agency-lebanon"), priority: 0.9 },
+    ...[...LANDING, ...LANDING_EN, "/email-sms-marketing-lebanon"].map((p) => ({ url: `${BASE}${p}`, lastModified: at(p), priority: 0.9 })),
+    ...TOOLS.map((p) => ({ url: `${BASE}${p}`, lastModified: at(p), priority: 0.7 })),
     // Arabic versions of the Lebanon pages
-    { url: `${BASE}/ar`, lastModified: now, priority: 0.8 },
-    ...[...LANDING, ...LANDING_EN].map((p) => ({ url: `${BASE}/ar${p}`, lastModified: now, priority: 0.8 })),
+    { url: `${BASE}/ar`, lastModified: at("/ar"), priority: 0.8 },
+    ...[...LANDING, ...LANDING_EN, "/email-sms-marketing-lebanon"].map((p) => ({ url: `${BASE}/ar${p}`, lastModified: at(`/ar${p}`), priority: 0.8 })),
     // French versions of the Lebanon pages
-    { url: `${BASE}/fr`, lastModified: now, priority: 0.8 },
-    ...[...LANDING, ...LANDING_EN, "/email-sms-marketing-lebanon"].map((p) => ({ url: `${BASE}/fr${p}`, lastModified: now, priority: 0.8 })),
+    { url: `${BASE}/fr`, lastModified: at("/fr"), priority: 0.8 },
+    ...[...LANDING, ...LANDING_EN, "/email-sms-marketing-lebanon"].map((p) => ({ url: `${BASE}/fr${p}`, lastModified: at(`/fr${p}`), priority: 0.8 })),
     // Country pages (English, Arabic for the Gulf, Greek for Cyprus)
-    ...(["en", "ar", "el"] as Locale[]).flatMap((l) => COUNTRIES[l].map((c) => ({ url: `${BASE}${countryPath(l, c.slug)}`, lastModified: now, priority: l === "en" ? 0.9 : 0.8 }))),
-    ...CITIES.map((c) => ({ url: `${BASE}${cityPath(c.slug)}`, lastModified: now, priority: 0.8 })),
-    { url: `${BASE}/services`, lastModified: now, priority: 0.9 },
-    ...SERVICE_DEFS.map((s) => ({ url: `${BASE}/services/${s.slug}`, lastModified: now, priority: 0.9 })),
-    { url: `${BASE}/work`, lastModified: now, priority: 0.8 },
-    ...BUILDS.map((b) => ({ url: `${BASE}/work/${b.slug}`, lastModified: now, priority: 0.7 })),
-    { url: `${BASE}/about`, lastModified: now, priority: 0.7 },
-    { url: `${BASE}/contact`, lastModified: now, priority: 0.7 },
-    { url: `${BASE}/blog`, lastModified: now, priority: 0.7 },
-    ...getPosts().map((p) => ({ url: `${BASE}/blog/${p.slug}`, lastModified: new Date(p.date), priority: 0.6 })),
+    ...(["en", "ar", "el"] as Locale[]).flatMap((l) =>
+      COUNTRIES[l].map((c) => ({
+        url: `${BASE}${countryPath(l, c.slug)}`,
+        lastModified: changed(`src/lib/countries/${l}.json`, COUNTRY_TEMPLATE),
+        priority: l === "en" ? 0.9 : 0.8,
+      })),
+    ),
+    ...CITIES.map((c) => ({ url: `${BASE}${cityPath(c.slug)}`, lastModified: changed("src/lib/countries/cities.json", COUNTRY_TEMPLATE), priority: 0.8 })),
+    { url: `${BASE}/services`, lastModified: at("/services", ["src/lib/services.ts"]), priority: 0.9 },
+    ...SERVICE_DEFS.map((s) => ({ url: `${BASE}/services/${s.slug}`, lastModified: changed(...SVC_FILES), priority: 0.9 })),
+    { url: `${BASE}/work`, lastModified: at("/work", ["src/lib/builds.ts"]), priority: 0.8 },
+    ...BUILDS.map((b) => ({ url: `${BASE}/work/${b.slug}`, lastModified: changed("src/lib/builds.ts", "src/app/work/[slug]/page.tsx"), priority: 0.7 })),
+    { url: `${BASE}/about`, lastModified: at("/about"), priority: 0.7 },
+    { url: `${BASE}/contact`, lastModified: at("/contact"), priority: 0.7 },
+    { url: `${BASE}/blog`, lastModified: changed("content/blog"), priority: 0.7 },
+    ...getPosts().map((p) => ({ url: `${BASE}/blog/${p.slug}`, lastModified: changed(`content/blog/${p.slug}.md`), priority: 0.6 })),
   ];
 }

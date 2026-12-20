@@ -36,7 +36,7 @@ export const SERVICE_DEFS: ServiceDef[] = [
     name: "Paid Ads",
     seoTitle: "Paid Ads Management: Meta, Google, YouTube and TikTok",
     seoDescription:
-      "MK7 runs Meta, Google, YouTube and TikTok ads for brands across the Middle East and beyond. Pixel, Conversions API and campaigns built around sales, not clicks.",
+      "MK7 runs Meta, Google, YouTube and TikTok ads for brands across the Middle East and beyond. Pixel, Conversions API and campaigns built for sales.",
     eyebrow: "Paid ads · Meta, Google, YouTube, TikTok",
     title: ["Ads that answer", { t: "to your sales.", accent: true }],
     lede: "You tell us the goal. We pick the right campaign, build it, run it and keep improving it until the numbers move.",
@@ -90,7 +90,7 @@ export const SERVICE_DEFS: ServiceDef[] = [
   {
     slug: "whatsapp-automation",
     name: "WhatsApp Automation",
-    seoTitle: "WhatsApp Chatbots, Automation and Sales Tracking for Meta Ads",
+    seoTitle: "WhatsApp Chatbots, Automation and Meta Ads Sales Tracking",
     seoDescription:
       "Track WhatsApp sales back to your Meta ads with MK7's approved Meta app, plus WhatsApp chatbots that reply, sell and book in seconds.",
     eyebrow: "WhatsApp automation",

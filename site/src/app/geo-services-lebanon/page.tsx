@@ -13,7 +13,7 @@ const PATH = "/geo-services-lebanon";
 export const metadata: Metadata = {
   title: { absolute: "GEO Services in Lebanon: Get Found in ChatGPT and AI Search" },
   description:
-    "GEO (generative engine optimisation) services in Lebanon from MK7 Media. Get your business recommended by ChatGPT, Perplexity, Gemini and Google AI Overviews.",
+    "GEO (generative engine optimisation) in Lebanon from MK7 Media. Get your business recommended by ChatGPT, Perplexity, Gemini and Google AI Overviews.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, fr: `/fr${PATH}`, "x-default": PATH } },
 };
 
