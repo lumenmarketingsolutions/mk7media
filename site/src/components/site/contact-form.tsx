@@ -23,14 +23,14 @@ function cookie(name: string) {
    so people who stop early are still captured. Steps 2 and 3 enrich the same lead. */
 export function ContactForm() {
   const [step, setStep] = useState(0);
-  const [data, setData] = useState({ name: "", whatsapp: "", email: "", business: "", goals: "" });
+  const [data, setData] = useState({ name: "", whatsapp: "", email: "", business: "", goals: "", instagram: "", budget: "" });
   const [needs, setNeeds] = useState<string[]>([]);
   const [sending, setSending] = useState(false);
   const [done, setDone] = useState(false);
   const [err, setErr] = useState("");
   const eventId = useRef<string>("");
 
-  const set = (k: keyof typeof data) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) =>
+  const set = (k: keyof typeof data) => (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) =>
     setData((d) => ({ ...d, [k]: e.target.value }));
 
   async function post(extra: Record<string, unknown>) {
@@ -78,7 +78,9 @@ export function ContactForm() {
     }
     setSending(true);
     try {
-      await post({ is_enrichment: true, service_type: needs.join(", "), goals: data.goals.trim() });
+      const ig = data.instagram.trim().replace(/^@/, "");
+      const goals = [data.goals.trim(), ig ? `Instagram: @${ig}` : "", data.budget ? `Monthly budget: ${data.budget}` : ""].filter(Boolean).join("\n");
+      await post({ is_enrichment: true, service_type: needs.join(", "), goals, budget: data.budget, page_url: location.href });
     } catch {
       /* the lead is already in from step 1, so we still show success */
     }
@@ -187,6 +189,7 @@ export function ContactForm() {
                 )}
 
                 {step === 2 && (
+                  <div className="space-y-7">
                   <label className="block">
                     <span className="block text-[20px] font-semibold tracking-[-0.025em]">Where do you want to be in six months?</span>
                     <span className="mt-1.5 block text-[14px] text-muted">Optional. A sentence or two is plenty.</span>
@@ -198,6 +201,24 @@ export function ContactForm() {
                       placeholder="Double our orders, launch in the Gulf, stop losing leads..."
                     />
                   </label>
+                  <div className="grid gap-5 sm:grid-cols-2">
+                    <label className="block">
+                      <span className={label}>Instagram (optional)</span>
+                      <input value={data.instagram} onChange={set("instagram")} className={field} placeholder="@yourbrand" autoComplete="off" />
+                    </label>
+                    <label className="block">
+                      <span className={label}>Monthly marketing budget (optional)</span>
+                      <select value={data.budget} onChange={set("budget")} className={field}>
+                        <option value="">Choose one</option>
+                        <option>Under $500 a month</option>
+                        <option>$500 to $1,500 a month</option>
+                        <option>$1,500 to $5,000 a month</option>
+                        <option>Over $5,000 a month</option>
+                        <option>Not sure yet</option>
+                      </select>
+                    </label>
+                  </div>
+                  </div>
                 )}
               </motion.div>
             </AnimatePresence>
