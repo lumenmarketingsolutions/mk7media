@@ -103,6 +103,7 @@
 
 ## Industries
 - Websites and ads for jewellery brands in Lebanon: https://mk7media.com/industries/jewellery-lebanon
+- Websites and ads for home décor, furniture and home goods brands in Lebanon: https://mk7media.com/industries/home-decor-lebanon
 
 ## New guides
 - How to sell online in Lebanon (payments, delivery, WhatsApp): https://mk7media.com/blog/how-to-sell-online-in-lebanon
@@ -162,6 +163,12 @@ Chatbots that sell around the clock, conversations that follow up on their own, 
 
 **Can we use the tracking without the chatbot?** Yes. Many clients keep their own sales team on WhatsApp and use our platform only to report the sales to Meta.
 
+**Do you set up WhatsApp automation for businesses in Lebanon?** Yes. MK7 Media, a digital marketing agency in Beirut, sets up WhatsApp chatbots, auto replies and sales tracking for businesses across Lebanon and the Gulf, in English and Arabic, through Meta's official WhatsApp Business Platform.
+
+**Can the chatbot reply in Arabic?** Yes. Replies can be in Arabic, English or French, and we test the flows with the way your customers actually write, including Arabizi.
+
+**Does it work with cash on delivery orders?** Yes. The flow can collect the order, confirm the address and delivery area, and pass it to your team or your store, which fits how many customers in Lebanon buy.
+
 ### Ecommerce
 URL: https://mk7media.com/services/ecommerce
 
@@ -200,6 +207,12 @@ We connect the software you already use, so leads, orders and follow ups move on
 **Do we need to replace our current software?** Usually not. We start with what you already use and connect it.
 
 **Is AI safe to use with our customer data?** We design every automation so data only goes where it needs to, and we keep a person in the loop for anything sensitive.
+
+**Do you build AI automations for businesses in Lebanon?** Yes. MK7 Media is based in Beirut and builds AI automations for businesses across Lebanon, and remotely for clients in the Gulf and further abroad.
+
+**What do businesses in Lebanon usually automate first?** Most start with answering repeated WhatsApp and Instagram questions, sending new leads into a CRM, order confirmations and delivery updates, and weekly reports that pull ads and sales numbers together.
+
+**Is AI automation worth it for a small business?** When the same task is done by hand every day, usually yes. Our guide on when to automate your business explains how to spot the tasks worth automating first.
 
 ### CRM Systems
 URL: https://mk7media.com/services/crm
