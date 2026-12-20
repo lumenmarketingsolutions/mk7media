@@ -10,7 +10,7 @@ export function Based() {
           <RevealHeading className="h-section mt-4 max-w-[15ch]" parts={["Built in Beirut.", { t: "Working everywhere.", accent: true }]} />
           <FadeUp delay={0.15}>
             <p className="lede mt-6 max-w-[38ch]">
-              Our team lives and works in Beirut, with an American founder. Our clients stretch from
+              Our team lives and works in Beirut. Our clients stretch from
               Toronto to Dubai to Sydney.
             </p>
             <dl className="mt-12 grid max-w-sm grid-cols-2 gap-y-6 border-t border-line pt-8 text-[14px]">

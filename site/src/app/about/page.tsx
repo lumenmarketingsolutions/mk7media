@@ -50,20 +50,16 @@ export default function About() {
           </FadeUp>
           <FadeUp delay={0.1} className="space-y-6 text-[17px] leading-[1.75] text-muted md:text-[18px]">
             <p>
-              MK7 started the way the best things do. With a vision nobody else could see yet, and two people who refused to wait for
+              MK7 started the way the best things do. With a vision nobody else could see yet, and a founder who refused to wait for
               permission.
             </p>
             <p>
-              <span className="text-text">One of our founders saw it first.</span> She knew what Lebanese businesses could become, and she believed they
+              <span className="text-text">Marykate Ghazarian saw it first.</span> She knew what Lebanese businesses could become, and she believed they
               deserved marketing as good as anything in the world.
             </p>
             <p>
-              The other was running an agency in America and saw the same gap from the other side. The help available in Lebanon was nowhere
-              near the standard he knew. <span className="text-text">So he picked up his desk and moved it to Beirut.</span>
-            </p>
-            <p>
-              Together they built MK7 on the skills they spent their lives learning, and on one simple idea. Help other people grow their
-              dreams the same way we grow ours.
+              She founded MK7 in Beirut in 2023 on the skills she spent her life learning, and on one simple idea. Help other people grow
+              their dreams the same way we grow ours.
             </p>
             <p className="text-text">Today MK7 is a team of marketers, creators and developers in Beirut, working with brands across nine countries.</p>
           </FadeUp>
@@ -155,7 +151,7 @@ export default function About() {
             <RevealHeading className="h-section max-w-[14ch]" parts={["Home is", { t: "Beirut.", accent: true }]} />
             <FadeUp delay={0.15}>
               <p className="lede mt-6 max-w-[40ch]">
-                Our team lives and works here, with an American founder. Our clients stretch from Toronto to Dubai to Sydney.
+                Our team lives and works here. Our clients stretch from Toronto to Dubai to Sydney.
               </p>
               <p className="mt-5 text-[15.5px] text-muted">
                 Working with a business in Lebanon? See what we do as a{" "}
