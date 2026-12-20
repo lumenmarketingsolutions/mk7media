@@ -802,11 +802,44 @@ Not always, but in our experience the difference shows up in what is missing rat
 
 A better question than "what is the cheapest option?" is "what should this website earn for my business?" If it is meant to bring in leads from Meta or Google ads, it needs landing pages, tracking and a fast WhatsApp path, and it should be built with that in mind. Our guide to [what makes a website convert](/blog/website-that-converts) goes through those details.
 
+## What is included in a website project at MK7 Media?
+
+MK7 Media, a digital marketing agency in Beirut, Lebanon, scopes every website before quoting, so you know exactly what you get. Founder Marykate Ghazarian builds the sites herself. This is what a typical project includes and what it does not.
+
+| Usually included | Usually not included (quoted separately if you need it) |
+|---|---|
+| Design and build of the agreed pages, mobile first | Professional photo or video shoots |
+| Your copy placed and formatted, with help tightening it | Writing long content from scratch, like dozens of blog posts |
+| WhatsApp button, contact form and click tracking | Paid ads management after launch |
+| Basic SEO: titles, descriptions, speed, Google Search Console | Ongoing SEO work month after month |
+| For stores: products set up, cash on delivery, delivery zones | Adding hundreds of products by hand, unless agreed |
+| Launch, testing on real phones, and a handover walk-through | Hosting and domain fees, which are paid to the provider |
+
+You can see live websites and stores we built on our [work page](/work).
+
 ## How can you get a realistic estimate?
 
 Start by writing down a short brief: your business, who the site is for, the pages you think you need, whether you want to sell online, which languages, and what a good result looks like in six months. With that, any agency can give you a meaningful answer instead of a guess.
 
 You can also try our [website cost calculator](/tools/website-cost-calculator). It walks through the same factors in this post, so you can see how your choices change the scope before you talk to anyone.
+
+## Frequently asked questions
+
+### How much does a website cost in Lebanon?
+
+It depends on the type of site, the number of pages, the features, the languages and whether you sell online. A one page site and an online store are very different projects. The fastest way to a real number is a short brief and a scoped quote.
+
+### Why don't you publish website prices?
+
+Because one number would be wrong for most projects and would hide what you are actually getting. We scope your project first and then give you a clear quote that lists what is included.
+
+### How long does it take to build a website in Lebanon?
+
+A simple site is much quicker than a store or a custom app. Most of the waiting usually comes from content, like product photos and text, so having those ready speeds things up a lot.
+
+### Can you build my website in Arabic and English?
+
+Yes. We build sites in English, Arabic and French, with right to left layouts for Arabic.
 
 ## Want help with this?
 
