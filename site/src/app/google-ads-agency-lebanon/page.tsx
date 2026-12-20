@@ -17,6 +17,7 @@ export const metadata: Metadata = {
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, fr: `/fr${PATH}`, "x-default": PATH } },
 };
 
+const UPDATED = "20 December 2026";
 const EYEBROW = "Google Ads · Beirut, Lebanon";
 const LEDE =
   "Google Ads management in Lebanon for businesses that want to show up the moment someone searches for what they sell, and pay only for clicks that can turn into customers.";
@@ -25,9 +26,9 @@ const PRICING =
 const H = {
   h1: ["Google Ads agency", { t: "in Lebanon.", accent: true }],
   intro: ["People search.", "You show up."],
-  get: ["What our Google Ads", "management", { t: "includes.", accent: true }],
-  steps: ["How we", { t: "work.", accent: true }],
-  pricing: ["Google Ads pricing", "in Lebanon."],
+  get: ["What does Google Ads", "management", { t: "include?", accent: true }],
+  steps: ["How does Google Ads", { t: "management work?", accent: true }],
+  pricing: ["How much does Google Ads", "cost in Lebanon?"],
   faq: ["Google Ads in Lebanon,", { t: "answered.", accent: true }],
   closer: ["Let's get you", { t: "in front of buyers.", accent: true }],
 } satisfies Record<string, Part[]>;
@@ -100,6 +101,22 @@ const FAQ = [
     q: "Can you take over an existing Google Ads account?",
     a: "Yes. We audit what is running, keep what works, fix the tracking and restructure what wastes budget.",
   },
+  {
+    q: "What does a Google Ads agency in Lebanon do?",
+    a: "A Google Ads agency plans, builds and manages your campaigns on Google Search, Shopping, Performance Max and YouTube. At MK7 Media, a digital marketing agency in Beirut, that means keyword research, ad copy, landing page advice, conversion tracking and a monthly report on what the ads brought in.",
+  },
+  {
+    q: "Do you write Google ads in Arabic?",
+    a: "Yes. We write and run ads in English, Arabic and French, and we often run separate Arabic and English campaigns because people in Lebanon search in both.",
+  },
+  {
+    q: "Do you work with businesses outside Beirut?",
+    a: "Yes. We run Google Ads for businesses across Lebanon, from Jounieh and Byblos to Tripoli, Saida and Zahle, and we can target the exact areas your customers live in.",
+  },
+  {
+    q: "Do you run Google Ads for other agencies (white label)?",
+    a: "Yes. We manage Google Ads and build websites under your agency's name for your clients, so you can offer the service without hiring a team.",
+  },
 ];
 
 const SVC = {
@@ -116,6 +133,9 @@ const LINKS = [
   { href: "/seo-agency-lebanon", n: "SEO company in Lebanon", l: "Rank on Google without paying for every click." },
   { href: "/website-design-lebanon", n: "Website design in Lebanon", l: "Landing pages that turn clicks into customers." },
   { href: "/work", n: "Our work", l: "Results from MK7 clients." },
+  { href: "/blog/google-ads-basics", n: "Google Ads basics", l: "When search ads beat social ads, in plain words." },
+  { href: "/blog/meta-ads-vs-google-ads-lebanon", n: "Meta ads vs Google Ads in Lebanon", l: "Where to start with your budget." },
+  { href: "/blog/track-whatsapp-sales-meta-ads", n: "Track WhatsApp sales from your ads", l: "See which ad each buyer came from." },
 ];
 
 const jsonLd = {
@@ -159,6 +179,9 @@ export default function GoogleAdsAgencyLebanon() {
           <FadeUp instant delay={0.4}>
             <p className="lede mt-6 max-w-[48ch]">
               {LEDE}
+            </p>
+            <p className="mt-5 text-[13.5px] text-faint">
+              By <Link href="/about#founder" className="underline decoration-line underline-offset-4 hover:text-text">Marykate Ghazarian</Link>, founder of MK7 Media · Updated {UPDATED}
             </p>
           </FadeUp>
           <FadeUp instant delay={0.55} className="mt-10 w-full max-w-[340px] md:w-auto md:max-w-none">

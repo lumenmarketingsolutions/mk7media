@@ -17,6 +17,7 @@ export const metadata: Metadata = {
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, fr: `/fr${PATH}`, "x-default": PATH } },
 };
 
+const UPDATED = "20 December 2026";
 const EYEBROW = "Meta ads · Beirut, Lebanon";
 const LEDE =
   "Facebook and Instagram ads for businesses in Lebanon, planned, built and managed by a Meta certified team in Beirut, and measured by the sales they bring in.";
@@ -25,9 +26,9 @@ const PRICING =
 const H = {
   h1: ["Meta ads agency", { t: "in Lebanon.", accent: true }],
   intro: ["What are", "Meta ads?"],
-  get: ["What you get from", { t: "our ads team.", accent: true }],
-  steps: ["How a campaign", { t: "gets built.", accent: true }],
-  pricing: ["Meta ads pricing", "in Lebanon."],
+  get: ["What does our Meta ads", { t: "team do for you?", accent: true }],
+  steps: ["How does a campaign", { t: "get built?", accent: true }],
+  pricing: ["How much do Meta ads", "cost in Lebanon?"],
   faq: ["Facebook and Instagram ads,", { t: "answered.", accent: true }],
   closer: ["Let's make your ads", { t: "pay for themselves.", accent: true }],
 } satisfies Record<string, Part[]>;
@@ -101,6 +102,26 @@ const FAQ = [
     q: "Do you also run Google and TikTok ads?",
     a: "Yes. Meta is our home turf, and we also run Google Search, Performance Max, YouTube and TikTok when they fit your goal.",
   },
+  {
+    q: "What does a Meta ads agency in Lebanon do?",
+    a: "A Meta ads agency plans, builds and manages your Facebook and Instagram ads. At MK7 Media, a digital marketing agency in Beirut, that covers strategy, ad creative, audiences, the pixel and Conversions API, WhatsApp and DM tracking, daily checks and a clear monthly report.",
+  },
+  {
+    q: "Do you run Facebook and Instagram ads in Arabic?",
+    a: "Yes. We plan, write and design ads in English, Arabic and French, and test which language works best for your audience in Lebanon.",
+  },
+  {
+    q: "Do you work with businesses outside Beirut?",
+    a: "Yes. We run Meta ads for businesses across Lebanon, from Jounieh and Byblos to Tripoli, Saida and Zahle, and we target the areas where your customers are.",
+  },
+  {
+    q: "Do you run Meta ads for other agencies (white label)?",
+    a: "Yes. We manage Facebook and Instagram ads and build websites under your agency's name for your clients, so you can offer the service without hiring a team.",
+  },
+  {
+    q: "Who is behind MK7's Meta ads?",
+    a: "MK7 Media was founded in Beirut in 2023 by Marykate Ghazarian, who leads the paid ads work and builds the websites the ads send people to, so the ad, the page and the tracking are planned together.",
+  },
 ];
 
 const SVC = {
@@ -121,6 +142,8 @@ const LINKS = [
   { href: "/ecommerce-website-lebanon", n: "Ecommerce websites in Lebanon", l: "A Shopify store for your ads to send buyers to." },
   { href: "/marketing-agency-lebanon", n: "Marketing agency in Lebanon", l: "Everything MK7 does for Lebanese brands." },
   { href: "/work", n: "Our work", l: "Results from MK7 ad campaigns." },
+  { href: "/blog/instagram-ads-lebanon", n: "Instagram ads in Lebanon", l: "Formats, targeting and what works for local shops." },
+  { href: "/blog/meta-ads-vs-google-ads-lebanon", n: "Meta ads vs Google Ads in Lebanon", l: "Where to start with your budget." },
 ];
 
 const jsonLd = {
@@ -164,6 +187,9 @@ export default function MetaAdsAgencyLebanon() {
           <FadeUp instant delay={0.4}>
             <p className="lede mt-6 max-w-[48ch]">
               {LEDE}
+            </p>
+            <p className="mt-5 text-[13.5px] text-faint">
+              By <Link href="/about#founder" className="underline decoration-line underline-offset-4 hover:text-text">Marykate Ghazarian</Link>, founder of MK7 Media · Updated {UPDATED}
             </p>
           </FadeUp>
           <FadeUp instant delay={0.55} className="mt-10 w-full max-w-[340px] md:w-auto md:max-w-none">
