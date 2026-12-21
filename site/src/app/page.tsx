@@ -4,6 +4,7 @@ import { Nav } from "@/components/site/nav";
 import { Cta } from "@/components/site/cta";
 import { HeroDashboard } from "@/components/site/hero-dashboard";
 import { Dock } from "@/components/site/dock";
+import { GoogleRating } from "@/components/site/google-rating";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Proof } from "@/components/site/proof";
 import { ServicesGrid } from "@/components/site/services-grid";
@@ -100,6 +101,10 @@ export default function Home() {
                 </div>
               </FadeUp>
             </div>
+
+            <FadeUp instant delay={0.7} className="mt-8 flex justify-center">
+              <GoogleRating />
+            </FadeUp>
 
             <div className="mx-auto mt-20 max-w-[1040px] md:mt-24">
               <HeroDashboard />

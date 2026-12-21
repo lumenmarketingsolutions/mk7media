@@ -2,6 +2,7 @@ import Link from "next/link";
 import { LangLinks } from "./lang-links";
 import { Logo } from "./logo";
 import { Cta } from "./cta";
+import { GoogleRating } from "./google-rating";
 import { SERVICES, SITE, CTA_HREF } from "@/lib/site";
 
 const COLS = [
@@ -96,6 +97,7 @@ export function Footer() {
               <p className="mt-4 max-w-[30ch] text-[14px] leading-relaxed text-muted">
                 Ads, websites and automation for brands that want to grow. Based in Beirut.
               </p>
+              <GoogleRating className="mt-4" />
             </div>
             {COLS.map((c) => (
               <div key={c.title}>
