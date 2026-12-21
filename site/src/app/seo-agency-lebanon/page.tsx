@@ -18,15 +18,18 @@ export const metadata: Metadata = {
 };
 
 const EYEBROW = "SEO · Beirut, Lebanon";
+const UPDATED = "22 December 2026";
 const LEDE =
   "SEO services in Lebanon that get your business found on Google, on Google Maps and in AI answers, by the people already searching for what you sell.";
 const PRICING =
   "There is no fixed SEO package that fits every business. The price depends on how many pages you have, how many competitors want the same searches, and whether you need local SEO, content, technical fixes or all three. On a free strategy call we look at your site and your market, then give you a clear scope and a quote before any work starts.";
 const H = {
-  h1: ["SEO agency", { t: "in Lebanon.", accent: true }],
+  h1: ["SEO company", { t: "in Lebanon.", accent: true }],
   intro: ["Search is where", "buying starts."],
   get: ["What our SEO services", { t: "include.", accent: true }],
   steps: ["How we", { t: "work.", accent: true }],
+  choose: ["How to choose an SEO company", { t: "in Lebanon.", accent: true }],
+  local: ["Local SEO", "across Lebanon."],
   pricing: ["SEO pricing", "in Lebanon."],
   faq: ["SEO in Lebanon,", { t: "answered.", accent: true }],
   closer: ["Let's get you", { t: "found on Google.", accent: true }],
@@ -67,7 +70,35 @@ const STEPS = [
   { n: "Grow and report", l: "New content every month, links where they make sense, and a short report on rankings, traffic and leads." },
 ];
 
+const CHOOSE = [
+  { n: "They show you what they would fix first", l: "A good SEO agency looks at your site before quoting and names the real problems: pages Google cannot index, a weak Google Business Profile, missing content. Vague promises without an audit are a warning sign." },
+  { n: "They never guarantee first place", l: "Nobody controls Google's rankings. An honest company promises the work and clear reporting, not a position by a date." },
+  { n: "They write for Lebanese searches", l: "People in Lebanon search in English, Arabic and Arabizi, and often by area, like Achrafieh, Jounieh or Zahle. Your content should match how your customers actually type." },
+  { n: "They cover Google Maps, not only the website", l: "For most local businesses, the map listing and reviews bring more calls than the website itself. Ask how they handle your Google Business Profile." },
+  { n: "They report in plain words", l: "You should see which searches you rank for, how many visitors came from Google and which pages brought enquiries, every month, without jargon." },
+  { n: "You own everything", l: "Your website, your Google listing and your content stay yours. If you ever leave, nothing should be locked in the agency's name." },
+];
+
+const LOCAL = [
+  { href: "/marketing-agency-lebanon/beirut", n: "Beirut" },
+  { href: "/marketing-agency-lebanon/metn", n: "Metn" },
+  { href: "/marketing-agency-lebanon/jounieh", n: "Jounieh" },
+  { href: "/marketing-agency-lebanon/kesrouan", n: "Kesrouan" },
+  { href: "/marketing-agency-lebanon/byblos", n: "Byblos (Jbeil)" },
+  { href: "/marketing-agency-lebanon/tripoli", n: "Tripoli" },
+  { href: "/marketing-agency-lebanon/saida", n: "Saida" },
+  { href: "/marketing-agency-lebanon/zahle", n: "Zahle" },
+];
+
 const FAQ = [
+  {
+    q: "What does an SEO company in Lebanon do?",
+    a: "It makes your business easier to find on Google without paying for each click. That means fixing technical problems on your website, setting up and growing your Google Business Profile, writing pages around what Lebanese customers search, and making your business facts clear for AI tools like ChatGPT.",
+  },
+  {
+    q: "How do I choose the best SEO company in Lebanon?",
+    a: "Ask for an audit before a quote, avoid anyone who guarantees first place, check that they handle Google Maps and reviews as well as the website, and make sure you keep ownership of your site and listing. A clear monthly report in plain words matters more than a long list of services.",
+  },
   {
     q: "How much does SEO cost in Lebanon?",
     a: "It depends on the size of your site, how competitive your searches are and how much content you need. A local clinic and a national online store need very different work. Book a free strategy call and we will scope it honestly before you commit to anything.",
@@ -93,6 +124,14 @@ const FAQ = [
     a: "Ads bring customers this week. SEO brings customers you do not pay for each month, but it takes time. Many businesses start ads for quick sales while SEO builds underneath. We help you decide on the strategy call.",
   },
   {
+    q: "Do you do SEO in Arabic?",
+    a: "Yes. We write and optimise pages in English and Arabic, and in French when your customers search in French. We plan content around the way people in Lebanon really search, including Arabizi spellings.",
+  },
+  {
+    q: "Do you work with businesses outside Beirut?",
+    a: "Yes. We work with businesses all over Lebanon, from Jounieh and Byblos to Tripoli, Saida and Zahle. Local SEO is set up around the areas you serve, and all the work is done online.",
+  },
+  {
     q: "Do you write the content yourselves?",
     a: "Yes. We plan and write the pages and articles around what your customers search, then publish them on your site.",
   },
@@ -102,7 +141,7 @@ const SVC = {
   name: "SEO services in Lebanon",
   type: "Search engine optimisation",
   description: "Technical SEO, local SEO with Google Business Profile, content and AI search visibility for businesses in Lebanon.",
-  crumb: "SEO agency in Lebanon",
+  crumb: "SEO company in Lebanon",
 };
 
 const LINKS = [
@@ -158,6 +197,9 @@ export default function SeoAgencyLebanon() {
           <FadeUp instant delay={0.4}>
             <p className="lede mt-6 max-w-[48ch]">
               {LEDE}
+            </p>
+            <p className="mt-5 text-[13.5px] text-faint">
+              By <Link href="/about#founder" className="underline decoration-line underline-offset-4 hover:text-text">Marykate Ghazarian</Link>, founder of MK7 Media · Updated {UPDATED}
             </p>
           </FadeUp>
           <FadeUp instant delay={0.55} className="mt-10 w-full max-w-[340px] md:w-auto md:max-w-none">
@@ -217,6 +259,51 @@ export default function SeoAgencyLebanon() {
                 </FadeUp>
             ))}
           </ol>
+        </div>
+      </section>
+
+      {/* HOW TO CHOOSE */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap">
+          <RevealHeading as="h2" className="h-section max-w-[20ch]" parts={H.choose} />
+          <ol className="mt-12 grid gap-8 sm:grid-cols-2 md:mt-16 lg:grid-cols-3">
+            {CHOOSE.map((c, i) => (
+              <FadeUp as="li" key={c.n} delay={i * 0.05} className="border-t border-line pt-6">
+                <p className="font-mono text-[12px] text-brand">{String(i + 1).padStart(2, "0")}</p>
+                <h3 className="mt-4 text-[19px] font-semibold tracking-[-0.025em] md:text-[21px]">{c.n}</h3>
+                <p className="mt-2 text-[15px] leading-relaxed text-muted">{c.l}</p>
+              </FadeUp>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* LOCAL SEO ACROSS LEBANON */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              {H.local[0]} <span className="text-brand">{H.local[1]}</span>
+            </h2>
+          </FadeUp>
+          <div>
+            <FadeUp>
+              <p className="text-[16.5px] leading-relaxed text-muted">
+                Most searches in Lebanon are local: people look for a business near them, then call or send a WhatsApp. We set up your Google Business Profile, service areas and location pages for the places you actually serve, so you show up in the map results there, not only in Beirut.
+              </p>
+            </FadeUp>
+            <FadeUp delay={0.08}>
+              <ul className="mt-8 flex flex-wrap gap-3">
+                {LOCAL.map((c) => (
+                  <li key={c.href}>
+                    <Link href={c.href} className="inline-block rounded-full border border-line px-4 py-2 text-[14.5px] transition-colors hover:border-text">
+                      {c.n}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </FadeUp>
+          </div>
         </div>
       </section>
 
