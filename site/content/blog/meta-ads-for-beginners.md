@@ -1,9 +1,9 @@
 ---
-title: "What are Meta ads? Campaigns, ad sets, ads and the pixel explained"
-description: "A plain English guide to how Meta ads work: campaigns, ad sets, ads, the pixel, events and the Conversions API, explained for business owners."
+title: "What are Meta ads and how do they work? Ad sets explained"
+description: "What Meta ads are, how they work (the ad auction), what they cost, and how campaigns, ad sets, ads and the pixel fit together, explained in plain English."
 date: "2026-11-13"
 category: "Paid Ads"
-readMinutes: 6
+readMinutes: 8
 ---
 
 Meta ads (the ads you run on Facebook, Instagram, Messenger and WhatsApp) are organized in three layers. The **campaign** sets your goal, the **ad set** decides who sees the ads, where and with what budget, and the **ad** is the actual video or image people see. The **pixel** and **Conversions API** report what people do after they click, using **events** like "purchase" or "lead," so Meta can find more people like your buyers.
@@ -11,6 +11,28 @@ Meta ads (the ads you run on Facebook, Instagram, Messenger and WhatsApp) are or
 That is the whole system in one paragraph. Everything else is detail.
 
 If you run a business and want to understand what your agency or freelancer is doing, or you want to try running ads yourself, this guide explains each piece in plain words.
+
+## How do Meta ads work?
+
+Every time someone opens Facebook or Instagram, Meta runs an **auction** to decide which ads to show them. Your ad is not only competing on money. Meta picks the ad with the highest total value, which combines three things:
+
+- **Your bid:** how much you are willing to pay, which Meta usually sets automatically from your budget.
+- **Estimated action rate:** how likely this person is to take the action you chose, like buying or sending a message.
+- **Ad quality:** how people react to your ad, including whether they watch it, engage with it or hide it.
+
+This is why a better ad can beat a bigger budget. If people like your ad and act on it, Meta shows it more and you pay less for each result.
+
+You only pay for what you choose to be charged for, usually impressions (every 1,000 times your ad is shown). Your daily or lifetime budget is a ceiling, so you never spend more than you set.
+
+## Where do Meta ads appear?
+
+Meta ads can show on Facebook (feed, Stories, Reels, Marketplace, video), Instagram (feed, Stories, Reels, Explore), Messenger, the Audience Network of partner apps and, in some countries, the Updates tab in WhatsApp. With Advantage+ placements, Meta spreads your budget across the places where your results are cheapest.
+
+## How much do Meta ads cost?
+
+There is no fixed price. You decide the budget, and what you get for it depends on your country and audience, the season, your goal and how good your ads are. Costs usually rise in busy shopping periods like November and December, when more advertisers compete for the same people.
+
+A practical way to start is to work backwards from what a customer is worth to you: decide the most you can pay for one sale or lead, then give an ad set enough budget to get several of those results a week. Our free [Meta ads budget calculator](/tools/meta-ads-budget-calculator) does this maths for you.
 
 ## The three layers: campaign, ad set, ad
 
@@ -110,6 +132,14 @@ That only works because the pixel and Conversions API are reporting purchases. W
 ### What are Meta ads?
 
 Meta ads are paid ads you run on Facebook, Instagram, Messenger, WhatsApp and Meta's partner apps, all from one tool called Meta Ads Manager. You choose a goal, an audience and a budget, and Meta shows your ad to the people most likely to take that action.
+
+### How do Meta ads work, in one sentence?
+
+You pick a goal, an audience and a budget, and Meta runs an auction every time someone scrolls, showing your ad to the people most likely to take your chosen action, weighted by your bid and how good your ad is.
+
+### What is a Meta ad campaign?
+
+A Meta ad campaign is the top layer of your ads. It holds one goal, such as sales, leads or traffic, and can control the total budget. Inside it sit ad sets, and inside those sit the ads.
 
 ### What is a Meta ad set?
 
