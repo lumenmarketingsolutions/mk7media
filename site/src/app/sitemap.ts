@@ -75,6 +75,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/industries/jewellery-lebanon`, lastModified: at("/industries/jewellery-lebanon"), priority: 0.8 },
     { url: `${BASE}/industries/home-decor-lebanon`, lastModified: at("/industries/home-decor-lebanon"), priority: 0.8 },
     { url: `${BASE}/industries/fashion-lebanon`, lastModified: at("/industries/fashion-lebanon"), priority: 0.8 },
+    { url: `${BASE}/industries/restaurants-lebanon`, lastModified: at("/industries/restaurants-lebanon"), priority: 0.8 },
     { url: `${BASE}/white-label`, lastModified: at("/white-label"), priority: 0.8 },
     { url: `${BASE}/free-audit`, lastModified: at("/free-audit"), priority: 0.8 },
     { url: `${BASE}/about`, lastModified: at("/about"), priority: 0.7 },

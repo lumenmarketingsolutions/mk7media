@@ -52,6 +52,7 @@ const LB_PAGES = [
   { href: "/website-design-lebanon", n: "Website design in Lebanon", l: "Fast sites that turn visitors into enquiries." },
   { href: "/ecommerce-website-lebanon", n: "Ecommerce websites in Lebanon", l: "Online stores with cash on delivery and WhatsApp orders." },
   { href: "/shopify-developer-lebanon", n: "Shopify developer in Lebanon", l: "Shopify stores built, fixed and made faster." },
+  { href: "/industries/restaurants-lebanon", n: "Marketing for restaurants in Lebanon", l: "Instagram, Google Maps and ordering for restaurants and cafés." },
 ];
 
 const SECTORS = [

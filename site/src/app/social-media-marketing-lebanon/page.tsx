@@ -152,6 +152,7 @@ const SVC = {
 
 const LINKS = [
   { href: "/industries/fashion-lebanon", n: "Marketing for fashion brands in Lebanon", l: "Content, ads and a store built for drops." },
+  { href: "/industries/restaurants-lebanon", n: "Marketing for restaurants in Lebanon", l: "Instagram, Google Maps and ordering for restaurants and cafés." },
   { href: "/industries/jewellery-lebanon", n: "Marketing for jewellery brands in Lebanon", l: "Content that shows the detail and builds trust." },
   { href: "/industries/home-decor-lebanon", n: "Marketing for home décor brands in Lebanon", l: "Showing products in real rooms, then selling them." },
   { href: "/blog/digital-marketing-agencies-beirut", n: "Digital marketing agencies in Beirut, compared", l: "A fair look at your options before you hire." },
