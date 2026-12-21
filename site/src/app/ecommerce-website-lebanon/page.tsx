@@ -18,15 +18,17 @@ export const metadata: Metadata = {
 };
 
 const EYEBROW = "Ecommerce · Shopify · Lebanon";
+const UPDATED = "22 December 2026";
 const LEDE =
   "Shopify stores built for how people in Lebanon actually buy: cash on delivery, WhatsApp orders and a phone in one hand. Then the ads to fill them.";
 const PRICING =
   "The cost of an ecommerce website depends on the size of your catalogue, how custom the design is, which payment and delivery options you need, and whether you want us to run the ads after launch. A brand launching ten products and a store moving hundreds of items across markets need very different work. Book a free strategy call and we will scope the store with you and send a clear quote, with Shopify's own plan costs explained separately.";
 const H = {
-  h1: ["Ecommerce websites", { t: "in Lebanon.", accent: true }],
+  h1: ["Ecommerce website development", { t: "in Lebanon.", accent: true }],
   intro: ["Selling online", "the Lebanese way."],
   get: ["What goes into", { t: "every store.", accent: true }],
   steps: ["How your store", { t: "comes together.", accent: true }],
+  choose: ["How to choose an ecommerce website agency", { t: "in Lebanon.", accent: true }],
   pricing: ["Ecommerce website pricing", "in Lebanon."],
   faq: ["Online stores in Lebanon,", { t: "answered.", accent: true }],
   closer: ["Let's build the store", { t: "and the sales.", accent: true }],
@@ -73,6 +75,14 @@ const STEPS = [
   { n: "Launch and grow", l: "Ads go live, winning products get more budget and the store keeps improving." },
 ];
 
+const CHOOSE = [
+  { n: "Ask to see live Lebanese stores", l: "Screenshots are easy. Open stores they built, add something to the cart on your phone and see how fast and simple the checkout feels." },
+  { n: "Check cash on delivery and WhatsApp", l: "Most Lebanese buyers want to pay on delivery or order by message. If the agency treats these as an afterthought, you lose orders." },
+  { n: "Make sure tracking is included", l: "The Meta pixel, Conversions API and analytics should be set up before launch, or your ads will not know which visitors buy." },
+  { n: "Know who owns the store", l: "The Shopify account, domain and product data should be in your name from day one, so you are never locked in." },
+  { n: "Ask what happens after launch", l: "A store needs ads, updates and new products. Find out whether the agency stays to grow sales or hands over the keys and leaves." },
+];
+
 const FAQ = [
   {
     q: "How much does an ecommerce website cost in Lebanon?",
@@ -105,6 +115,14 @@ const FAQ = [
   {
     q: "Can I sell outside Lebanon from the same store?",
     a: "Yes. Shopify supports more than one market, and we set up currencies, languages and delivery per country.",
+  },
+  {
+    q: "How do I choose an ecommerce website agency in Lebanon?",
+    a: "Look at live stores they built, test the checkout on your phone, and check that cash on delivery, WhatsApp orders and Meta tracking are part of the build. Make sure the Shopify account and domain are in your name, and ask what support you get after launch.",
+  },
+  {
+    q: "How long does it take to build an online store?",
+    a: "It depends on how many products you have, how custom the design is and how quickly product photos and texts are ready. We agree a launch date with you in the quote, before any work starts.",
   },
   {
     q: "Do you run the ads for the store as well?",
@@ -178,6 +196,9 @@ export default function EcommerceWebsiteLebanon() {
             <p className="lede mt-6 max-w-[48ch]">
               {LEDE}
             </p>
+            <p className="mt-5 text-[13.5px] text-faint">
+              By <Link href="/about#founder" className="underline decoration-line underline-offset-4 hover:text-text">Marykate Ghazarian</Link>, founder of MK7 Media · Updated {UPDATED}
+            </p>
           </FadeUp>
           <FadeUp instant delay={0.55} className="mt-10 w-full max-w-[340px] md:w-auto md:max-w-none">
             <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
@@ -234,6 +255,22 @@ export default function EcommerceWebsiteLebanon() {
                   <h3 className="mt-4 text-[19px] font-semibold tracking-[-0.025em] md:text-[21px]">{s.n}</h3>
                   <p className="mt-2 text-[15px] leading-relaxed text-muted">{s.l}</p>
                 </FadeUp>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* HOW TO CHOOSE */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap">
+          <RevealHeading as="h2" className="h-section max-w-[22ch]" parts={H.choose} />
+          <ol className="mt-12 grid gap-8 sm:grid-cols-2 md:mt-16 lg:grid-cols-3">
+            {CHOOSE.map((c, i) => (
+              <FadeUp as="li" key={c.n} delay={i * 0.05} className="border-t border-line pt-6">
+                <p className="font-mono text-[12px] text-brand">{String(i + 1).padStart(2, "0")}</p>
+                <h3 className="mt-4 text-[19px] font-semibold tracking-[-0.025em] md:text-[21px]">{c.n}</h3>
+                <p className="mt-2 text-[15px] leading-relaxed text-muted">{c.l}</p>
+              </FadeUp>
             ))}
           </ol>
         </div>

@@ -18,6 +18,7 @@ export const metadata: Metadata = {
 };
 
 const EYEBROW = "GEO · AI search · Beirut, Lebanon";
+const UPDATED = "22 December 2026";
 const LEDE =
   "GEO services in Lebanon that help ChatGPT, Perplexity, Gemini and Google's AI answers find your business, understand it and recommend it when buyers ask.";
 const PRICING =
@@ -27,6 +28,7 @@ const H = {
   intro: ["Buyers now ask AI", "before they search."],
   get: ["What our GEO", "services", { t: "include.", accent: true }],
   steps: ["How we", { t: "work.", accent: true }],
+  sources: ["Where AI tools get", { t: "their answers.", accent: true }],
   pricing: ["GEO pricing", "in Lebanon."],
   faq: ["GEO in Lebanon,", { t: "answered.", accent: true }],
   closer: ["Let's get AI", { t: "to recommend you.", accent: true }],
@@ -67,6 +69,14 @@ const STEPS = [
   { n: "Track and repeat", l: "We re-check AI answers every month and report what changed." },
 ];
 
+const SOURCES = [
+  { n: "Your own website", l: "Clear service pages, an About page with real facts, FAQs written as questions and answers, and structured data. If your site is vague, AI tools fill the gaps with guesses or skip you." },
+  { n: "Google Business Profile and reviews", l: "Your category, location, hours and especially your reviews. When people ask for the best business in an area, ratings and review counts carry a lot of weight." },
+  { n: "Directories and agency lists", l: "Sites like Clutch, GoodFirms and local business directories. AI tools often cite them, so your listing there should match the facts on your own website." },
+  { n: "Articles and \"best of\" lists", l: "Blog posts, news and comparison lists that mention your business by name. Every independent mention is another source that confirms who you are." },
+  { n: "Forums and social profiles", l: "Discussions, social media bios and LinkedIn pages. Consistent names, links and descriptions help tools connect all of them to the same business." },
+];
+
 const FAQ = [
   {
     q: "What is GEO?",
@@ -89,6 +99,18 @@ const FAQ = [
     a: "Fixes to your facts and profiles can show up within weeks as tools refresh their sources. Content and mentions build up over a few months.",
   },
   {
+    q: "What is the difference between GEO, AEO and AI SEO?",
+    a: "They are different names for the same goal. GEO (generative engine optimisation), AEO (answer engine optimisation) and AI SEO all mean getting your business found and quoted in AI answers. The work is the same: clear facts, answer-first content, structured data and consistent mentions across the web.",
+  },
+  {
+    q: "How can I check what ChatGPT says about my business?",
+    a: "Open ChatGPT in a temporary chat so your history does not affect the answer, then ask the questions your customers would ask, like \"best bakery in Achrafieh\" or \"what is [your business name]\". Do the same in Perplexity and Gemini. We run this check for you on the free strategy call.",
+  },
+  {
+    q: "Do I need a website for GEO?",
+    a: "It helps a lot. AI tools read Google Business Profiles and directories too, but your own website is the one source you fully control. A clear site with your services, areas and FAQs gives them facts to quote.",
+  },
+  {
     q: "Do you do GEO in Arabic too?",
     a: "Yes. We can publish your key facts and answers in Arabic and English, so you show up whichever language buyers use.",
   },
@@ -106,6 +128,7 @@ const LINKS = [
   { href: "/services/seo", n: "SEO services", l: "How our SEO and AI search work is set up." },
   { href: "/blog/google-business-profile-lebanon", n: "Google Business Profile in Lebanon", l: "The listing AI tools and Google Maps both read." },
   { href: "/marketing-agency-lebanon", n: "Marketing agency in Lebanon", l: "Everything MK7 does for Lebanese brands." },
+  { href: "/blog/digital-marketing-agencies-beirut", n: "Digital marketing agencies in Beirut", l: "A fair list of agencies, and what to ask each one." },
   { href: "/work", n: "Our work", l: "Results from MK7 clients." },
 ];
 
@@ -150,6 +173,9 @@ export default function GeoServicesLebanon() {
           <FadeUp instant delay={0.4}>
             <p className="lede mt-6 max-w-[48ch]">
               {LEDE}
+            </p>
+            <p className="mt-5 text-[13.5px] text-faint">
+              By <Link href="/about#founder" className="underline decoration-line underline-offset-4 hover:text-text">Marykate Ghazarian</Link>, founder of MK7 Media · Updated {UPDATED}
             </p>
           </FadeUp>
           <FadeUp instant delay={0.55} className="mt-10 w-full max-w-[340px] md:w-auto md:max-w-none">
@@ -207,6 +233,25 @@ export default function GeoServicesLebanon() {
                   <h3 className="mt-4 text-[19px] font-semibold tracking-[-0.025em] md:text-[21px]">{s.n}</h3>
                   <p className="mt-2 text-[15px] leading-relaxed text-muted">{s.l}</p>
                 </FadeUp>
+            ))}
+          </ol>
+        </div>
+      </section>
+
+      {/* SOURCES */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap">
+          <RevealHeading as="h2" className="h-section max-w-[20ch]" parts={H.sources} />
+          <p className="mt-6 max-w-[60ch] text-[16.5px] leading-relaxed text-muted">
+            ChatGPT, Perplexity, Gemini and Google AI Overviews build their answers from what they can find and trust online. GEO means being clear and consistent in each of these places.
+          </p>
+          <ol className="mt-12 grid gap-8 sm:grid-cols-2 md:mt-16 lg:grid-cols-3">
+            {SOURCES.map((c, i) => (
+              <FadeUp as="li" key={c.n} delay={i * 0.05} className="border-t border-line pt-6">
+                <p className="font-mono text-[12px] text-brand">{String(i + 1).padStart(2, "0")}</p>
+                <h3 className="mt-4 text-[19px] font-semibold tracking-[-0.025em] md:text-[21px]">{c.n}</h3>
+                <p className="mt-2 text-[15px] leading-relaxed text-muted">{c.l}</p>
+              </FadeUp>
             ))}
           </ol>
         </div>
