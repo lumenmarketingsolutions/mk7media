@@ -6,7 +6,7 @@ import useMeasure from "react-use-measure";
 import { RevealHeading, FadeUp } from "./reveal";
 import { Odometer } from "./odometer";
 
-/* NOTE: $2,000,000 / 4.5x / 30M / 30+ are inside the ranges you gave.
+/* NOTE: $2,000,000 / 4.5x / 30M / 60+ are inside the ranges you gave.
    Confirm the exact figures before launch. */
 
 function ViewsCard() {
@@ -92,7 +92,7 @@ export function Proof() {
         <div className="mt-14 grid grid-cols-3 gap-x-4 text-center md:text-left">
           {[
             { v: "4.5x", l: "Average return on ad spend" },
-            { v: "30+", l: "Brands grown" },
+            { v: "60+", l: "Clients" },
             { v: "9", l: "Countries served" },
           ].map((s, i) => (
             <FadeUp key={s.l} delay={i * 0.08}>
