@@ -118,6 +118,7 @@ const SVC = {
 };
 
 const LINKS = [
+  { href: "/meta-ads-real-estate-dubai", n: "Meta ads for Dubai real estate", l: "Off-plan launches and investor leads for brokerages and developers." },
   { href: "/marketing-agency/uae", n: "Marketing agency for UAE businesses", l: "Everything MK7 does for brands in Dubai and the UAE." },
   { href: "/blog/digital-marketing-agency-dubai-vs-lebanon", n: "Hiring a Lebanon agency for a Dubai business", l: "What to check before you work with a remote team." },
   { href: "/shopify-developer-saudi-arabia", n: "Shopify developer for Saudi stores", l: "Stores built to sell across the Gulf." },

@@ -13,7 +13,7 @@ const LANDING = ["/seo-agency-lebanon", "/meta-ads-agency-lebanon", "/website-de
 // Lebanon pages added 2026-12-09 (Arabic versions under /ar too)
 const LANDING_EN = ["/google-ads-agency-lebanon", "/shopify-developer-lebanon", "/geo-services-lebanon"];
 // Gulf pages added 2026-12-22 (English + Arabic, no French)
-const GULF = ["/meta-ads-agency-uae", "/shopify-developer-saudi-arabia"];
+const GULF = ["/meta-ads-agency-uae", "/meta-ads-real-estate-dubai", "/shopify-developer-saudi-arabia"];
 const TOOLS = ["/tools", "/tools/meta-ads-budget-calculator", "/tools/roas-calculator", "/tools/website-cost-calculator"];
 
 /* Real last-modified dates: the latest git commit that touched the files a page is built from.
