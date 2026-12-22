@@ -18,7 +18,7 @@ const TRANSLATED = [
 ];
 
 /* Gulf pages: Arabic version only, no French. */
-const AR_ONLY = ["/meta-ads-agency-uae", "/shopify-developer-saudi-arabia"];
+const AR_ONLY = ["/meta-ads-agency-uae", "/shopify-developer-saudi-arabia", "/meta-ads-agency-qatar"];
 
 export function LangLinks() {
   const path = (usePathname() || "/").replace(/\/$/, "") || "/";

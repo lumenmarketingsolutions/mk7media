@@ -43,6 +43,7 @@ const COLS = [
       { label: "Dubai real estate ads", href: "/meta-ads-real-estate-dubai" },
       { label: "Shopify for Saudi stores", href: "/shopify-developer-saudi-arabia" },
       { label: "Qatar", href: "/marketing-agency/qatar" },
+      { label: "Meta ads for Qatar brands", href: "/meta-ads-agency-qatar" },
       { label: "Kuwait", href: "/marketing-agency/kuwait" },
       { label: "Jordan", href: "/marketing-agency/jordan" },
       { label: "Iraq", href: "/marketing-agency/iraq" },
@@ -51,6 +52,7 @@ const COLS = [
       { label: "United Kingdom", href: "/marketing-agency/uk" },
       { label: "Canada", href: "/marketing-agency/canada" },
       { label: "Australia", href: "/marketing-agency/australia" },
+      { label: "Meta ads for Australian brands", href: "/meta-ads-agency-australia" },
     ],
   },
   {

@@ -121,6 +121,7 @@ const LINKS = [
   { href: "/meta-ads-real-estate-dubai", n: "Meta ads for Dubai real estate", l: "Off-plan launches and investor leads for brokerages and developers." },
   { href: "/marketing-agency/uae", n: "Marketing agency for UAE businesses", l: "Everything MK7 does for brands in Dubai and the UAE." },
   { href: "/blog/digital-marketing-agency-dubai-vs-lebanon", n: "Hiring a Lebanon agency for a Dubai business", l: "What to check before you work with a remote team." },
+  { href: "/meta-ads-agency-qatar", n: "Meta ads agency for Qatar brands", l: "Facebook and Instagram ads for brands in Doha." },
   { href: "/shopify-developer-saudi-arabia", n: "Shopify developer for Saudi stores", l: "Stores built to sell across the Gulf." },
   { href: "/meta-ads-agency-lebanon", n: "Meta ads agency in Lebanon", l: "How we run Meta ads for brands at home in Beirut." },
   { href: "/blog/track-whatsapp-sales-meta-ads", n: "How to track WhatsApp sales back to your Meta ads", l: "Click IDs and the Conversions API, explained." },

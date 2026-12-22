@@ -47,6 +47,8 @@ const LEBANON = [
 const GULF = [
   { href: "/meta-ads-agency-uae", name: "Meta ads agency for UAE brands", line: "Facebook and Instagram ads for Dubai and Abu Dhabi brands, in Arabic and English, run from Beirut." },
   { href: "/meta-ads-real-estate-dubai", name: "Meta ads for Dubai real estate", line: "Off-plan launches and investor leads for Dubai brokerages and developers, sent to WhatsApp." },
+  { href: "/meta-ads-agency-qatar", name: "Meta ads agency for Qatar brands", line: "Facebook and Instagram ads for Doha brands, in Arabic and English, planned for a small, high-income market." },
+  { href: "/meta-ads-agency-australia", name: "Meta ads agency for Australian brands", line: "Facebook and Instagram ads for Sydney, Melbourne and Brisbane brands, with Click Frenzy and Boxing Day planned early." },
   { href: "/shopify-developer-saudi-arabia", name: "Shopify developer for Saudi stores", line: "Arabic Shopify stores with cash on delivery, WhatsApp ordering and local payment options." },
 ];
 
