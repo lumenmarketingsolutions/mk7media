@@ -13,7 +13,7 @@ const LANDING = ["/seo-agency-lebanon", "/meta-ads-agency-lebanon", "/website-de
 // Lebanon pages added 2026-12-09 (Arabic versions under /ar too)
 const LANDING_EN = ["/google-ads-agency-lebanon", "/shopify-developer-lebanon", "/geo-services-lebanon"];
 // Gulf pages added 2026-12-22 (English + Arabic, no French)
-const GULF = ["/meta-ads-agency-uae", "/meta-ads-real-estate-dubai", "/shopify-developer-saudi-arabia", "/meta-ads-agency-qatar"];
+const GULF = ["/meta-ads-agency-uae", "/meta-ads-real-estate-dubai", "/website-design-dubai", "/seo-agency-dubai", "/social-media-marketing-dubai", "/google-ads-agency-dubai", "/ecommerce-website-dubai", "/whatsapp-marketing-dubai", "/shopify-developer-saudi-arabia", "/meta-ads-agency-qatar"];
 /* Gulf pages that also have an Arabic version (/ar/...). */
 const GULF_AR = ["/meta-ads-agency-uae", "/shopify-developer-saudi-arabia", "/meta-ads-agency-qatar"];
 /* English-only country service pages outside the Gulf. */

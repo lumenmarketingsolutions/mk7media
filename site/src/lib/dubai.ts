@@ -1,0 +1,377 @@
+import type { Part } from "@/lib/services";
+
+/* Dubai service pages. Rendered by components/site/dubai-service.tsx, one small page.tsx per route.
+   Rules: MK7 has no office in the UAE (say so), no prices (MaryKate: "no price"), no client numbers. */
+
+export type DubaiPage = {
+  path: string;
+  title: string;
+  description: string;
+  eyebrow: string;
+  lede: string;
+  svcName: string;
+  svcType: string;
+  h: {
+    h1: Part[];
+    intro: [string, string];
+    get: Part[];
+    steps: Part[];
+    pricing: [string, string];
+    faq: Part[];
+    closer: Part[];
+  };
+  intro: string[];
+  get: { n: string; l: string }[];
+  bizIntro: string;
+  pricing: string;
+  faq: { q: string; a: string }[];
+  links: { href: string; n: string; l: string }[];
+};
+
+/* Every Dubai page, for the "Our services in Dubai" strip and the UAE hub. */
+export const DUBAI_PAGES = [
+  { href: "/marketing-agency/uae", name: "Marketing agency in Dubai and the UAE" },
+  { href: "/website-design-dubai", name: "Website design in Dubai" },
+  { href: "/seo-agency-dubai", name: "SEO agency in Dubai" },
+  { href: "/social-media-marketing-dubai", name: "Social media marketing in Dubai" },
+  { href: "/meta-ads-agency-uae", name: "Meta ads agency in Dubai and the UAE" },
+  { href: "/google-ads-agency-dubai", name: "Google Ads agency in Dubai" },
+  { href: "/ecommerce-website-dubai", name: "Ecommerce and Shopify stores in Dubai" },
+  { href: "/whatsapp-marketing-dubai", name: "WhatsApp marketing and automation in Dubai" },
+  { href: "/meta-ads-real-estate-dubai", name: "Meta ads for Dubai real estate" },
+];
+
+export const DUBAI_BUSINESSES = [
+  "Restaurants, cafes and cloud kitchens",
+  "Clinics, dentists and beauty salons",
+  "Real estate brokerages and developers",
+  "Fashion, jewellery and online stores",
+  "Contractors, cleaning and home services",
+  "Gyms, coaches and wellness studios",
+  "Schools, training centres and tutors",
+  "Car rental, dealers and garages",
+  "Hotels, tours and travel agencies",
+  "Consultants, lawyers and B2B services",
+];
+
+const REMOTE =
+  "MK7 Media is a digital marketing agency based in Beirut, Lebanon. We do not have an office in Dubai and we do not pretend to. We work remotely with businesses in Dubai, inside your own accounts, on video calls and on WhatsApp. Beirut is only one to two hours behind Dubai, so our working day overlaps with yours, and our team writes in English and Arabic.";
+
+const OWN = {
+  q: "Can an agency in Lebanon work for a business in Dubai?",
+  a: "Yes. Websites, SEO, ads and social media are all managed online, so the team does not need to sit in Dubai. Everything is set up in accounts you own, we meet on video calls and talk on WhatsApp, and Beirut is only one to two hours behind Dubai.",
+};
+
+const COMMON_LINKS = [
+  { href: "/marketing-agency/uae", n: "Marketing agency for Dubai and the UAE", l: "Everything MK7 does for businesses in Dubai." },
+  { href: "/blog/digital-marketing-agency-dubai-vs-lebanon", n: "Hiring a Lebanon agency for a Dubai business", l: "What to check before you work with a remote team." },
+];
+
+export const DUBAI: Record<string, DubaiPage> = {
+  "website-design-dubai": {
+    path: "/website-design-dubai",
+    title: "Website Design in Dubai: Business Websites in English & Arabic",
+    description:
+      "Website design and development for Dubai businesses: fast English and Arabic sites, WhatsApp buttons, Google Maps, booking and tracking, built remotely by MK7 Media.",
+    eyebrow: "Website design · Dubai",
+    lede: "Websites for Dubai businesses that load fast on a phone, read well in English and Arabic, and turn visitors into WhatsApp chats, calls and bookings.",
+    svcName: "Website design in Dubai",
+    svcType: "Website design and development",
+    h: {
+      h1: ["Website design", { t: "for Dubai businesses.", accent: true }],
+      intro: ["A website that brings", "customers, not just visits."],
+      get: ["What your Dubai", { t: "website includes.", accent: true }],
+      steps: ["How we build", { t: "your site.", accent: true }],
+      pricing: ["How much does a website", "cost in Dubai?"],
+      faq: ["Website design in Dubai,", { t: "answered.", accent: true }],
+      closer: ["Let's build a site that", { t: "brings you customers.", accent: true }],
+    },
+    intro: [
+      "In Dubai most customers find a business on Google, Instagram or Google Maps, then check the website on their phone before they message or call. If the site is slow, only in one language or hides the WhatsApp button, they move on to the next result. A good website answers the first questions, shows that you are real and makes the next step one tap away.",
+      "We build websites for restaurants, clinics, salons, contractors, consultants, schools and retail brands. Each site is designed around the action that matters for that business: a booking, a quote request, a WhatsApp chat or a call. Pages are written for the way Dubai customers search, in English and in Arabic when your customers need it.",
+      REMOTE,
+    ],
+    get: [
+      { n: "English and Arabic pages", l: "Both languages planned from the start, with proper right to left layout for Arabic, not a translation plugin added later." },
+      { n: "Built for phones first", l: "Most Dubai visitors arrive on a phone. Pages load fast on mobile data and the main button is always within reach." },
+      { n: "WhatsApp, calls and bookings", l: "WhatsApp chat buttons, click to call, booking or quote forms, and Google Maps directions where they help." },
+      { n: "Ready for Google and AI search", l: "Clean structure, page titles and descriptions, schema markup and a sitemap, so Google, Bing and AI assistants can read every page." },
+      { n: "Tracking from day one", l: "Google Analytics, Meta pixel and conversion events set up, so you know which visits turn into chats and bookings." },
+      { n: "Yours to keep", l: "The domain, the hosting account and the content are in your name. We hand over logins and a short guide to update the site." },
+    ],
+    bizIntro:
+      "We design websites for every kind of business in Dubai, from a single clinic or cafe to a company with several branches. A few of the sites we have built: mkatelier.club, silvaura.org, linksbeirut.com and nostalgiafridge.com.",
+    pricing:
+      "The price of a website in Dubai depends on how many pages you need, whether it is in one language or two, whether you need bookings, a store or a client login, and who writes the content and takes the photos. We do not publish one price for every business. On a free call we go through what you need and send a clear quote with the timeline before any work starts.",
+    faq: [
+      { q: "How long does it take to build a website for a Dubai business?", a: "A business website with a few pages usually takes two to four weeks once we have your content. Larger sites with bookings, two languages or many service pages take longer. You get a timeline with the quote." },
+      { q: "Do you build websites in Arabic?", a: "Yes. Our team writes and builds in English and Arabic, with proper right to left layout for the Arabic pages, so both versions look and read naturally." },
+      { q: "Will my website show up on Google in Dubai?", a: "Every site is built with clean page structure, titles, descriptions, schema and a sitemap, and connected to Google Search Console. Ranking for competitive searches takes ongoing SEO work, which we also offer." },
+      { q: "Can customers contact me on WhatsApp from the website?", a: "Yes. We add WhatsApp chat buttons with a ready message, click to call and forms that reach you instantly, and we track which pages bring the most chats." },
+      OWN,
+      { q: "Who owns the website after it is built?", a: "You do. The domain, hosting and content are in your name, and you get the logins. If you want, we keep looking after updates and hosting for you." },
+    ],
+    links: [
+      { href: "/ecommerce-website-dubai", n: "Ecommerce and Shopify stores in Dubai", l: "Online stores with Tabby, Tamara, Apple Pay and cash on delivery." },
+      { href: "/seo-agency-dubai", n: "SEO agency in Dubai", l: "Get the new site found on Google, Maps and AI search." },
+      ...COMMON_LINKS,
+      { href: "/services/websites", n: "Website services", l: "How MK7 plans, designs and builds websites." },
+    ],
+  },
+
+  "seo-agency-dubai": {
+    path: "/seo-agency-dubai",
+    title: "SEO Agency in Dubai: Google, Maps & AI Search for UAE Businesses",
+    description:
+      "SEO for Dubai businesses: Google rankings, Google Maps and AI search (ChatGPT, Gemini) in English and Arabic, with technical fixes, content and local SEO. Run remotely by MK7.",
+    eyebrow: "SEO · Dubai",
+    lede: "SEO for Dubai businesses that want to be found on Google, on Google Maps and in AI answers from ChatGPT and Gemini, in English and Arabic.",
+    svcName: "SEO services in Dubai",
+    svcType: "Search engine optimisation",
+    h: {
+      h1: ["SEO agency", { t: "for Dubai businesses.", accent: true }],
+      intro: ["Be the business people", "find first."],
+      get: ["What our SEO work", { t: "covers in Dubai.", accent: true }],
+      steps: ["How an SEO project", { t: "runs.", accent: true }],
+      pricing: ["How much does SEO", "cost in Dubai?"],
+      faq: ["SEO in Dubai,", { t: "answered.", accent: true }],
+      closer: ["Let's get your business", { t: "found in Dubai.", accent: true }],
+    },
+    intro: [
+      "Dubai is one of the most competitive search markets in the region. People search in English and in Arabic, often with an area name like Business Bay, JLT, Dubai Marina, Deira or Al Barsha, and more and more of them ask ChatGPT or Google's AI answers instead of scrolling a list of links. SEO today means being the business that Google, Maps and AI assistants trust enough to show.",
+      "We start with the searches that bring paying customers, not vanity keywords. Then we fix what stops your site from ranking, write the pages your customers are looking for, and build the local signals that matter in Dubai: your Google Business Profile, consistent business details across directories and reviews from real customers.",
+      REMOTE,
+    ],
+    get: [
+      { n: "Keyword and competitor research", l: "The English and Arabic searches your customers use in Dubai, which competitors own them and where you can win." },
+      { n: "Technical SEO fixes", l: "Speed, mobile issues, indexing, duplicate pages, broken links and schema, checked in Google Search Console and Bing Webmaster Tools." },
+      { n: "Local SEO and Google Maps", l: "Google Business Profile setup and posts, service areas, categories and business listings, so you show up on Maps for nearby searches." },
+      { n: "Pages that answer searches", l: "Service and area pages and guides written for the questions Dubai customers ask, in English and Arabic." },
+      { n: "AI search visibility (GEO)", l: "Clear facts, FAQs, schema and an llms.txt file, so ChatGPT, Gemini and Perplexity can understand and mention your business." },
+      { n: "Monthly reporting", l: "Rankings, clicks, calls and enquiries from search, and what we work on next, in plain words." },
+    ],
+    bizIntro:
+      "SEO works for almost any business that customers search for in Dubai, from a dental clinic in Jumeirah to a cleaning company covering the whole city or an online store selling across the UAE.",
+    pricing:
+      "SEO in Dubai is priced by the work it needs, not by a fixed package. The cost depends on how competitive your searches are, how many services and areas you cover, whether you need English and Arabic content, and the state of your website today. We do not publish one price for every business. After a free audit call we send a plan and a clear monthly quote.",
+    faq: [
+      { q: "How long does SEO take in Dubai?", a: "Technical fixes and Google Maps improvements can show results within weeks. Ranking for competitive Dubai searches usually takes three to six months of steady work, depending on your competitors and your starting point." },
+      { q: "Do you do SEO in Arabic?", a: "Yes. We research Arabic searches separately from English ones and write Arabic pages that read naturally, because direct translations rarely match how people search." },
+      { q: "Can you help my business show up on Google Maps in Dubai?", a: "Yes. We set up or improve your Google Business Profile, choose the right categories and service areas, add posts and photos, and make your business details consistent across directories." },
+      { q: "Can you get my business mentioned by ChatGPT?", a: "Nobody can guarantee what an AI assistant says. We make your business easy for AI tools to understand and cite: clear facts on your site, FAQs, schema, Bing indexing and mentions on trusted sites, which is what these tools draw on." },
+      OWN,
+      { q: "Do you guarantee first position on Google?", a: "No honest agency can guarantee a position, because Google decides the rankings. We commit to the work, show you what we did every month and measure the enquiries search brings." },
+    ],
+    links: [
+      { href: "/website-design-dubai", n: "Website design in Dubai", l: "A fast, bilingual site built to rank." },
+      { href: "/google-ads-agency-dubai", n: "Google Ads agency in Dubai", l: "Paid search while SEO grows." },
+      ...COMMON_LINKS,
+      { href: "/services/seo", n: "SEO services", l: "How MK7 approaches Google, Maps and AI search." },
+    ],
+  },
+
+  "social-media-marketing-dubai": {
+    path: "/social-media-marketing-dubai",
+    title: "Social Media Marketing Agency in Dubai: Instagram, TikTok & Ads",
+    description:
+      "Social media management for Dubai businesses: Instagram, TikTok and Facebook content, Reels, captions in English and Arabic, and ads that bring messages and sales. Run remotely by MK7.",
+    eyebrow: "Social media · Dubai",
+    lede: "Social media for Dubai businesses: content people stop for on Instagram and TikTok, captions in English and Arabic, and ads that turn followers into messages and sales.",
+    svcName: "Social media marketing in Dubai",
+    svcType: "Social media management and advertising",
+    h: {
+      h1: ["Social media marketing", { t: "in Dubai.", accent: true }],
+      intro: ["Content that sells,", "not just posts."],
+      get: ["What we handle", { t: "on your accounts.", accent: true }],
+      steps: ["How we run", { t: "your accounts.", accent: true }],
+      pricing: ["How much does social media", "management cost in Dubai?"],
+      faq: ["Social media in Dubai,", { t: "answered.", accent: true }],
+      closer: ["Let's make your accounts", { t: "bring customers.", accent: true }],
+    },
+    intro: [
+      "In Dubai, Instagram and TikTok are where many people discover a restaurant, a salon, a clinic or a new brand, and a DM or WhatsApp message is often the first step before they buy. Posting regularly is not enough in a city this crowded. Your content has to stop the scroll, look as good as the competition and make it easy to get in touch.",
+      "We plan the content around what your customers care about, film and edit Reels and TikToks, write captions in English and Arabic, and manage the comments and messages if you want. When organic reach is not enough, we put paid ads behind the posts that already work.",
+      REMOTE,
+    ],
+    get: [
+      { n: "Monthly content plan", l: "Topics, formats and dates agreed in advance, built around your offers, seasons and Dubai moments like Ramadan, DSF and National Day." },
+      { n: "Reels and TikToks", l: "Short video ideas, scripts and editing, using footage you film or that we arrange, made for the way each platform works." },
+      { n: "English and Arabic captions", l: "Captions and hooks written in both languages, with the right tone for Dubai residents, Emiratis and visitors." },
+      { n: "Community management", l: "Replies to comments and DMs within agreed hours, with leads passed to your team on WhatsApp." },
+      { n: "Paid social ads", l: "Instagram, Facebook and TikTok ads behind your best content, aimed at people in Dubai who are likely to buy." },
+      { n: "Monthly report", l: "Reach, followers, messages, leads and sales from social, and what we will change next month." },
+    ],
+    bizIntro:
+      "We run social media for businesses across Dubai, from restaurants and beauty brands to clinics, gyms, schools and B2B companies that want a professional presence on LinkedIn and Instagram.",
+    pricing:
+      "Social media management in Dubai depends on how many platforms you need, how many posts and videos each month, who films the content, whether we reply to messages and whether ads are included. We do not publish one price for every business. On a free call we agree the scope and send a clear monthly quote.",
+    faq: [
+      { q: "Which platforms matter most for Dubai businesses?", a: "For most consumer businesses, Instagram and TikTok come first, with Facebook for ads and older audiences. LinkedIn matters for B2B. We recommend the platforms where your customers actually spend time instead of posting everywhere." },
+      { q: "Do you film the videos?", a: "We plan the shots and write the scripts. You can film with your phone following our brief, or we arrange a videographer in Dubai and edit the footage ourselves." },
+      { q: "Can you post in Arabic and English?", a: "Yes. We write captions in both languages, either as separate posts or in one caption, depending on who follows you." },
+      { q: "How many posts a month do I need?", a: "It depends on your business, but three to five quality posts a week with regular Reels or TikToks works better than daily posts that nobody watches. We suggest a rhythm you can keep up." },
+      OWN,
+      { q: "Do I keep my accounts and content?", a: "Yes. Your accounts stay in your name and all content we make for you is yours to keep." },
+    ],
+    links: [
+      { href: "/meta-ads-agency-uae", n: "Meta ads agency for Dubai and the UAE", l: "Facebook and Instagram ads built around sales." },
+      { href: "/whatsapp-marketing-dubai", n: "WhatsApp marketing in Dubai", l: "Turn DMs and chats into orders." },
+      ...COMMON_LINKS,
+      { href: "/services/content-social", n: "Content and social services", l: "How MK7 plans and produces content." },
+    ],
+  },
+
+  "google-ads-agency-dubai": {
+    path: "/google-ads-agency-dubai",
+    title: "Google Ads Agency in Dubai: PPC for Calls, Leads & Sales",
+    description:
+      "Google Ads management for Dubai businesses: search, Maps, Performance Max and YouTube campaigns in English and Arabic, with call and lead tracking. Run remotely by MK7 Media.",
+    eyebrow: "Google Ads · Dubai",
+    lede: "Google Ads for Dubai businesses: show up at the moment someone searches for what you sell, in English or Arabic, and pay for calls, leads and sales instead of clicks that go nowhere.",
+    svcName: "Google Ads management in Dubai",
+    svcType: "Pay per click advertising",
+    h: {
+      h1: ["Google Ads agency", { t: "for Dubai businesses.", accent: true }],
+      intro: ["Be there when Dubai", "searches for you."],
+      get: ["What we set up", { t: "and manage.", accent: true }],
+      steps: ["How a Google Ads", { t: "account starts.", accent: true }],
+      pricing: ["How much do Google Ads", "cost in Dubai?"],
+      faq: ["Google Ads in Dubai,", { t: "answered.", accent: true }],
+      closer: ["Let's turn searches", { t: "into customers.", accent: true }],
+    },
+    intro: [
+      "When someone in Dubai searches for an emergency plumber, a dentist near them, a catering company or a used car, they are ready to act. Google Ads put your business at the top of those searches today, while SEO takes months. The catch is that clicks in Dubai are expensive in many categories, so a badly set up account burns budget fast.",
+      "We build Google Ads accounts around the searches that bring customers, with tight keyword lists, negative keywords to block wasted clicks, ads in English and Arabic, and conversion tracking for calls, WhatsApp clicks, forms and purchases. Then we check the search terms every week and move budget to what works.",
+      REMOTE,
+    ],
+    get: [
+      { n: "Search campaigns", l: "Keywords chosen by intent, grouped by service and area, with ads written in English and Arabic for each group." },
+      { n: "Calls and Maps", l: "Call ads, location assets and Google Business Profile linking, so nearby customers can call or get directions in one tap." },
+      { n: "Performance Max and Shopping", l: "For online stores, product feeds and Performance Max campaigns set up with clean conversion data." },
+      { n: "Conversion tracking", l: "Calls, WhatsApp clicks, forms and purchases tracked in Google Ads and Analytics, so we optimise for customers, not clicks." },
+      { n: "Weekly search term checks", l: "Wasted searches blocked, bids and budgets adjusted, and new ads tested every week." },
+      { n: "Clear reporting", l: "Spend, cost per lead or sale and what we changed, sent weekly or monthly in plain words." },
+    ],
+    bizIntro:
+      "Google Ads works best for businesses people actively search for in Dubai: home services, clinics, legal and financial services, car rental, education, real estate and online stores.",
+    pricing:
+      "Google Ads in Dubai has two costs: the budget you pay Google for clicks, which depends on your category and competition, and our fee for managing the account, which depends on the number of campaigns, languages and services. We do not publish one price for every business. On a free call we look at your searches and suggest a realistic starting budget with a clear quote for our part.",
+    faq: [
+      { q: "How much should I spend on Google Ads in Dubai?", a: "It depends on how expensive clicks are in your category and how many leads you need. We look at real search volumes and costs for your keywords and suggest a starting budget that can produce enough data to learn from." },
+      { q: "Should my Google Ads be in Arabic or English?", a: "Often both. Many Dubai customers search in English, but Arabic searches can be cheaper and less competitive. We run separate campaigns so you see which language brings customers." },
+      { q: "Google Ads or Meta ads: which is better in Dubai?", a: "Google Ads catch people already searching for what you sell. Meta ads create demand among people who are not searching yet. Many Dubai businesses use both; we help you decide where to start based on your product." },
+      { q: "Can you track calls and WhatsApp clicks from Google Ads?", a: "Yes. We set up call tracking, WhatsApp click events and form conversions, so the account optimises for real enquiries." },
+      OWN,
+      { q: "Who owns the Google Ads account?", a: "You do. The account is in your name with your payment method, and we manage it with access you can remove at any time." },
+    ],
+    links: [
+      { href: "/seo-agency-dubai", n: "SEO agency in Dubai", l: "Organic rankings to lower your cost per lead over time." },
+      { href: "/meta-ads-agency-uae", n: "Meta ads agency for Dubai and the UAE", l: "Facebook and Instagram ads." },
+      ...COMMON_LINKS,
+      { href: "/services/paid-ads", n: "Paid ads services", l: "Google, Meta, YouTube and TikTok ads." },
+    ],
+  },
+
+  "ecommerce-website-dubai": {
+    path: "/ecommerce-website-dubai",
+    title: "Ecommerce Website & Shopify Store Development in Dubai",
+    description:
+      "Online stores for Dubai brands: Shopify and custom ecommerce in English and Arabic, with Tabby, Tamara, Apple Pay, cash on delivery and UAE shipping. Built remotely by MK7 Media.",
+    eyebrow: "Ecommerce · Dubai",
+    lede: "Online stores for Dubai brands, built on Shopify or custom, in English and Arabic, with the payment and delivery options UAE shoppers expect.",
+    svcName: "Ecommerce website development in Dubai",
+    svcType: "Ecommerce and Shopify development",
+    h: {
+      h1: ["Ecommerce websites", { t: "for Dubai brands.", accent: true }],
+      intro: ["A store UAE shoppers", "trust and buy from."],
+      get: ["What your store", { t: "comes with.", accent: true }],
+      steps: ["How we build", { t: "your store.", accent: true }],
+      pricing: ["How much does an online", "store cost in Dubai?"],
+      faq: ["Ecommerce in Dubai,", { t: "answered.", accent: true }],
+      closer: ["Let's open your", { t: "online store.", accent: true }],
+    },
+    intro: [
+      "UAE shoppers buy online often and expect a smooth experience: fast pages, prices in dirhams, Apple Pay, instalments with Tabby or Tamara, cash on delivery for some products and delivery within a day or two. A store that misses these loses sales to the one that has them.",
+      "We build stores on Shopify for most brands, because it is reliable and easy for your team to run, and custom builds when a business needs something Shopify cannot do. Every store is set up with English and Arabic, local payments and shipping, and the tracking your ads need to work.",
+      REMOTE,
+    ],
+    get: [
+      { n: "Shopify or custom store", l: "Theme design or a custom build, product pages that sell, collections, search and a fast checkout." },
+      { n: "English and Arabic", l: "A bilingual store with proper right to left Arabic pages and translated product details." },
+      { n: "UAE payments", l: "Card payments, Apple Pay, Tabby and Tamara instalments and cash on delivery where it makes sense for your products." },
+      { n: "Delivery and VAT", l: "Shipping zones across the emirates, delivery partner setup and prices shown with 5% VAT." },
+      { n: "WhatsApp ordering", l: "WhatsApp buttons and order notifications, so customers who prefer to chat can still buy." },
+      { n: "Tracking for ads", l: "Meta pixel, Conversions API, Google Analytics and Google Ads conversions, so every sale is counted." },
+    ],
+    bizIntro:
+      "We build stores for fashion and abaya brands, jewellery, perfume and beauty, home decor, electronics, food and gifts, and for service businesses that sell packages online. Examples of our store work include mkatelier.club and silvaura.org.",
+    pricing:
+      "The cost of an ecommerce website in Dubai depends on the number of products, whether you use a Shopify theme or a custom design, the languages, the payment and delivery integrations and who adds the products. We do not publish one price for every store. On a free call we go through your products and send a clear quote and timeline.",
+    faq: [
+      { q: "Shopify or a custom website: which is better for a Dubai store?", a: "Shopify suits most brands: it is reliable, secure and easy to run, with apps for UAE payments and delivery. A custom build makes sense for unusual products, complex pricing or marketplace features." },
+      { q: "Can my store accept Tabby, Tamara and cash on delivery?", a: "Yes. We set up the payment options that fit your products and margins, including card payments, Apple Pay, Tabby and Tamara instalments and cash on delivery." },
+      { q: "Can the store be in Arabic and English?", a: "Yes. We build bilingual stores with proper Arabic layout and translated product details, so Arabic speaking shoppers get the same experience." },
+      { q: "How long does it take to launch an online store?", a: "A Shopify store with a few dozen products usually takes three to six weeks once products and photos are ready. Custom builds take longer. You get a timeline with the quote." },
+      OWN,
+      { q: "Can you also run ads for the store?", a: "Yes. We run Meta, Google and TikTok ads for online stores and set up the tracking first, so the ads are optimised for purchases." },
+    ],
+    links: [
+      { href: "/website-design-dubai", n: "Website design in Dubai", l: "Business websites in English and Arabic." },
+      { href: "/meta-ads-agency-uae", n: "Meta ads agency for Dubai and the UAE", l: "Ads that bring buyers to your store." },
+      { href: "/shopify-developer-saudi-arabia", n: "Shopify developer for Saudi stores", l: "Selling across the Gulf." },
+      ...COMMON_LINKS,
+    ],
+  },
+
+  "whatsapp-marketing-dubai": {
+    path: "/whatsapp-marketing-dubai",
+    title: "WhatsApp Marketing & Automation in Dubai: Business API, Chatbots",
+    description:
+      "WhatsApp marketing for Dubai businesses: WhatsApp Business Platform setup, auto replies and chatbots in English and Arabic, broadcasts and sales tracking for ads. Run remotely by MK7.",
+    eyebrow: "WhatsApp marketing · Dubai",
+    lede: "WhatsApp for Dubai businesses: answer every customer fast, in English or Arabic, send offers to people who opted in, and know which ads and chats turn into sales.",
+    svcName: "WhatsApp marketing and automation in Dubai",
+    svcType: "WhatsApp Business Platform setup and automation",
+    h: {
+      h1: ["WhatsApp marketing", { t: "for Dubai businesses.", accent: true }],
+      intro: ["Where Dubai customers", "already talk to you."],
+      get: ["What we set up", { t: "on WhatsApp.", accent: true }],
+      steps: ["How we set up", { t: "your WhatsApp.", accent: true }],
+      pricing: ["How much does WhatsApp", "marketing cost in Dubai?"],
+      faq: ["WhatsApp in Dubai,", { t: "answered.", accent: true }],
+      closer: ["Let's turn your chats", { t: "into sales.", accent: true }],
+    },
+    intro: [
+      "In Dubai, WhatsApp is often the first place a customer contacts a business, whether they saw an ad, found you on Google Maps or were referred by a friend. When replies are slow or messages get lost between staff phones, sales go to the business that answered first.",
+      "We set up WhatsApp properly for growing businesses: the official WhatsApp Business Platform, a shared inbox for your team, automatic replies and simple chatbots that answer common questions and collect details, and opt in broadcasts for offers. For businesses running ads, MK7's own Meta approved app reports which chats became sales, so the ads learn to find buyers.",
+      REMOTE,
+    ],
+    get: [
+      { n: "WhatsApp Business Platform", l: "Official API setup with your number, verified business details and message templates approved by Meta." },
+      { n: "Shared team inbox", l: "Several staff answer from one number, with chats assigned, tagged and never lost on a personal phone." },
+      { n: "Auto replies and chatbots", l: "Instant answers in English and Arabic for prices, hours, locations and bookings, with a hand over to a person when needed." },
+      { n: "Broadcasts to opted in customers", l: "Offers, reminders and updates sent to customers who agreed to receive them, following WhatsApp's rules." },
+      { n: "Sales tracking for ads", l: "Click to WhatsApp ads connected to your pixel, so Meta knows which chats turned into orders." },
+      { n: "CRM connection", l: "Leads and orders from WhatsApp sent to your CRM or a shared sheet, tagged by source." },
+    ],
+    bizIntro:
+      "WhatsApp automation helps any Dubai business that gets many similar questions: restaurants and delivery, clinics and salons taking bookings, real estate brokers, car rental, retail and online stores.",
+    pricing:
+      "WhatsApp marketing in Dubai has two parts: Meta's per conversation fees for the WhatsApp Business Platform, which depend on how many messages you send, and our work to set up and run the system, which depends on the automation, the number of team members and the integrations. We do not publish one price for every business. On a free call we map your chats and send a clear quote.",
+    faq: [
+      { q: "What is the difference between the WhatsApp Business app and the WhatsApp Business Platform?", a: "The free app works on one or two phones. The Business Platform (API) lets a team share one number, add automation and chatbots, send approved broadcasts and connect WhatsApp to your CRM and ads." },
+      { q: "Can a WhatsApp chatbot answer in Arabic and English?", a: "Yes. We set up replies in both languages and route customers to a person whenever the bot cannot help." },
+      { q: "Can I send promotional messages on WhatsApp in the UAE?", a: "Yes, to customers who have opted in, using message templates approved by Meta. We set up opt in collection and templates that follow WhatsApp's rules, so your number stays in good standing." },
+      { q: "Can you track which ads bring WhatsApp sales?", a: "Yes. MK7 runs its own Meta approved app that reports when a chat from a click to WhatsApp ad becomes an order, so you see real sales per ad and the ads optimise for buyers." },
+      OWN,
+      { q: "Will I keep my current WhatsApp number?", a: "In most cases yes. A number can be moved from the WhatsApp Business app to the Business Platform; we check your setup on the call and explain the steps before anything changes." },
+    ],
+    links: [
+      { href: "/meta-ads-agency-uae", n: "Meta ads agency for Dubai and the UAE", l: "Click to WhatsApp ads that bring buyers." },
+      { href: "/blog/click-to-whatsapp-ads", n: "Click to WhatsApp ads", l: "How ads that open a chat work." },
+      { href: "/blog/track-whatsapp-sales-meta-ads", n: "Track WhatsApp sales from Meta ads", l: "Click IDs and the Conversions API, explained." },
+      ...COMMON_LINKS,
+      { href: "/services/whatsapp-automation", n: "WhatsApp automation services", l: "How MK7 builds WhatsApp systems." },
+    ],
+  },
+};

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF } from "@/lib/site";
+import { DUBAI_PAGES } from "@/lib/dubai";
 import { COUNTRIES, CITIES, ISO, LABELS, countryPath, cityPath, type Country, type Locale } from "@/lib/countries";
 
 /* Lebanon service pages, linked from the Lebanon city pages. */
@@ -136,6 +137,21 @@ export function CountryLanding({ c, locale, city = false }: { c: Country; locale
           </div>
         </div>
       </section>
+
+      {!city && locale === "en" && c.slug === "uae" && (
+        <section className="border-t border-line-soft py-14">
+          <div className="wrap">
+            <p className="text-[14px] text-faint">Our services in Dubai</p>
+            <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[15px]">
+              {DUBAI_PAGES.filter((o) => o.href !== "/marketing-agency/uae").map((o) => (
+                <li key={o.href}>
+                  <Link href={o.href} className="text-muted hover:text-text">{o.name}</Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {city && (
         <section className="border-t border-line-soft py-14">
