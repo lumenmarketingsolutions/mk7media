@@ -10,7 +10,7 @@ const EN = "/meta-ads-agency-canada";
 export const metadata = frMetadata({
   title: "Agence Meta Ads au Canada et au Québec | MK7 Media",
   description:
-    "Publicités Facebook et Instagram en français et en anglais pour les marques canadiennes et québécoises, gérées à distance depuis Beyrouth, avec suivi Conversions API et règles LCAP et loi 96 intégrées.",
+    "Publicités Facebook et Instagram en français et en anglais pour les marques du Canada et du Québec, avec Conversions API et règles LCAP et loi 96 intégrées.",
   path: PATH,
   enPath: EN,
   noAr: true,
