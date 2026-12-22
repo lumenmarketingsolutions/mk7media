@@ -74,7 +74,7 @@ const D: FrLandingData = {
   },
   links: [
     { href: "/meta-ads-agency-canada", n: "Meta ads agency for Canadian brands (English)", l: "La version anglaise de cette page." },
-    { href: "/shopify-developer-canada", n: "Shopify developer for Canadian stores", l: "Boutiques Shopify bilingues avec TPS/TVH, paiements et livraison au Canada." },
+    { href: "/fr/shopify-developer-canada", n: "Développeur Shopify au Canada et au Québec", l: "Boutiques Shopify bilingues avec TPS, TVQ et TVH, paiements et livraison." },
     { href: "/blog/quebec-french-language-rules-for-online-ads", n: "Quebec French rules for online ads", l: "Ce que la loi 96 change pour vos publicités (en anglais)." },
     { href: "/blog/casl-rules-for-email-sms-whatsapp-marketing", n: "CASL rules for email, SMS and WhatsApp", l: "Consentement et désabonnement selon la LCAP (en anglais)." },
     { href: "/marketing-agency/canada", n: "Marketing agency for Canada", l: "Tout ce que MK7 fait pour les marques canadiennes." },

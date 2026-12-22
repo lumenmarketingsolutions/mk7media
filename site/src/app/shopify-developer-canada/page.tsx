@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title: { absolute: "Shopify Developer for Canadian Stores: English & French" },
   description:
     "Shopify stores for Canadian brands in English and French, with GST/HST tax and shipping setup, Canadian payments and server-side tracking, built by MK7 Media.",
-  alternates: { canonical: PATH },
+  alternates: { canonical: PATH, languages: { en: PATH, fr: `/fr${PATH}`, "x-default": PATH } },
 };
 
 const UPDATED = "22 December 2026";
