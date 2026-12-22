@@ -53,7 +53,7 @@ const jsonLd = {
         "https://www.designrush.com/agency/profile/mk7-media",
         "https://www.goodfirms.co/company/mk7-media",
         "https://www.sortlist.com/agency/mk7-media",
-        "https://www.linkedin.com/company/mk7-media-beirut/",
+        "https://www.linkedin.com/company/mk7media/",
         "https://techbehemoths.com/company/mk7-media",
       ],
       foundingDate: "2023",

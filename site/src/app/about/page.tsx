@@ -115,7 +115,7 @@ export default function About() {
               <dt className="text-faint">Profiles</dt>
               <dd className="text-text">
                 {[
-                  ["LinkedIn", "https://www.linkedin.com/company/mk7-media-beirut/"],
+                  ["LinkedIn", "https://www.linkedin.com/company/mk7media/"],
                   ["Clutch", "https://clutch.co/profile/mk7-media"],
                   ["Sortlist", "https://www.sortlist.com/agency/mk7-media"],
                   ["GoodFirms", "https://www.goodfirms.co/company/mk7-media"],
