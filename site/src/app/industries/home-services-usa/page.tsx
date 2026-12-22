@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Shell } from "@/components/site/shell";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
+import { GoogleRating } from "@/components/site/google-rating";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
 
@@ -162,6 +163,9 @@ export default function HomeServicesUsa() {
             <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
               {CTA_LABEL}
             </Cta>
+          </FadeUp>
+          <FadeUp instant delay={0.7} className="mt-6">
+            <GoogleRating />
           </FadeUp>
         </div>
       </section>
