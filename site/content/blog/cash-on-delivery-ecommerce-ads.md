@@ -1,5 +1,6 @@
 ---
 title: "Cash on delivery ecommerce: how to run ads that make real profit"
+seoTitle: "Cash on Delivery Ecommerce: Run Ads That Make Profit"
 description: "How to run Meta ads for a cash on delivery store: refused orders, WhatsApp confirmation, counting delivered sales and teaching Meta who really pays."
 date: "2026-12-22"
 category: "Ecommerce"

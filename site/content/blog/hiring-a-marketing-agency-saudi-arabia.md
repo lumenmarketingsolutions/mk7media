@@ -1,6 +1,6 @@
 ---
 title: "How to choose a digital marketing agency for a Saudi brand"
-description: "Questions to ask, local vs remote agency trade-offs, Arabic creative, tracking and red flags: a practical guide to hiring a marketing agency for a brand in Saudi Arabia."
+description: "Questions to ask, local vs remote trade-offs, Arabic creative, tracking and red flags: a practical guide to hiring a marketing agency for a Saudi brand."
 date: "2026-12-22"
 category: "Strategy"
 readMinutes: 7

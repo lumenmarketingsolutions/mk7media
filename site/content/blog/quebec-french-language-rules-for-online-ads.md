@@ -1,6 +1,7 @@
 ---
 title: "Quebec French language rules for online ads: what Bill 96 means for your campaigns"
-description: "Do Facebook, Instagram and Google ads aimed at Quebec need to be in French? A plain guide to the Charter of the French Language and Bill 96 for advertisers, stores and landing pages."
+seoTitle: "Quebec French Rules for Online Ads: Bill 96 Explained"
+description: "Do Facebook, Instagram and Google ads aimed at Quebec need to be in French? A plain guide to the French language charter and Bill 96 for advertisers."
 date: "2026-12-22"
 category: "Meta Ads"
 readMinutes: 7

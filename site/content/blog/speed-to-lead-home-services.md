@@ -1,5 +1,6 @@
 ---
 title: "Speed to lead: why home service businesses lose jobs by replying late"
+seoTitle: "Speed to Lead: Why Home Service Businesses Lose Jobs"
 description: "Why replying to home service leads within minutes wins more jobs, and how to set up missed call text back, instant replies and follow up for quotes."
 date: "2026-12-22"
 category: "Home Services"

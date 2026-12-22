@@ -11,9 +11,9 @@ import type { Part } from "@/lib/services";
 const PATH = "/meta-ads-agency-canada";
 
 export const metadata: Metadata = {
-  title: { absolute: "Meta Ads Agency for Canadian Brands | Toronto, Vancouver, Montreal" },
+  title: { absolute: "Meta Ads Agency for Canadian Brands: English & French" },
   description:
-    "Facebook and Instagram ads for Canadian brands in English and French, run remotely from Beirut by MK7 Media, with Conversions API tracking and Quebec, CASL and privacy rules built in.",
+    "Facebook and Instagram ads for Canadian brands in English and French, run by MK7 Media, with Conversions API and Quebec, CASL and privacy rules built in.",
   alternates: { canonical: PATH, languages: { en: PATH, fr: `/fr${PATH}`, "x-default": PATH } },
 };
 

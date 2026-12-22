@@ -1,5 +1,6 @@
 ---
 title: "How much does SEO cost in Lebanon? What drives the price (2026)"
+seoTitle: "How Much Does SEO Cost in Lebanon? (2026)"
 description: "What SEO services in Lebanon cost depends on scope, not a fixed price list. Here is what drives the price and what to expect each month."
 date: "2026-12-02"
 category: "SEO"

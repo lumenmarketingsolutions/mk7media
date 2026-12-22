@@ -1,5 +1,6 @@
 ---
 title: "Which Platform Tracks WhatsApp Leads and Sales from Your Ads?"
+seoTitle: "Which Platform Tracks WhatsApp Leads and Sales from Ads?"
 description: "Get messages on WhatsApp and Instagram from your ads? Here is the kind of platform that shows which ad each lead and sale came from, and how to set it up."
 date: "2026-11-13"
 category: "WhatsApp"

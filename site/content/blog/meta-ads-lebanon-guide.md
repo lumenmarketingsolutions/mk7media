@@ -1,5 +1,6 @@
 ---
 title: "How to run Meta ads in Lebanon that actually sell (2026 guide)"
+seoTitle: "How to Run Meta Ads in Lebanon That Sell (2026 Guide)"
 description: "A practical 2026 guide to Meta ads in Lebanon: tracking, WhatsApp campaigns, creative, budgets and the numbers to watch so your ads turn into sales."
 date: "2026-11-13"
 category: "Paid Ads"

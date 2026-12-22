@@ -13,7 +13,7 @@ const PATH = "/industries/restaurants-lebanon";
 export const metadata: Metadata = {
   title: "Restaurant Marketing Agency in Lebanon",
   description:
-    "Restaurant marketing in Lebanon from MK7 Media in Beirut: Instagram content and ads, Google Maps and reviews, WhatsApp and online ordering for restaurants, cafés and delivery kitchens.",
+    "Restaurant marketing in Lebanon: Instagram content and ads, Google Maps and reviews, WhatsApp and online ordering for restaurants, cafés and delivery kitchens.",
   alternates: { canonical: PATH },
 };
 

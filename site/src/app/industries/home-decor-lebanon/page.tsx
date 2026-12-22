@@ -11,7 +11,7 @@ import type { Part } from "@/lib/services";
 const PATH = "/industries/home-decor-lebanon";
 
 export const metadata: Metadata = {
-  title: "Home Décor and Furniture Store Websites in Lebanon",
+  title: "Home Décor & Furniture Websites in Lebanon",
   description:
     "Online stores, ads and WhatsApp sales for home décor, furniture and home goods brands in Lebanon, from MK7 Media in Beirut, with live stores we built.",
   alternates: { canonical: PATH },

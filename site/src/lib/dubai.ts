@@ -70,9 +70,9 @@ const COMMON_LINKS = [
 export const DUBAI: Record<string, DubaiPage> = {
   "website-design-dubai": {
     path: "/website-design-dubai",
-    title: "Website Design in Dubai: Business Websites in English & Arabic",
+    title: "Website Design in Dubai: English & Arabic Websites",
     description:
-      "Website design and development for Dubai businesses: fast English and Arabic sites, WhatsApp buttons, Google Maps, booking and tracking, built remotely by MK7 Media.",
+      "Website design for Dubai businesses: fast English and Arabic sites with WhatsApp buttons, Google Maps, booking and tracking, built remotely by MK7 Media.",
     eyebrow: "Website design · Dubai",
     lede: "Websites for Dubai businesses that load fast on a phone, read well in English and Arabic, and turn visitors into WhatsApp chats, calls and bookings.",
     svcName: "Website design in Dubai",
@@ -121,9 +121,9 @@ export const DUBAI: Record<string, DubaiPage> = {
 
   "seo-agency-dubai": {
     path: "/seo-agency-dubai",
-    title: "SEO Agency in Dubai: Google, Maps & AI Search for UAE Businesses",
+    title: "SEO Agency in Dubai: Google, Maps & AI Search",
     description:
-      "SEO for Dubai businesses: Google rankings, Google Maps and AI search (ChatGPT, Gemini) in English and Arabic, with technical fixes, content and local SEO. Run remotely by MK7.",
+      "SEO for Dubai businesses: Google rankings, Google Maps and AI search (ChatGPT, Gemini) in English and Arabic, with technical fixes, content and local SEO.",
     eyebrow: "SEO · Dubai",
     lede: "SEO for Dubai businesses that want to be found on Google, on Google Maps and in AI answers from ChatGPT and Gemini, in English and Arabic.",
     svcName: "SEO services in Dubai",
@@ -172,9 +172,9 @@ export const DUBAI: Record<string, DubaiPage> = {
 
   "social-media-marketing-dubai": {
     path: "/social-media-marketing-dubai",
-    title: "Social Media Marketing Agency in Dubai: Instagram, TikTok & Ads",
+    title: "Social Media Marketing Agency in Dubai",
     description:
-      "Social media management for Dubai businesses: Instagram, TikTok and Facebook content, Reels, captions in English and Arabic, and ads that bring messages and sales. Run remotely by MK7.",
+      "Social media management for Dubai businesses: Instagram, TikTok and Facebook content and Reels in English and Arabic, plus ads that bring messages and sales.",
     eyebrow: "Social media · Dubai",
     lede: "Social media for Dubai businesses: content people stop for on Instagram and TikTok, captions in English and Arabic, and ads that turn followers into messages and sales.",
     svcName: "Social media marketing in Dubai",
@@ -225,7 +225,7 @@ export const DUBAI: Record<string, DubaiPage> = {
     path: "/google-ads-agency-dubai",
     title: "Google Ads Agency in Dubai: PPC for Calls, Leads & Sales",
     description:
-      "Google Ads management for Dubai businesses: search, Maps, Performance Max and YouTube campaigns in English and Arabic, with call and lead tracking. Run remotely by MK7 Media.",
+      "Google Ads management for Dubai businesses: Search, Maps, Performance Max and YouTube campaigns in English and Arabic, with call and lead tracking.",
     eyebrow: "Google Ads · Dubai",
     lede: "Google Ads for Dubai businesses: show up at the moment someone searches for what you sell, in English or Arabic, and pay for calls, leads and sales instead of clicks that go nowhere.",
     svcName: "Google Ads management in Dubai",
@@ -276,7 +276,7 @@ export const DUBAI: Record<string, DubaiPage> = {
     path: "/ecommerce-website-dubai",
     title: "Ecommerce Website & Shopify Store Development in Dubai",
     description:
-      "Online stores for Dubai brands: Shopify and custom ecommerce in English and Arabic, with Tabby, Tamara, Apple Pay, cash on delivery and UAE shipping. Built remotely by MK7 Media.",
+      "Online stores for Dubai brands: Shopify and custom ecommerce in English and Arabic, with Tabby, Tamara, Apple Pay, cash on delivery and UAE shipping.",
     eyebrow: "Ecommerce · Dubai",
     lede: "Online stores for Dubai brands, built on Shopify or custom, in English and Arabic, with the payment and delivery options UAE shoppers expect.",
     svcName: "Ecommerce website development in Dubai",
@@ -325,9 +325,9 @@ export const DUBAI: Record<string, DubaiPage> = {
 
   "whatsapp-marketing-dubai": {
     path: "/whatsapp-marketing-dubai",
-    title: "WhatsApp Marketing & Automation in Dubai: Business API, Chatbots",
+    title: "WhatsApp Marketing & Chatbots in Dubai",
     description:
-      "WhatsApp marketing for Dubai businesses: WhatsApp Business Platform setup, auto replies and chatbots in English and Arabic, broadcasts and sales tracking for ads. Run remotely by MK7.",
+      "WhatsApp marketing for Dubai businesses: Business Platform setup, chatbots and auto replies in English and Arabic, broadcasts and sales tracking for ads.",
     eyebrow: "WhatsApp marketing · Dubai",
     lede: "WhatsApp for Dubai businesses: answer every customer fast, in English or Arabic, send offers to people who opted in, and know which ads and chats turn into sales.",
     svcName: "WhatsApp marketing and automation in Dubai",

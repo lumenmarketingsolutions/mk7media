@@ -1,5 +1,6 @@
 ---
 title: "How to sell online in Lebanon: payments, delivery and WhatsApp"
+seoTitle: "How to Sell Online in Lebanon: Payments and Delivery"
 description: "How to sell online in Lebanon: where to sell, cash on delivery and other payments, delivery and addresses, WhatsApp orders, getting found and tracking sales."
 date: "2026-12-20"
 category: "Ecommerce"

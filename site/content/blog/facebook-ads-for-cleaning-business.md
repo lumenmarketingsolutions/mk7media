@@ -1,5 +1,6 @@
 ---
 title: "Facebook ads for cleaning businesses: how to get booked cleans"
+seoTitle: "Facebook Ads for Cleaning Businesses: Get Booked Cleans"
 description: "How house and commercial cleaning companies in the US can use Facebook and Instagram ads to get booked jobs: offers, creative, targeting and fast follow-up."
 date: "2026-12-22"
 category: "Home Services"

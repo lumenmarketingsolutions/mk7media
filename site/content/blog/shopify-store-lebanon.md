@@ -1,5 +1,6 @@
 ---
 title: "Launching a Shopify store in Lebanon: what to get right first"
+seoTitle: "Launching a Shopify Store in Lebanon: What to Get Right"
 description: "What to set up first when launching a Shopify store in Lebanon: payments, cash on delivery, delivery zones, mobile design, WhatsApp and tracking."
 date: "2026-11-13"
 category: "Ecommerce"

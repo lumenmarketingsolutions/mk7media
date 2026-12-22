@@ -1,6 +1,6 @@
 ---
 title: "CASL rules for email, SMS and WhatsApp marketing in Canada"
-description: "Can you email, text or WhatsApp the leads from your ads in Canada? A plain guide to Canada's anti-spam law (CASL): consent, implied consent, unsubscribe and what it means for Meta lead ads."
+description: "Can you email, text or WhatsApp leads from your ads in Canada? A plain guide to CASL: consent, implied consent, unsubscribe and Meta lead ads."
 date: "2026-12-22"
 category: "Marketing"
 readMinutes: 7

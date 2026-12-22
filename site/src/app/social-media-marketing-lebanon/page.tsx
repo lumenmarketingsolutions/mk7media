@@ -11,9 +11,9 @@ import type { Part } from "@/lib/services";
 const PATH = "/social-media-marketing-lebanon";
 
 export const metadata: Metadata = {
-  title: { absolute: "Social Media Agency in Lebanon | Social Media Marketing, Beirut" },
+  title: { absolute: "Social Media Agency in Lebanon: Marketing in Beirut" },
   description:
-    "Social media agency in Beirut, Lebanon: social media management, Reels, content creation and ad creative that build your brand and bring DMs and WhatsApp orders.",
+    "Social media agency in Beirut, Lebanon: management, Reels, content creation and ad creative that build your brand and bring DMs and WhatsApp orders.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, fr: `/fr${PATH}`, "x-default": PATH } },
 };
 

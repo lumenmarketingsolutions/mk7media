@@ -7,7 +7,7 @@ const PATH = "/ar/shopify-developer-lebanon";
 const EN = "/shopify-developer-lebanon";
 
 export const metadata = arMetadata({
-  title: "مطوّر Shopify في لبنان: تصميم متجر Shopify وإعداده | MK7 Media",
+  title: "مطوّر Shopify في لبنان: تصميم متجرك وإعداده | MK7 Media",
   description:
     "مطوّر Shopify في لبنان. MK7 Media في بيروت تبني متاجر Shopify مع الدفع عند الاستلام والطلب عبر WhatsApp، بالعربية والإنجليزية.",
   path: PATH,

@@ -1,5 +1,6 @@
 ---
 title: "Meta ads learning phase: what it is and how to fix learning limited"
+seoTitle: "Meta Ads Learning Phase: How to Fix Learning Limited"
 description: "What the Meta ads learning phase is, why ad sets get stuck in learning limited, which edits reset it and how to fix it without wasting budget."
 date: "2026-12-22"
 category: "Meta Ads"

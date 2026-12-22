@@ -7,9 +7,9 @@ const PATH = "/ar/snapchat-ads-saudi-arabia";
 const EN = "/snapchat-ads-saudi-arabia";
 
 export const metadata = arMetadata({
-  title: "وكالة إعلانات Snapchat للسعودية: إعلانات Snap وTikTok للعلامات السعودية | MK7 Media",
+  title: "وكالة إعلانات Snapchat وTikTok في السعودية",
   description:
-    "إعلانات Snapchat وTikTok للعلامات السعودية، تُدار عن بُعد من بيروت: فيديوهات عمودية بالعربية، وSnap Pixel وConversions API، وTikTok Pixel وEvents API، وتقارير مبنية على الطلبات الفعلية.",
+    "إعلانات Snapchat وTikTok للعلامات في السعودية: فيديوهات عمودية بالعربية، Snap Pixel وConversions API، TikTok Events API وتقارير مبنية على الطلبات الفعلية.",
   path: PATH,
   enPath: EN,
   fr: false,

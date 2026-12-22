@@ -16,7 +16,7 @@ const WA_ADS = wa("Hi MK7, I'd like a free ads audit. I advertise on: ");
 export const metadata: Metadata = {
   title: "Free Website or Ads Audit",
   description:
-    "Get a free audit of your website or your Meta and Google ads from MK7 Media in Beirut: what is costing you sales and the first fixes to make. Request it on WhatsApp.",
+    "Get a free audit of your website or your Meta and Google ads from MK7 Media: what is costing you sales and the first fixes to make. Request it on WhatsApp.",
   alternates: { canonical: PATH },
 };
 

@@ -1,6 +1,7 @@
 ---
 title: "Roofing leads: Google ads vs Facebook ads vs Google Business Profile"
-description: "Where roofing contractors in the US get their best leads: Google Search ads, Facebook ads and Google Business Profile compared, plus offers, storm season and follow up."
+seoTitle: "Roofing Leads: Google Ads vs Facebook Ads vs GBP"
+description: "Where US roofing contractors get their best leads: Google Search ads, Facebook ads and Google Business Profile compared, plus offers and storm season."
 date: "2026-12-22"
 category: "Home Services"
 readMinutes: 7

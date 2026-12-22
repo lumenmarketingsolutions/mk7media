@@ -13,9 +13,9 @@ import type { Part } from "@/lib/services";
 const PATH = "/meta-ads-agency-australia";
 
 export const metadata: Metadata = {
-  title: { absolute: "Meta Ads Agency for Australian Brands | Facebook & Instagram Ads" },
+  title: { absolute: "Meta Ads Agency for Australian Brands: Facebook & Instagram" },
   description:
-    "Facebook and Instagram ads for brands in Sydney, Melbourne, Brisbane and across Australia, run remotely from Beirut by MK7 Media, with Conversions API tracking and sale periods planned early.",
+    "Facebook and Instagram ads for Australian brands in Sydney, Melbourne and beyond, run remotely by MK7 Media, with Conversions API and sale periods planned.",
   alternates: { canonical: PATH },
 };
 

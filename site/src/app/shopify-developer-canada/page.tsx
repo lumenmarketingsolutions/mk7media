@@ -11,9 +11,9 @@ import type { Part } from "@/lib/services";
 const PATH = "/shopify-developer-canada";
 
 export const metadata: Metadata = {
-  title: { absolute: "Shopify Developer for Canadian Stores | Toronto, Vancouver, Montreal" },
+  title: { absolute: "Shopify Developer for Canadian Stores: English & French" },
   description:
-    "Shopify stores for Canadian brands in English and French, with clear GST/HST shipping and tax setup, Canadian payment options and server-side tracking, built remotely by MK7 Media in Beirut.",
+    "Shopify stores for Canadian brands in English and French, with GST/HST tax and shipping setup, Canadian payments and server-side tracking, built by MK7 Media.",
   alternates: { canonical: PATH },
 };
 

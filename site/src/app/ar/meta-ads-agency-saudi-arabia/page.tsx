@@ -7,9 +7,9 @@ const PATH = "/ar/meta-ads-agency-saudi-arabia";
 const EN = "/meta-ads-agency-saudi-arabia";
 
 export const metadata = arMetadata({
-  title: "وكالة إعلانات Meta للعلامات السعودية: فيسبوك وانستغرام في المملكة | MK7 Media",
+  title: "وكالة إعلانات Meta في السعودية | MK7 Media",
   description:
-    "إعلانات Facebook وInstagram للعلامات التي تبيع في السعودية، تُدار عن بُعد من بيروت: محتوى عربي وإنجليزي، وConversions API، وتتبّع مبيعات WhatsApp، وتتبّع الدفع عند الاستلام والشراء الآن والدفع لاحقاً عبر Tabby وTamara.",
+    "إعلانات Facebook وInstagram للعلامات في السعودية: محتوى عربي وإنجليزي، Conversions API، تتبّع مبيعات WhatsApp والدفع عند الاستلام وTabby وTamara.",
   path: PATH,
   enPath: EN,
   fr: false,

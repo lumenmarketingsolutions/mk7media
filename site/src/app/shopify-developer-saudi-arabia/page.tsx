@@ -14,7 +14,7 @@ const PATH = "/shopify-developer-saudi-arabia";
 export const metadata: Metadata = {
   title: { absolute: "Shopify Developer for Saudi Arabia: KSA Store Setup" },
   description:
-    "Shopify stores built to sell in Saudi Arabia: Arabic RTL design, cash on delivery, WhatsApp ordering, Mada, Tabby and Tamara, and tracking for Meta, Snapchat and TikTok ads.",
+    "Shopify stores built to sell in Saudi Arabia: Arabic RTL design, cash on delivery, WhatsApp ordering, Mada, Tabby, Tamara and ad tracking for Meta and Snapchat.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
 };
 

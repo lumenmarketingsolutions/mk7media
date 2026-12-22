@@ -1,6 +1,7 @@
 ---
 title: "HVAC marketing: how heating and cooling companies get more calls"
-description: "An HVAC marketing guide for US heating and cooling companies: Google ads for emergency calls, Facebook ads for tune-ups, Google Business Profile, reviews and maintenance plans."
+seoTitle: "HVAC Marketing: How HVAC Companies Get More Calls"
+description: "An HVAC marketing guide for US heating and cooling companies: Google ads for emergency calls, Facebook ads for tune-ups, Google Business Profile and reviews."
 date: "2026-12-22"
 category: "Home Services"
 readMinutes: 7

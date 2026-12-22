@@ -1,5 +1,6 @@
 ---
 title: "How to Choose a Marketing Agency in Beirut: 8 Questions to Ask"
+seoTitle: "Choosing a Marketing Agency in Beirut: 8 Questions"
 description: "The questions to ask a Beirut marketing agency before you sign, what good answers sound like, and the red flags that should make you walk away."
 date: "2026-11-13"
 category: "Strategy"

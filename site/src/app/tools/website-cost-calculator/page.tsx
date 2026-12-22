@@ -9,7 +9,7 @@ const DESC =
   "Free website cost calculator: pick a landing page, business site or Shopify store and your features to get a scope summary for an accurate quote.";
 
 export const metadata: Metadata = {
-  title: "Website Cost Calculator: Plan Your Site Scope (Free)",
+  title: "Website Cost Calculator: Plan Your Scope (Free)",
   description: DESC,
   alternates: { canonical: PATH },
   openGraph: { title: "Website Cost Calculator", description: DESC, url: PATH, images: ["/static/og-image.png"] },

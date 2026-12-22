@@ -13,9 +13,9 @@ import type { Part } from "@/lib/services";
 const PATH = "/meta-ads-real-estate-dubai";
 
 export const metadata: Metadata = {
-  title: { absolute: "Meta Ads for Dubai Real Estate: Off-Plan & Investor Leads | MK7" },
+  title: { absolute: "Meta Ads for Dubai Real Estate: Off-Plan & Investor Leads" },
   description:
-    "Facebook and Instagram ads for Dubai brokerages, agents and developers: off-plan launches, international investor leads to WhatsApp, EN/AR/RU creative and landing pages.",
+    "Facebook and Instagram ads for Dubai brokerages and developers: off-plan launches, investor leads to WhatsApp, EN/AR/RU creative and landing pages.",
   alternates: { canonical: PATH },
 };
 

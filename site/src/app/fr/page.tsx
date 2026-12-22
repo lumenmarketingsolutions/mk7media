@@ -1,3 +1,4 @@
+import { crumbs } from "@/components/site/json-ld";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { SITE } from "@/lib/site";
 import { FrShell } from "./_components/fr-shell";
@@ -79,6 +80,7 @@ const FAQ_FR = [
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
+    crumbs([["MK7 Media en français", "/fr"]]),
     {
       "@type": "MarketingAgency",
       "@id": `${SITE.url}/#org`,

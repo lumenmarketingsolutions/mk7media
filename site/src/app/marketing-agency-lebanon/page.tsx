@@ -1,3 +1,4 @@
+import { crumbs } from "@/components/site/json-ld";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Shell } from "@/components/site/shell";
@@ -102,6 +103,7 @@ const FAQ_LB = [
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
+    crumbs([["Marketing agency in Lebanon", "/marketing-agency-lebanon"]]),
     {
       "@type": "MarketingAgency",
       "@id": `${SITE.url}/#org`,

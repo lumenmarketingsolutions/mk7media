@@ -1,6 +1,7 @@
 ---
 title: "Salla vs Zid vs Shopify: which store platform fits a Saudi brand?"
-description: "An honest comparison of Salla, Zid and Shopify for online stores in Saudi Arabia: Arabic support, Mada, Apple Pay, Tabby and Tamara, shipping, apps and moving between them."
+seoTitle: "Salla vs Zid vs Shopify for a Saudi Brand"
+description: "An honest comparison of Salla, Zid and Shopify for Saudi online stores: Arabic support, Mada, Apple Pay, Tabby and Tamara, shipping, apps and migration."
 date: "2026-12-22"
 category: "Ecommerce"
 readMinutes: 8

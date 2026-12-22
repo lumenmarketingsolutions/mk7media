@@ -13,7 +13,7 @@ const PATH = "/google-ads-agency-lebanon";
 export const metadata: Metadata = {
   title: { absolute: "Google Ads Agency in Lebanon | PPC Management in Beirut" },
   description:
-    "Google Ads agency in Beirut, Lebanon: Search, Shopping, Performance Max and YouTube campaigns, with conversion tracking set up first so every dollar is judged on sales.",
+    "Google Ads agency in Beirut, Lebanon: Search, Shopping, Performance Max and YouTube, with conversion tracking set up first so every dollar is judged on sales.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, fr: `/fr${PATH}`, "x-default": PATH } },
 };
 

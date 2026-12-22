@@ -12,9 +12,9 @@ import type { Part } from "@/lib/services";
 const PATH = "/meta-ads-agency-qatar";
 
 export const metadata: Metadata = {
-  title: { absolute: "Meta Ads Agency for Qatar Brands | Doha Facebook & Instagram Ads" },
+  title: { absolute: "Meta Ads Agency for Qatar: Facebook & Instagram Ads, Doha" },
   description:
-    "Facebook and Instagram ads for brands in Doha, Lusail and across Qatar, run remotely from Beirut by MK7 Media, in Arabic and English, with Conversions API and WhatsApp sales tracking.",
+    "Facebook and Instagram ads for Qatar brands, sized for a small market: audience sizing, Arabic and English creative and WhatsApp sales tracking.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
 };
 
@@ -23,7 +23,7 @@ const EYEBROW = "Meta ads · Qatar, run from Beirut";
 const LEDE =
   "Facebook and Instagram ads for brands in Doha, Lusail and the rest of Qatar, planned and managed remotely by our Meta certified team in Beirut, in Arabic and English, and measured by the sales they bring in.";
 const PRICING =
-  "The cost of Meta ads in Qatar has two parts: the budget you pay to Meta for the ads themselves, and the work needed to run them well. Our side depends on how many products or services you advertise, how much Arabic and English creative you need each month, which audiences you target and how your tracking is set up today. We do not publish one price for everyone. On a free strategy call we look at your goal and your numbers, suggest a realistic starting budget and give you a clear quote for our work before anything starts.";
+  "Qatar ad budgets behave differently from those in bigger markets. With roughly three million people, most of them in and around Doha, an audience runs out faster, so the budget that makes sense is usually the one your audience can absorb before frequency climbs, not the biggest one you can afford. Our fee depends on how many products or services you advertise, how many languages your creative needs and how often it has to be refreshed to stay fresh in a small market. We do not publish one price for everyone. On a free strategy call we size your audience, suggest a starting budget it can carry and quote our work before anything starts.";
 const H = {
   h1: ["Meta ads agency", { t: "for Qatar brands.", accent: true }],
   intro: ["Meta ads in Qatar,", "run from Beirut."],
@@ -43,70 +43,66 @@ const INTRO = [
 
 const GET = [
   {
-    n: "Campaigns built around one goal",
-    l: "Sales, leads or WhatsApp conversations. Each campaign has a single job, the right objective in Ads Manager, and a budget that matches it.",
+    n: "Audience sizing before budget",
+    l: "We estimate how many people in Qatar can realistically buy from you, then set a budget that audience can carry, instead of pushing spend into the same few thousand people.",
   },
   {
-    n: "Pixel and Conversions API",
-    l: "Tracking checked and fixed before we spend. Purchases and leads are sent back to Meta from your server too, so results that browsers and phones block are still counted.",
+    n: "Creative for a mixed audience",
+    l: "Arabic for Qatari and Arab buyers, English for the wider resident market, and a separate version when your customers are mostly from one community. Each language is tested, not just translated.",
   },
   {
-    n: "WhatsApp sales tracking",
-    l: "MK7 runs its own Meta approved app that tells your pixel when a WhatsApp chat turns into an order, so the ads look for buyers and not just people who like to chat.",
+    n: "Frequency and creative refresh",
+    l: "In a small market, the same ad wears out quickly. We track frequency weekly and plan new hooks, formats and offers before results drop, not after.",
   },
   {
-    n: "Arabic and English creative",
-    l: "Ad copy, hooks and video scripts written in both languages and tested against each other, so you learn which version your Qatar buyers respond to.",
+    n: "Calendar built around Qatar",
+    l: "Ramadan and Eid, Qatar National Day on 18 December, summer travel when many residents leave, and the Friday and Saturday weekend all change when people buy. Budgets move with them.",
   },
   {
-    n: "Careful targeting for a small market",
-    l: "Doha or the whole country, plus website visitors, past buyers, Instagram engagers and lookalikes of your best customers, with frequency watched so the same people are not worn out.",
+    n: "Orders that close on WhatsApp",
+    l: "Many Doha buyers ask a question on WhatsApp or Instagram before they pay. Our Meta approved app reports those chat orders back to Meta, so the ads learn from real sales.",
   },
   {
-    n: "Weekly reports in plain words",
-    l: "Spend, cost per result, sales and what we are changing next, written for a business owner and sent where you prefer, by email or WhatsApp.",
+    n: "Tracking you can trust",
+    l: "Pixel and Conversions API checked before launch, so purchases and leads still count when browsers and phones block tracking. Reports in plain words, weekly.",
   },
 ];
 
 const STEPS = [
-  { n: "Strategy call", l: "A video call about your offer, your margins, your customers in Qatar and what a good result looks like for you." },
-  { n: "Tracking first", l: "Pixel, Conversions API, events and WhatsApp tracking checked in your accounts before any budget goes out." },
-  { n: "Launch", l: "Campaigns, audiences and Arabic and English creative set up around one clear objective, in your own ad account." },
-  { n: "Improve every week", l: "Budget moves to what sells, new creative goes in, and you get a weekly report and a call when you need one." },
+  { n: "Size the market", l: "A call about your offer and customers, then an honest estimate of how big your buying audience in Qatar really is." },
+  { n: "Fix tracking", l: "Pixel, Conversions API and WhatsApp order tracking set up in your own accounts before any money is spent." },
+  { n: "Launch small, in both languages", l: "A tight first campaign with Arabic and English creative, so we learn which audience and message sells." },
+  { n: "Refresh before it tires", l: "Weekly checks on frequency and cost per sale, new creative on a schedule, and budget moved around Qatar's calendar." },
 ];
 
 const FAQ = [
   {
-    q: "How much do Meta ads cost in Qatar?",
-    a: "There is no single price. Your ad budget depends on your goal, your product, how competitive your category is and how fast you want to grow, and our management fee depends on the scope of work. Book a free strategy call and we will recommend a realistic starting budget and quote our part honestly.",
-  },
-  {
-    q: "Can a Lebanese agency run ads for a Doha business?",
-    a: "Yes. Meta ads are managed online, so the agency does not need to be in the same city as you. You add us as a partner to your Business Manager, the ads run from your own ad account and you keep full ownership of the account, the pixel and the data.",
-  },
-  {
-    q: "Do you have an office in Doha?",
-    a: "No. Our team is in Beirut and works remotely with brands in Qatar. We meet on video calls, talk on WhatsApp and share live reports. Doha and Beirut are at most one hour apart, so our hours overlap with yours.",
-  },
-  {
-    q: "Should ads in Qatar be in Arabic or English?",
-    a: "Often both. It depends on who buys from you. Some brands sell mostly to Arabic speakers, others mostly to English speaking residents, and many to a mix. We write ads in both languages and let the results show which version works for each audience.",
+    q: "How much should I spend on Meta ads in Qatar?",
+    a: "Start with what your audience can absorb. Qatar is small, so a budget that would be modest in a big country can show the same people your ad many times a week here. We size your audience first, then suggest a starting budget and raise it only while cost per sale holds. Our own fee is quoted after a free call.",
   },
   {
     q: "Qatar is a small market. Will my ads keep reaching the same people?",
     a: "They can, if nobody watches it. We keep an eye on frequency every week, refresh creative before it wears out and use separate audiences for new people, website visitors and past buyers, so your budget keeps reaching people who have not tuned out yet.",
   },
   {
+    q: "Should ads in Qatar be in Arabic or English?",
+    a: "It depends on who buys from you. Qatari nationals are a minority of residents, and many of your customers may be Arab, South Asian, Filipino or Western residents who read English. Luxury and government facing brands often need strong Arabic; many retail and service brands sell mostly in English. We test both and let sales decide.",
+  },
+  {
+    q: "When are the busiest times to advertise in Qatar?",
+    a: "Ramadan and the run up to Eid, Qatar National Day on 18 December, back to school and the cooler months from October to April are usually the strongest. Summer is often quieter because many residents travel. We plan creative and budget around your own sales history, not just the calendar.",
+  },
+  {
+    q: "Do you have an office in Doha?",
+    a: "No. Our team is in Beirut and works remotely with brands in Qatar. We meet on video calls, talk on WhatsApp and share live reports. Doha is at most one hour ahead of Beirut, so our working hours overlap with yours.",
+  },
+  {
     q: "Can Meta ads send Qatar customers straight to WhatsApp?",
-    a: "Yes. Click to WhatsApp ads open a chat with your business. With our approved app, the chats that turn into sales are reported back to Meta, so the campaign learns to find buyers and not only people who message.",
+    a: "Yes, and for many Doha businesses it is the best first step, because customers want to ask about delivery, sizes or availability before they pay. With our approved app, the chats that turn into orders are reported back to Meta, so the campaign learns to find buyers.",
   },
   {
     q: "Who owns the ad account and the data?",
     a: "You do. We work inside your Meta Business Manager as a partner. If we ever stop working together, the account, the pixel, the audiences and the history stay with you.",
-  },
-  {
-    q: "Do you also build the website or store the ads send people to?",
-    a: "Yes. MK7 builds websites and Shopify stores too, so the ad, the landing page and the tracking are planned together. That matters because a slow page or broken tracking wastes ad budget no matter how good the ads are.",
   },
 ];
 

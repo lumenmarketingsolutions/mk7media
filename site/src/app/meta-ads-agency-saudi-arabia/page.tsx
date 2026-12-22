@@ -12,9 +12,9 @@ import type { Part } from "@/lib/services";
 const PATH = "/meta-ads-agency-saudi-arabia";
 
 export const metadata: Metadata = {
-  title: { absolute: "Meta Ads Agency for Saudi Brands: Facebook and Instagram Ads in KSA" },
+  title: { absolute: "Meta Ads Agency for Saudi Brands: Facebook & Instagram, KSA" },
   description:
-    "Facebook and Instagram ads for Saudi brands, run remotely from Beirut: Arabic and English creative, Conversions API, WhatsApp sales tracking, and cash on delivery and Tabby or Tamara checkout tracking.",
+    "Facebook and Instagram ads for Saudi brands: Arabic and English creative, Conversions API, WhatsApp sales tracking, and COD, Tabby and Tamara tracking.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
 };
 

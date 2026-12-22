@@ -1,6 +1,6 @@
 ---
 title: "Shopify vs Wix vs WooCommerce for Lebanese businesses"
-description: "Shopify, Wix or WooCommerce for an online store in Lebanon? A plain comparison of cash on delivery, Arabic, ease, upkeep, apps and growth, with when to pick each."
+description: "Shopify, Wix or WooCommerce for an online store in Lebanon? A plain comparison of cash on delivery, Arabic, upkeep, apps and growth."
 date: "2026-12-20"
 category: "Ecommerce"
 readMinutes: 7

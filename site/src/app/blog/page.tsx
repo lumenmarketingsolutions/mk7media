@@ -6,7 +6,7 @@ import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { getPosts } from "@/lib/blog";
 
 export const metadata: Metadata = {
-  title: "Blog: Meta Ads, WhatsApp, Shopify and Growth Guides",
+  title: "Blog: Meta Ads, WhatsApp and Shopify Guides",
   description:
     "Practical guides from MK7 Media on Meta ads, Google ads, WhatsApp sales tracking, Shopify and websites, written for businesses in Lebanon and the Gulf.",
   alternates: { canonical: "/blog" },

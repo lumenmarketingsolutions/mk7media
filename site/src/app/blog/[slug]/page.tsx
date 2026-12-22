@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const p = getPost(slug);
   if (!p) return {};
   return {
-    title: seoTitle(p.title),
+    title: seoTitle(p.seoTitle ?? p.title),
     description: p.description,
     alternates: { canonical: `/blog/${p.slug}` },
     openGraph: { type: "article", title: p.title, description: p.description, url: `/blog/${p.slug}`, images: ["/static/og-image.png"] },

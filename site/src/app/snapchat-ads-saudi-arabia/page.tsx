@@ -13,9 +13,9 @@ import type { Part } from "@/lib/services";
 const PATH = "/snapchat-ads-saudi-arabia";
 
 export const metadata: Metadata = {
-  title: { absolute: "Snapchat Ads Agency for Saudi Arabia: Snap and TikTok Ads for KSA Brands" },
+  title: { absolute: "Snapchat & TikTok Ads Agency for Saudi Arabia" },
   description:
-    "Snapchat and TikTok ads for Saudi brands, run remotely from Beirut: vertical video creative in Arabic, Snap Pixel and Conversions API, TikTok Pixel and Events API, and reporting on real orders.",
+    "Snapchat and TikTok ads for Saudi brands: vertical video in Arabic, Snap Pixel and Conversions API, TikTok Events API and reporting on real orders.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
 };
 

@@ -14,7 +14,7 @@ const PATH = "/industries/home-services-usa";
 export const metadata: Metadata = {
   title: { absolute: "Home Service Marketing Agency (US): Ads, Leads and Google" },
   description:
-    "Marketing for US home service businesses: Facebook and Google ads that bring booked jobs, Google Business Profile, reviews, fast lead follow-up and websites that get calls.",
+    "Marketing for US home service businesses: Facebook and Google ads that bring booked jobs, Google Business Profile, fast follow-up and websites that get calls.",
   alternates: { canonical: PATH },
 };
 

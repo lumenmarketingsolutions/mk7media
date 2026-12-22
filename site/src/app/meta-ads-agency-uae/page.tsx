@@ -14,7 +14,7 @@ const PATH = "/meta-ads-agency-uae";
 export const metadata: Metadata = {
   title: { absolute: "Meta Ads Agency for UAE Brands | Dubai & Abu Dhabi" },
   description:
-    "Facebook and Instagram ads for brands in Dubai, Abu Dhabi and the rest of the UAE, run remotely from Beirut by MK7 Media, with Conversions API and WhatsApp sales tracking.",
+    "Facebook and Instagram ads for brands in Dubai, Abu Dhabi and across the UAE, run remotely by MK7 Media, with Conversions API and WhatsApp sales tracking.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
 };
 

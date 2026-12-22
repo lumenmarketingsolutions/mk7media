@@ -11,7 +11,7 @@ import type { Part } from "@/lib/services";
 const PATH = "/white-label";
 
 export const metadata: Metadata = {
-  title: "White Label Web Development and Meta Ads for Agencies",
+  title: "White Label Websites and Meta Ads for Agencies",
   description:
     "White label Shopify and website builds and Meta and Google ads management for agencies, delivered under your brand by MK7 Media in Beirut, Lebanon.",
   alternates: { canonical: PATH },

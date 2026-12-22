@@ -1,5 +1,6 @@
 ---
 title: "How to choose a Meta ads agency in Lebanon: a practical checklist"
+seoTitle: "How to Choose a Meta Ads Agency in Lebanon: Checklist"
 description: "A checklist for choosing a Meta ads agency in Lebanon: tracking, WhatsApp sales, creative testing, reporting, account ownership, contracts and red flags."
 date: "2026-12-02"
 category: "Paid Ads"

@@ -8,6 +8,7 @@ const DIR = path.join(process.cwd(), "content", "blog");
 export type Post = {
   slug: string;
   title: string;
+  seoTitle?: string;
   description: string;
   date: string;
   category: string;
