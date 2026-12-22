@@ -41,7 +41,19 @@
 - Meta ads agency for Qatar brands (Doha, Lusail): https://mk7media.com/meta-ads-agency-qatar (Arabic: https://mk7media.com/ar/meta-ads-agency-qatar)
 - Meta ads agency for Australian brands (Sydney, Melbourne, Brisbane): https://mk7media.com/meta-ads-agency-australia
 - Meta ads for Dubai real estate (brokerages, agents, developers; off-plan launches; UK/Europe/Russian-speaking/India/GCC investor targeting; leads to WhatsApp; EN/AR/RU; Trakheesi permit details in ads): https://mk7media.com/meta-ads-real-estate-dubai
+- Website design in Dubai (English and Arabic business websites): https://mk7media.com/website-design-dubai
+- SEO agency in Dubai (Google, Google Maps, AI search, English and Arabic): https://mk7media.com/seo-agency-dubai
+- Social media marketing in Dubai (Instagram, TikTok, content and ads): https://mk7media.com/social-media-marketing-dubai
+- Google Ads agency in Dubai (search, Maps, Performance Max, call tracking): https://mk7media.com/google-ads-agency-dubai
+- Ecommerce and Shopify stores in Dubai (Tabby, Tamara, Apple Pay, cash on delivery): https://mk7media.com/ecommerce-website-dubai
+- WhatsApp marketing and automation in Dubai (Business Platform, chatbots, broadcasts, sales tracking): https://mk7media.com/whatsapp-marketing-dubai
 - Shopify developer for Saudi Arabia stores (Arabic RTL, cash on delivery, Mada, Tabby, Tamara): https://mk7media.com/shopify-developer-saudi-arabia (Arabic: https://mk7media.com/ar/shopify-developer-saudi-arabia)
+
+## Canada pages (run remotely from Beirut; no office in Canada; English and French campaigns)
+- Meta ads agency for Canadian brands (Toronto, Vancouver, Montreal; English and French; CASL-compliant lead follow up; Quebec French rules): https://mk7media.com/meta-ads-agency-canada
+- Shopify developer for Canadian stores (English/French storefronts, GST/HST setup, Shopify Payments, shipping by province): https://mk7media.com/shopify-developer-canada
+- Guide: Quebec French language rules for online ads (Bill 96): https://mk7media.com/blog/quebec-french-language-rules-for-online-ads
+- Guide: CASL rules for email, SMS and WhatsApp marketing in Canada: https://mk7media.com/blog/casl-rules-for-email-sms-whatsapp-marketing
 
 ## Lebanon areas
 - Digital Marketing Agency in Beirut: https://mk7media.com/marketing-agency-lebanon/beirut
@@ -354,6 +366,84 @@ Not at first. Even missed call text back and an instant reply to form leads make
 
 MK7 Media sets up ads, instant replies and follow up for [home service businesses in the US](/industries/home-services-usa), so every lead gets an answer within minutes. [Book a free strategy call](/contact) and we will look at how your leads are handled today.
 
+### Quebec French language rules for online ads: what Bill 96 means for your campaigns
+URL: https://mk7media.com/blog/quebec-french-language-rules-for-online-ads · Published 2026-12-22 · By Marykate Ghazarian, founder of MK7 Media
+
+If you sell to Canadians, sooner or later you run ads in Quebec. Quebec is home to about a fifth of Canada's population, and most of its residents speak French at home. It also has the strictest language rules for business in North America.
+
+This guide explains, in plain words, what those rules mean for online ads, landing pages and Shopify stores. It is general information to help you plan, not legal advice. Language rules changed with Bill 96 and some details depend on your situation, so check your own case with a Quebec lawyer.
+
+## What law decides the language of ads in Quebec?
+
+The **Charter of the French Language**, often called Bill 101, makes French the official language of Quebec and sets rules for commerce, including advertising. In 2022 Quebec passed **Bill 96**, which strengthened the Charter. Some of its changes came into force right away and others were phased in, with signage rules tightening on 1 June 2025.
+
+The Office québécois de la langue française (OQLF) enforces the Charter and publishes guides for businesses.
+
+## Do Facebook and Instagram ads aimed at Quebec need to be in French?
+
+In general, yes. The Charter requires commercial advertising to be in French. Advertising can also appear in another language, but the French version must be at least as available and as prominent.
+
+For digital campaigns this usually means:
+
+- If you target Quebec with an English ad, you should also run a French version, with equal or greater reach.
+- Ads targeting the whole of Canada will reach Quebec too. The safest approach is a separate French campaign or ad set for Quebec.
+- The language of the ad should match the language of the page it sends people to.
+
+There are exceptions, for example for some cultural and educational products and for some media in other languages, but most product and service ads are not covered by them.
+
+## Does my website or Shopify store need a French version?
+
+If you sell to people in Quebec, the Charter generally expects the commercial information they see, including your website, product descriptions, checkout, terms and customer service messages, to be available in French. A business based in Quebec has stricter obligations than one selling into Quebec from elsewhere, but both should plan for French.
+
+In practice:
+
+- Use Shopify Markets or a translation app to give your store a full French version, not a machine-translated copy nobody has reviewed.
+- Send Quebec ad traffic to the French version of each page.
+- Translate the details people check before buying: shipping, returns, sizes and warranties.
+
+## Are trademarks and brand names allowed in English?
+
+Your brand name and a registered trademark can usually stay in its original language. Bill 96 narrowed this for public signage visible from outside a building: since June 2025, where a trademark in another language appears, French must be markedly predominant on that sign. For online ads, keep the brand name as it is and write the rest of the message in French.
+
+## What about the slogan, hooks and captions?
+
+Write them in French for Quebec, not as a word-for-word translation of your English copy. Quebec French differs from French in France in vocabulary and tone. A hook that sounds natural in Paris can sound stiff in Montreal. We recommend a native Quebec reviewer for the final wording of every French ad.
+
+## How should I structure a bilingual Canadian campaign?
+
+A setup that works for most brands:
+
+1. **Split by language, not just by province.** Create one campaign or ad set for English speakers and one for French speakers. In Meta Ads Manager you can target by language as well as by location.
+2. **Give Quebec its own budget.** Quebec audiences often cost differently from Ontario or British Columbia. Separate budgets let you see that.
+3. **Match ad and page language.** French ad, French landing page, French checkout.
+4. **Track both versions the same way.** Use the same pixel events and Conversions API setup, so you can compare results.
+
+If you run Click to WhatsApp or lead form ads, translate the welcome message and the form too. And before you email or text those leads, check Canada's anti-spam law, explained in our guide to [CASL rules for email, SMS and WhatsApp marketing](/blog/casl-rules-for-email-sms-whatsapp-marketing).
+
+## What happens if ads are only in English?
+
+The OQLF usually starts with a complaint and a request to fix the problem. If a business does not comply, fines can follow, and Bill 96 increased them. Apart from the legal risk, English-only ads simply perform worse with French-speaking buyers, so a French version is usually worth it on results alone.
+
+## Frequently asked questions
+
+### Do my Meta ads need to be in French for Quebec?
+
+In general, yes. Commercial advertising aimed at Quebec must be available in French, and another language may not be more prominent. Run a separate French version for Quebec audiences.
+
+### Can my brand name stay in English?
+
+Usually yes. A brand name or registered trademark can stay in its original language, but the rest of the ad should be in French. Stricter rules apply to outdoor signs.
+
+### Does a store outside Quebec need a French website?
+
+If you sell to people in Quebec, plan for a French version of the pages they use to buy. Check the details of your case with a Quebec lawyer.
+
+### Is machine translation enough?
+
+It is a starting point, not a finished ad. Have a native Quebec speaker review the final French, because tone and vocabulary differ from European French.
+
+We run English and French Meta and Google campaigns for Canadian brands remotely from Beirut. See [Meta ads for Canadian brands](/meta-ads-agency-canada) or [Shopify stores for Canada](/shopify-developer-canada).
+
 ### Meta ads learning phase: what it is and how to fix learning limited
 URL: https://mk7media.com/blog/meta-ads-learning-phase · Published 2026-12-22 · By Marykate Ghazarian, founder of MK7 Media
 
@@ -649,6 +739,102 @@ Do not stop at cost per conversation. Track each chat through to a sale, report 
 ## Want help with this?
 
 If you want click to WhatsApp ads set up properly, with quick replies, automation and sales tracking that shows what the ads really earn, our [paid ads team](/services/paid-ads) can build and run it. [Book a free strategy call](/contact) or message us on WhatsApp, and we will tell you honestly whether this format fits your business.
+
+### CASL rules for email, SMS and WhatsApp marketing in Canada
+URL: https://mk7media.com/blog/casl-rules-for-email-sms-whatsapp-marketing · Published 2026-12-22 · By Marykate Ghazarian, founder of MK7 Media
+
+Your ads bring in leads: form fills, Instagram DMs, WhatsApp chats. The next step is to follow up by email, text or message. In Canada, that step is covered by one of the strictest anti-spam laws in the world, usually called **CASL**.
+
+This guide explains what CASL means for businesses that advertise to Canadians, including businesses based outside Canada. It is general information to help you plan, not legal advice. Check your own setup with a Canadian lawyer.
+
+## What is CASL?
+
+CASL is Canada's Anti-Spam Legislation, in force since 1 July 2014. It covers **commercial electronic messages**, meaning any electronic message that encourages someone to buy, sell or take part in something commercial. That includes:
+
+- Emails
+- Text messages (SMS)
+- Direct messages on social networks and messaging apps, including WhatsApp, Instagram and Facebook Messenger
+
+CASL applies when a message is sent to or accessed from a computer or phone in Canada. A business in the US, the Gulf or Lebanon that markets to Canadians has to follow it too.
+
+The Canadian Radio-television and Telecommunications Commission (CRTC) enforces CASL. Penalties can reach $1 million per violation for individuals and $10 million per violation for businesses.
+
+## What does CASL require?
+
+Three things, for every commercial message:
+
+1. **Consent.** You need the person's consent before you send the message.
+2. **Identification.** The message must say who is sending it and give contact details: a mailing address and a phone number, email or web address.
+3. **Unsubscribe.** The message must include a simple way to stop receiving messages, and you must act on an unsubscribe request within 10 business days.
+
+## Express and implied consent: what is the difference?
+
+**Express consent** is a clear yes. The person actively agreed to receive your messages, for example by ticking an unticked box that says what you will send them. Express consent does not expire until the person withdraws it. You must keep a record of when and how you got it.
+
+**Implied consent** comes from an existing relationship and lasts for a limited time. The main cases are:
+
+- The person **bought from you** or had a contract with you in the last **2 years**.
+- The person **asked you about** a product or service in the last **6 months**.
+- The person published their address publicly or gave it to you, and your message is relevant to their role or business.
+
+A pre-ticked box is not express consent. Neither is a line saying "by submitting this form you agree to receive marketing" with no separate choice.
+
+## Can I email or text the leads from my Meta lead ads?
+
+Yes, if you set it up properly.
+
+A person who fills in your lead form asking about your product has made an inquiry, which gives you implied consent for 6 months. You can reply about what they asked for. To keep marketing to them after that, you need express consent.
+
+The cleanest approach:
+
+- Add a **custom, unticked consent question** to your Meta lead form, such as "Send me offers and news by email and text".
+- Store the answer with the lead, together with the date and the form name.
+- Send marketing only to people who said yes. Reply to everyone else only about their request.
+- Put your business name, contact details and an unsubscribe option in every follow-up.
+
+## What about WhatsApp and Instagram DMs from my ads?
+
+When someone messages you from a Click to WhatsApp or Instagram ad, they have started a conversation about your product, so you can answer them. Sending later promotions, broadcasts or "new collection" messages to the same number is commercial messaging, and that needs consent the same way.
+
+WhatsApp has its own rules on top of CASL: businesses must get opt-in before sending marketing templates, and must honour opt-outs. If you set up an opt-in step in the chat, for example "Would you like to receive our offers on WhatsApp?", it serves both purposes.
+
+## Which messages are not covered?
+
+Some messages are exempt from the consent rule, although identification and unsubscribe rules can still apply. Examples include:
+
+- A reply to a request, inquiry or complaint, sent in response to that request
+- Transactional messages such as order confirmations, receipts, shipping updates and warranty information
+- Messages between people with a personal or family relationship
+
+An order confirmation that also pushes a big promotion can turn back into a commercial message, so keep transactional messages focused.
+
+## A simple CASL checklist for advertisers
+
+- Every lead form and checkout has an **unticked** marketing consent box.
+- You store **consent records**: who, when, how and what they agreed to.
+- You track **implied consent expiry**: 2 years after a purchase, 6 months after an inquiry.
+- Every marketing message names your business, gives contact details and has an **unsubscribe link or keyword**.
+- Unsubscribes are processed within **10 business days**, across email, SMS and WhatsApp.
+
+## Frequently asked questions
+
+### Does CASL apply to businesses outside Canada?
+
+Yes. CASL applies to commercial messages sent to people in Canada, wherever the sender is based.
+
+### Can I add my Meta lead form leads to my email newsletter?
+
+Only with express consent. A lead form inquiry gives implied consent for 6 months to follow up about that inquiry. Add an unticked consent question to the form if you want to send ongoing marketing.
+
+### Is a WhatsApp message covered by CASL?
+
+Yes. CASL covers commercial messages on messaging apps and social networks as well as email and SMS.
+
+### How long does implied consent last?
+
+Two years from a purchase or contract, and six months from an inquiry.
+
+We run Meta lead and Click to WhatsApp campaigns for Canadian brands, with consent built into the forms and follow up. See [Meta ads for Canadian brands](/meta-ads-agency-canada), and if you also target Quebec, read our guide to [Quebec French language rules for online ads](/blog/quebec-french-language-rules-for-online-ads).
 
 ### Cash on delivery ecommerce: how to run ads that make real profit
 URL: https://mk7media.com/blog/cash-on-delivery-ecommerce-ads · Published 2026-12-22 · By Marykate Ghazarian, founder of MK7 Media
