@@ -33,6 +33,7 @@ export type FrLandingData = {
   faq: { q: string; a: string }[];
   svc: { name: string; type: string; description: string; crumb: string };
   links: FrLink[];
+  area?: string; // schema areaServed country, default Lebanon
 };
 
 /* Title is absolute so the whole tag stays under 60 characters. */
@@ -41,23 +42,27 @@ export function frMetadata({
   description,
   path,
   enPath,
+  noAr = false,
+  locale = "fr_LB",
 }: {
   title: string;
   description: string;
   path: string;
   enPath: string;
+  noAr?: boolean; // page has no Arabic version (e.g. Canada)
+  locale?: string;
 }): Metadata {
   return {
     title: { absolute: title },
     description,
     alternates: {
       canonical: path,
-      languages: { en: enPath, ar: path.replace(/^\/fr/, "/ar"), fr: path, "x-default": enPath },
+      languages: noAr ? { en: enPath, fr: path, "x-default": enPath } : { en: enPath, ar: path.replace(/^\/fr/, "/ar"), fr: path, "x-default": enPath },
     },
     openGraph: {
       type: "website",
       siteName: SITE.name,
-      locale: "fr_LB",
+      locale,
       title,
       description,
       url: path,
@@ -141,7 +146,7 @@ export function FrLanding({ d }: { d: FrLandingData }) {
         url,
         inLanguage: "fr",
         provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
-        areaServed: { "@type": "Country", name: "Lebanon" },
+        areaServed: { "@type": "Country", name: d.area ?? "Lebanon" },
       },
       {
         "@type": "FAQPage",

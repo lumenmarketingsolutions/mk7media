@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   title: { absolute: "Meta Ads Agency for Canadian Brands | Toronto, Vancouver, Montreal" },
   description:
     "Facebook and Instagram ads for Canadian brands in English and French, run remotely from Beirut by MK7 Media, with Conversions API tracking and Quebec, CASL and privacy rules built in.",
-  alternates: { canonical: PATH },
+  alternates: { canonical: PATH, languages: { en: PATH, fr: `/fr${PATH}`, "x-default": PATH } },
 };
 
 const UPDATED = "22 December 2026";

@@ -68,6 +68,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // French versions of the Lebanon pages
     { url: `${BASE}/fr`, lastModified: at("/fr"), priority: 0.8 },
     ...[...LANDING, ...LANDING_EN, "/email-sms-marketing-lebanon"].map((p) => ({ url: `${BASE}/fr${p}`, lastModified: at(`/fr${p}`), priority: 0.8 })),
+    { url: `${BASE}/fr/meta-ads-agency-canada`, lastModified: at("/fr/meta-ads-agency-canada"), priority: 0.8 },
     // Country pages (English, Arabic for the Gulf, Greek for Cyprus)
     ...(["en", "ar", "el"] as Locale[]).flatMap((l) =>
       COUNTRIES[l].map((c) => ({

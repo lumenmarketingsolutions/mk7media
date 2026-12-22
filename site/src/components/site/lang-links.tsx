@@ -20,8 +20,19 @@ const TRANSLATED = [
 /* Gulf pages: Arabic version only, no French. */
 const AR_ONLY = ["/meta-ads-agency-uae", "/shopify-developer-saudi-arabia", "/meta-ads-agency-qatar", "/meta-ads-agency-saudi-arabia", "/snapchat-ads-saudi-arabia"];
 
+/* Pages with a French version only (Canada). */
+const FR_ONLY = ["/meta-ads-agency-canada"];
+
 export function LangLinks() {
   const path = (usePathname() || "/").replace(/\/$/, "") || "/";
+  if (FR_ONLY.includes(path))
+    return (
+      <p className="text-[13px] text-muted">
+        <Link href={`/fr${path}`} lang="fr" hrefLang="fr" className="underline decoration-line underline-offset-4 hover:text-text">
+          Lire cette page en français
+        </Link>
+      </p>
+    );
   if (AR_ONLY.includes(path))
     return (
       <p className="text-[13px] text-muted">
