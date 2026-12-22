@@ -59,6 +59,7 @@ const jsonLd = {
         "https://www.youtube.com/@mk7mediaagency",
         "https://www.trustpilot.com/review/mk7media.com",
         "https://dribbble.com/marykate-zareh-ghazarian",
+        "https://www.f6s.com/mk7-media",
       ],
       foundingDate: "2023",
       founder: FOUNDER_REF,
