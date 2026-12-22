@@ -1,729 +1,1140 @@
 {
- "paid-ads": {
-  "heading": [
-   "The complete guide to",
-   "paid ads."
-  ],
-  "sections": [
-   {
-    "h": "Short answer: what are paid ads?",
-    "p": [
-     "Paid ads are adverts you pay for, shown to chosen people on platforms like Meta, Google, YouTube and TikTok. You pick a goal, such as sales, leads or calls, and the platform shows your ad to people likely to act. Good paid ads are built around that goal and judged by real sales, not clicks or likes."
-    ]
-   },
-   {
-    "h": "Who should run paid ads in Lebanon and the Gulf?",
-    "p": [
-     "Paid ads suit any business that needs customers faster than word of mouth or organic posting can bring them. In Beirut and across the Gulf, that usually means three types of business.",
-     "The common thread is a clear offer and a way to answer people quickly, often on WhatsApp or Instagram DMs."
+  "paid-ads": {
+    "heading": [
+      "The complete guide to",
+      "paid ads."
     ],
-    "list": [
-     "Ecommerce brands selling with cash on delivery, cards or local options like OMT and Whish, in Lebanon or into the GCC.",
-     "Service businesses such as clinics, salons, schools, real estate and contractors that want booked calls and visits.",
-     "Brands entering a new market that need to be seen by the right people before they have reviews or reputation there."
-    ]
-   },
-   {
-    "h": "How does MK7 run a paid ads campaign, step by step?",
-    "p": [
-     "We follow the same order every time, because skipping the early steps is how budgets get wasted."
+    "sections": [
+      {
+        "h": "Who should run paid ads in Lebanon and the Gulf?",
+        "p": [
+          "Paid ads suit any business that needs customers faster than word of mouth or organic posting can bring them. In Beirut and across the Gulf, that usually means three types of business.",
+          "The common thread is a clear offer and a way to answer people quickly, often on WhatsApp or Instagram DMs."
+        ],
+        "list": [
+          "Ecommerce brands selling with cash on delivery, cards or local options like OMT and Whish, in Lebanon or into the GCC.",
+          "Service businesses such as clinics, salons, schools, real estate and contractors that want booked calls and visits.",
+          "Brands entering a new market that need to be seen by the right people before they have reviews or reputation there."
+        ]
+      },
+      {
+        "h": "How does MK7 run a paid ads campaign, step by step?",
+        "p": [
+          "We follow the same order every time, because skipping the early steps is how budgets get wasted."
+        ],
+        "list": [
+          "Strategy call: your goal, your market, your margins and what a good customer is worth.",
+          "Tracking first: pixel, Conversions API and events are checked before any money is spent.",
+          "Build: one objective per campaign, audiences set up, and creative planned around real buyer questions.",
+          "Launch: campaigns go live with a controlled budget so the platform can learn.",
+          "Improve weekly: weak ads are cut, budget moves to what sells, and new angles are tested.",
+          "Report weekly: the numbers you care about, in plain words."
+        ]
+      },
+      {
+        "h": "What is included in paid ads management?",
+        "p": [
+          "You get a team that builds, runs and improves the campaigns, not just someone who presses publish. We run Meta, Google, YouTube and TikTok ads, and we choose the platform that fits your goal instead of pushing one by habit.",
+          "Your ad spend is paid to the platforms directly. Management covers the work around it:"
+        ],
+        "list": [
+          "Account setup, or a clean up of your existing ad account so history is not lost.",
+          "Pixel, Conversions API and event setup.",
+          "Audiences: visitors, buyers and lookalikes of your best customers.",
+          "Ad creative, shot and edited by our content team, or built from what you already have.",
+          "Weekly testing and optimisation.",
+          "Weekly reporting and a call when something needs a decision."
+        ]
+      },
+      {
+        "h": "How do you measure paid ads results?",
+        "p": [
+          "Clicks and impressions are only signals. The numbers that matter are the ones tied to money: purchases, cost per lead, booked calls, revenue and return on ad spend. We agree on these with you at the start, so everyone reads the same scoreboard.",
+          "For businesses that sell on WhatsApp, the sale often happens outside the website, so ads look like they are failing when they are not. MK7 runs its own approved Meta app that reports WhatsApp sales back to the Meta pixel. That lets Meta learn from real buyers and lets you see which ads actually brought them.",
+          "Reports arrive every week and explain what changed and why."
+        ]
+      },
+      {
+        "h": "What are the most common paid ads mistakes?",
+        "p": [
+          "Most failed campaigns fail for ordinary reasons, and most are fixable."
+        ],
+        "list": [
+          "Spending before tracking works, so the platform learns from bad data.",
+          "Boosting posts instead of building campaigns around a goal.",
+          "Sending traffic to a slow page or a confusing offer.",
+          "Judging results after two days, then changing everything.",
+          "Ignoring replies: a lead who waits hours on WhatsApp is usually gone.",
+          "Running one ad and hoping, instead of testing new angles every week.",
+          "Pausing during Ramadan or White Friday planning instead of preparing creative early."
+        ]
+      },
+      {
+        "h": "How long do paid ads take to work?",
+        "p": [
+          "You usually see real data in the first week: who clicks, who messages, who buys. That is not the same as stable results. Platforms need a learning period, and most campaigns settle after a few weeks of testing and adjusting.",
+          "Timing also depends on your offer, price, creative and how fast you answer leads. Seasons matter too. Ramadan, Eid and White Friday in the Gulf change both demand and cost, so we plan budgets and creative ahead of them. Anyone who promises fixed results by a fixed date is guessing."
+        ]
+      },
+      {
+        "h": "How do you choose a paid ads agency in Beirut?",
+        "p": [
+          "Ask how they set up tracking before they launch. If the answer is vague, expect guesswork later. Ask what they report and how often, and whether you keep ownership of your ad account.",
+          "Look for proof they have managed real budgets across more than one platform, and ask how they handle WhatsApp sales, since that is how many Lebanese and Gulf customers buy. Finally, check that the people on your call are the people who will run your account. A good agency tells you honestly when ads are not the right next step."
+        ]
+      },
+      {
+        "h": "Illustrative example: a fashion store shipping cash on delivery across Lebanon",
+        "p": [
+          "Imagine a fashion store that sells dresses and accessories through Instagram, takes orders on WhatsApp or through its website, and ships cash on delivery across Lebanon. Its biggest risk is not a lack of clicks. It is orders that are never confirmed, or that are refused at the door.",
+          "A sensible campaign would start with a small group of products that have clear photos and real stock. The ads would use short videos and simple product images, aimed at broad audiences by region, with a retargeting layer for people who viewed a product but did not order. Every order would be confirmed by message before dispatch, so the team learns which ads bring serious buyers and which bring curiosity.",
+          "The method matters more than the scenario. Judge the campaign by the stages below, and let delivered orders decide where extra budget goes."
+        ],
+        "list": [
+          "Submitted orders: what the ad and the page produced",
+          "Confirmed orders: what survived a phone or WhatsApp check",
+          "Delivered orders: what actually became revenue"
+        ]
+      },
+      {
+        "h": "What to prepare before your ads start",
+        "p": [
+          "Ads move faster when the basics are ready on day one. A short preparation list saves weeks of back and forth and keeps the first budget from being spent on a broken setup.",
+          "If something on this list is missing, that is normal. Part of the first conversation is deciding what to fix before any money goes into ads. Also decide in advance whether leads will be answered in Arabic, English or both, so that replies match the language of the ad that brought them."
+        ],
+        "list": [
+          "Admin access to your Meta Business account, Instagram page and ad account, or help creating them",
+          "A clear offer: what you sell, who it is for, where you deliver and how customers order",
+          "Photos and videos you own, or a plan to shoot new ones",
+          "A working order path, whether a website, a WhatsApp number or a booking form, tested on a phone",
+          "A person who answers messages quickly, because slow replies waste paid traffic",
+          "A simple record of past sales, so we know which products and customers already work"
+        ]
+      },
+      {
+        "h": "How paid ads connect with MK7's other services, and the tools we use",
+        "p": [
+          "Paid ads rarely work alone. The ad brings someone to a page, a chat or a profile, and what they find there decides whether they buy. That is why we look at the whole path and not only the ad account.",
+          "On the tools side, we work in Meta Ads Manager, Google Ads, TikTok Ads, Google Analytics and the tracking tools that connect them to your website or store. You keep ownership of every account, so nothing is locked behind us."
+        ],
+        "list": [
+          "Websites: a fast mobile site with clear products and a simple checkout gives ad traffic somewhere to land, and lets us measure orders properly",
+          "Content and social: the creative that works in ads often starts as organic content, so both sides share ideas and footage",
+          "AI automation: automatic WhatsApp replies, lead sorting and order confirmations help your team respond while the lead is still warm",
+          "SEO: people who see an ad often search your name afterward, so a strong Google presence supports the campaign"
+        ]
+      }
     ],
-    "list": [
-     "Strategy call: your goal, your market, your margins and what a good customer is worth.",
-     "Tracking first: pixel, Conversions API and events are checked before any money is spent.",
-     "Build: one objective per campaign, audiences set up, and creative planned around real buyer questions.",
-     "Launch: campaigns go live with a controlled budget so the platform can learn.",
-     "Improve weekly: weak ads are cut, budget moves to what sells, and new angles are tested.",
-     "Report weekly: the numbers you care about, in plain words."
+    "faqs": [
+      {
+        "q": "What is the right way to run Meta ads for a small business in Beirut?",
+        "a": "Start with one clear goal, such as sales or WhatsApp leads. Get tracking working first, then run a few creative angles and let them gather data for a couple of weeks. Reply to every message fast, and review results weekly."
+      },
+      {
+        "q": "Do Instagram and Facebook ads work for cash on delivery businesses?",
+        "a": "Yes. Many Lebanese and Gulf stores sell mostly on cash on delivery. The key is tracking confirmed orders, not just checkouts, so the ads learn from people who actually receive and pay."
+      },
+      {
+        "q": "Should I run Meta ads or Google ads?",
+        "a": "Meta ads create demand by reaching people while they scroll. Google Search catches people already looking. Many businesses use both, but a small budget is usually better focused on one platform first."
+      },
+      {
+        "q": "Can paid ads work for a service business with no online shop?",
+        "a": "Yes. Clinics, studios and contractors run lead and call campaigns that send people to WhatsApp, a form or a booking page. Results depend on how quickly those leads get an answer."
+      },
+      {
+        "q": "Who runs Meta and TikTok ads for brands selling in the GCC from Lebanon?",
+        "a": "Agencies in Beirut, including MK7, run ads for brands in Lebanon and the Gulf. Look for a team that handles Arabic and English creative, local payment habits and seasonal peaks like Ramadan and White Friday."
+      }
     ]
-   },
-   {
-    "h": "What is included in paid ads management?",
-    "p": [
-     "You get a team that builds, runs and improves the campaigns, not just someone who presses publish. We run Meta, Google, YouTube and TikTok ads, and we choose the platform that fits your goal instead of pushing one by habit.",
-     "Your ad spend is paid to the platforms directly. Management covers the work around it:"
+  },
+  "websites": {
+    "heading": [
+      "The complete guide to",
+      "websites."
     ],
-    "list": [
-     "Account setup, or a clean up of your existing ad account so history is not lost.",
-     "Pixel, Conversions API and event setup.",
-     "Audiences: visitors, buyers and lookalikes of your best customers.",
-     "Ad creative, shot and edited by our content team, or built from what you already have.",
-     "Weekly testing and optimisation.",
-     "Weekly reporting and a call when something needs a decision."
-    ]
-   },
-   {
-    "h": "How do you measure paid ads results?",
-    "p": [
-     "Clicks and impressions are only signals. The numbers that matter are the ones tied to money: purchases, cost per lead, booked calls, revenue and return on ad spend. We agree on these with you at the start, so everyone reads the same scoreboard.",
-     "For businesses that sell on WhatsApp, the sale often happens outside the website, so ads look like they are failing when they are not. MK7 runs its own approved Meta app that reports WhatsApp sales back to the Meta pixel. That lets Meta learn from real buyers and lets you see which ads actually brought them.",
-     "Reports arrive every week and explain what changed and why."
-    ]
-   },
-   {
-    "h": "What are the most common paid ads mistakes?",
-    "p": [
-     "Most failed campaigns fail for ordinary reasons, and most are fixable."
+    "sections": [
+      {
+        "h": "Who needs a new website in Lebanon and the Gulf?",
+        "p": [
+          "Some businesses need a store, some need a sales site, and some need software. The right build depends on what you do.",
+          "If your current site is slow, hard to use on a phone or not connected to your tracking, it is probably costing you customers."
+        ],
+        "list": [
+          "Ecommerce brands that sell products and need a Shopify store.",
+          "Service businesses such as clinics, agencies and contractors that need a site that generates calls and bookings.",
+          "B2B companies that need a clear company site and lead capture.",
+          "Businesses that need a custom web app, booking system or client portal."
+        ]
+      },
+      {
+        "h": "Shopify or a custom website: which should you choose?",
+        "p": [
+          "If you sell products online, Shopify is the practical choice. It handles products, checkout, payments and orders reliably, and your team can update it without a developer. We custom code the theme so it looks like your brand and not a template.",
+          "If you need something Shopify cannot do, such as a service site with special logic, a booking system or an online portal, our developers build it from scratch and we host it for you. We tell you honestly which one you need, even if it is the simpler option."
+        ]
+      },
+      {
+        "h": "How does MK7 build a website, step by step?",
+        "p": [
+          "The process is simple, and you see the work before it is final."
+        ],
+        "list": [
+          "Plan: goals, pages and the single action every visitor should take.",
+          "Design: a look that fits your brand, shown to you before we build.",
+          "Build: Shopify or custom code, fast and mobile first, in Arabic, English or both.",
+          "Connect: pixel, analytics, conversion events, WhatsApp buttons and payment options.",
+          "Launch: final checks on speed, forms and tracking.",
+          "Care: hosting for custom builds, updates and fixes after launch."
+        ]
+      },
+      {
+        "h": "What is included in a website project?",
+        "p": [
+          "Every site we ship is built to do a job, not only to look good. That means the basics are done before launch, not added later.",
+          "For stores, we set up checkout around how your customers pay, such as cards, cash on delivery and WhatsApp orders, plus local options where they fit."
+        ],
+        "list": [
+          "Mobile first design and fast loading.",
+          "Clean structure, speed and schema so Google reads the site correctly.",
+          "Tracking installed before launch.",
+          "Short, clear copy written to lead to one action.",
+          "Right to left Arabic support where you need it.",
+          "Hosting and care for custom builds."
+        ]
+      },
+      {
+        "h": "How do you measure whether a website is working?",
+        "p": [
+          "A website is working when it produces the result you built it for. For a store, that is orders, conversion rate and revenue per visitor. For a service site, it is calls, form fills, WhatsApp chats and booked appointments.",
+          "We set up tracking so these numbers are visible from day one. We also watch speed and where visitors drop off, then fix what is losing people. Reporting tells you what the site produced and what we are changing next, in plain words."
+        ]
+      },
+      {
+        "h": "What mistakes do businesses make with websites?",
+        "p": [
+          "Most website problems come from decisions made before a single page is designed."
+        ],
+        "list": [
+          "Choosing a template that looks fine but loads slowly on mobile data.",
+          "Hiding the contact method, or making visitors fill long forms when they would rather use WhatsApp.",
+          "Redesigning without protecting the pages Google already ranks.",
+          "Skipping tracking, then having no idea what the site produces.",
+          "Writing about the company instead of the customer's problem.",
+          "Launching a store with no plan for how buyers will pay or how orders are delivered."
+        ]
+      },
+      {
+        "h": "How long does a website take, and how do you pick a developer?",
+        "p": [
+          "Time depends on size. A focused store or company site is a smaller job than a custom web app, and we give you a clear plan on the strategy call before anything starts. Content arriving late is the most common cause of delay.",
+          "When choosing an agency in Beirut, ask to see sites they built, test them on your phone and ask who hosts and updates the site after launch. Check that they understand tracking, SEO and ads, not only design. A website that nobody can find or measure is only half a website."
+        ]
+      },
+      {
+        "h": "Illustrative example: a clinic in Jounieh",
+        "p": [
+          "Imagine a medical clinic in Jounieh whose patients currently arrive through word of mouth and a social media page. A website would give it one trusted place to show its doctors, services, opening hours, location and a way to request an appointment.",
+          "The pages would be written around what patients actually ask: what does the clinic treat, who are the doctors, where is it, and how do I book. Each main service would get its own page, so Google can match it to specific searches. A map, a tap to call button and a WhatsApp booking button would sit on every page, because most visitors will be on a phone.",
+          "The text would be available in Arabic and English, since patients search in both. Medical wording would be reviewed by the clinic itself before publishing. Success would be judged by booking requests, calls and direction taps, not by how many people merely visited."
+        ]
+      },
+      {
+        "h": "What to prepare before a website project",
+        "p": [
+          "A website is faster to build when the raw material is ready. You do not need everything polished. A rough version of each item below is enough to begin, and we help shape the rest.",
+          "If you already have a site, tell us what you like and what frustrates you about it. That conversation often shows what the new one must do better."
+        ],
+        "list": [
+          "Your logo, brand colors and any existing brand guidelines",
+          "A list of services or products with short descriptions",
+          "Real photos of your team, space or products",
+          "Access to your domain name and current hosting, if you have them",
+          "Two or three websites you like, and why",
+          "One person who can approve decisions, so feedback stays clear",
+          "Arabic and English text, or a decision on which language comes first",
+          "For online stores: delivery areas, payment methods and your cash on delivery rules"
+        ]
+      },
+      {
+        "h": "Arabic and English, and the tools we build with",
+        "p": [
+          "Building in Arabic is more than translating words. Arabic reads from right to left, so the layout, menus, buttons and forms need to be mirrored properly, and the fonts must be chosen for readability on small screens. We recommend that Arabic text is written or reviewed by a native speaker and not left to machine translation, and that visitors can switch language easily.",
+          "For tools, we build stores on Shopify and custom sites with Next.js, depending on what the business needs. We connect Google Analytics and Google Search Console so you can see how people find and use the site, and we add the tracking that paid ads need.",
+          "A site also supports MK7's other services. SEO depends on its structure and speed, ads need landing pages that match the offer, and automation can send form requests straight to WhatsApp or your team."
+        ]
+      }
     ],
-    "list": [
-     "Spending before tracking works, so the platform learns from bad data.",
-     "Boosting posts instead of building campaigns around a goal.",
-     "Sending traffic to a slow page or a confusing offer.",
-     "Judging results after two days, then changing everything.",
-     "Ignoring replies: a lead who waits hours on WhatsApp is usually gone.",
-     "Running one ad and hoping, instead of testing new angles every week.",
-     "Pausing during Ramadan or White Friday planning instead of preparing creative early."
+    "faqs": [
+      {
+        "q": "Who builds Shopify websites in Lebanon?",
+        "a": "Several agencies and freelancers in Beirut build Shopify stores. MK7 is one of them, with a team of developers and marketers who custom code themes and set up tracking and ads. Ask any developer to show live stores they have built."
+      },
+      {
+        "q": "Is Shopify good for stores that sell with cash on delivery?",
+        "a": "Yes. Shopify supports cash on delivery as a payment method and works with local delivery workflows. It can also be combined with WhatsApp confirmations, which many Lebanese and Gulf stores use."
+      },
+      {
+        "q": "Do I need an Arabic version of my website?",
+        "a": "If your customers search and shop in Arabic, yes. Many businesses in Lebanon and the Gulf run both Arabic and English, with right to left layouts done properly instead of simply translated."
+      },
+      {
+        "q": "Will a new website help me show up on Google?",
+        "a": "A well built site gives you a strong base: fast loading, clean structure and schema. Rankings also depend on content, your Google Business Profile and competition, so SEO is a separate, ongoing job."
+      },
+      {
+        "q": "What is the difference between a website and a web app?",
+        "a": "A website mainly shows information and collects enquiries or orders. A web app lets users log in and do things, such as manage bookings, view orders or use a portal. Web apps are custom built and need more planning."
+      }
     ]
-   },
-   {
-    "h": "How long do paid ads take to work?",
-    "p": [
-     "You usually see real data in the first week: who clicks, who messages, who buys. That is not the same as stable results. Platforms need a learning period, and most campaigns settle after a few weeks of testing and adjusting.",
-     "Timing also depends on your offer, price, creative and how fast you answer leads. Seasons matter too. Ramadan, Eid and White Friday in the Gulf change both demand and cost, so we plan budgets and creative ahead of them. Anyone who promises fixed results by a fixed date is guessing."
-    ]
-   },
-   {
-    "h": "How do you choose a paid ads agency in Beirut?",
-    "p": [
-     "Ask how they set up tracking before they launch. If the answer is vague, expect guesswork later. Ask what they report and how often, and whether you keep ownership of your ad account.",
-     "Look for proof they have managed real budgets across more than one platform, and ask how they handle WhatsApp sales, since that is how many Lebanese and Gulf customers buy. Finally, check that the people on your call are the people who will run your account. A good agency tells you honestly when ads are not the right next step."
-    ]
-   },
-   {
-    "h": "Illustrative example: a fashion store shipping cash on delivery across Lebanon",
-    "p": [
-     "Imagine a fashion store that sells dresses and accessories through Instagram, takes orders on WhatsApp or through its website, and ships cash on delivery across Lebanon. Its biggest risk is not a lack of clicks. It is orders that are never confirmed, or that are refused at the door.",
-     "A sensible campaign would start with a small group of products that have clear photos and real stock. The ads would use short videos and simple product images, aimed at broad audiences by region, with a retargeting layer for people who viewed a product but did not order. Every order would be confirmed by message before dispatch, so the team learns which ads bring serious buyers and which bring curiosity.",
-     "The method matters more than the scenario. Judge the campaign by the stages below, and let delivered orders decide where extra budget goes."
+  },
+  "ai-automation": {
+    "heading": [
+      "The complete guide to",
+      "AI automation."
     ],
-    "list": [
-     "Submitted orders: what the ad and the page produced",
-     "Confirmed orders: what survived a phone or WhatsApp check",
-     "Delivered orders: what actually became revenue"
-    ]
-   },
-   {
-    "h": "What to prepare before your ads start",
-    "p": [
-     "Ads move faster when the basics are ready on day one. A short preparation list saves weeks of back and forth and keeps the first budget from being spent on a broken setup.",
-     "If something on this list is missing, that is normal. Part of the first conversation is deciding what to fix before any money goes into ads. Also decide in advance whether leads will be answered in Arabic, English or both, so that replies match the language of the ad that brought them."
+    "sections": [
+      {
+        "h": "Who is AI automation for in Lebanon and the Gulf?",
+        "p": [
+          "It suits any business where the same steps repeat every day and someone is doing them manually. In this region, a lot of that work happens in WhatsApp, Instagram DMs and spreadsheets.",
+          "If your team spends hours copying details between apps, chasing leads or sending the same updates, automation is likely worth a look."
+        ],
+        "list": [
+          "Ecommerce stores handling orders, confirmations and delivery updates, often with cash on delivery.",
+          "Service businesses with enquiries from Instagram, WhatsApp and calls that need quick replies.",
+          "B2B teams that lose leads between a form, a CRM and a calendar.",
+          "Growing companies tired of weekly reports built by hand."
+        ]
+      },
+      {
+        "h": "How does MK7 build an automation, step by step?",
+        "p": [
+          "We start with your real workflow, not a list of tools."
+        ],
+        "list": [
+          "Map: we walk through how work moves through your business today.",
+          "Pick: we choose the automations that save the most hours first.",
+          "Build: tools are connected through their APIs, with AI added where reading or writing is needed.",
+          "Test: every automation runs on real examples before it goes live.",
+          "Document: you get a plain explanation of what runs and what it does.",
+          "Improve: we watch it run and add the next one."
+        ]
+      },
+      {
+        "h": "What can be automated?",
+        "p": [
+          "Most tools with an API can be connected, including CRMs, WhatsApp, Shopify, Google Sheets, email and shipping software. We also build WhatsApp automation and chatbots, and set up HighLevel CRM, so many automations end in one inbox your team already uses.",
+          "Here are common examples we build for clients:"
+        ],
+        "list": [
+          "Lead comes in, goes to the CRM, gets a WhatsApp welcome and a booking link.",
+          "Order placed, sent to shipping, customer updated at each step.",
+          "Missed call triggers an instant message so the lead does not go cold.",
+          "New client signs, onboarding tasks and invoice are created.",
+          "Weekly numbers are summarised by AI and emailed to you."
+        ]
+      },
+      {
+        "h": "How do you measure whether automation is working?",
+        "p": [
+          "The test is simple: time saved, leads answered faster and fewer things dropped. Before building, we note how long a task takes and how often it fails. After launch, we compare.",
+          "We also watch the automations themselves. We check for failed steps, messages that did not send and edge cases nobody planned for. You get a short report on what ran, what broke and what we changed. If an automation does not earn its place, we say so and remove it."
+        ]
+      },
+      {
+        "h": "What mistakes do businesses make with automation?",
+        "p": [
+          "Automation multiplies whatever process it is given, good or bad."
+        ],
+        "list": [
+          "Automating a messy process instead of fixing it first.",
+          "Replacing every human touch, so customers feel they are talking to a wall.",
+          "Sending too many automated messages and getting numbers blocked or ignored.",
+          "Giving AI access to customer data it does not need.",
+          "Building ten automations at once with nobody owning them.",
+          "Never checking whether the automation still works after a tool changes."
+        ]
+      },
+      {
+        "h": "How long does it take, and how do you choose an agency for it?",
+        "p": [
+          "Simple connections can go live quickly. Larger systems with many tools take longer. We give you a plan on the strategy call, then deliver in small pieces so you benefit early instead of waiting for one big launch.",
+          "When choosing a partner, ask what happens when something breaks and who watches it. Ask how they handle customer data, and whether a person stays in the loop for sensitive steps. Prefer an agency that starts with your problem, not with a tool it wants to sell. Good automation should feel boring, because it just works."
+        ]
+      },
+      {
+        "h": "Illustrative example: a restaurant in Beirut",
+        "p": [
+          "Imagine a restaurant in Beirut that receives reservations, menu questions and delivery orders through WhatsApp and Instagram messages. During busy hours, staff answer late or forget to reply, and the same questions come in again and again.",
+          "An automation could answer common questions at once, such as opening hours, location and menu, then collect the details for a reservation: name, date, time and number of guests. Those details would land in a shared sheet the staff can see, with a reminder message sent before the booking. After the meal, a polite message could invite the guest to leave a Google review.",
+          "Anything unusual, such as a complaint, a large event or an allergy question, would pass to a person right away. The goal is not to remove the human touch. It is to free the team from repeated tasks so they can spend their attention on guests."
+        ]
+      },
+      {
+        "h": "What to prepare before building an automation",
+        "p": [
+          "The best automations start from a task that already works manually. If you can describe it clearly, we can usually build it. If it is still messy, we help map it first.",
+          "Start with one process, not the whole business. A small automation that runs reliably teaches more than a large one built in a rush, and it can be extended later."
+        ],
+        "list": [
+          "Write down the steps of the task as your team does it today",
+          "Collect real examples of customer messages, in the languages they actually use",
+          "List the software you already use, such as WhatsApp Business, a spreadsheet or a CRM",
+          "Arrange admin access to those tools",
+          "Decide which cases must always go to a person",
+          "Name who owns the automation after launch and who checks it"
+        ]
+      },
+      {
+        "h": "Tools, languages and connections with MK7's other services",
+        "p": [
+          "We build with the WhatsApp Business platform, spreadsheets, CRMs, workflow tools and AI language models, choosing the lightest combination that does the job. In most cases your existing software stays, and the automation connects to it.",
+          "Language needs care in this region. Customers write in Arabic, English, French and often Arabizi, which is Arabic written in Latin letters. We test automations against real messages in each style, so replies feel natural and not robotic.",
+          "Automation also strengthens the rest of your marketing:"
+        ],
+        "list": [
+          "Paid ads: new leads get a fast reply and are sorted before your team picks them up",
+          "Websites: form requests and bookings flow straight to the right person",
+          "Content and social: common comments and direct messages receive a first response",
+          "SEO: happy customers are asked for reviews, which supports your Google Maps presence"
+        ]
+      }
     ],
-    "list": [
-     "Admin access to your Meta Business account, Instagram page and ad account, or help creating them",
-     "A clear offer: what you sell, who it is for, where you deliver and how customers order",
-     "Photos and videos you own, or a plan to shoot new ones",
-     "A working order path, whether a website, a WhatsApp number or a booking form, tested on a phone",
-     "A person who answers messages quickly, because slow replies waste paid traffic",
-     "A simple record of past sales, so we know which products and customers already work"
+    "faqs": [
+      {
+        "q": "What business tasks can AI automate in Lebanon?",
+        "a": "Lead follow up, WhatsApp replies, order confirmations, appointment reminders, report summaries and data entry between tools are common. Anything repetitive with clear rules is a good candidate."
+      },
+      {
+        "q": "Can WhatsApp be automated for a business in Beirut?",
+        "a": "Yes, through Meta's official WhatsApp platform. You can automate replies, follow ups, order updates and bookings. Your team can step in on chats that need a human."
+      },
+      {
+        "q": "What is the difference between a chatbot and an automation?",
+        "a": "A chatbot talks with customers. An automation moves information between tools without a conversation, such as sending a new order to shipping. Many systems use both together."
+      },
+      {
+        "q": "Will AI automation replace my staff?",
+        "a": "It is designed to remove repetitive tasks, so your team can spend time on customers and decisions. We keep a person in the loop for anything sensitive."
+      },
+      {
+        "q": "Do I need to change my software to use automation?",
+        "a": "Usually not. We start with the tools you already have and connect them. If something does not connect, our developers can often build what is missing."
+      }
     ]
-   },
-   {
-    "h": "How paid ads connect with MK7's other services, and the tools we use",
-    "p": [
-     "Paid ads rarely work alone. The ad brings someone to a page, a chat or a profile, and what they find there decides whether they buy. That is why we look at the whole path and not only the ad account.",
-     "On the tools side, we work in Meta Ads Manager, Google Ads, TikTok Ads, Google Analytics and the tracking tools that connect them to your website or store. You keep ownership of every account, so nothing is locked behind us."
+  },
+  "content-social": {
+    "heading": [
+      "The complete guide to",
+      "content and social media."
     ],
-    "list": [
-     "Websites: a fast mobile site with clear products and a simple checkout gives ad traffic somewhere to land, and lets us measure orders properly",
-     "Content and social: the creative that works in ads often starts as organic content, so both sides share ideas and footage",
-     "AI automation: automatic WhatsApp replies, lead sorting and order confirmations help your team respond while the lead is still warm",
-     "SEO: people who see an ad often search your name afterward, so a strong Google presence supports the campaign"
-    ]
-   }
-  ],
-  "faqs": [
-   {
-    "q": "What is the right way to run Meta ads for a small business in Beirut?",
-    "a": "Start with one clear goal, such as sales or WhatsApp leads. Get tracking working first, then run a few creative angles and let them gather data for a couple of weeks. Reply to every message fast, and review results weekly."
-   },
-   {
-    "q": "Do Instagram and Facebook ads work for cash on delivery businesses?",
-    "a": "Yes. Many Lebanese and Gulf stores sell mostly on cash on delivery. The key is tracking confirmed orders, not just checkouts, so the ads learn from people who actually receive and pay."
-   },
-   {
-    "q": "Should I run Meta ads or Google ads?",
-    "a": "Meta ads create demand by reaching people while they scroll. Google Search catches people already looking. Many businesses use both, but a small budget is usually better focused on one platform first."
-   },
-   {
-    "q": "Can paid ads work for a service business with no online shop?",
-    "a": "Yes. Clinics, studios and contractors run lead and call campaigns that send people to WhatsApp, a form or a booking page. Results depend on how quickly those leads get an answer."
-   },
-   {
-    "q": "Who runs Meta and TikTok ads for brands selling in the GCC from Lebanon?",
-    "a": "Agencies in Beirut, including MK7, run ads for brands in Lebanon and the Gulf. Look for a team that handles Arabic and English creative, local payment habits and seasonal peaks like Ramadan and White Friday."
-   }
-  ]
- },
- "websites": {
-  "heading": [
-   "The complete guide to",
-   "websites."
-  ],
-  "sections": [
-   {
-    "h": "Short answer: what does a business website do?",
-    "p": [
-     "A business website is the place where people decide to buy, book or call. It should load fast on a phone, say clearly what you offer and lead to one action. A good website also works with Google, your ads and WhatsApp, so it brings in customers and does not just sit online."
-    ]
-   },
-   {
-    "h": "Who needs a new website in Lebanon and the Gulf?",
-    "p": [
-     "Some businesses need a store, some need a sales site, and some need software. The right build depends on what you do.",
-     "If your current site is slow, hard to use on a phone or not connected to your tracking, it is probably costing you customers."
+    "sections": [
+      {
+        "h": "Who needs content and social media in Lebanon and the Gulf?",
+        "p": [
+          "In Lebanon and across the Gulf, people discover and judge brands on Instagram, TikTok and WhatsApp before they ever visit a website. If your page looks empty or inconsistent, many will never get in touch.",
+          "This service is built for businesses that know they should be posting but have no time or team to do it."
+        ],
+        "list": [
+          "Ecommerce brands that need product content and ad creative that converts.",
+          "Restaurants, clinics, salons and studios that win customers through the feed.",
+          "Founders who want to build trust by showing their face and story.",
+          "Brands running ads that need fresh creative every week."
+        ]
+      },
+      {
+        "h": "How does MK7 handle content, step by step?",
+        "p": [
+          "We work in a monthly rhythm so your page never goes quiet."
+        ],
+        "list": [
+          "Plan: ideas built from what is already working for your brand and market.",
+          "Shoot: one shoot day planned to cover a full month of content.",
+          "Edit: strong hooks in the first second and clean pacing, in Arabic, English or both.",
+          "Post: a steady calendar across Instagram, TikTok and other platforms you use.",
+          "Manage: replies to comments and messages, handled.",
+          "Learn: we review what performed and feed it into next month."
+        ]
+      },
+      {
+        "h": "What is included in content creation and social media management?",
+        "p": [
+          "Our team of creators shoots and edits the content, and our marketers plan it around what you want it to do. You do not have to be on camera. We plan formats around your comfort and your product.",
+          "Formats we work with:"
+        ],
+        "list": [
+          "Product content that shows your item the way people actually use it.",
+          "Creator style videos with real people talking to camera.",
+          "Founder led content that builds trust.",
+          "Reels and short videos for Instagram and TikTok.",
+          "Ad creative for Meta, TikTok and YouTube.",
+          "Community management: comments, messages and growth."
+        ]
+      },
+      {
+        "h": "How do you measure content and social media results?",
+        "p": [
+          "Followers are the weakest number. We look first at what the content leads to: messages, enquiries, website visits and sales. Then we track reach, watch time, shares and saves, which show whether people actually care.",
+          "For ad creative, the measure is simple. Does it lower the cost of a sale or a lead? Because we also run ads, we see this data directly and use it to decide what to film next. Reports come monthly and say plainly what worked, what did not and what we are trying next."
+        ]
+      },
+      {
+        "h": "What mistakes do brands make on social media?",
+        "p": [
+          "Most weak social pages share the same handful of problems."
+        ],
+        "list": [
+          "Posting randomly, then disappearing for weeks.",
+          "Copying trends that have nothing to do with the brand.",
+          "Leaving comments and Instagram DMs unanswered.",
+          "Using the same video for ads and organic, though they do different jobs.",
+          "Weak openings: if the first second is dull, the rest is never seen.",
+          "Missing seasons. Ramadan, Eid and White Friday need planned content weeks ahead.",
+          "Counting followers instead of customers."
+        ]
+      },
+      {
+        "h": "How long does it take, and how do you choose a content agency?",
+        "p": [
+          "Content builds over time. You will see engagement shifts within the first weeks, but a recognisable brand takes steady posting over months. Ad creative can show results faster because the numbers are visible quickly.",
+          "When choosing an agency in Beirut, look at the content they have already made and judge it as a customer would. Ask who shoots, who edits and who replies to your messages. Ask how content connects to sales, not just likes. The strongest teams work from data, so ask how they decide what to make next."
+        ]
+      },
+      {
+        "h": "Illustrative example: a real estate broker in Dubai",
+        "p": [
+          "Imagine a broker in Dubai who sells and rents homes to buyers from the Gulf, Lebanon and abroad. Listings exist on property portals, but the broker has no personal presence that explains why someone should trust them.",
+          "A content plan could mix property walk through videos, short neighborhood guides, answers to common buyer questions and a few posts introducing the broker as a person. Videos would be shot vertically for Reels and TikTok, with captions in Arabic and English so both audiences can follow along. Each post would end with a clear next step, such as a WhatsApp message or a viewing request.",
+          "Because property is a high trust purchase, the aim is steady, honest visibility, not viral spikes. Over time the profile becomes a place where a buyer can see how the broker speaks, what they know and how they treat clients."
+        ]
+      },
+      {
+        "h": "What to prepare before content work starts",
+        "p": [
+          "Good content comes from knowing the business well. The more we learn at the start, the less editing and correcting happens later.",
+          "You do not need to arrive with a finished strategy. Bring what you have, and we turn it into a calendar that your team can actually follow."
+        ],
+        "list": [
+          "Access to your social accounts, or permission to create them properly",
+          "Your logo, colors, fonts and any past brand material",
+          "A list of products, services or spaces that can be filmed or photographed",
+          "Dates when your location or team is available for a shoot",
+          "A single approver who can say yes or no to drafts",
+          "Things you never want said or shown, so we stay within your limits",
+          "The questions customers ask most often, since these become strong posts",
+          "Examples of accounts you admire and accounts you want to avoid resembling"
+        ]
+      },
+      {
+        "h": "Platforms, tools and how content supports your other marketing",
+        "p": [
+          "We plan around the platforms where your customers spend time, usually Instagram, TikTok and Facebook, and sometimes YouTube Shorts or LinkedIn for professional brands. For production we use tools such as Canva and CapCut, plus scheduling tools that help posts go out consistently.",
+          "Content also feeds the rest of your marketing. Footage that earns attention organically can be reused as ad creative, once we test it with a small budget. Website pages can embed your best videos, and answers to customer questions can become search friendly articles that help SEO.",
+          "Language choice is part of the plan. Many brands in Lebanon and the Gulf publish in both Arabic and English, sometimes in the same video through captions. We help you decide which language leads for each platform and audience, and keep the tone consistent across both."
+        ]
+      }
     ],
-    "list": [
-     "Ecommerce brands that sell products and need a Shopify store.",
-     "Service businesses such as clinics, agencies and contractors that need a site that generates calls and bookings.",
-     "B2B companies that need a clear company site and lead capture.",
-     "Businesses that need a custom web app, booking system or client portal."
+    "faqs": [
+      {
+        "q": "How much content should a small business post on Instagram?",
+        "a": "Consistency matters more than volume. A steady rhythm of a few Reels and posts each week, with stories in between, beats bursts followed by silence."
+      },
+      {
+        "q": "Do Reels really help a business in Lebanon get customers?",
+        "a": "Yes, when they show your product or service clearly and prompt people to message you. Reels reach people who do not follow you yet, which is why many Lebanese brands rely on them."
+      },
+      {
+        "q": "Who makes TikTok and Instagram content for brands in Beirut?",
+        "a": "Agencies, freelancers and in house creators all do. MK7 has creators and editors in Beirut who produce content for brands in Lebanon and abroad, including ad creative."
+      },
+      {
+        "q": "Should my content be in Arabic or English?",
+        "a": "Use the language your customers use. Many brands in Lebanon and the Gulf post in both, choosing language by audience and platform, and sometimes mixing the two."
+      },
+      {
+        "q": "What is the difference between organic content and ad creative?",
+        "a": "Organic content builds your brand and community. Ad creative is made to sell, with a clear offer and a call to action. They work best when each learns from the other."
+      }
     ]
-   },
-   {
-    "h": "Shopify or a custom website: which should you choose?",
-    "p": [
-     "If you sell products online, Shopify is the practical choice. It handles products, checkout, payments and orders reliably, and your team can update it without a developer. We custom code the theme so it looks like your brand and not a template.",
-     "If you need something Shopify cannot do, such as a service site with special logic, a booking system or an online portal, our developers build it from scratch and we host it for you. We tell you honestly which one you need, even if it is the simpler option."
-    ]
-   },
-   {
-    "h": "How does MK7 build a website, step by step?",
-    "p": [
-     "The process is simple, and you see the work before it is final."
+  },
+  "seo": {
+    "heading": [
+      "The complete guide to",
+      "SEO."
     ],
-    "list": [
-     "Plan: goals, pages and the single action every visitor should take.",
-     "Design: a look that fits your brand, shown to you before we build.",
-     "Build: Shopify or custom code, fast and mobile first, in Arabic, English or both.",
-     "Connect: pixel, analytics, conversion events, WhatsApp buttons and payment options.",
-     "Launch: final checks on speed, forms and tracking.",
-     "Care: hosting for custom builds, updates and fixes after launch."
-    ]
-   },
-   {
-    "h": "What is included in a website project?",
-    "p": [
-     "Every site we ship is built to do a job, not only to look good. That means the basics are done before launch, not added later.",
-     "For stores, we set up checkout around how your customers pay, such as cards, cash on delivery and WhatsApp orders, plus local options where they fit."
+    "sections": [
+      {
+        "h": "Who needs SEO in Lebanon and the Gulf?",
+        "p": [
+          "SEO suits businesses where customers search before they buy. That includes most local services and many online stores.",
+          "It is slower than ads, but visitors from search are ones you do not pay for each time."
+        ],
+        "list": [
+          "Clinics, dentists, lawyers, gyms and restaurants that depend on people searching near me.",
+          "Service businesses that want enquiries without constant ad spend.",
+          "Ecommerce stores that want product and category pages to rank.",
+          "B2B companies that want to be found when buyers research options.",
+          "Brands selling into the GCC that need to show up in Arabic and English searches."
+        ]
+      },
+      {
+        "h": "How does MK7 run SEO, step by step?",
+        "p": [
+          "We fix the foundation first, then build on it."
+        ],
+        "list": [
+          "Audit: what Google sees today and what holds you back.",
+          "Fix: technical issues, speed and structure come first.",
+          "Build: Google Business Profile, content and the clear facts AI tools rely on.",
+          "Publish: articles and pages that answer what your customers ask.",
+          "Grow: new content every month and a report on what moved."
+        ]
+      },
+      {
+        "h": "What is included in SEO, Google Maps and AI search work?",
+        "p": [
+          "SEO now has several parts, and they work together.",
+          "Beyond traditional rankings, more people ask ChatGPT, Perplexity and Google's AI for recommendations. We call this AI search visibility, or GEO. It means giving those tools clear, consistent facts about your business so they can find and quote you."
+        ],
+        "list": [
+          "Technical SEO: speed, structure, sitemaps and schema.",
+          "Google Business Profile: local rankings on Maps, reviews and key details.",
+          "Content that ranks, written in Arabic, English or both.",
+          "AI search visibility: consistent business information across your site and listings.",
+          "Monthly reporting."
+        ]
+      },
+      {
+        "h": "How do you measure SEO results?",
+        "p": [
+          "We measure what search produces for the business. That includes rankings for the terms that matter, visits from search, calls and direction requests from Google Maps, and the enquiries or orders that follow.",
+          "Rankings alone can mislead, since ranking first for a term nobody buys from is no use. So we connect search data to leads and sales where possible. Each month you get a report showing what changed, what we published and what comes next. We also check how your business shows up when you ask AI tools about your category."
+        ]
+      },
+      {
+        "h": "What SEO mistakes do businesses make?",
+        "p": [
+          "SEO fails most often because of shortcuts."
+        ],
+        "list": [
+          "Buying cheap backlinks or copying content, which can hurt rankings.",
+          "Ignoring Google Business Profile, where local customers decide.",
+          "Redesigning a site without protecting pages that already rank.",
+          "Writing for search engines instead of for customers.",
+          "Inconsistent name, address or phone details across the web.",
+          "Expecting results in a few weeks and quitting early.",
+          "Having no Arabic content when customers search in Arabic."
+        ]
+      },
+      {
+        "h": "How long does SEO take, and how do you choose an SEO agency?",
+        "p": [
+          "Technical fixes and Google Business Profile changes can help within weeks. Content usually takes a few months to build momentum, and competitive terms take longer. Nobody controls Google, so be careful with anyone who promises a ranking date.",
+          "When choosing an agency in Beirut, ask for a clear plan, not secret tricks. Ask how they report, whether you own the content, and how they approach local and AI search. Be wary of anyone who cannot explain their work simply. Good SEO is mostly patient, practical work done consistently."
+        ]
+      },
+      {
+        "h": "Illustrative example: a restaurant in Beirut",
+        "p": [
+          "Imagine a restaurant in Beirut whose Google Business Profile has an old phone number, few photos and no recent posts. Customers searching for a place to eat nearby may see a competitor first simply because that profile is more complete.",
+          "The work would begin by correcting the basics: name, address, phone number, opening hours, categories and menu link. Then we would add real photos, answer questions, and set up a simple habit of asking happy guests for honest reviews. The restaurant website, if there is one, would get clear pages for the menu, location and reservations, written in Arabic and English.",
+          "Progress would be checked through map views, calls, direction requests and website visits, tracked over months. Local search rewards consistency, so the aim is a profile that stays accurate and active."
+        ]
+      },
+      {
+        "h": "What to prepare before SEO starts",
+        "p": [
+          "SEO is easier when we know exactly what you want customers to find. A few decisions up front help us avoid chasing visitors who will never buy.",
+          "Please also tell us about any earlier SEO work or agencies, so we do not repeat what was already done or undo something that was working."
+        ],
+        "list": [
+          "Your main services or products, and which ones matter most to the business",
+          "The cities, neighborhoods or countries you want to reach",
+          "Access to your website, Google Business Profile, Google Search Console and Google Analytics, or help creating them",
+          "Your exact business name, address and phone number, written the same way everywhere",
+          "A realistic view of your competitors and how customers compare you",
+          "Photos, service descriptions and customer questions we can turn into useful pages",
+          "A decision on Arabic, English or both for your content"
+        ]
+      },
+      {
+        "h": "Arabic and English search, and how SEO connects with MK7's other services",
+        "p": [
+          "People in Lebanon and the Gulf search in Arabic, English and sometimes a mix, and the words they use can differ by country. We research phrases in each language separately, since a direct translation is often not what people actually type.",
+          "We work with Google Search Console, Google Analytics, Google Business Profile and keyword research tools, and we also look at how your business appears in AI answers, not only in classic search results.",
+          "SEO works best alongside your other channels:"
+        ],
+        "list": [
+          "Websites: speed, structure and clear pages are the foundation that search depends on",
+          "Content and social: useful posts and articles give search engines and AI tools more to understand about you",
+          "Paid ads: ads bring quick visits while SEO builds slower, steadier visibility, and search data shows which phrases are worth paying for",
+          "AI automation: review requests and quick replies help your reputation, which supports local results"
+        ]
+      }
     ],
-    "list": [
-     "Mobile first design and fast loading.",
-     "Clean structure, speed and schema so Google reads the site correctly.",
-     "Tracking installed before launch.",
-     "Short, clear copy written to lead to one action.",
-     "Right to left Arabic support where you need it.",
-     "Hosting and care for custom builds."
+    "faqs": [
+      {
+        "q": "How much does SEO cost in Lebanon?",
+        "a": "It depends on the size of your site, your competition and how much content you need. A good agency will audit first, then recommend a scope that fits your goals and budget."
+      },
+      {
+        "q": "How do I show up on Google Maps in Beirut?",
+        "a": "Claim and complete your Google Business Profile, keep your name, address and phone consistent, collect genuine reviews and add photos and accurate categories. A fast, well structured website helps too."
+      },
+      {
+        "q": "What is GEO and how is it different from SEO?",
+        "a": "GEO means getting your business mentioned by AI tools like ChatGPT and Perplexity. It builds on SEO, with extra focus on clear, consistent facts and helpful content that AI can quote."
+      },
+      {
+        "q": "Is SEO better than ads for a small business?",
+        "a": "They do different jobs. Ads bring customers quickly while you pay. SEO takes longer but builds traffic that keeps coming. Many businesses use ads now and SEO for the long run."
+      },
+      {
+        "q": "Can SEO help me reach customers in the Gulf?",
+        "a": "Yes. With the right pages, languages and local signals, you can show up for searches in the UAE, Saudi Arabia and other markets. It needs content built for each market, not one page for everyone."
+      }
     ]
-   },
-   {
-    "h": "How do you measure whether a website is working?",
-    "p": [
-     "A website is working when it produces the result you built it for. For a store, that is orders, conversion rate and revenue per visitor. For a service site, it is calls, form fills, WhatsApp chats and booked appointments.",
-     "We set up tracking so these numbers are visible from day one. We also watch speed and where visitors drop off, then fix what is losing people. Reporting tells you what the site produced and what we are changing next, in plain words."
-    ]
-   },
-   {
-    "h": "What mistakes do businesses make with websites?",
-    "p": [
-     "Most website problems come from decisions made before a single page is designed."
+  },
+  "meta-ads": {
+    "heading": [
+      "The complete guide to",
+      "Meta ads."
     ],
-    "list": [
-     "Choosing a template that looks fine but loads slowly on mobile data.",
-     "Hiding the contact method, or making visitors fill long forms when they would rather use WhatsApp.",
-     "Redesigning without protecting the pages Google already ranks.",
-     "Skipping tracking, then having no idea what the site produces.",
-     "Writing about the company instead of the customer's problem.",
-     "Launching a store with no plan for how buyers will pay or how orders are delivered."
-    ]
-   },
-   {
-    "h": "How long does a website take, and how do you pick a developer?",
-    "p": [
-     "Time depends on size. A focused store or company site is a smaller job than a custom web app, and we give you a clear plan on the strategy call before anything starts. Content arriving late is the most common cause of delay.",
-     "When choosing an agency in Beirut, ask to see sites they built, test them on your phone and ask who hosts and updates the site after launch. Check that they understand tracking, SEO and ads, not only design. A website that nobody can find or measure is only half a website."
-    ]
-   },
-   {
-    "h": "Illustrative example: a clinic in Jounieh",
-    "p": [
-     "Imagine a medical clinic in Jounieh whose patients currently arrive through word of mouth and a social media page. A website would give it one trusted place to show its doctors, services, opening hours, location and a way to request an appointment.",
-     "The pages would be written around what patients actually ask: what does the clinic treat, who are the doctors, where is it, and how do I book. Each main service would get its own page, so Google can match it to specific searches. A map, a tap to call button and a WhatsApp booking button would sit on every page, because most visitors will be on a phone.",
-     "The text would be available in Arabic and English, since patients search in both. Medical wording would be reviewed by the clinic itself before publishing. Success would be judged by booking requests, calls and direction taps, not by how many people merely visited."
-    ]
-   },
-   {
-    "h": "What to prepare before a website project",
-    "p": [
-     "A website is faster to build when the raw material is ready. You do not need everything polished. A rough version of each item below is enough to begin, and we help shape the rest.",
-     "If you already have a site, tell us what you like and what frustrates you about it. That conversation often shows what the new one must do better."
+    "sections": [
+      {
+        "h": "What do Meta ads cover?",
+        "p": [
+          "Meta ads run on Facebook, Instagram, Messenger, WhatsApp and the Audience Network, all from one Ads Manager account. You choose a goal, such as sales, leads or conversations, and Meta's delivery system shows your ad to the people most likely to take that action.",
+          "That system is only as good as the signals you send it. If your pixel counts page views but not purchases, Meta learns to find people who look around, not people who buy. That is why every MK7 campaign starts with tracking."
+        ]
+      },
+      {
+        "h": "Which campaign types do we use?",
+        "p": [
+          "The right setup depends on how you sell."
+        ],
+        "list": [
+          "Sales campaigns for online stores, often with Advantage+ shopping campaigns once tracking is solid.",
+          "Lead campaigns with instant forms or website forms for services, with lead quality checked against real outcomes.",
+          "Click to WhatsApp campaigns for businesses that close in chat, with chat sales reported back through our Meta approved app.",
+          "Retargeting for people who visited, added to cart or messaged but did not buy."
+        ]
+      },
+      {
+        "h": "How long does it take?",
+        "p": [
+          "Tracking and the first campaigns are usually live within one to two weeks of the strategy call, depending on how quickly we get access and creative. Each new ad set goes through Meta's learning phase, which needs around 50 results in a week to finish. Expect two to four weeks of testing before results are steady enough to scale."
+        ]
+      },
+      {
+        "h": "How does pricing work?",
+        "p": [
+          "We do not publish one price for everyone. There are two parts: your ad budget, paid directly to Meta from your own card, and our management fee, which depends on how many products or offers you advertise, how much creative you need each month and how many markets and languages we run. After a free strategy call you get a clear written quote before anything starts."
+        ]
+      },
+      {
+        "h": "Real work you can look at",
+        "p": [
+          "Our results page shows campaigns we have run, and our guides explain the methods we use, including how to track WhatsApp sales back to Meta ads, how the learning phase works and how cash on delivery stores can advertise profitably. Links are below."
+        ]
+      }
     ],
-    "list": [
-     "Your logo, brand colors and any existing brand guidelines",
-     "A list of services or products with short descriptions",
-     "Real photos of your team, space or products",
-     "Access to your domain name and current hosting, if you have them",
-     "Two or three websites you like, and why",
-     "One person who can approve decisions, so feedback stays clear",
-     "Arabic and English text, or a decision on which language comes first",
-     "For online stores: delivery areas, payment methods and your cash on delivery rules"
+    "faqs": [
+      {
+        "q": "What does a Meta ads agency do?",
+        "a": "It plans the campaigns, sets up tracking, creates and tests ads, manages budgets and audiences, and reports results. A good one judges success by sales or qualified leads, not reach."
+      },
+      {
+        "q": "Do Meta ads work for B2B?",
+        "a": "They can, especially with lead forms and retargeting, but lead quality needs checking against real sales. For buyers who search for a solution, Google Ads often comes first."
+      }
     ]
-   },
-   {
-    "h": "Arabic and English, and the tools we build with",
-    "p": [
-     "Building in Arabic is more than translating words. Arabic reads from right to left, so the layout, menus, buttons and forms need to be mirrored properly, and the fonts must be chosen for readability on small screens. We recommend that Arabic text is written or reviewed by a native speaker and not left to machine translation, and that visitors can switch language easily.",
-     "For tools, we build stores on Shopify and custom sites with Next.js, depending on what the business needs. We connect Google Analytics and Google Search Console so you can see how people find and use the site, and we add the tracking that paid ads need.",
-     "A site also supports MK7's other services. SEO depends on its structure and speed, ads need landing pages that match the offer, and automation can send form requests straight to WhatsApp or your team."
-    ]
-   }
-  ],
-  "faqs": [
-   {
-    "q": "Who builds Shopify websites in Lebanon?",
-    "a": "Several agencies and freelancers in Beirut build Shopify stores. MK7 is one of them, with a team of developers and marketers who custom code themes and set up tracking and ads. Ask any developer to show live stores they have built."
-   },
-   {
-    "q": "Is Shopify good for stores that sell with cash on delivery?",
-    "a": "Yes. Shopify supports cash on delivery as a payment method and works with local delivery workflows. It can also be combined with WhatsApp confirmations, which many Lebanese and Gulf stores use."
-   },
-   {
-    "q": "Do I need an Arabic version of my website?",
-    "a": "If your customers search and shop in Arabic, yes. Many businesses in Lebanon and the Gulf run both Arabic and English, with right to left layouts done properly instead of simply translated."
-   },
-   {
-    "q": "Will a new website help me show up on Google?",
-    "a": "A well built site gives you a strong base: fast loading, clean structure and schema. Rankings also depend on content, your Google Business Profile and competition, so SEO is a separate, ongoing job."
-   },
-   {
-    "q": "What is the difference between a website and a web app?",
-    "a": "A website mainly shows information and collects enquiries or orders. A web app lets users log in and do things, such as manage bookings, view orders or use a portal. Web apps are custom built and need more planning."
-   }
-  ]
- },
- "ai-automation": {
-  "heading": [
-   "The complete guide to",
-   "AI automation."
-  ],
-  "sections": [
-   {
-    "h": "Short answer: what is AI automation for business?",
-    "p": [
-     "AI automation connects the tools you already use so tasks happen without someone doing them by hand. A new lead gets added to your CRM, welcomed on WhatsApp and booked in. AI handles the parts that need reading or writing, like sorting messages or summarising numbers, while people stay in charge of anything sensitive."
-    ]
-   },
-   {
-    "h": "Who is AI automation for in Lebanon and the Gulf?",
-    "p": [
-     "It suits any business where the same steps repeat every day and someone is doing them manually. In this region, a lot of that work happens in WhatsApp, Instagram DMs and spreadsheets.",
-     "If your team spends hours copying details between apps, chasing leads or sending the same updates, automation is likely worth a look."
+  },
+  "google-ads": {
+    "heading": [
+      "The complete guide to",
+      "Google Ads."
     ],
-    "list": [
-     "Ecommerce stores handling orders, confirmations and delivery updates, often with cash on delivery.",
-     "Service businesses with enquiries from Instagram, WhatsApp and calls that need quick replies.",
-     "B2B teams that lose leads between a form, a CRM and a calendar.",
-     "Growing companies tired of weekly reports built by hand."
-    ]
-   },
-   {
-    "h": "How does MK7 build an automation, step by step?",
-    "p": [
-     "We start with your real workflow, not a list of tools."
+    "sections": [
+      {
+        "h": "What can Google Ads do for a business?",
+        "p": [
+          "Google Ads puts your business in front of people at the moment they search, on Google Search, Shopping, YouTube, Maps, Gmail and partner sites. Unlike social ads, which interrupt people, search ads answer a question someone is already asking. That intent is why Google Ads often brings the fastest leads for service businesses and stores selling known products."
+        ]
+      },
+      {
+        "h": "The problem we fix",
+        "p": [
+          "Most wasted Google Ads budget comes from a few causes: broad keywords that match unrelated searches, conversion tracking that counts the wrong thing, Performance Max campaigns running on a messy product feed, and nobody reviewing search terms. We fix those first, before adding budget."
+        ]
+      },
+      {
+        "h": "How long does it take?",
+        "p": [
+          "Tracking, research and the first campaigns usually take one to two weeks. Search campaigns can bring leads in the first days. Smart bidding and Performance Max need conversion data, so expect two to six weeks before cost per lead or sale settles."
+        ]
+      },
+      {
+        "h": "How does pricing work?",
+        "p": [
+          "We do not publish one price for everyone. Your click budget is paid directly to Google from your own account. Our management fee depends on the number of campaigns, products, locations and languages, and whether you need landing pages or video. You get a written quote after a free strategy call."
+        ]
+      },
+      {
+        "h": "Real work you can look at",
+        "p": [
+          "Our results page shows campaigns we have run. Our Google Ads basics guide and our Meta ads vs Google Ads comparison explain how we decide where your budget should go first."
+        ]
+      }
     ],
-    "list": [
-     "Map: we walk through how work moves through your business today.",
-     "Pick: we choose the automations that save the most hours first.",
-     "Build: tools are connected through their APIs, with AI added where reading or writing is needed.",
-     "Test: every automation runs on real examples before it goes live.",
-     "Document: you get a plain explanation of what runs and what it does.",
-     "Improve: we watch it run and add the next one."
+    "faqs": [
+      {
+        "q": "What is a good click through rate on Google Ads?",
+        "a": "It varies a lot by industry and campaign type. More useful is cost per lead or sale compared with what a customer is worth to you. That is what we report on."
+      },
+      {
+        "q": "Can you manage Google Ads for any country?",
+        "a": "Yes. We run campaigns remotely from Beirut for businesses in Lebanon, the Gulf, Europe and North America, in the language your customers search in."
+      }
     ]
-   },
-   {
-    "h": "What can be automated?",
-    "p": [
-     "Most tools with an API can be connected, including CRMs, WhatsApp, Shopify, Google Sheets, email and shipping software. We also build WhatsApp automation and chatbots, and set up HighLevel CRM, so many automations end in one inbox your team already uses.",
-     "Here are common examples we build for clients:"
+  },
+  "shopify-development": {
+    "heading": [
+      "The complete guide to",
+      "Shopify development."
     ],
-    "list": [
-     "Lead comes in, goes to the CRM, gets a WhatsApp welcome and a booking link.",
-     "Order placed, sent to shipping, customer updated at each step.",
-     "Missed call triggers an instant message so the lead does not go cold.",
-     "New client signs, onboarding tasks and invoice are created.",
-     "Weekly numbers are summarised by AI and emailed to you."
-    ]
-   },
-   {
-    "h": "How do you measure whether automation is working?",
-    "p": [
-     "The test is simple: time saved, leads answered faster and fewer things dropped. Before building, we note how long a task takes and how often it fails. After launch, we compare.",
-     "We also watch the automations themselves. We check for failed steps, messages that did not send and edge cases nobody planned for. You get a short report on what ran, what broke and what we changed. If an automation does not earn its place, we say so and remove it."
-    ]
-   },
-   {
-    "h": "What mistakes do businesses make with automation?",
-    "p": [
-     "Automation multiplies whatever process it is given, good or bad."
+    "sections": [
+      {
+        "h": "Why Shopify?",
+        "p": [
+          "Shopify handles hosting, security, checkout and payments, so your money goes into design, products and marketing instead of server upkeep. It has strong apps for reviews, subscriptions, upsells and shipping, and it works well with Meta, Google and TikTok ads. For most product brands it is the safest choice. For some Gulf stores, Salla or Zid can fit better, and we will say so."
+        ]
+      },
+      {
+        "h": "The problem we fix",
+        "p": [
+          "Many stores lose sales to things buyers never mention: a slow theme on mobile, too many apps, unclear delivery fees, a checkout missing the payment method people expect, or tracking that does not report purchases to the ad platforms. We build or rebuild with those in mind."
+        ]
+      },
+      {
+        "h": "How long does it take?",
+        "p": [
+          "A store built on a customised theme usually takes two to four weeks once we have products, photos and content. A fully custom design, a large catalogue or a migration from another platform takes longer. Fixes to an existing store can often be done in days."
+        ]
+      },
+      {
+        "h": "How does pricing work?",
+        "p": [
+          "We do not publish one price for everyone. The cost depends on the number of products and pages, how custom the design is, payment and delivery setup, languages, integrations and whether we migrate data. Your Shopify plan and any paid apps are paid directly to Shopify. You get a written quote after a free call."
+        ]
+      },
+      {
+        "h": "Stores we built",
+        "p": [
+          "Nostalgia Fridge and Links Beirut are Shopify stores we built for Lebanese brands, and MK Atelier is our own in-house brand on Shopify. Each has a case study page linked below."
+        ]
+      }
     ],
-    "list": [
-     "Automating a messy process instead of fixing it first.",
-     "Replacing every human touch, so customers feel they are talking to a wall.",
-     "Sending too many automated messages and getting numbers blocked or ignored.",
-     "Giving AI access to customer data it does not need.",
-     "Building ten automations at once with nobody owning them.",
-     "Never checking whether the automation still works after a tool changes."
+    "faqs": [
+      {
+        "q": "What is a Shopify developer?",
+        "a": "Someone who builds and customises Shopify stores: themes, sections, apps, checkout settings and integrations. Some only design, some only code. MK7 does both, plus the ads and tracking."
+      },
+      {
+        "q": "How do I choose a Shopify developer?",
+        "a": "Look at stores they built, check them on your phone, ask who owns the store and theme, and ask how they set up tracking. A store that cannot report purchases to your ads will cost you money later."
+      }
     ]
-   },
-   {
-    "h": "How long does it take, and how do you choose an agency for it?",
-    "p": [
-     "Simple connections can go live quickly. Larger systems with many tools take longer. We give you a plan on the strategy call, then deliver in small pieces so you benefit early instead of waiting for one big launch.",
-     "When choosing a partner, ask what happens when something breaks and who watches it. Ask how they handle customer data, and whether a person stays in the loop for sensitive steps. Prefer an agency that starts with your problem, not with a tool it wants to sell. Good automation should feel boring, because it just works."
-    ]
-   },
-   {
-    "h": "Illustrative example: a restaurant in Beirut",
-    "p": [
-     "Imagine a restaurant in Beirut that receives reservations, menu questions and delivery orders through WhatsApp and Instagram messages. During busy hours, staff answer late or forget to reply, and the same questions come in again and again.",
-     "An automation could answer common questions at once, such as opening hours, location and menu, then collect the details for a reservation: name, date, time and number of guests. Those details would land in a shared sheet the staff can see, with a reminder message sent before the booking. After the meal, a polite message could invite the guest to leave a Google review.",
-     "Anything unusual, such as a complaint, a large event or an allergy question, would pass to a person right away. The goal is not to remove the human touch. It is to free the team from repeated tasks so they can spend their attention on guests."
-    ]
-   },
-   {
-    "h": "What to prepare before building an automation",
-    "p": [
-     "The best automations start from a task that already works manually. If you can describe it clearly, we can usually build it. If it is still messy, we help map it first.",
-     "Start with one process, not the whole business. A small automation that runs reliably teaches more than a large one built in a rush, and it can be extended later."
+  },
+  "ai-agents": {
+    "heading": [
+      "The complete guide to",
+      "AI agents."
     ],
-    "list": [
-     "Write down the steps of the task as your team does it today",
-     "Collect real examples of customer messages, in the languages they actually use",
-     "List the software you already use, such as WhatsApp Business, a spreadsheet or a CRM",
-     "Arrange admin access to those tools",
-     "Decide which cases must always go to a person",
-     "Name who owns the automation after launch and who checks it"
-    ]
-   },
-   {
-    "h": "Tools, languages and connections with MK7's other services",
-    "p": [
-     "We build with the WhatsApp Business platform, spreadsheets, CRMs, workflow tools and AI language models, choosing the lightest combination that does the job. In most cases your existing software stays, and the automation connects to it.",
-     "Language needs care in this region. Customers write in Arabic, English, French and often Arabizi, which is Arabic written in Latin letters. We test automations against real messages in each style, so replies feel natural and not robotic.",
-     "Automation also strengthens the rest of your marketing:"
+    "sections": [
+      {
+        "h": "What can an AI agent do for a small business?",
+        "p": [
+          "Good first jobs for an AI agent are the ones your team repeats every day with clear rules.",
+          "Agents work best when the job is clear, the knowledge is written down and there is a person to hand over to."
+        ],
+        "list": [
+          "Answer new leads on WhatsApp or your website within seconds, day and night.",
+          "Ask qualifying questions and book calls or visits into your calendar.",
+          "Answer common questions about services, delivery, opening hours and policies.",
+          "Look up orders or bookings and give status updates.",
+          "Prepare research, summaries and reports for your team."
+        ]
+      },
+      {
+        "h": "AI agents we have built",
+        "p": [
+          "MK7 runs its own Claude powered WhatsApp agent on the official WhatsApp Business Platform, which answers website leads, asks qualifying questions and passes warm conversations to our team. We have also built WhatsApp bots for ecommerce brands that take and confirm orders in chat. These are live systems, not demos."
+        ]
+      },
+      {
+        "h": "How long does it take?",
+        "p": [
+          "A focused first agent, for example one that answers and qualifies WhatsApp leads, usually takes two to four weeks including testing on real conversations. Agents with many tools or systems connected take longer. We start small, go live, then add jobs."
+        ]
+      },
+      {
+        "h": "How does pricing work?",
+        "p": [
+          "We do not publish one price for everyone. Cost depends on how many jobs the agent does, which channels and systems it connects to, and how much testing and review it needs. Running costs, such as AI model usage and WhatsApp Business Platform conversation fees, are paid by usage. You get a written quote after a free call."
+        ]
+      },
+      {
+        "h": "Safety and control",
+        "p": [
+          "Every agent has written rules for what it may say and do. It does not invent prices, discounts or promises. Conversations are logged, sensitive data is kept to what the job needs, and a person can take over at any time."
+        ]
+      }
     ],
-    "list": [
-     "Paid ads: new leads get a fast reply and are sorted before your team picks them up",
-     "Websites: form requests and bookings flow straight to the right person",
-     "Content and social: common comments and direct messages receive a first response",
-     "SEO: happy customers are asked for reviews, which supports your Google Maps presence"
+    "faqs": [
+      {
+        "q": "Will an AI agent replace my team?",
+        "a": "No. It takes the repeated first replies and admin, so your team spends time on the conversations that need a person."
+      },
+      {
+        "q": "Is it allowed to use AI on WhatsApp?",
+        "a": "Yes, through the official WhatsApp Business Platform and within Meta's policies, with clear opt in and an easy way to reach a human."
+      }
     ]
-   }
-  ],
-  "faqs": [
-   {
-    "q": "What business tasks can AI automate in Lebanon?",
-    "a": "Lead follow up, WhatsApp replies, order confirmations, appointment reminders, report summaries and data entry between tools are common. Anything repetitive with clear rules is a good candidate."
-   },
-   {
-    "q": "Can WhatsApp be automated for a business in Beirut?",
-    "a": "Yes, through Meta's official WhatsApp platform. You can automate replies, follow ups, order updates and bookings. Your team can step in on chats that need a human."
-   },
-   {
-    "q": "What is the difference between a chatbot and an automation?",
-    "a": "A chatbot talks with customers. An automation moves information between tools without a conversation, such as sending a new order to shipping. Many systems use both together."
-   },
-   {
-    "q": "Will AI automation replace my staff?",
-    "a": "It is designed to remove repetitive tasks, so your team can spend time on customers and decisions. We keep a person in the loop for anything sensitive."
-   },
-   {
-    "q": "Do I need to change my software to use automation?",
-    "a": "Usually not. We start with the tools you already have and connect them. If something does not connect, our developers can often build what is missing."
-   }
-  ]
- },
- "content-social": {
-  "heading": [
-   "The complete guide to",
-   "content and social media."
-  ],
-  "sections": [
-   {
-    "h": "Short answer: what is content and social media management?",
-    "p": [
-     "Content and social media management means planning, shooting, editing and posting content for your brand, then handling the comments and messages that follow. It covers organic posts that grow your audience and ad creative that sells. Done well, it makes people recognise your brand, trust it and message you."
-    ]
-   },
-   {
-    "h": "Who needs content and social media in Lebanon and the Gulf?",
-    "p": [
-     "In Lebanon and across the Gulf, people discover and judge brands on Instagram, TikTok and WhatsApp before they ever visit a website. If your page looks empty or inconsistent, many will never get in touch.",
-     "This service is built for businesses that know they should be posting but have no time or team to do it."
+  },
+  "custom-software": {
+    "heading": [
+      "The complete guide to",
+      "custom software."
     ],
-    "list": [
-     "Ecommerce brands that need product content and ad creative that converts.",
-     "Restaurants, clinics, salons and studios that win customers through the feed.",
-     "Founders who want to build trust by showing their face and story.",
-     "Brands running ads that need fresh creative every week."
-    ]
-   },
-   {
-    "h": "How does MK7 handle content, step by step?",
-    "p": [
-     "We work in a monthly rhythm so your page never goes quiet."
+    "sections": [
+      {
+        "h": "When custom software makes sense",
+        "p": [
+          "Custom software is worth it when your process is part of what makes you better than competitors, when off the shelf tools force expensive workarounds, or when you want to sell the software itself as a product. If a standard tool fits well enough, we will recommend it instead."
+        ]
+      },
+      {
+        "h": "Software we have built",
+        "p": [
+          "Profit Phones is a platform we built that lets a team post videos from many real phones, managed from one website, with accounts, teams, scheduling, uploads and a station app that connects the phones securely. We also built and run our own Meta approved app that reports WhatsApp sales back to Meta ads, and internal dashboards and lead alert systems for our own operations."
+        ]
+      },
+      {
+        "h": "How long does it take?",
+        "p": [
+          "A first version of a focused tool, such as a portal or dashboard, often takes four to eight weeks. A SaaS product with accounts, payments and several user roles takes longer. We build in steps, so you see working software early rather than waiting for one big launch."
+        ]
+      },
+      {
+        "h": "How does pricing work?",
+        "p": [
+          "We do not publish one price for everyone. Cost depends on the number of screens and user roles, integrations, payments, data and hosting needs. We usually quote a fixed scope for the first version, then agree ongoing hosting and maintenance separately. You get a written quote after a scoping call."
+        ]
+      },
+      {
+        "h": "What to prepare",
+        "p": [
+          "A short description of who will use it, what they need to do, the tools it must connect to, and any examples of software you like. Rough sketches or screenshots help more than long documents."
+        ]
+      }
     ],
-    "list": [
-     "Plan: ideas built from what is already working for your brand and market.",
-     "Shoot: one shoot day planned to cover a full month of content.",
-     "Edit: strong hooks in the first second and clean pacing, in Arabic, English or both.",
-     "Post: a steady calendar across Instagram, TikTok and other platforms you use.",
-     "Manage: replies to comments and messages, handled.",
-     "Learn: we review what performed and feed it into next month."
+    "faqs": [
+      {
+        "q": "What technology do you build with?",
+        "a": "Modern web technology such as Next.js, Node.js and Python, with hosting on platforms like Railway. We choose tools your team or a future developer can maintain."
+      },
+      {
+        "q": "Can custom software work on phones?",
+        "a": "Yes. We build web apps that work well on phones, and can wrap them as installable apps where that helps."
+      }
     ]
-   },
-   {
-    "h": "What is included in content creation and social media management?",
-    "p": [
-     "Our team of creators shoots and edits the content, and our marketers plan it around what you want it to do. You do not have to be on camera. We plan formats around your comfort and your product.",
-     "Formats we work with:"
+  },
+  "whatsapp-automation": {
+    "heading": [
+      "The complete guide to",
+      "WhatsApp marketing."
     ],
-    "list": [
-     "Product content that shows your item the way people actually use it.",
-     "Creator style videos with real people talking to camera.",
-     "Founder led content that builds trust.",
-     "Reels and short videos for Instagram and TikTok.",
-     "Ad creative for Meta, TikTok and YouTube.",
-     "Community management: comments, messages and growth."
-    ]
-   },
-   {
-    "h": "How do you measure content and social media results?",
-    "p": [
-     "Followers are the weakest number. We look first at what the content leads to: messages, enquiries, website visits and sales. Then we track reach, watch time, shares and saves, which show whether people actually care.",
-     "For ad creative, the measure is simple. Does it lower the cost of a sale or a lead? Because we also run ads, we see this data directly and use it to decide what to film next. Reports come monthly and say plainly what worked, what did not and what we are trying next."
-    ]
-   },
-   {
-    "h": "What mistakes do brands make on social media?",
-    "p": [
-     "Most weak social pages share the same handful of problems."
+    "sections": [
+      {
+        "h": "Who is WhatsApp marketing for?",
+        "p": [
+          "Any business whose customers prefer to ask before they buy. In Lebanon and the Gulf that is most of them: fashion and beauty stores, restaurants, clinics, real estate, car dealers, schools and service businesses. If your sales already happen in WhatsApp chats, marketing should be built around those chats."
+        ]
+      },
+      {
+        "h": "The problem we fix",
+        "p": [
+          "Three things usually go wrong. Leads wait too long for a first reply and buy elsewhere. Nobody follows up with people who asked but did not order. And Meta ads cannot see which chats turned into sales, so they keep finding people who chat but never buy."
+        ]
+      },
+      {
+        "h": "What is included?",
+        "p": [
+          "We pick the parts you need."
+        ],
+        "list": [
+          "Click to WhatsApp ad campaigns on Facebook and Instagram.",
+          "Official WhatsApp Business Platform setup, verified business profile and message templates.",
+          "Instant replies, menus or an AI agent that answers and qualifies leads.",
+          "Opt in broadcasts for offers, restocks and reminders, within WhatsApp's rules.",
+          "WhatsApp sales tracking through our Meta approved app, so ads optimise for real orders.",
+          "A shared inbox or CRM so your team sees every chat."
+        ]
+      },
+      {
+        "h": "How long does it take?",
+        "p": [
+          "Business Platform setup and verification usually take a few days to two weeks, depending on Meta's review. Click to WhatsApp ads and basic automated replies can go live in the first week after that. An AI agent or a full CRM connection usually adds two to four weeks."
+        ]
+      },
+      {
+        "h": "How does pricing work?",
+        "p": [
+          "We do not publish one price for everyone. Our fee depends on which parts you need, how many numbers and languages, and whether an AI agent or CRM is included. WhatsApp's own conversation fees are charged by Meta based on usage. You get a written quote after a free call."
+        ]
+      },
+      {
+        "h": "Real work you can look at",
+        "p": [
+          "MK7 runs its own Claude powered WhatsApp agent for our own leads, and we have built WhatsApp ordering bots for ecommerce brands. Our guides on click to WhatsApp ads and on tracking WhatsApp sales back to Meta ads explain the exact methods we use."
+        ]
+      }
     ],
-    "list": [
-     "Posting randomly, then disappearing for weeks.",
-     "Copying trends that have nothing to do with the brand.",
-     "Leaving comments and Instagram DMs unanswered.",
-     "Using the same video for ads and organic, though they do different jobs.",
-     "Weak openings: if the first second is dull, the rest is never seen.",
-     "Missing seasons. Ramadan, Eid and White Friday need planned content weeks ahead.",
-     "Counting followers instead of customers."
+    "faqs": [
+      {
+        "q": "What is the difference between WhatsApp Business app and the WhatsApp Business Platform?",
+        "a": "The free app works on one phone for small teams. The Business Platform, also called the API, supports several team members, automation, AI agents, broadcasts at scale and connections to your CRM and ads."
+      },
+      {
+        "q": "Can I send WhatsApp broadcasts to anyone?",
+        "a": "No. WhatsApp requires customers to opt in, and messages outside a 24 hour reply window must use approved templates. Breaking the rules can get a number restricted, so we set it up properly."
+      }
     ]
-   },
-   {
-    "h": "How long does it take, and how do you choose a content agency?",
-    "p": [
-     "Content builds over time. You will see engagement shifts within the first weeks, but a recognisable brand takes steady posting over months. Ad creative can show results faster because the numbers are visible quickly.",
-     "When choosing an agency in Beirut, look at the content they have already made and judge it as a customer would. Ask who shoots, who edits and who replies to your messages. Ask how content connects to sales, not just likes. The strongest teams work from data, so ask how they decide what to make next."
-    ]
-   },
-   {
-    "h": "Illustrative example: a real estate broker in Dubai",
-    "p": [
-     "Imagine a broker in Dubai who sells and rents homes to buyers from the Gulf, Lebanon and abroad. Listings exist on property portals, but the broker has no personal presence that explains why someone should trust them.",
-     "A content plan could mix property walk through videos, short neighborhood guides, answers to common buyer questions and a few posts introducing the broker as a person. Videos would be shot vertically for Reels and TikTok, with captions in Arabic and English so both audiences can follow along. Each post would end with a clear next step, such as a WhatsApp message or a viewing request.",
-     "Because property is a high trust purchase, the aim is steady, honest visibility, not viral spikes. Over time the profile becomes a place where a buyer can see how the broker speaks, what they know and how they treat clients."
-    ]
-   },
-   {
-    "h": "What to prepare before content work starts",
-    "p": [
-     "Good content comes from knowing the business well. The more we learn at the start, the less editing and correcting happens later.",
-     "You do not need to arrive with a finished strategy. Bring what you have, and we turn it into a calendar that your team can actually follow."
+  },
+  "ecommerce": {
+    "heading": [
+      "The complete guide to",
+      "ecommerce growth."
     ],
-    "list": [
-     "Access to your social accounts, or permission to create them properly",
-     "Your logo, colors, fonts and any past brand material",
-     "A list of products, services or spaces that can be filmed or photographed",
-     "Dates when your location or team is available for a shoot",
-     "A single approver who can say yes or no to drafts",
-     "Things you never want said or shown, so we stay within your limits",
-     "The questions customers ask most often, since these become strong posts",
-     "Examples of accounts you admire and accounts you want to avoid resembling"
-    ]
-   },
-   {
-    "h": "Platforms, tools and how content supports your other marketing",
-    "p": [
-     "We plan around the platforms where your customers spend time, usually Instagram, TikTok and Facebook, and sometimes YouTube Shorts or LinkedIn for professional brands. For production we use tools such as Canva and CapCut, plus scheduling tools that help posts go out consistently.",
-     "Content also feeds the rest of your marketing. Footage that earns attention organically can be reused as ad creative, once we test it with a small budget. Website pages can embed your best videos, and answers to customer questions can become search friendly articles that help SEO.",
-     "Language choice is part of the plan. Many brands in Lebanon and the Gulf publish in both Arabic and English, sometimes in the same video through captions. We help you decide which language leads for each platform and audience, and keep the tone consistent across both."
-    ]
-   }
-  ],
-  "faqs": [
-   {
-    "q": "How much content should a small business post on Instagram?",
-    "a": "Consistency matters more than volume. A steady rhythm of a few Reels and posts each week, with stories in between, beats bursts followed by silence."
-   },
-   {
-    "q": "Do Reels really help a business in Lebanon get customers?",
-    "a": "Yes, when they show your product or service clearly and prompt people to message you. Reels reach people who do not follow you yet, which is why many Lebanese brands rely on them."
-   },
-   {
-    "q": "Who makes TikTok and Instagram content for brands in Beirut?",
-    "a": "Agencies, freelancers and in house creators all do. MK7 has creators and editors in Beirut who produce content for brands in Lebanon and abroad, including ad creative."
-   },
-   {
-    "q": "Should my content be in Arabic or English?",
-    "a": "Use the language your customers use. Many brands in Lebanon and the Gulf post in both, choosing language by audience and platform, and sometimes mixing the two."
-   },
-   {
-    "q": "What is the difference between organic content and ad creative?",
-    "a": "Organic content builds your brand and community. Ad creative is made to sell, with a clear offer and a call to action. They work best when each learns from the other."
-   }
-  ]
- },
- "seo": {
-  "heading": [
-   "The complete guide to",
-   "SEO."
-  ],
-  "sections": [
-   {
-    "h": "Short answer: what is SEO?",
-    "p": [
-     "SEO, or search engine optimisation, is the work of making your business easy to find when people search on Google, Google Maps and AI tools like ChatGPT. It covers your website, your Google Business Profile and your content. Customers who find you through search arrive already looking, so they tend to buy faster."
-    ]
-   },
-   {
-    "h": "Who needs SEO in Lebanon and the Gulf?",
-    "p": [
-     "SEO suits businesses where customers search before they buy. That includes most local services and many online stores.",
-     "It is slower than ads, but visitors from search are ones you do not pay for each time."
+    "sections": [
+      {
+        "h": "Who is ecommerce growth for?",
+        "p": [
+          "Stores that already sell and want to sell more profitably: Shopify, WooCommerce, Salla or Zid stores, cash on delivery brands in Lebanon and the Gulf, and direct to consumer brands shipping internationally. If you do not have a store yet, start with our Shopify development service."
+        ]
+      },
+      {
+        "h": "The problem we fix",
+        "p": [
+          "Most stores try to grow by raising ad spend. Spend goes up, but so does cost per order, because the real leaks sit elsewhere: weak product pages, slow mobile pages, surprise delivery fees at checkout, cash on delivery orders that get refused, no follow up for abandoned carts, and tracking that misreports sales to the ad platforms."
+        ]
+      },
+      {
+        "h": "What is included?",
+        "list": [
+          "A growth audit of traffic, product pages, checkout, delivery and tracking.",
+          "Meta, Google and TikTok ads managed around profit, not just return on ad spend.",
+          "Product page, offer and checkout improvements tested one at a time.",
+          "Cash on delivery confirmation on WhatsApp to cut refused orders.",
+          "Email, SMS and WhatsApp flows for abandoned carts, first orders and repeat buyers.",
+          "A monthly view of contribution margin per order, so scaling decisions use real numbers."
+        ],
+        "p": [
+          "Work covers the full path from first ad to repeat purchase."
+        ]
+      },
+      {
+        "h": "How long does it take?",
+        "p": [
+          "The audit takes about a week. Quick fixes such as tracking, checkout and delivery messaging are often live in the first two to three weeks. Ad testing and retention flows build over the first two to three months, which is when growth becomes steady enough to scale with confidence."
+        ]
+      },
+      {
+        "h": "How does pricing work?",
+        "p": [
+          "We do not publish one price for everyone. Our fee depends on the channels we run, your catalogue size, how much creative and site work is needed and how many markets you sell in. Ad budgets are paid directly to the platforms. You get a written quote after a free call."
+        ]
+      },
+      {
+        "h": "Real work you can look at",
+        "p": [
+          "Our results page shows ecommerce campaigns we have run. Nostalgia Fridge and Links Beirut are Lebanese Shopify stores we built, and MK Atelier is our own in-house brand."
+        ]
+      }
     ],
-    "list": [
-     "Clinics, dentists, lawyers, gyms and restaurants that depend on people searching near me.",
-     "Service businesses that want enquiries without constant ad spend.",
-     "Ecommerce stores that want product and category pages to rank.",
-     "B2B companies that want to be found when buyers research options.",
-     "Brands selling into the GCC that need to show up in Arabic and English searches."
+    "faqs": [
+      {
+        "q": "What is a good ROAS for an online store?",
+        "a": "It depends on your margins. A store with high margins can be profitable at a ROAS that would lose money for a low margin store. Use our free break-even ROAS calculator to find your own number."
+      },
+      {
+        "q": "Can you grow a cash on delivery store?",
+        "a": "Yes. The key levers are confirming orders before shipping, reducing refused deliveries and making sure ad platforms learn from delivered orders, not just placed ones."
+      }
     ]
-   },
-   {
-    "h": "How does MK7 run SEO, step by step?",
-    "p": [
-     "We fix the foundation first, then build on it."
+  },
+  "crm": {
+    "heading": [
+      "The complete guide to",
+      "CRM development."
     ],
-    "list": [
-     "Audit: what Google sees today and what holds you back.",
-     "Fix: technical issues, speed and structure come first.",
-     "Build: Google Business Profile, content and the clear facts AI tools rely on.",
-     "Publish: articles and pages that answer what your customers ask.",
-     "Grow: new content every month and a report on what moved."
-    ]
-   },
-   {
-    "h": "What is included in SEO, Google Maps and AI search work?",
-    "p": [
-     "SEO now has several parts, and they work together.",
-     "Beyond traditional rankings, more people ask ChatGPT, Perplexity and Google's AI for recommendations. We call this AI search visibility, or GEO. It means giving those tools clear, consistent facts about your business so they can find and quote you."
+    "sections": [
+      {
+        "h": "Who needs a CRM?",
+        "p": [
+          "Any business that loses track of leads across WhatsApp, Instagram, calls, forms and email. Common signs: leads answered late or never, deals tracked in spreadsheets or memory, no idea which ads bring paying customers, and follow ups that depend on one person remembering."
+        ]
+      },
+      {
+        "h": "Why HighLevel for most businesses?",
+        "p": [
+          "HighLevel combines contacts, pipelines, WhatsApp, SMS and email inbox, calendars, forms, automations and reporting in one system, which suits service businesses and sales teams that want one place for everything. When your process is unusual enough that HighLevel gets in the way, we build custom software instead."
+        ]
+      },
+      {
+        "h": "What is included?",
+        "list": [
+          "Pipeline design around your real sales stages.",
+          "Lead capture from website forms, Meta lead ads, WhatsApp and calls.",
+          "Automations for instant replies, reminders, follow ups and no-show recovery.",
+          "Calendars and booking links connected to your team.",
+          "Data migration from your current CRM or spreadsheets.",
+          "Team training and simple written guides."
+        ],
+        "p": [
+          "We set it up so your team actually uses it."
+        ]
+      },
+      {
+        "h": "How long does it take?",
+        "p": [
+          "A standard HighLevel setup with pipelines, lead capture and core automations usually takes two to four weeks, including testing and training. Large data migrations or many custom integrations take longer."
+        ]
+      },
+      {
+        "h": "How does pricing work?",
+        "p": [
+          "We do not publish one price for everyone. Cost depends on the number of pipelines, automations, integrations and users, and whether data migration is needed. Software subscriptions are paid separately to the provider. You get a written quote after a free call."
+        ]
+      },
+      {
+        "h": "Real work you can look at",
+        "p": [
+          "On the strategy call we walk you through a live HighLevel setup, with pipelines, a shared WhatsApp inbox and follow up automations, so you see exactly what you would get before deciding."
+        ]
+      }
     ],
-    "list": [
-     "Technical SEO: speed, structure, sitemaps and schema.",
-     "Google Business Profile: local rankings on Maps, reviews and key details.",
-     "Content that ranks, written in Arabic, English or both.",
-     "AI search visibility: consistent business information across your site and listings.",
-     "Monthly reporting."
+    "faqs": [
+      {
+        "q": "Can a CRM connect to WhatsApp?",
+        "a": "Yes. HighLevel and most modern CRMs can connect to WhatsApp through the official Business Platform, so chats, contacts and follow ups live in one place."
+      },
+      {
+        "q": "Will my team actually use it?",
+        "a": "Only if it is simple. We keep pipelines short, automate the boring steps and train your team with your real leads."
+      }
     ]
-   },
-   {
-    "h": "How do you measure SEO results?",
-    "p": [
-     "We measure what search produces for the business. That includes rankings for the terms that matter, visits from search, calls and direction requests from Google Maps, and the enquiries or orders that follow.",
-     "Rankings alone can mislead, since ranking first for a term nobody buys from is no use. So we connect search data to leads and sales where possible. Each month you get a report showing what changed, what we published and what comes next. We also check how your business shows up when you ask AI tools about your category."
-    ]
-   },
-   {
-    "h": "What SEO mistakes do businesses make?",
-    "p": [
-     "SEO fails most often because of shortcuts."
-    ],
-    "list": [
-     "Buying cheap backlinks or copying content, which can hurt rankings.",
-     "Ignoring Google Business Profile, where local customers decide.",
-     "Redesigning a site without protecting pages that already rank.",
-     "Writing for search engines instead of for customers.",
-     "Inconsistent name, address or phone details across the web.",
-     "Expecting results in a few weeks and quitting early.",
-     "Having no Arabic content when customers search in Arabic."
-    ]
-   },
-   {
-    "h": "How long does SEO take, and how do you choose an SEO agency?",
-    "p": [
-     "Technical fixes and Google Business Profile changes can help within weeks. Content usually takes a few months to build momentum, and competitive terms take longer. Nobody controls Google, so be careful with anyone who promises a ranking date.",
-     "When choosing an agency in Beirut, ask for a clear plan, not secret tricks. Ask how they report, whether you own the content, and how they approach local and AI search. Be wary of anyone who cannot explain their work simply. Good SEO is mostly patient, practical work done consistently."
-    ]
-   },
-   {
-    "h": "Illustrative example: a restaurant in Beirut",
-    "p": [
-     "Imagine a restaurant in Beirut whose Google Business Profile has an old phone number, few photos and no recent posts. Customers searching for a place to eat nearby may see a competitor first simply because that profile is more complete.",
-     "The work would begin by correcting the basics: name, address, phone number, opening hours, categories and menu link. Then we would add real photos, answer questions, and set up a simple habit of asking happy guests for honest reviews. The restaurant website, if there is one, would get clear pages for the menu, location and reservations, written in Arabic and English.",
-     "Progress would be checked through map views, calls, direction requests and website visits, tracked over months. Local search rewards consistency, so the aim is a profile that stays accurate and active."
-    ]
-   },
-   {
-    "h": "What to prepare before SEO starts",
-    "p": [
-     "SEO is easier when we know exactly what you want customers to find. A few decisions up front help us avoid chasing visitors who will never buy.",
-     "Please also tell us about any earlier SEO work or agencies, so we do not repeat what was already done or undo something that was working."
-    ],
-    "list": [
-     "Your main services or products, and which ones matter most to the business",
-     "The cities, neighborhoods or countries you want to reach",
-     "Access to your website, Google Business Profile, Google Search Console and Google Analytics, or help creating them",
-     "Your exact business name, address and phone number, written the same way everywhere",
-     "A realistic view of your competitors and how customers compare you",
-     "Photos, service descriptions and customer questions we can turn into useful pages",
-     "A decision on Arabic, English or both for your content"
-    ]
-   },
-   {
-    "h": "Arabic and English search, and how SEO connects with MK7's other services",
-    "p": [
-     "People in Lebanon and the Gulf search in Arabic, English and sometimes a mix, and the words they use can differ by country. We research phrases in each language separately, since a direct translation is often not what people actually type.",
-     "We work with Google Search Console, Google Analytics, Google Business Profile and keyword research tools, and we also look at how your business appears in AI answers, not only in classic search results.",
-     "SEO works best alongside your other channels:"
-    ],
-    "list": [
-     "Websites: speed, structure and clear pages are the foundation that search depends on",
-     "Content and social: useful posts and articles give search engines and AI tools more to understand about you",
-     "Paid ads: ads bring quick visits while SEO builds slower, steadier visibility, and search data shows which phrases are worth paying for",
-     "AI automation: review requests and quick replies help your reputation, which supports local results"
-    ]
-   }
-  ],
-  "faqs": [
-   {
-    "q": "How much does SEO cost in Lebanon?",
-    "a": "It depends on the size of your site, your competition and how much content you need. A good agency will audit first, then recommend a scope that fits your goals and budget."
-   },
-   {
-    "q": "How do I show up on Google Maps in Beirut?",
-    "a": "Claim and complete your Google Business Profile, keep your name, address and phone consistent, collect genuine reviews and add photos and accurate categories. A fast, well structured website helps too."
-   },
-   {
-    "q": "What is GEO and how is it different from SEO?",
-    "a": "GEO means getting your business mentioned by AI tools like ChatGPT and Perplexity. It builds on SEO, with extra focus on clear, consistent facts and helpful content that AI can quote."
-   },
-   {
-    "q": "Is SEO better than ads for a small business?",
-    "a": "They do different jobs. Ads bring customers quickly while you pay. SEO takes longer but builds traffic that keeps coming. Many businesses use ads now and SEO for the long run."
-   },
-   {
-    "q": "Can SEO help me reach customers in the Gulf?",
-    "a": "Yes. With the right pages, languages and local signals, you can show up for searches in the UAE, Saudi Arabia and other markets. It needs content built for each market, not one page for everyone."
-   }
-  ]
- }
+  }
 }

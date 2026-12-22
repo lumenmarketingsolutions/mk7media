@@ -9,6 +9,7 @@ import { ServiceHeroVisual } from "@/components/site/service-hero-visual";
 import { ServiceBlock, ServiceFaq, ServiceCloser } from "@/components/site/service-blocks";
 import { SERVICE_DEFS, getService } from "@/lib/services";
 import GUIDES from "@/lib/service-guides.json";
+import { RELATED } from "@/lib/service-related";
 
 type Guide = { heading: string[]; sections: { h: string; p: string[]; list?: string[] }[]; faqs: { q: string; a: string }[] };
 import { CTA_HREF, CTA_LABEL, SITE } from "@/lib/site";
@@ -17,6 +18,9 @@ import { CTA_HREF, CTA_LABEL, SITE } from "@/lib/site";
 const LEBANON: Record<string, { href: string; label: string }> = {
   seo: { href: "/seo-agency-lebanon", label: "SEO company in Lebanon" },
   "paid-ads": { href: "/meta-ads-agency-lebanon", label: "Meta ads agency in Lebanon" },
+  "meta-ads": { href: "/meta-ads-agency-lebanon", label: "Meta ads agency in Lebanon" },
+  "google-ads": { href: "/google-ads-agency-lebanon", label: "Google Ads agency in Lebanon" },
+  "shopify-development": { href: "/shopify-developer-lebanon", label: "Shopify developer in Lebanon" },
   websites: { href: "/website-design-lebanon", label: "Website design in Lebanon" },
   ecommerce: { href: "/ecommerce-website-lebanon", label: "Ecommerce website development in Lebanon" },
   crm: { href: "/email-sms-marketing-lebanon", label: "Email and SMS marketing in Lebanon" },
@@ -54,7 +58,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         "@type": "Service",
         name: s.name,
         serviceType: s.name,
-        description: s.seoDescription,
+        description: s.answer,
         url: `${SITE.url}/services/${s.slug}`,
         provider: { "@id": `${SITE.url}/#org` },
         areaServed: ["Lebanon", "United Arab Emirates", "Qatar", "Saudi Arabia", "United States", "Canada"],
@@ -118,6 +122,14 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
         </div>
       </section>
 
+      {/* SHORT ANSWER: 40 to 60 words, quotable by Google and AI tools */}
+      <section className="border-t border-line-soft py-12 md:py-16">
+        <div className="wrap max-w-3xl">
+          <p className="eyebrow">Short answer</p>
+          <p className="mt-4 text-[19px] leading-relaxed tracking-[-0.01em] text-text md:text-[22px]">{s.answer}</p>
+        </div>
+      </section>
+
       {s.blocks.map((b, i) => (
         <ServiceBlock key={i} b={b} />
       ))}
@@ -164,20 +176,31 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
       <ServiceFaq faqs={faqs} />
       <ServiceCloser title={s.closer} />
 
-      {/* more services */}
+      {/* related services, work and guides */}
       <section className="border-t border-line-soft py-16 md:py-20">
         <div className="wrap">
-          <p className="eyebrow">More from MK7</p>
+          <p className="eyebrow">Related services and work</p>
           <ul className="mt-8 grid gap-px overflow-hidden rounded-[6px] border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
-            {others.slice(0, 4).map((o) => (
-              <li key={o.slug} className="bg-bg">
-                <Link href={`/services/${o.slug}`} className="group flex items-center justify-between p-6 transition-colors hover:bg-[#0e0e11]">
-                  <span className="text-[16px] font-medium tracking-[-0.02em]">{o.name}</span>
+            {(RELATED[s.slug] ?? others.slice(0, 4).map((o) => ({ href: `/services/${o.slug}`, label: o.name }))).map((o) => (
+              <li key={o.href} className="bg-bg">
+                <Link href={o.href} className="group flex h-full items-center justify-between gap-4 p-6 transition-colors hover:bg-[#0e0e11]">
+                  <span className="text-[16px] font-medium tracking-[-0.02em]">{o.label}</span>
                   <span className="text-faint transition-all group-hover:translate-x-0.5 group-hover:text-text">→</span>
                 </Link>
               </li>
             ))}
           </ul>
+          <p className="mt-8 text-[15px] text-muted">
+            Prefer to talk first?{" "}
+            <a href={`https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(`Hi MK7, I'm interested in ${s.name}.`)}`} className="text-text underline decoration-line underline-offset-4 hover:decoration-text">
+              Message us on WhatsApp
+            </a>{" "}
+            or{" "}
+            <Link href="/contact" className="text-text underline decoration-line underline-offset-4 hover:decoration-text">
+              send the contact form
+            </Link>
+            .
+          </p>
         </div>
       </section>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />

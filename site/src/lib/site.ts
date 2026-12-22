@@ -17,11 +17,16 @@ export type Service = {
 
 export const SERVICES: Service[] = [
   { slug: "paid-ads", name: "Paid Ads", short: "Meta, Google, YouTube and TikTok ads built around sales.", group: "Grow" },
-  { slug: "ecommerce", name: "Ecommerce", short: "Shopify stores built to sell, with the traffic behind them.", group: "Sell" },
-  { slug: "whatsapp-automation", name: "WhatsApp Automation", short: "Chats that answer themselves and sales your pixel can see.", group: "Systems" },
+  { slug: "meta-ads", name: "Meta Ads", short: "Facebook, Instagram and click to WhatsApp ads judged by sales.", group: "Grow" },
+  { slug: "google-ads", name: "Google Ads", short: "Search, Shopping and Performance Max for people ready to buy.", group: "Grow" },
+  { slug: "ecommerce", name: "Ecommerce Growth", short: "More profitable sales from the store you already run.", group: "Sell" },
+  { slug: "shopify-development", name: "Shopify Development", short: "Shopify stores built, customised and fixed to sell.", group: "Sell" },
+  { slug: "whatsapp-automation", name: "WhatsApp Marketing", short: "Chats that answer themselves and sales your pixel can see.", group: "Systems" },
   { slug: "websites", name: "Websites", short: "Fast sites that turn visitors into calls, orders and leads.", group: "Sell" },
   { slug: "ai-automation", name: "AI Automation", short: "Your tools talking to each other, so your team stops copy pasting.", group: "Systems" },
-  { slug: "crm", name: "CRM Systems", short: "A HighLevel setup where no lead slips through.", group: "Systems" },
+  { slug: "ai-agents", name: "AI Agents", short: "AI teammates that answer, qualify and book on WhatsApp.", group: "Systems" },
+  { slug: "crm", name: "CRM Development", short: "A HighLevel setup where no lead slips through.", group: "Systems" },
+  { slug: "custom-software", name: "Custom Software", short: "Web apps, portals and SaaS built around your business.", group: "Systems" },
   { slug: "content-social", name: "Content & Social", short: "Reels and ad creative people stop scrolling for.", group: "Grow" },
   { slug: "seo", name: "SEO", short: "Found on Google and in AI answers when buyers go looking.", group: "Grow" },
 ];

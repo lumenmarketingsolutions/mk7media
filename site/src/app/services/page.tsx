@@ -9,15 +9,20 @@ import { SERVICE_DEFS } from "@/lib/services";
 import { SERVICES, CTA_HREF, CTA_LABEL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Services: Ads, Websites, WhatsApp, CRM and SEO",
+  title: { absolute: "Digital Marketing & Advertising Agency | MK7 Media" },
   description:
-    "Everything MK7 does to grow a business: Meta and Google ads, Shopify stores, websites, WhatsApp automation, CRM systems, AI automation, content and SEO.",
+    "MK7 Media is an AI-powered digital marketing and advertising agency in Beirut: Meta and Google ads, websites, Shopify, WhatsApp, content, SEO, AI agents and software.",
   alternates: { canonical: "/services" },
 };
 
 const ICONS: Record<string, () => React.ReactElement> = {
-  "paid-ads": AppIcon.meta,
-  ecommerce: AppIcon.shopify,
+  "paid-ads": AppIcon.youtube,
+  "meta-ads": AppIcon.meta,
+  "google-ads": AppIcon.google,
+  "shopify-development": AppIcon.shopify,
+  "ai-agents": AppIcon.claude,
+  "custom-software": AppIcon.web,
+  ecommerce: AppIcon.tiktok,
   "whatsapp-automation": AppIcon.whatsapp,
   websites: AppIcon.web,
   "ai-automation": AppIcon.claude,
@@ -27,9 +32,26 @@ const ICONS: Record<string, () => React.ReactElement> = {
 };
 
 const GROUPS = [
-  { name: "Get seen", slugs: ["paid-ads", "content-social", "seo"] },
-  { name: "Make the sale", slugs: ["ecommerce", "websites", "whatsapp-automation"] },
-  { name: "Run it smoothly", slugs: ["crm", "ai-automation"] },
+  { name: "Get seen", slugs: ["meta-ads", "google-ads", "paid-ads", "content-social", "seo"] },
+  { name: "Make the sale", slugs: ["websites", "shopify-development", "ecommerce", "whatsapp-automation"] },
+  { name: "Run it smoothly", slugs: ["ai-agents", "ai-automation", "crm", "custom-software"] },
+];
+
+const ANSWER =
+  "MK7 Media is an AI-powered digital marketing and advertising agency based in Beirut, Lebanon, working with businesses worldwide. We run Meta and Google ads, build websites and Shopify stores, set up WhatsApp marketing, create content, improve SEO and AI search visibility, and build AI agents, automations, CRMs and custom software, all measured by the sales and leads they bring.";
+
+const HOW = [
+  { n: "Need customers now?", l: "Start with ads. Google Ads if people already search for what you sell, Meta ads if you need to create demand or sell in chat." },
+  { n: "Ads already running but not profitable?", l: "Fix tracking, the website or store and the follow up before adding budget. That is usually where the money leaks." },
+  { n: "Losing leads after they message?", l: "WhatsApp marketing, an AI agent or a CRM makes sure every lead gets a fast answer and a follow up." },
+  { n: "Want steady growth for the long term?", l: "SEO, AI search visibility and content build demand you do not pay for per click." },
+];
+
+const HUB_FAQ = [
+  { q: "What does a digital marketing agency do?", a: "It helps a business get found, win customers and keep them, using paid ads, websites, content, search and follow up systems. At MK7 every service is judged by the sales and leads it brings, not by likes or traffic." },
+  { q: "Do I need every service?", a: "No. Most clients start with one or two, usually ads plus tracking, or a new website or store. We recommend only what fits your goal and budget on a free strategy call." },
+  { q: "Do you work with businesses outside Lebanon?", a: "Yes. Our team is in Beirut and works remotely with businesses in the Gulf, Europe, North America and Australia, on video calls, WhatsApp and shared reports." },
+  { q: "How much do your services cost?", a: "We do not publish one price for everyone, because scope varies a lot. After a free strategy call you get a clear written quote before anything starts. Ad budgets are paid directly to the platforms from your own accounts." },
 ];
 
 const LEBANON = [
@@ -68,18 +90,25 @@ const GULF = [
 export default function Services() {
   return (
     <Shell>
-      <JsonLd data={{ "@context": "https://schema.org", "@graph": [{ "@type": "ItemList", name: "MK7 Media services", itemListElement: SERVICES.map((s, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Service", name: s.name, description: s.short, url: `https://mk7media.com/services/${s.slug}`, provider: ORG_REF, areaServed: "Lebanon" } })) }, crumbs([["Services", "/services"]])] }} />
+      <JsonLd data={{ "@context": "https://schema.org", "@graph": [{ "@type": "ItemList", name: "MK7 Media services", itemListElement: SERVICES.map((s, i) => ({ "@type": "ListItem", position: i + 1, item: { "@type": "Service", name: s.name, description: s.short, url: `https://mk7media.com/services/${s.slug}`, provider: ORG_REF, areaServed: ["Lebanon", "United Arab Emirates", "Saudi Arabia", "Qatar", "United States", "Canada"] } })) }, crumbs([["Services", "/services"]]), { "@type": "FAQPage", mainEntity: HUB_FAQ.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] }} />
       <section className="pt-32 pb-16 md:pt-44 md:pb-20">
         <div className="wrap">
           <FadeUp instant>
-            <p className="eyebrow">Services</p>
+            <p className="eyebrow">Services · One team for the whole journey</p>
           </FadeUp>
-          <RevealHeading as="h1" onView={false} delay={0.1} className="h-display mt-5 max-w-[15ch]" parts={["One team for the", { t: "whole journey.", accent: true }]} />
+          <RevealHeading as="h1" onView={false} delay={0.1} className="h-display mt-5 max-w-[16ch]" parts={["Digital marketing and", { t: "advertising agency.", accent: true }]} />
           <FadeUp instant delay={0.4}>
             <p className="lede mt-6 max-w-[46ch]">
               From the first time someone sees your brand to the moment they buy, and every follow up after. Pick one, or let us run the whole thing.
             </p>
           </FadeUp>
+        </div>
+      </section>
+
+      <section className="border-t border-line-soft py-12 md:py-16">
+        <div className="wrap max-w-3xl">
+          <p className="eyebrow">Short answer</p>
+          <p className="mt-4 text-[19px] leading-relaxed tracking-[-0.01em] text-text md:text-[22px]">{ANSWER}</p>
         </div>
       </section>
 
@@ -158,6 +187,34 @@ export default function Services() {
               </li>
             ))}
           </ul>
+        </div>
+      </section>
+
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap">
+          <RevealHeading as="h2" className="h-section max-w-[18ch]" parts={["Which service", { t: "do you need first?", accent: true }]} />
+          <div className="mt-12 grid gap-px overflow-hidden rounded-[6px] border border-line bg-line sm:grid-cols-2">
+            {HOW.map((h) => (
+              <div key={h.n} className="bg-bg p-7 md:p-9">
+                <h3 className="text-[20px] font-semibold tracking-[-0.025em]">{h.n}</h3>
+                <p className="mt-3 text-[15px] leading-relaxed text-muted">{h.l}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap max-w-3xl">
+          <RevealHeading as="h2" className="h-section" parts={["Questions,", { t: "answered.", accent: true }]} />
+          <div className="mt-12 divide-y divide-line border-y border-line">
+            {HUB_FAQ.map((f) => (
+              <div key={f.q} className="py-7">
+                <h3 className="text-[18px] font-semibold tracking-[-0.02em] md:text-[20px]">{f.q}</h3>
+                <p className="mt-3 text-[15.5px] leading-relaxed text-muted">{f.a}</p>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 

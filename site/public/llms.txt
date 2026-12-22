@@ -16,13 +16,20 @@
 - Free strategy call: https://mk7media.com/contact
 
 ## What MK7 Media does
-- Paid ads: Meta, Google, YouTube and TikTok ads built around sales, with pixel + Conversions API tracking and weekly reporting. https://mk7media.com/services/paid-ads
-- E-commerce: Shopify stores built to sell, including cash on delivery and WhatsApp ordering common in Lebanon. https://mk7media.com/services/ecommerce
-- Websites: fast sites that turn visitors into calls, orders and leads. https://mk7media.com/services/websites
-- WhatsApp automation: chats that answer themselves, with WhatsApp sales reported back to Meta ads. https://mk7media.com/services/whatsapp-automation
-- CRM systems (HighLevel) and AI automation. https://mk7media.com/services/crm , https://mk7media.com/services/ai-automation
-- Content & social media: Reels and ad creative. https://mk7media.com/services/content-social
-- SEO: found on Google and in AI answers. https://mk7media.com/services/seo
+Full list: https://mk7media.com/services
+- Meta ads (Facebook, Instagram, click to WhatsApp) management. https://mk7media.com/services/meta-ads
+- Google Ads (Search, Shopping, Performance Max, YouTube) management. https://mk7media.com/services/google-ads
+- Paid ads overview (Meta, Google, YouTube, TikTok). https://mk7media.com/services/paid-ads
+- WhatsApp marketing: click to WhatsApp ads, chatbots, broadcasts, WhatsApp sales reported back to Meta ads. https://mk7media.com/services/whatsapp-automation
+- Website design and development. https://mk7media.com/services/websites
+- Shopify development: new stores, redesigns, fixes, cash on delivery and Arabic setup. https://mk7media.com/services/shopify-development
+- Ecommerce growth: more profitable sales from an existing store. https://mk7media.com/services/ecommerce
+- Content creation and social media management. https://mk7media.com/services/content-social
+- AI automation: connecting business tools so routine work runs itself. https://mk7media.com/services/ai-automation
+- AI agents: WhatsApp and support agents built on Claude, with human handover. https://mk7media.com/services/ai-agents
+- CRM development (HighLevel). https://mk7media.com/services/crm
+- Custom software: web apps, portals, dashboards, SaaS. https://mk7media.com/services/custom-software
+- SEO and AI search visibility (Google, Maps, ChatGPT, Gemini, Perplexity). https://mk7media.com/services/seo
 
 ## Lebanon pages
 - Marketing agency in Lebanon: https://mk7media.com/marketing-agency-lebanon
