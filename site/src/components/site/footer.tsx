@@ -45,6 +45,8 @@ const COLS = [
       { label: "SEO agency Dubai", href: "/seo-agency-dubai" },
       { label: "Social media Dubai", href: "/social-media-marketing-dubai" },
       { label: "Shopify for Saudi stores", href: "/shopify-developer-saudi-arabia" },
+      { label: "Meta ads for Saudi brands", href: "/meta-ads-agency-saudi-arabia" },
+      { label: "Snapchat ads for Saudi brands", href: "/snapchat-ads-saudi-arabia" },
       { label: "Qatar", href: "/marketing-agency/qatar" },
       { label: "Meta ads for Qatar brands", href: "/meta-ads-agency-qatar" },
       { label: "Kuwait", href: "/marketing-agency/kuwait" },

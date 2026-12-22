@@ -101,7 +101,7 @@ const D: ArLandingData = {
     },
     {
       q: "هل يمكنكم تشغيل إعلانات للمتجر أيضاً؟",
-      a: "نعم. تدير MK7 إعلانات Meta وإعلانات Google، ويمكننا التخطيط معك لحملات TikTok وSnapchat. ولأننا بنينا المتجر والتتبّع، يُخطَّط للإعلانات والمتجر معاً.",
+      a: "نعم. تدير MK7 إعلانات Meta وإعلانات Google، وحملات Snapchat وTikTok للعلامات السعودية. ولأننا بنينا المتجر والتتبّع، يُخطَّط للإعلانات والمتجر معاً.",
     },
   ],
   svc: {
@@ -112,6 +112,10 @@ const D: ArLandingData = {
   },
   links: [
     { href: "/ar/marketing-agency/saudi-arabia", n: "وكالة تسويق للأعمال السعودية", l: "كل ما تقدمه MK7 للعلامات في الرياض وجدة والسعودية." },
+    { href: "/ar/meta-ads-agency-saudi-arabia", n: "وكالة إعلانات Meta للعلامات السعودية", l: "إعلانات فيسبوك وانستغرام مع تتبّع WhatsApp والدفع عند الاستلام." },
+    { href: "/ar/snapchat-ads-saudi-arabia", n: "إعلانات Snapchat وTikTok للعلامات السعودية", l: "إعلانات فيديو عمودية مع Snap Pixel وConversions API." },
+    { href: "/blog/salla-vs-zid-vs-shopify-saudi-arabia", n: "Salla مقابل Zid مقابل Shopify (بالإنجليزية)", l: "أي منصة متاجر تناسب علامة سعودية." },
+    { href: "/blog/hiring-a-marketing-agency-saudi-arabia", n: "كيف تختار وكالة تسويق لعلامة سعودية (بالإنجليزية)", l: "أسئلة يجب طرحها، وإشارات تحذير يجب الانتباه إليها." },
     { href: "/ar/meta-ads-agency-uae", n: "وكالة إعلانات Meta لعلامات الإمارات", l: "إعلانات فيسبوك وانستغرام للمشترين في الخليج." },
     { href: "/ar/shopify-developer-lebanon", n: "مطوّر Shopify في لبنان", l: "كيف نبني المتاجر للعلامات اللبنانية." },
     { href: "/services/ecommerce", n: "خدمات التجارة الإلكترونية (بالإنجليزية)", l: "كيف نبني المتاجر الإلكترونية وننمّيها." },

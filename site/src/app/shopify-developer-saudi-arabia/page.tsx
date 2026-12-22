@@ -105,7 +105,7 @@ const FAQ = [
   },
   {
     q: "Can you also run ads for the store?",
-    a: "Yes. MK7 runs Meta ads and Google ads, and we can plan TikTok and Snapchat campaigns with you. Because we built the store and the tracking, the ads and the store are planned together.",
+    a: "Yes. MK7 runs Meta ads and Google ads, and Snapchat and TikTok campaigns for Saudi brands. Because we built the store and the tracking, the ads and the store are planned together.",
   },
 ];
 
@@ -118,6 +118,10 @@ const SVC = {
 
 const LINKS = [
   { href: "/marketing-agency/saudi-arabia", n: "Marketing agency for Saudi businesses", l: "Everything MK7 does for brands in Riyadh, Jeddah and KSA." },
+  { href: "/meta-ads-agency-saudi-arabia", n: "Meta ads agency for Saudi brands", l: "Facebook and Instagram ads with WhatsApp and cash on delivery tracking." },
+  { href: "/snapchat-ads-saudi-arabia", n: "Snapchat and TikTok ads for Saudi brands", l: "Vertical video ads with Snap Pixel and Conversions API." },
+  { href: "/blog/salla-vs-zid-vs-shopify-saudi-arabia", n: "Salla vs Zid vs Shopify", l: "Which store platform fits a Saudi brand." },
+  { href: "/blog/hiring-a-marketing-agency-saudi-arabia", n: "How to choose a marketing agency for a Saudi brand", l: "Questions to ask, and red flags to watch for." },
   { href: "/meta-ads-agency-uae", n: "Meta ads agency for UAE brands", l: "Facebook and Instagram ads for Gulf buyers." },
   { href: "/shopify-developer-lebanon", n: "Shopify developer in Lebanon", l: "How we build stores for Lebanese brands." },
   { href: "/services/ecommerce", n: "E-commerce services", l: "How we build and grow online stores." },
