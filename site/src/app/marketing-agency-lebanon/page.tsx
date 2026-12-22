@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Shell } from "@/components/site/shell";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
-import { SERVICES, SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
+import { SERVICES, SITE, CTA_HREF, CTA_LABEL, ABOUT_MK7 } from "@/lib/site";
 import { CITIES, cityPath } from "@/lib/countries";
 
 /* Landing page for "marketing agency in Lebanon" searches. Linked from the footer and the sitemap. */
@@ -109,7 +109,7 @@ const jsonLd = {
       "@id": `${SITE.url}/#org`,
       name: SITE.name,
       url: SITE.url,
-      description: "Digital marketing agency in Beirut, Lebanon: Meta and Google ads, websites, Shopify stores, WhatsApp automation, CRM and SEO.",
+      description: ABOUT_MK7,
       address: { "@type": "PostalAddress", addressLocality: "Beirut", addressCountry: "LB" },
       areaServed: { "@type": "Country", name: "Lebanon" },
       telephone: `+${SITE.whatsapp}`,

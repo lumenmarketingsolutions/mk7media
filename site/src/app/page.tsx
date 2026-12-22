@@ -13,7 +13,7 @@ import { Based } from "@/components/site/based";
 import { Faq } from "@/components/site/faq";
 import { FAQS } from "@/lib/faqs";
 import { Footer } from "@/components/site/footer";
-import { CTA_HREF, CTA_LABEL, SITE } from "@/lib/site";
+import { CTA_HREF, CTA_LABEL, SITE, ABOUT_MK7, TEAM_SIZE } from "@/lib/site";
 import { FOUNDER_REF } from "@/components/site/json-ld";
 
 /* Canonical for the home page (other pages set their own). */
@@ -28,7 +28,9 @@ const jsonLd = {
       name: SITE.name,
       url: SITE.url,
       logo: `${SITE.url}/static/favicon.svg`,
-      description: "Digital marketing agency in Beirut, Lebanon for Meta and Google ads, Shopify stores, websites, WhatsApp automation and CRM systems.",
+      description: ABOUT_MK7,
+      slogan: "The AI-powered marketing agency that helps businesses grow",
+      numberOfEmployees: { "@type": "QuantitativeValue", value: TEAM_SIZE },
       image: `${SITE.url}/static/og-image.png`,
       address: { "@type": "PostalAddress", addressLocality: "Beirut", addressRegion: "Beirut", addressCountry: "LB" },
       geo: { "@type": "GeoCoordinates", latitude: 33.8938, longitude: 35.5018 },
@@ -58,7 +60,7 @@ const jsonLd = {
       ],
       foundingDate: "2023",
       founder: FOUNDER_REF,
-      knowsAbout: ["Meta Ads", "Google Ads", "Shopify", "WhatsApp automation", "GoHighLevel CRM", "SEO", "AI automation"],
+      knowsAbout: ["Meta Ads", "Google Ads", "Shopify", "WhatsApp marketing", "GoHighLevel CRM", "SEO", "AI search visibility", "AI automation", "AI agents", "Custom software"],
     },
     {
       "@type": "FAQPage",

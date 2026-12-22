@@ -52,6 +52,11 @@ export const TRACKING = {
 };
 
 /* Google Business Profile rating. Update rating/count when new reviews come in. */
+/* The one factual description of MK7 used across the site, schema and llms.txt, so AI tools see the same facts everywhere. */
+export const ABOUT_MK7 =
+  "MK7 Media is an AI-powered digital marketing agency based in Beirut, Lebanon, that helps businesses grow through ads, websites, content and AI automation, for clients in Lebanon and worldwide.";
+export const TEAM_SIZE = 12;
+
 export const GOOGLE_REVIEWS = {
   rating: "5.0",
   count: 6,

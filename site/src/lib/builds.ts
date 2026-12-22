@@ -13,6 +13,12 @@ export type Build = {
   challenge: string[];
   solution: string[];
   built: string[];
+  /* Optional case study fields. Each section only renders when filled with real, client-approved data. */
+  goal?: string;
+  timeline?: string;
+  results?: { value: string; label: string; note?: string }[];
+  images?: { src: string; alt: string; caption?: string }[];
+  quote?: { text: string; name: string; role: string };
 };
 
 export const BUILDS: Build[] = [

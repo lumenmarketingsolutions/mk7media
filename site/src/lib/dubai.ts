@@ -383,9 +383,9 @@ export const DUBAI: Record<string, DubaiPage> = {
   },
   "restaurants-dubai": {
     path: "/industries/restaurants-dubai",
-    title: "Restaurant Marketing in Dubai: Instagram, Google Maps & Orders",
+    title: "Restaurant Marketing in Dubai: Instagram, Maps & Orders",
     description:
-      "Marketing for Dubai restaurants, cafes and cloud kitchens: Instagram and TikTok content, Google Maps, Meta ads and WhatsApp orders in English and Arabic. Run remotely by MK7.",
+      "Marketing for Dubai restaurants, cafes and cloud kitchens: Instagram and TikTok content, Google Maps, Meta ads and WhatsApp orders in English and Arabic.",
     eyebrow: "Restaurant marketing · Dubai",
     lede: "Marketing for Dubai restaurants, cafes and cloud kitchens: more tables booked, more direct orders and more people finding you on Google Maps and Instagram.",
     svcName: "Restaurant marketing in Dubai",
@@ -436,7 +436,7 @@ export const DUBAI: Record<string, DubaiPage> = {
     path: "/industries/clinics-dubai",
     title: "Clinic Marketing in Dubai: Patients from Google, Maps & Ads",
     description:
-      "Marketing for Dubai clinics, dentists and aesthetic centres: Google Ads, Google Maps, SEO, Meta ads and WhatsApp bookings in English and Arabic, within DHA ad rules. Run remotely by MK7.",
+      "Marketing for Dubai clinics, dentists and aesthetic centres: Google Ads, Maps, SEO, Meta ads and WhatsApp bookings in English and Arabic, within DHA ad rules.",
     eyebrow: "Clinic marketing · Dubai",
     lede: "Marketing for Dubai clinics, dental practices and aesthetic centres: more booked appointments from Google, Google Maps, Instagram and WhatsApp, with ads that respect health advertising rules.",
     svcName: "Clinic and healthcare marketing in Dubai",
@@ -485,9 +485,9 @@ export const DUBAI: Record<string, DubaiPage> = {
 
   "beauty-salons-dubai": {
     path: "/industries/beauty-salons-dubai",
-    title: "Salon & Spa Marketing in Dubai: Bookings from Instagram & Maps",
+    title: "Salon & Spa Marketing in Dubai: Instagram & Maps Bookings",
     description:
-      "Marketing for Dubai beauty salons, spas, barbers and nail studios: Instagram and TikTok, Google Maps, Meta ads and WhatsApp bookings in English and Arabic. Run remotely by MK7.",
+      "Marketing for Dubai beauty salons, spas, barbers and nail studios: Instagram and TikTok, Google Maps, Meta ads and WhatsApp bookings in English and Arabic.",
     eyebrow: "Salon marketing · Dubai",
     lede: "Marketing for Dubai beauty salons, spas, barbers and nail studios: a fuller booking calendar from Instagram, TikTok, Google Maps and WhatsApp.",
     svcName: "Beauty salon and spa marketing in Dubai",
@@ -536,9 +536,9 @@ export const DUBAI: Record<string, DubaiPage> = {
 
   "home-services-dubai": {
     path: "/industries/home-services-dubai",
-    title: "Home Services Marketing in Dubai: Leads for Cleaning & Repairs",
+    title: "Home Services Marketing in Dubai: Cleaning & Repair Leads",
     description:
-      "Marketing for Dubai cleaning, maintenance, AC, pest control, moving and fit-out companies: Google Ads, Google Maps, SEO and WhatsApp leads in English and Arabic. Run remotely by MK7.",
+      "Marketing for Dubai cleaning, AC, pest control, moving and fit-out companies: Google Ads, Google Maps, SEO and WhatsApp leads in English and Arabic.",
     eyebrow: "Home services marketing · Dubai",
     lede: "Marketing for Dubai home service companies: cleaning, maintenance, AC repair, pest control, moving and fit-out, with more calls and WhatsApp enquiries from people who need the job done now.",
     svcName: "Home services marketing in Dubai",

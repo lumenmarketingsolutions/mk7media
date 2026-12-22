@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     template: "%s | MK7 Media",
   },
   description:
-    "Digital marketing agency in Beirut, Lebanon: Meta and Google ads, Shopify stores, websites, WhatsApp automation and CRM for brands in Lebanon and the Gulf.",
+    "MK7 Media is an AI-powered digital marketing agency in Beirut, Lebanon, helping businesses grow with ads, websites, content and AI automation.",
   openGraph: {
     type: "website",
     siteName: "MK7 Media",

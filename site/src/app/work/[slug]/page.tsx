@@ -64,6 +64,18 @@ export default async function BuildPage({ params }: { params: Promise<{ slug: st
         </div>
       </section>
 
+      {b.goal && (
+        <section className="border-t border-line-soft py-14 md:py-16">
+          <div className="wrap grid gap-8 md:grid-cols-[1fr_1.6fr] md:gap-20">
+            <h2 className="h-section">The goal</h2>
+            <div className="space-y-3">
+              <p className="text-[16.5px] leading-relaxed text-muted">{b.goal}</p>
+              {b.timeline && <p className="text-[14.5px] text-faint">Timeline: {b.timeline}</p>}
+            </div>
+          </div>
+        </section>
+      )}
+
       {[
         ["The challenge", b.challenge],
         ["What we did", b.solution],
@@ -90,6 +102,46 @@ export default async function BuildPage({ params }: { params: Promise<{ slug: st
           </ul>
         </div>
       </section>
+
+      {b.results && b.results.length > 0 && (
+        <section className="border-t border-line-soft py-14 md:py-16">
+          <div className="wrap">
+            <h2 className="h-section">Results</h2>
+            <dl className="mt-10 grid gap-px overflow-hidden rounded-[6px] border border-line bg-line sm:grid-cols-3">
+              {b.results.map((r) => (
+                <div key={r.label} className="bg-bg p-7">
+                  <dt className="text-[14.5px] text-muted">{r.label}</dt>
+                  <dd className="mt-2 text-[34px] font-semibold tracking-[-0.04em]">{r.value}</dd>
+                  {r.note && <dd className="mt-2 text-[13.5px] text-faint">{r.note}</dd>}
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
+      )}
+
+      {b.images && b.images.length > 0 && (
+        <section className="border-t border-line-soft py-14 md:py-16">
+          <div className="wrap grid gap-6 sm:grid-cols-2">
+            {b.images.map((im) => (
+              <figure key={im.src}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={im.src} alt={im.alt} loading="lazy" className="w-full rounded-[6px] border border-line" />
+                {im.caption && <figcaption className="mt-2 text-[13.5px] text-faint">{im.caption}</figcaption>}
+              </figure>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {b.quote && (
+        <section className="border-t border-line-soft py-14 md:py-16">
+          <figure className="wrap max-w-3xl">
+            <blockquote className="text-[22px] leading-snug tracking-[-0.02em] md:text-[28px]">&ldquo;{b.quote.text}&rdquo;</blockquote>
+            <figcaption className="mt-5 text-[15px] text-muted">{b.quote.name}, {b.quote.role}</figcaption>
+          </figure>
+        </section>
+      )}
 
       <section className="border-t border-line-soft py-14">
         <div className="wrap">

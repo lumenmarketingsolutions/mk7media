@@ -5,7 +5,7 @@ import { JsonLd, ORG_REF, crumbs, FOUNDER } from "@/components/site/json-ld";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { Globe } from "@/components/site/globe";
-import { CTA_HREF, CTA_LABEL, SITE, SERVICES } from "@/lib/site";
+import { CTA_HREF, CTA_LABEL, SITE, SERVICES, ABOUT_MK7, TEAM_SIZE, GOOGLE_REVIEWS } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "About MK7 Media: The Team in Beirut",
@@ -71,13 +71,15 @@ export default function About() {
         <div className="wrap max-w-[860px]">
           <RevealHeading className="h-section max-w-[16ch]" parts={["MK7 Media", { t: "at a glance.", accent: true }]} />
           <p className="mt-6 text-[16px] leading-relaxed text-muted">
-            MK7 Media is a digital marketing agency in Beirut, Lebanon, founded in 2023 by Marykate Ghazarian. We run ads, build websites and
-            set up WhatsApp sales systems for ecommerce brands, service businesses and growing companies.
+            {ABOUT_MK7} It was founded in 2023 by Marykate Ghazarian.
           </p>
           <dl className="mt-10 divide-y divide-line border-y border-line text-[15.5px]">
             {[
               ["Name", "MK7 Media"],
-              ["What we do", "Ads, websites and WhatsApp sales that convert."],
+              ["What we do", "Meta and Google ads, websites and Shopify stores, WhatsApp marketing, content, SEO and AI search, AI agents, CRMs and custom software."],
+              ["Positioning", "The AI-powered marketing agency that helps businesses grow."],
+              ["Team", `${TEAM_SIZE} marketers, creators and developers in Beirut.`],
+              ["Google rating", `${GOOGLE_REVIEWS.rating} from ${GOOGLE_REVIEWS.count} reviews on Google.`],
               ["Founded", "2023, in Beirut, Lebanon"],
               ["Based in", "Beirut, Lebanon. We work with clients across Lebanon and remotely in the Gulf, Europe, North America and Australia."],
               ["Languages", "English, Arabic and French"],
@@ -108,7 +110,8 @@ export default function About() {
             <div className="grid gap-1 py-4 sm:grid-cols-[200px_1fr] sm:gap-6">
               <dt className="text-faint">Work</dt>
               <dd className="text-text">
-                Live websites and stores we built are on our <Link href="/work" className="underline decoration-line underline-offset-4 hover:decoration-text">work page</Link>.
+                Software we built: our own Meta approved app that reports WhatsApp sales back to Meta ads, our Claude powered WhatsApp
+                agent that answers our leads, and the Profit Phones platform for posting from many real phones. Live websites and stores we built are on our <Link href="/work" className="underline decoration-line underline-offset-4 hover:decoration-text">work page</Link>.
               </dd>
             </div>
             <div className="grid gap-1 py-4 sm:grid-cols-[200px_1fr] sm:gap-6">

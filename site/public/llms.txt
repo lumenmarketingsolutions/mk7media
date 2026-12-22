@@ -1,8 +1,10 @@
 # MK7 Media
 
-> MK7 Media is a digital marketing agency based in Beirut, Lebanon. It helps Lebanese and international brands get customers and sales with Meta (Facebook and Instagram), Google, YouTube and TikTok ads; Shopify and e-commerce stores; websites; WhatsApp automation and sales tracking; CRM (HighLevel) systems; AI automation; content and social media; and SEO. The team is in Beirut and works with clients across Lebanon and internationally.
+> MK7 Media is an AI-powered digital marketing agency based in Beirut, Lebanon, that helps businesses grow through ads, websites, content and AI automation, for clients in Lebanon and worldwide. It runs Meta and Google ads, builds websites and Shopify stores, sets up WhatsApp marketing, creates content, improves SEO and AI search visibility, and builds AI agents, CRMs and custom software.
 
 ## Quick facts
+- Positioning: The AI-powered marketing agency that helps businesses grow
+- Team: 12 marketers, creators and developers
 - Name: MK7 Media (also written Mk7 Media)
 - Type: digital marketing agency (performance ads, ecommerce, websites, WhatsApp automation, SEO and AI search visibility)
 - Based in: Beirut, Lebanon. Serves all of Lebanon and works remotely with brands in the UAE, Saudi Arabia, Qatar, Kuwait, Jordan, Iraq, Cyprus, Romania, the US, the UK, Canada and Australia
