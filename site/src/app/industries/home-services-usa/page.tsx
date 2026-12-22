@@ -105,6 +105,7 @@ const SVC = {
 };
 
 const LINKS = [
+  { href: "/industries/cleaning-business-marketing", n: "Cleaning business marketing", l: "Ads, reviews and follow-up for residential and commercial cleaners." },
   { href: "/marketing-agency/usa", n: "Marketing agency for US businesses", l: "How MK7 works with clients in the United States." },
   { href: "/services/paid-ads", n: "Paid ads", l: "Facebook, Instagram and Google ads tracked to real jobs." },
   { href: "/services/crm", n: "CRM and lead follow-up", l: "Every lead answered and followed up automatically." },

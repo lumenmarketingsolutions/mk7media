@@ -99,4 +99,4 @@ Yes, many owners start that way. The common problems are weak offers, poor targe
 
 ## Want help with this?
 
-MK7 Media runs Facebook, Instagram and Google ads for [home service businesses in the US](/industries/home-services-usa), with instant lead follow-up and reporting on booked jobs, not just leads. [Book a free strategy call](/contact) and we will look at your area, your offer and how your leads are handled today.
+MK7 Media runs Facebook, Instagram and Google ads for [cleaning businesses in the US](/industries/cleaning-business-marketing), with instant lead follow-up and reporting on booked jobs, not just leads. [Book a free strategy call](/contact) and we will look at your area, your offer and how your leads are handled today.
