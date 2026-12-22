@@ -39,6 +39,9 @@ export const DUBAI_PAGES = [
   { href: "/ecommerce-website-dubai", name: "Ecommerce and Shopify stores in Dubai" },
   { href: "/whatsapp-marketing-dubai", name: "WhatsApp marketing and automation in Dubai" },
   { href: "/meta-ads-real-estate-dubai", name: "Meta ads for Dubai real estate" },
+  { href: "/tiktok-snapchat-ads-uae", name: "TikTok and Snapchat ads in the UAE" },
+  { href: "/shopify-developer-uae", name: "Shopify developer for UAE brands" },
+  { href: "/whatsapp-marketing-uae", name: "WhatsApp marketing in the UAE" },
 ];
 
 export const DUBAI_BUSINESSES = [

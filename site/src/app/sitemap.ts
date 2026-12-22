@@ -15,7 +15,7 @@ const LANDING_EN = ["/google-ads-agency-lebanon", "/shopify-developer-lebanon", 
 // Gulf pages added 2026-12-22 (English + Arabic, no French)
 const GULF = ["/meta-ads-agency-uae", "/meta-ads-real-estate-dubai", "/website-design-dubai", "/seo-agency-dubai", "/social-media-marketing-dubai", "/google-ads-agency-dubai", "/ecommerce-website-dubai", "/whatsapp-marketing-dubai", "/shopify-developer-saudi-arabia", "/meta-ads-agency-qatar", "/meta-ads-agency-saudi-arabia", "/snapchat-ads-saudi-arabia", "/shopify-developer-uae", "/tiktok-snapchat-ads-uae", "/whatsapp-marketing-uae"];
 /* Gulf pages that also have an Arabic version (/ar/...). */
-const GULF_AR = ["/meta-ads-agency-uae", "/shopify-developer-saudi-arabia", "/meta-ads-agency-qatar", "/meta-ads-agency-saudi-arabia", "/snapchat-ads-saudi-arabia", "/shopify-developer-uae", "/tiktok-snapchat-ads-uae", "/whatsapp-marketing-uae"];
+const GULF_AR = ["/website-design-dubai", "/seo-agency-dubai", "/social-media-marketing-dubai", "/google-ads-agency-dubai", "/meta-ads-agency-uae", "/shopify-developer-saudi-arabia", "/meta-ads-agency-qatar", "/meta-ads-agency-saudi-arabia", "/snapchat-ads-saudi-arabia", "/shopify-developer-uae", "/tiktok-snapchat-ads-uae", "/whatsapp-marketing-uae"];
 /* English-only country service pages outside the Gulf. */
 const WORLD_EN = ["/meta-ads-agency-australia", "/meta-ads-agency-uk", "/meta-ads-agency-cyprus", "/meta-ads-agency-canada", "/shopify-developer-canada"];
 const TOOLS = ["/tools", "/tools/meta-ads-budget-calculator", "/tools/roas-calculator", "/tools/website-cost-calculator"];
