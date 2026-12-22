@@ -1512,6 +1512,33 @@ def _is_main_number(value):
     return not pid or pid == str(getattr(wa, "WHATSAPP_PHONE_NUMBER_ID", "") or "")
 
 
+# Fixaligner (+961 70 000 557, coexistence): its own Bun agent on Railway service
+# fixaligner-agent. Events for that number are forwarded there untouched and never
+# reach any agent in this repo. Off (dropped, as before) unless FIXALIGNER_FORWARD_URL is set.
+FIXALIGNER_PHONE_NUMBER_ID = os.environ.get("FIXALIGNER_PHONE_NUMBER_ID", "386045141254586")
+
+
+def _is_fixaligner_event(value):
+    return ((value or {}).get("metadata") or {}).get("phone_number_id") == FIXALIGNER_PHONE_NUMBER_ID
+
+
+def _forward_fixaligner(body):
+    url = os.environ.get("FIXALIGNER_FORWARD_URL", "")
+    if not url:
+        print("[fixaligner] FIXALIGNER_FORWARD_URL not set, event dropped")
+        return
+    import urllib.request as _ur
+    try:
+        req = _ur.Request(url, data=json.dumps(body).encode(), method="POST",
+                          headers={"content-type": "application/json",
+                                   "x-forward-key": os.environ.get("FIXALIGNER_FORWARD_SECRET", "")})
+        with _ur.urlopen(req, timeout=15) as r:
+            if r.status != 200:
+                print(f"[fixaligner] forward got {r.status}")
+    except Exception as e:
+        print(f"[fixaligner] forward error: {e}")
+
+
 @app.route("/webhooks/whatsapp", methods=["POST"])
 def whatsapp_receive():
     """Inbound WhatsApp events. Always 200s quickly so Meta doesn't retry-storm."""
@@ -1535,8 +1562,13 @@ def whatsapp_receive():
     fgc_entries, main_entries, observer_entries, lumenai_entries = [], [], [], []
     fgcmk_entries = []
     fgcsy_entries = []
+    fixaligner_entries = []
     for entry in payload.get("entry", []) or []:
         changes = entry.get("changes", []) or []
+        fx_ch = [c for c in changes if _is_fixaligner_event(c.get("value", {}) or {})]
+        if fx_ch:
+            fixaligner_entries.append({**entry, "changes": fx_ch})
+            changes = [c for c in changes if c not in fx_ch]
         fgc_ch = [c for c in changes if fgc_wa.is_fgc_event(c.get("value", {}) or {})]
         # Marykate's number (+961 79 018 107): its own FGC instance only. It must never
         # fall through to the main profile, the observer, or the original FGC agent.
@@ -1577,6 +1609,9 @@ def whatsapp_receive():
             observer_entries.append({**entry, "changes": obs_ch})
         if main_ch:
             main_entries.append({**entry, "changes": main_ch})
+    if fixaligner_entries:
+        threading.Thread(target=_forward_fixaligner,
+                         args=({**payload, "entry": fixaligner_entries},), daemon=True).start()
     if observer_entries:
         try:
             wa_observer.handle_webhook({**payload, "entry": observer_entries})
