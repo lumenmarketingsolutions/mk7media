@@ -61,7 +61,7 @@ export default function About() {
               She founded MK7 in Beirut in 2023 on the skills she spent her life learning, and on one simple idea. Help other people grow
               their dreams the same way we grow ours.
             </p>
-            <p className="text-text">Today MK7 is a team of marketers, creators and developers in Beirut, working with brands across nine countries.</p>
+            <p className="text-text">Today MK7 is a team of marketers, creators and developers in Beirut, working with brands across nine countries, including Dubai and the wider UAE, Saudi Arabia, the US, Canada, the UK and Australia.</p>
           </FadeUp>
         </div>
       </section>

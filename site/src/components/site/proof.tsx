@@ -81,7 +81,7 @@ export function Proof() {
             </p>
             <p className="mt-5 text-[17px] font-medium tracking-[-0.02em]">In ad spend managed</p>
             <p className="mt-2 max-w-[36ch] text-[15px] leading-relaxed text-muted">
-              Across Meta and Google, for brands in nine countries. Every dollar tracked to what it brought back.
+              Across Meta and Google, for clients in nine countries, including Dubai and the wider UAE, Saudi Arabia, the US, Canada, the UK and Australia. Every dollar tracked to what it brought back.
             </p>
           </FadeUp>
           <FadeUp delay={0.1}>
