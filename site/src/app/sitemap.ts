@@ -17,7 +17,7 @@ const GULF = ["/meta-ads-agency-uae", "/meta-ads-real-estate-dubai", "/industrie
 /* Gulf pages that also have an Arabic version (/ar/...). */
 const GULF_AR = ["/website-design-dubai", "/seo-agency-dubai", "/social-media-marketing-dubai", "/google-ads-agency-dubai", "/meta-ads-agency-uae", "/shopify-developer-saudi-arabia", "/meta-ads-agency-qatar", "/meta-ads-agency-saudi-arabia", "/snapchat-ads-saudi-arabia", "/shopify-developer-uae", "/tiktok-snapchat-ads-uae", "/whatsapp-marketing-uae"];
 /* English-only country service pages outside the Gulf. */
-const WORLD_EN = ["/meta-ads-agency-australia", "/meta-ads-agency-uk", "/meta-ads-agency-cyprus", "/meta-ads-agency-canada", "/shopify-developer-canada"];
+const WORLD_EN = ["/meta-ads-agency-australia", "/meta-ads-agency-uk", "/meta-ads-agency-cyprus", "/meta-ads-agency-canada", "/shopify-developer-canada", "/meta-ads-agency-romania"];
 const TOOLS = ["/tools", "/tools/meta-ads-budget-calculator", "/tools/roas-calculator", "/tools/website-cost-calculator"];
 
 /* Real last-modified dates: the latest git commit that touched the files a page is built from.
@@ -71,7 +71,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/fr/meta-ads-agency-canada`, lastModified: at("/fr/meta-ads-agency-canada"), priority: 0.8 },
     { url: `${BASE}/fr/shopify-developer-canada`, lastModified: at("/fr/shopify-developer-canada"), priority: 0.8 },
     // Country pages (English, Arabic for the Gulf, Greek for Cyprus)
-    ...(["en", "ar", "el"] as Locale[]).flatMap((l) =>
+    ...(["en", "ar", "el", "ro"] as Locale[]).flatMap((l) =>
       COUNTRIES[l].map((c) => ({
         url: `${BASE}${countryPath(l, c.slug)}`,
         lastModified: changed(`src/lib/countries/${l}.json`, COUNTRY_TEMPLATE),

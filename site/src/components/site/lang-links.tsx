@@ -25,6 +25,14 @@ const FR_ONLY = ["/meta-ads-agency-canada", "/shopify-developer-canada"];
 
 export function LangLinks() {
   const path = (usePathname() || "/").replace(/\/$/, "") || "/";
+  if (path === "/marketing-agency/romania")
+    return (
+      <p className="text-[13px] text-muted">
+        <Link href={`/ro${path}`} lang="ro" hrefLang="ro" className="underline decoration-line underline-offset-4 hover:text-text">
+          Citiți această pagină în română
+        </Link>
+      </p>
+    );
   if (FR_ONLY.includes(path))
     return (
       <p className="text-[13px] text-muted">
