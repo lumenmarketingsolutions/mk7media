@@ -871,5 +871,99 @@
     "a": "Our team writes in Arabic, English and French. For Kurdish, we recommend a native speaker to write or review the copy, and we handle the design, ads and tracking around it."
    }
   ]
+ },
+ {
+  "slug": "romania",
+  "country": "Romania",
+  "in": "in Romania",
+  "cities": [
+   "Bucharest",
+   "Cluj-Napoca",
+   "Timișoara",
+   "Iași",
+   "Brașov"
+  ],
+  "title": "Marketing Agency in Bucharest and Romania | MK7 Media",
+  "description": "MK7 Media is a Beirut agency running Meta, Google and TikTok ads and Shopify stores for Romanian brands, with cash on delivery tracking, on the same clock as Bucharest.",
+  "eyebrow": "Bucharest, Cluj-Napoca, Timișoara, Iași and across Romania",
+  "h1a": "Marketing agency",
+  "h1b": "for Romania.",
+  "lede": "Ads, online stores and sales tracking for Romanian brands, built by a team that knows cash on delivery and works on the same clock as Bucharest.",
+  "intro": [
+   "Romania is one of the fastest moving ecommerce markets in the European Union. Shoppers discover brands on Facebook, Instagram, TikTok and Google, compare prices carefully and often buy on marketplaces such as eMAG as well as on brand stores. Cash on delivery, known locally as ramburs, is still a common way to pay for online orders, next to cards, and parcel lockers such as Sameday's easybox are a popular way to receive them. Black Friday in November is the biggest sales event of the year, and the holiday season and spring promotions follow.",
+   "MK7 builds for that market. We set up Meta, Google and TikTok campaigns in Romanian, build fast Shopify stores with prices in lei, courier and locker delivery options and clear return information, and measure the orders that are actually delivered and paid, not only the ones that are placed. Cash on delivery is something we work with every day in Lebanon and the Gulf, so we know how to keep refused parcels from wasting your ad budget. As an EU country, Romania expects proper cookie consent under GDPR, and we build that in."
+  ],
+  "why": [
+   {
+    "n": "The same time zone",
+    "l": "Romania and Lebanon share a time zone, so our working day matches yours exactly. Calls, approvals and quick questions fit the normal business day."
+   },
+   {
+    "n": "Cash on delivery experience",
+    "l": "We run ads for brands where most orders are paid on delivery, and we track delivered sales, confirmation calls and refusals so the ads learn from real buyers."
+   },
+   {
+    "n": "Romanian campaigns, reviewed by natives",
+    "l": "Ads and pages are built in Romanian. We recommend a native reviewer for final wording, so the copy reads the way your customers speak."
+   },
+   {
+    "n": "Experience across markets",
+    "l": "Over $2M in ad spend managed across Meta and Google, 30+ brands and clients in 9 countries."
+   }
+  ],
+  "sectors": [
+   {
+    "n": "Ecommerce and DTC brands",
+    "l": "Fashion, beauty, home and gadget stores selling with cash on delivery and courier or locker delivery."
+   },
+   {
+    "n": "Brands selling on eMAG too",
+    "l": "Shops that want their own store and ads to grow next to marketplace sales."
+   },
+   {
+    "n": "Local services",
+    "l": "Clinics, studios, real estate and education businesses that rely on Google and Meta leads in a city."
+   },
+   {
+    "n": "Romanian brands going abroad",
+    "l": "Companies selling into other EU markets that need ads in several languages."
+   }
+  ],
+  "faq": [
+   {
+    "q": "Can a Beirut agency run ads for a Romanian brand?",
+    "a": "Yes. Ads and stores are managed online. You add us as a partner to your ad accounts and store, you keep ownership of everything, and Romania is on the same time zone as Beirut, so calls and approvals are simple."
+   },
+   {
+    "q": "Do you work in Romanian?",
+    "a": "We build ads and pages in Romanian. We recommend that you or a native editor review the final text, so it reads naturally to Romanian shoppers."
+   },
+   {
+    "q": "How do you handle cash on delivery orders?",
+    "a": "We track which orders are confirmed, shipped, delivered and refused, and send delivered sales back to Meta and Google, so the campaigns look for people who actually pay. Our guide to cash on delivery ecommerce ads explains the method."
+   },
+   {
+    "q": "Do you build Shopify stores for Romania?",
+    "a": "Yes. We set up stores with prices in lei, Romanian checkout text, cash on delivery and card payments, courier and locker delivery options, GDPR cookie consent and tracking before launch."
+   },
+   {
+    "q": "How much will it cost?",
+    "a": "It depends on scope: ads, store, automation or all three. After a short call we send a written quote. Your ad budget is a separate decision from our fee."
+   }
+  ],
+  "pages": [
+   {
+    "href": "/blog/cash-on-delivery-ecommerce-ads",
+    "name": "Cash on delivery ecommerce ads"
+   },
+   {
+    "href": "/blog/meta-ads-learning-phase",
+    "name": "Meta ads learning phase"
+   },
+   {
+    "href": "/services/ecommerce",
+    "name": "Ecommerce and Shopify services"
+   }
+  ]
  }
 ]

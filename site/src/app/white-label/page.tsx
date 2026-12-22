@@ -121,7 +121,7 @@ const jsonLd = {
       description: SVC.description,
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
-      areaServed: ["LB", "AE", "SA", "QA", "KW", "JO", "CY", "US", "CA", "GB", "AU"],
+      areaServed: ["LB", "AE", "SA", "QA", "KW", "JO", "CY", "RO", "US", "CA", "GB", "AU"],
     },
     {
       "@type": "FAQPage",
