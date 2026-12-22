@@ -105,3 +105,16 @@ Claims the owner should double check before publishing. All example numbers in t
 - Quality rating, restrictions and bans from blocks/reports: accurate as of 2025.
 - MK7 platform description ("runs through Meta's official WhatsApp platform as an app Meta has approved", reports sales back to pixel, team can keep chatting) mirrors /services/whatsapp-automation copy.
 - Links to /blog/meta-ads-lebanon-guide in addition to the requested links.
+
+## hiring-a-marketing-agency-dubai
+- No prices or ranges on purpose. The remote vs Dubai cost structure point is stated without numbers.
+- States MK7 has no UAE office or trade licence and lists when MK7 is not the right fit (on the ground shoots, licence or tender requirements, PR/outdoor/TV).
+- "Some sectors in the UAE, such as real estate, health and finance, have advertising rules": general, no specific regulator or rule named.
+- Server side tracking names (Meta Conversions API, TikTok Events API, Snapchat Conversions API): current as of 2025.
+
+## shopify-store-uae-guide
+- Shopify Payments availability in the UAE deliberately not stated; the post says to check Shopify's current list. Confirm if you want to be specific.
+- Tabby and Tamara Shopify integrations: both offered Shopify apps as of 2025; approval, fees and terms left to the providers.
+- VAT: only "ask an accountant" guidance, no thresholds or rates stated, on purpose.
+- Courier apps: no courier names given on purpose.
+- Shopify app names ("Facebook and Instagram", "TikTok", "Snapchat", "Google and YouTube"): confirm current app names in the Shopify App Store.

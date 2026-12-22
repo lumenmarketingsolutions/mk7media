@@ -46,6 +46,9 @@ const LEBANON = [
 
 const GULF = [
   { href: "/meta-ads-agency-uae", name: "Meta ads agency for UAE brands", line: "Facebook and Instagram ads for Dubai and Abu Dhabi brands, in Arabic and English, run from Beirut." },
+  { href: "/tiktok-snapchat-ads-uae", name: "TikTok and Snapchat ads for UAE brands", line: "Vertical video ads in English and Arabic for Dubai and Abu Dhabi brands, with TikTok Events API and Snap Conversions API set up first." },
+  { href: "/whatsapp-marketing-uae", name: "WhatsApp marketing for UAE businesses", line: "Click to WhatsApp ads, automated replies, opt-in broadcasts and WhatsApp sales reported back to Meta." },
+  { href: "/shopify-developer-uae", name: "Shopify developer for UAE brands", line: "English and Arabic Shopify stores with AED pricing, Tabby, Tamara, cash on delivery and WhatsApp ordering." },
   { href: "/website-design-dubai", name: "Website design in Dubai", line: "English and Arabic business websites with WhatsApp, bookings and tracking." },
   { href: "/seo-agency-dubai", name: "SEO agency in Dubai", line: "Google, Google Maps and AI search for Dubai businesses." },
   { href: "/social-media-marketing-dubai", name: "Social media marketing in Dubai", line: "Instagram and TikTok content and ads in English and Arabic." },

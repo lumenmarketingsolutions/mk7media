@@ -111,6 +111,10 @@ const D: ArLandingData = {
     crumb: "شركة إعلانات Meta للعلامات في الإمارات",
   },
   links: [
+    { href: "/ar/tiktok-snapchat-ads-uae", n: "إعلانات TikTok وSnapchat لعلامات الإمارات", l: "إعلانات فيديو عمودية بالعربية والإنجليزية مع تتبّع من جهة الخادم." },
+    { href: "/ar/whatsapp-marketing-uae", n: "التسويق عبر WhatsApp للأعمال في الإمارات", l: "إعلانات النقر للانتقال إلى WhatsApp والردود الآلية وتتبّع مبيعات WhatsApp." },
+    { href: "/ar/shopify-developer-uae", n: "مطوّر Shopify لعلامات الإمارات", l: "متاجر بالعربية والإنجليزية مع Tabby وTamara والدفع عند الاستلام." },
+    { href: "/blog/hiring-a-marketing-agency-dubai", n: "كيف تختار وكالة تسويق في دبي (بالإنجليزية)", l: "أسئلة يجب طرحها، وإشارات تحذير يجب الانتباه إليها." },
     { href: "/ar/marketing-agency/uae", n: "شركة تسويق للأعمال في الإمارات", l: "كل ما تقدّمه MK7 للعلامات في دبي والإمارات." },
     { href: "/blog/digital-marketing-agency-dubai-vs-lebanon", n: "التعاقد مع وكالة لبنانية لشركة في دبي (بالإنجليزية)", l: "ما يجب التحقق منه قبل العمل مع فريق عن بُعد." },
     { href: "/ar/shopify-developer-saudi-arabia", n: "مطوّر Shopify للمتاجر السعودية", l: "متاجر مبنية لتبيع في أنحاء الخليج." },

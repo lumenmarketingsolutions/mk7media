@@ -79,16 +79,16 @@ Be careful with anyone who promises a specific sales number before looking at yo
 
 In our experience, remote work fits especially well when the job is built around digital channels:
 
-- **Paid ads** on Meta and Google, including campaigns that send people to WhatsApp. See how we run [Meta ads for UAE brands](/meta-ads-agency-uae), and our [Meta ads work in Lebanon](/meta-ads-agency-lebanon).
-- **Online stores** on Shopify, with delivery, payment and language set up for the markets you sell in. See our [ecommerce website service](/ecommerce-website-lebanon), or how we build [Shopify stores for Saudi Arabia](/shopify-developer-saudi-arabia).
+- **Paid ads** on Meta and Google, including campaigns that send people to WhatsApp. See how we run [Meta ads for UAE brands](/meta-ads-agency-uae), [TikTok and Snapchat ads for UAE brands](/tiktok-snapchat-ads-uae), and our [Meta ads work in Lebanon](/meta-ads-agency-lebanon).
+- **Online stores** on Shopify, with delivery, payment and language set up for the markets you sell in. See how we build [Shopify stores for UAE brands](/shopify-developer-uae) and [for Saudi Arabia](/shopify-developer-saudi-arabia), and our checklist for [starting a Shopify store in the UAE](/blog/shopify-store-uae-guide).
 - **Websites and SEO** that you can update and measure from anywhere.
-- **WhatsApp automation and CRM**, so enquiries get answered fast and no lead slips through.
+- **WhatsApp automation and CRM**, so enquiries get answered fast and no lead slips through. See [WhatsApp marketing for UAE businesses](/whatsapp-marketing-uae).
 
 It fits less well if you need heavy on the ground production every week. In that case, plan the in person parts with a local partner and keep the strategy and the numbers with the agency.
 
 ## What should you do first?
 
-Before talking to any agency, write down three things: what you sell, who buys it, and what one good month would look like in actual numbers for your business. Then ask each agency how they would approach it. The answers will tell you far more than their location, their size or their website.
+Before talking to any agency, write down three things: what you sell, who buys it, and what one good month would look like in actual numbers for your business. Then ask each agency how they would approach it. The answers will tell you far more than their location, their size or their website. For a full checklist of questions and red flags, read [how to choose a digital marketing agency in Dubai](/blog/hiring-a-marketing-agency-dubai).
 
 ## Want help with this?
 

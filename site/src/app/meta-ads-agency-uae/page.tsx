@@ -118,6 +118,10 @@ const SVC = {
 };
 
 const LINKS = [
+  { href: "/tiktok-snapchat-ads-uae", n: "TikTok and Snapchat ads for UAE brands", l: "Vertical video ads in English and Arabic with server side tracking." },
+  { href: "/whatsapp-marketing-uae", n: "WhatsApp marketing for UAE businesses", l: "Click to WhatsApp ads, automated replies and WhatsApp sales tracking." },
+  { href: "/shopify-developer-uae", n: "Shopify developer for UAE brands", l: "English and Arabic stores with Tabby, Tamara and cash on delivery." },
+  { href: "/blog/hiring-a-marketing-agency-dubai", n: "How to choose a marketing agency in Dubai", l: "Questions to ask, and red flags to watch for." },
   { href: "/meta-ads-real-estate-dubai", n: "Meta ads for Dubai real estate", l: "Off-plan launches and investor leads for brokerages and developers." },
   { href: "/marketing-agency/uae", n: "Marketing agency for UAE businesses", l: "Everything MK7 does for brands in Dubai and the UAE." },
   { href: "/blog/digital-marketing-agency-dubai-vs-lebanon", n: "Hiring a Lebanon agency for a Dubai business", l: "What to check before you work with a remote team." },

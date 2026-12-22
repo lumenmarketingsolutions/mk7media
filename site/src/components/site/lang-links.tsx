@@ -18,7 +18,7 @@ const TRANSLATED = [
 ];
 
 /* Gulf pages: Arabic version only, no French. */
-const AR_ONLY = ["/meta-ads-agency-uae", "/shopify-developer-saudi-arabia", "/meta-ads-agency-qatar", "/meta-ads-agency-saudi-arabia", "/snapchat-ads-saudi-arabia"];
+const AR_ONLY = ["/meta-ads-agency-uae", "/shopify-developer-saudi-arabia", "/meta-ads-agency-qatar", "/meta-ads-agency-saudi-arabia", "/snapchat-ads-saudi-arabia", "/shopify-developer-uae", "/tiktok-snapchat-ads-uae", "/whatsapp-marketing-uae"];
 
 /* Pages with a French version only (Canada). */
 const FR_ONLY = ["/meta-ads-agency-canada"];
