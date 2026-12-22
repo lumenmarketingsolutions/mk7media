@@ -51,6 +51,8 @@ const COLS = [
       { label: "United States", href: "/marketing-agency/usa" },
       { label: "United Kingdom", href: "/marketing-agency/uk" },
       { label: "Canada", href: "/marketing-agency/canada" },
+      { label: "Meta ads for Canadian brands", href: "/meta-ads-agency-canada" },
+      { label: "Shopify for Canadian stores", href: "/shopify-developer-canada" },
       { label: "Australia", href: "/marketing-agency/australia" },
       { label: "Meta ads for Australian brands", href: "/meta-ads-agency-australia" },
     ],

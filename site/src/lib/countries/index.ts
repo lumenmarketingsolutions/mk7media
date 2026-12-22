@@ -22,6 +22,7 @@ export type Country = {
   why: Item[];
   sectors: Item[];
   faq: { q: string; a: string }[];
+  pages?: { href: string; name: string }[]; // country-specific service pages (English page only)
 };
 export type Locale = "en" | "ar" | "el";
 

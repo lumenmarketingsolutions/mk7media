@@ -1,6 +1,6 @@
 [
  {
-  "slug": "uae",
+  "slug": "uae", "pages": [{"href": "/meta-ads-agency-uae", "name": "Meta ads agency for UAE brands"}, {"href": "/meta-ads-real-estate-dubai", "name": "Meta ads for Dubai real estate"}],
   "country": "United Arab Emirates",
   "in": "in the UAE",
   "cities": [
@@ -79,7 +79,7 @@
   ]
  },
  {
-  "slug": "saudi-arabia",
+  "slug": "saudi-arabia", "pages": [{"href": "/shopify-developer-saudi-arabia", "name": "Shopify developer for Saudi stores"}],
   "country": "Saudi Arabia",
   "in": "in Saudi Arabia",
   "cities": [
@@ -158,7 +158,7 @@
   ]
  },
  {
-  "slug": "qatar",
+  "slug": "qatar", "pages": [{"href": "/meta-ads-agency-qatar", "name": "Meta ads agency for Qatar brands"}],
   "country": "Qatar",
   "in": "in Qatar",
   "cities": [
@@ -395,7 +395,7 @@
   ]
  },
  {
-  "slug": "usa",
+  "slug": "usa", "pages": [{"href": "/industries/home-services-usa", "name": "Marketing for US home service businesses"}],
   "country": "United States",
   "in": "in the USA",
   "cities": [
@@ -555,7 +555,7 @@
   ]
  },
  {
-  "slug": "canada",
+  "slug": "canada", "pages": [{"href": "/meta-ads-agency-canada", "name": "Meta ads agency for Canadian brands"}, {"href": "/shopify-developer-canada", "name": "Shopify developer for Canadian stores"}, {"href": "/blog/quebec-french-language-rules-for-online-ads", "name": "Quebec French rules for online ads"}, {"href": "/blog/casl-rules-for-email-sms-whatsapp-marketing", "name": "CASL rules for email, SMS and WhatsApp"}],
   "country": "Canada",
   "in": "in Canada",
   "cities": [
@@ -635,7 +635,7 @@
   ]
  },
  {
-  "slug": "australia",
+  "slug": "australia", "pages": [{"href": "/meta-ads-agency-australia", "name": "Meta ads agency for Australian brands"}],
   "country": "Australia",
   "in": "in Australia",
   "cities": [

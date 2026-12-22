@@ -17,7 +17,7 @@ const GULF = ["/meta-ads-agency-uae", "/meta-ads-real-estate-dubai", "/shopify-d
 /* Gulf pages that also have an Arabic version (/ar/...). */
 const GULF_AR = ["/meta-ads-agency-uae", "/shopify-developer-saudi-arabia", "/meta-ads-agency-qatar"];
 /* English-only country service pages outside the Gulf. */
-const WORLD_EN = ["/meta-ads-agency-australia"];
+const WORLD_EN = ["/meta-ads-agency-australia", "/meta-ads-agency-canada", "/shopify-developer-canada"];
 const TOOLS = ["/tools", "/tools/meta-ads-budget-calculator", "/tools/roas-calculator", "/tools/website-cost-calculator"];
 
 /* Real last-modified dates: the latest git commit that touched the files a page is built from.

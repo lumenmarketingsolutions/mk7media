@@ -152,6 +152,21 @@ export function CountryLanding({ c, locale, city = false }: { c: Country; locale
         </section>
       )}
 
+      {!city && locale === "en" && c.pages?.length ? (
+        <section className="border-t border-line-soft py-14">
+          <div className="wrap">
+            <p className="text-[14px] text-faint">Our services {c.in}</p>
+            <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[15px]">
+              {c.pages.map((o) => (
+                <li key={o.href}>
+                  <Link href={o.href} className="text-muted hover:text-text">{o.name}</Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      ) : null}
+
       <section className="border-t border-line-soft py-14">
         <div className="wrap" dir="ltr" lang="en">
           <p className="text-[14px] text-faint">{city ? "Other areas in Lebanon" : L.others}</p>
