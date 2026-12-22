@@ -39,6 +39,7 @@ const COLS = [
     links: [
       { label: "UAE", href: "/marketing-agency/uae" },
       { label: "Saudi Arabia", href: "/marketing-agency/saudi-arabia" },
+      { label: "Home services (US)", href: "/industries/home-services-usa" },
       { label: "Meta ads for UAE brands", href: "/meta-ads-agency-uae" },
       { label: "Dubai real estate ads", href: "/meta-ads-real-estate-dubai" },
       { label: "Website design Dubai", href: "/website-design-dubai" },
