@@ -44,6 +44,11 @@ const LEBANON = [
   { href: "/geo-services-lebanon", name: "GEO and AI search in Lebanon", line: "Get your business named in ChatGPT, Perplexity and Google AI answers." },
 ];
 
+const GULF = [
+  { href: "/meta-ads-agency-uae", name: "Meta ads agency for UAE brands", line: "Facebook and Instagram ads for Dubai and Abu Dhabi brands, in Arabic and English, run from Beirut." },
+  { href: "/shopify-developer-saudi-arabia", name: "Shopify developer for Saudi stores", line: "Arabic Shopify stores with cash on delivery, WhatsApp ordering and local payment options." },
+];
+
 export default function Services() {
   return (
     <Shell>
@@ -103,6 +108,29 @@ export default function Services() {
           </FadeUp>
           <ul className="grid gap-x-10 sm:grid-cols-2">
             {LEBANON.map((l) => (
+              <li key={l.href} className="border-t border-line">
+                <Link href={l.href} className="group block py-5">
+                  <span className="flex items-center justify-between gap-4 text-[17px] font-semibold tracking-[-0.02em]">
+                    {l.name}
+                    <span className="text-faint transition-all duration-300 group-hover:translate-x-1 group-hover:text-text">→</span>
+                  </span>
+                  <span className="mt-1 block text-[14px] leading-relaxed text-muted">{l.line}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="border-t border-line-soft py-12 md:py-16">
+        <div className="wrap grid gap-10 md:grid-cols-[220px_1fr] md:gap-16">
+          <FadeUp>
+            <p className="font-mono text-[12px] text-brand">GCC</p>
+            <h2 className="mt-3 text-[24px] font-semibold tracking-[-0.03em]">In the Gulf</h2>
+            <p className="mt-3 text-[14.5px] leading-relaxed text-muted">We work remotely from Beirut with brands in the UAE, Saudi Arabia and the rest of the Gulf.</p>
+          </FadeUp>
+          <ul className="grid gap-x-10 sm:grid-cols-2">
+            {GULF.map((l) => (
               <li key={l.href} className="border-t border-line">
                 <Link href={l.href} className="group block py-5">
                   <span className="flex items-center justify-between gap-4 text-[17px] font-semibold tracking-[-0.02em]">

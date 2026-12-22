@@ -12,6 +12,8 @@ const BASE = "https://mk7media.com";
 const LANDING = ["/seo-agency-lebanon", "/meta-ads-agency-lebanon", "/website-design-lebanon", "/ecommerce-website-lebanon", "/social-media-marketing-lebanon"];
 // Lebanon pages added 2026-12-09 (Arabic versions under /ar too)
 const LANDING_EN = ["/google-ads-agency-lebanon", "/shopify-developer-lebanon", "/geo-services-lebanon"];
+// Gulf pages added 2026-12-22 (English + Arabic, no French)
+const GULF = ["/meta-ads-agency-uae", "/shopify-developer-saudi-arabia"];
 const TOOLS = ["/tools", "/tools/meta-ads-budget-calculator", "/tools/roas-calculator", "/tools/website-cost-calculator"];
 
 /* Real last-modified dates: the latest git commit that touched the files a page is built from.
@@ -52,10 +54,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/`, lastModified: at("/", ["src/lib/faqs.ts"]), priority: 1 },
     { url: `${BASE}/marketing-agency-lebanon`, lastModified: at("/marketing-agency-lebanon"), priority: 0.9 },
     ...[...LANDING, ...LANDING_EN, "/email-sms-marketing-lebanon"].map((p) => ({ url: `${BASE}${p}`, lastModified: at(p), priority: 0.9 })),
+    ...GULF.map((p) => ({ url: `${BASE}${p}`, lastModified: at(p), priority: 0.9 })),
     ...TOOLS.map((p) => ({ url: `${BASE}${p}`, lastModified: at(p), priority: 0.7 })),
     // Arabic versions of the Lebanon pages
     { url: `${BASE}/ar`, lastModified: at("/ar"), priority: 0.8 },
     ...[...LANDING, ...LANDING_EN, "/email-sms-marketing-lebanon"].map((p) => ({ url: `${BASE}/ar${p}`, lastModified: at(`/ar${p}`), priority: 0.8 })),
+    ...GULF.map((p) => ({ url: `${BASE}/ar${p}`, lastModified: at(`/ar${p}`), priority: 0.8 })),
     // French versions of the Lebanon pages
     { url: `${BASE}/fr`, lastModified: at("/fr"), priority: 0.8 },
     ...[...LANDING, ...LANDING_EN, "/email-sms-marketing-lebanon"].map((p) => ({ url: `${BASE}/fr${p}`, lastModified: at(`/fr${p}`), priority: 0.8 })),

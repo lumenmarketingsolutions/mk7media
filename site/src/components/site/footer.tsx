@@ -39,6 +39,8 @@ const COLS = [
     links: [
       { label: "UAE", href: "/marketing-agency/uae" },
       { label: "Saudi Arabia", href: "/marketing-agency/saudi-arabia" },
+      { label: "Meta ads for UAE brands", href: "/meta-ads-agency-uae" },
+      { label: "Shopify for Saudi stores", href: "/shopify-developer-saudi-arabia" },
       { label: "Qatar", href: "/marketing-agency/qatar" },
       { label: "Kuwait", href: "/marketing-agency/kuwait" },
       { label: "Jordan", href: "/marketing-agency/jordan" },

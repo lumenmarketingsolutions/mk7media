@@ -146,6 +146,7 @@ const LINKS = [
   { href: "/ecommerce-website-lebanon", n: "Ecommerce websites in Lebanon", l: "A Shopify store for your ads to send buyers to." },
   { href: "/marketing-agency-lebanon", n: "Marketing agency in Lebanon", l: "Everything MK7 does for Lebanese brands." },
   { href: "/work", n: "Our work", l: "Results from MK7 ad campaigns." },
+  { href: "/meta-ads-agency-uae", n: "Meta ads agency for UAE brands", l: "The same Meta ads work for brands in Dubai and Abu Dhabi." },
   { href: "/blog/instagram-ads-lebanon", n: "Instagram ads in Lebanon", l: "Formats, targeting and what works for local shops." },
   { href: "/blog/meta-ads-vs-google-ads-lebanon", n: "Meta ads vs Google Ads in Lebanon", l: "Where to start with your budget." },
 ];

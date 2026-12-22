@@ -33,6 +33,8 @@ export type ArLandingData = {
   faq: { q: string; a: string }[];
   svc: { name: string; type: string; description: string; crumb: string };
   links: ArLink[];
+  /* Country for the Service schema. Defaults to Lebanon. */
+  areaServed?: string;
 };
 
 /* Title is absolute so the whole tag stays under 60 characters. */
@@ -41,18 +43,23 @@ export function arMetadata({
   description,
   path,
   enPath,
+  fr = true,
 }: {
   title: string;
   description: string;
   path: string;
   enPath: string;
+  /* false for pages with no French version (the Gulf pages). */
+  fr?: boolean;
 }): Metadata {
   return {
     title: { absolute: title },
     description,
     alternates: {
       canonical: path,
-      languages: { en: enPath, ar: path, fr: path.replace(/^\/ar/, "/fr"), "x-default": enPath },
+      languages: fr
+        ? { en: enPath, ar: path, fr: path.replace(/^\/ar/, "/fr"), "x-default": enPath }
+        : { en: enPath, ar: path, "x-default": enPath },
     },
     openGraph: {
       type: "website",
@@ -141,7 +148,7 @@ export function ArLanding({ d }: { d: ArLandingData }) {
         url,
         inLanguage: "ar",
         provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
-        areaServed: { "@type": "Country", name: "Lebanon" },
+        areaServed: { "@type": "Country", name: d.areaServed ?? "Lebanon" },
       },
       {
         "@type": "FAQPage",

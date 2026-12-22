@@ -110,6 +110,7 @@ const D: ArLandingData = {
     { href: "/blog/how-to-choose-a-meta-ads-agency-in-lebanon", n: "كيف تختار شركة إعلانات Meta في لبنان (بالإنجليزية)", l: "الأسئلة التي يجب طرحها والإشارات التحذيرية." },
     { href: "/blog/meta-ads-lebanon-guide", n: "كيف تدير إعلانات Meta تبيع فعلاً في لبنان (بالإنجليزية)", l: "دليلنا لعام 2026 عن التتبّع وحملات WhatsApp والميزانيات." },
     { href: "/blog/track-whatsapp-sales-meta-ads", n: "كيف تتتبّع مبيعات WhatsApp من إعلانات Meta (بالإنجليزية)", l: "معرّفات النقر وConversions API، بشرح مبسّط." },
+    { href: "/ar/meta-ads-agency-uae", n: "شركة إعلانات Meta للعلامات في الإمارات", l: "إعلانات Facebook وInstagram لعلامات دبي وأبوظبي." },
     { href: "/work", n: "أعمالنا (بالإنجليزية)", l: "نتائج حملات MK7 الإعلانية." },
   ],
 };

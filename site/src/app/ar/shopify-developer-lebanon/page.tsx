@@ -100,6 +100,7 @@ const D: ArLandingData = {
     { href: "/services/ecommerce", n: "خدمات التجارة الإلكترونية (بالإنجليزية)", l: "كيف نبني المتاجر الإلكترونية وننمّيها." },
     { href: "/ar/meta-ads-agency-lebanon", n: "شركة إعلانات فيسبوك وانستغرام في لبنان", l: "جلب المشترين إلى متجرك الجديد." },
     { href: "/blog/whatsapp-marketing-lebanon", n: "تسويق WhatsApp في لبنان (بالإنجليزية)", l: "حوّل المحادثات إلى طلبات." },
+    { href: "/ar/shopify-developer-saudi-arabia", n: "مطوّر Shopify للمتاجر السعودية", l: "متاجر Shopify عربية مبنية للبيع في السعودية." },
     { href: "/work", n: "أعمالنا (بالإنجليزية)", l: "متاجر ونتائج من عملاء MK7." },
   ],
 };

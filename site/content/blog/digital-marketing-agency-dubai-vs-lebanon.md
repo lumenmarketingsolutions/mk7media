@@ -79,8 +79,8 @@ Be careful with anyone who promises a specific sales number before looking at yo
 
 In our experience, remote work fits especially well when the job is built around digital channels:
 
-- **Paid ads** on Meta and Google, including campaigns that send people to WhatsApp. See our [Meta ads work](/meta-ads-agency-lebanon).
-- **Online stores** on Shopify, with delivery, payment and language set up for the markets you sell in. See our [ecommerce website service](/ecommerce-website-lebanon).
+- **Paid ads** on Meta and Google, including campaigns that send people to WhatsApp. See how we run [Meta ads for UAE brands](/meta-ads-agency-uae), and our [Meta ads work in Lebanon](/meta-ads-agency-lebanon).
+- **Online stores** on Shopify, with delivery, payment and language set up for the markets you sell in. See our [ecommerce website service](/ecommerce-website-lebanon), or how we build [Shopify stores for Saudi Arabia](/shopify-developer-saudi-arabia).
 - **Websites and SEO** that you can update and measure from anywhere.
 - **WhatsApp automation and CRM**, so enquiries get answered fast and no lead slips through.
 

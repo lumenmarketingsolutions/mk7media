@@ -108,6 +108,7 @@ const LINKS = [
   { href: "/meta-ads-agency-lebanon", n: "Meta ads agency in Lebanon", l: "Bring buyers to your new store." },
   { href: "/blog/whatsapp-marketing-lebanon", n: "WhatsApp marketing in Lebanon", l: "Turn chats into orders." },
   { href: "/work", n: "Our work", l: "Stores and results from MK7 clients." },
+  { href: "/shopify-developer-saudi-arabia", n: "Shopify developer for Saudi stores", l: "Arabic Shopify stores built to sell in KSA." },
 ];
 
 const jsonLd = {

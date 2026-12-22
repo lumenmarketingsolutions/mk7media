@@ -49,6 +49,6 @@ export const TRACKING = {
 /* Google Business Profile rating. Update rating/count when new reviews come in. */
 export const GOOGLE_REVIEWS = {
   rating: "5.0",
-  count: 4,
+  count: 6,
   url: "https://www.google.com/maps/place/?q=place_id:ChIJJdggsfPYXWsRp1JNB1LKinE",
 };

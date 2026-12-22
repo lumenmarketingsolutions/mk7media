@@ -17,8 +17,19 @@ const TRANSLATED = [
   "/geo-services-lebanon",
 ];
 
+/* Gulf pages: Arabic version only, no French. */
+const AR_ONLY = ["/meta-ads-agency-uae", "/shopify-developer-saudi-arabia"];
+
 export function LangLinks() {
   const path = (usePathname() || "/").replace(/\/$/, "") || "/";
+  if (AR_ONLY.includes(path))
+    return (
+      <p className="text-[13px] text-muted">
+        <Link href={`/ar${path}`} lang="ar" dir="rtl" hrefLang="ar" className="underline decoration-line underline-offset-4 hover:text-text">
+          اقرأ هذه الصفحة بالعربية
+        </Link>
+      </p>
+    );
   if (!TRANSLATED.includes(path)) return null;
   const ar = path === "/marketing-agency-lebanon" ? "/ar" : `/ar${path}`;
   const fr = path === "/marketing-agency-lebanon" ? "/fr" : `/fr${path}`;
