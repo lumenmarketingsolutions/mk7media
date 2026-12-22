@@ -16,13 +16,20 @@
 - Free strategy call: https://mk7media.com/contact
 
 ## What MK7 Media does
-- Paid ads: Meta, Google, YouTube and TikTok ads built around sales, with pixel + Conversions API tracking and weekly reporting. https://mk7media.com/services/paid-ads
-- E-commerce: Shopify stores built to sell, including cash on delivery and WhatsApp ordering common in Lebanon. https://mk7media.com/services/ecommerce
-- Websites: fast sites that turn visitors into calls, orders and leads. https://mk7media.com/services/websites
-- WhatsApp automation: chats that answer themselves, with WhatsApp sales reported back to Meta ads. https://mk7media.com/services/whatsapp-automation
-- CRM systems (HighLevel) and AI automation. https://mk7media.com/services/crm , https://mk7media.com/services/ai-automation
-- Content & social media: Reels and ad creative. https://mk7media.com/services/content-social
-- SEO: found on Google and in AI answers. https://mk7media.com/services/seo
+Full list: https://mk7media.com/services
+- Meta ads (Facebook, Instagram, click to WhatsApp) management. https://mk7media.com/services/meta-ads
+- Google Ads (Search, Shopping, Performance Max, YouTube) management. https://mk7media.com/services/google-ads
+- Paid ads overview (Meta, Google, YouTube, TikTok). https://mk7media.com/services/paid-ads
+- WhatsApp marketing: click to WhatsApp ads, chatbots, broadcasts, WhatsApp sales reported back to Meta ads. https://mk7media.com/services/whatsapp-automation
+- Website design and development. https://mk7media.com/services/websites
+- Shopify development: new stores, redesigns, fixes, cash on delivery and Arabic setup. https://mk7media.com/services/shopify-development
+- Ecommerce growth: more profitable sales from an existing store. https://mk7media.com/services/ecommerce
+- Content creation and social media management. https://mk7media.com/services/content-social
+- AI automation: connecting business tools so routine work runs itself. https://mk7media.com/services/ai-automation
+- AI agents: WhatsApp and support agents built on Claude, with human handover. https://mk7media.com/services/ai-agents
+- CRM development (HighLevel). https://mk7media.com/services/crm
+- Custom software: web apps, portals, dashboards, SaaS. https://mk7media.com/services/custom-software
+- SEO and AI search visibility (Google, Maps, ChatGPT, Gemini, Perplexity). https://mk7media.com/services/seo
 
 ## Lebanon pages
 - Marketing agency in Lebanon: https://mk7media.com/marketing-agency-lebanon
@@ -200,10 +207,10 @@ You tell us the goal. We pick the right campaign, build it, run it and keep impr
 
 **Do you make the ad creative too?** We can. Our content team shoots and edits ad creative, or we work with what you already have.
 
-### WhatsApp Automation
+### WhatsApp Marketing
 URL: https://mk7media.com/services/whatsapp-automation
 
-Track WhatsApp sales back to your Meta ads with MK7's approved Meta app, plus WhatsApp chatbots that reply, sell and book in seconds.
+Click to WhatsApp ads, chatbots and opt in broadcasts on the WhatsApp Business Platform, with chat sales reported back to Meta by our approved app.
 
 Chatbots that sell around the clock, conversations that follow up on their own, and a platform that tells Meta every time a chat turns into a sale.
 
@@ -219,10 +226,10 @@ Chatbots that sell around the clock, conversations that follow up on their own, 
 
 **Does it work with cash on delivery orders?** Yes. The flow can collect the order, confirm the address and delivery area, and pass it to your team or your store, which fits how many customers in Lebanon buy.
 
-### Ecommerce
+### Ecommerce Growth
 URL: https://mk7media.com/services/ecommerce
 
-Custom coded Shopify stores, tracking done right and the ads that fill them. MK7 builds and grows ecommerce brands.
+Grow an online store profitably: Meta, Google and TikTok ads, product page and checkout fixes, cash on delivery confirmation and WhatsApp follow up.
 
 Custom coded Shopify themes, tracking that sees every order, and the ads that bring buyers in. One team from first product to thousandth order.
 
@@ -264,7 +271,7 @@ We connect the software you already use, so leads, orders and follow ups move on
 
 **Is AI automation worth it for a small business?** When the same task is done by hand every day, usually yes. Our guide on when to automate your business explains how to spot the tasks worth automating first.
 
-### CRM Systems
+### CRM Development
 URL: https://mk7media.com/services/crm
 
 HighLevel CRM builds and custom software for B2B and service businesses. Pipelines, automations and one inbox, set up by MK7.
@@ -300,6 +307,81 @@ We shoot it, edit it and post it. Ad creative that sells and organic content tha
 **Do you make ad creative or organic content?** Both. Ad creative is built to sell, organic content is built to grow the brand, and each feeds the other.
 
 **Do we need to be on camera?** Not always. We plan formats around your comfort and your product.
+
+### Meta Ads
+URL: https://mk7media.com/services/meta-ads
+
+Facebook, Instagram and click to WhatsApp ads managed by MK7 Media: pixel and Conversions API first, tested creative and weekly reports on real sales.
+
+Ads on Facebook, Instagram, Messenger and WhatsApp, built around one goal and judged by the sales they bring, not the likes.
+
+**What is the difference between Meta ads and boosting a post?** Boosting is a shortcut that usually optimises for engagement. Ads Manager lets you choose a sales or leads goal, control audiences and placements, test creative and track purchases. That is where profitable campaigns are built.
+
+**Do you work inside my ad account?** Yes. You add MK7 as a partner in your Business Manager. The ad account, pixel, audiences and history stay yours.
+
+**Can you run ads in Arabic and English?** Yes. We write and test both, and let the results show which version each audience buys from.
+
+**How long before Meta ads show results?** You see real data in the first week. Most campaigns need two to four weeks of testing and optimisation before results are stable enough to scale.
+
+### Google Ads
+URL: https://mk7media.com/services/google-ads
+
+Google Ads managed by MK7 Media: Search, Shopping, Performance Max, YouTube and Maps campaigns with conversion tracking first and weekly search term cleanup.
+
+Google Ads for people already looking for what you sell, tracked to calls, leads and sales, and cleaned up every week.
+
+**Google Ads or Meta ads: which should I start with?** If people already search for what you sell, Google Ads usually brings buyers faster. If you need to create demand for a product people do not search for yet, Meta ads often work better. Many businesses use both, with different jobs.
+
+**Do I own the Google Ads account?** Yes. Campaigns run in your own account and you keep full access, history and data.
+
+**What is Performance Max?** A Google campaign type that shows your ads across Search, Shopping, YouTube, Display, Gmail and Maps from one budget. It works well for stores with a clean product feed and good conversion tracking.
+
+**How long does Google Ads take to work?** Search campaigns can bring leads in the first days. Expect two to six weeks of cleanup and bid learning before cost per lead or sale settles.
+
+### Shopify Development
+URL: https://mk7media.com/services/shopify-development
+
+Shopify stores built, customised and fixed by MK7 Media: fast themes, cash on delivery and WhatsApp ordering, Arabic setup, apps and tracking ready for ads.
+
+New Shopify stores, redesigns and fixes, fast on phones, set up for how your customers really pay, and ready for ad traffic.
+
+**Can Shopify handle cash on delivery?** Yes. Shopify supports cash on delivery as a manual payment method, and we add order confirmation and delivery tracking so fewer orders get refused at the door.
+
+**Will I own the store?** Yes. The store is on your own Shopify account. You keep the store, the theme, the products and all customer data.
+
+**Can you fix my existing Shopify store instead of rebuilding it?** Yes. Often the fastest win is fixing speed, product pages, checkout or tracking on the store you already have. We tell you honestly which one you need.
+
+**Can my store sell in Arabic and English?** Yes. We set up both languages with right to left layouts for Arabic and properly written copy, not raw machine translation.
+
+### AI Agents
+URL: https://mk7media.com/services/ai-agents
+
+Custom AI agents built by MK7 Media: WhatsApp agents that answer and qualify leads, support and internal agents on Claude, with human handover and logs.
+
+AI agents that answer, qualify, book and follow up on WhatsApp and your other channels, with clear rules and a human ready to take over.
+
+**What is the difference between an AI agent and a chatbot?** A classic chatbot follows a fixed menu of buttons. An AI agent understands free text, decides the next step and can use tools, such as checking a calendar, creating a CRM contact or looking up an order.
+
+**Which AI model do you use?** Mostly Claude by Anthropic, chosen for careful, reliable answers. The model is picked per job, and your data is only used to run your agent.
+
+**Can the agent speak Arabic?** Yes. Agents can reply in Arabic, English, French and Arabizi, and switch to the customer's language.
+
+**What if the agent does not know the answer?** It says so and hands the conversation to a person on your team, with the chat history attached. It is not allowed to invent prices or promises.
+
+### Custom Software
+URL: https://mk7media.com/services/custom-software
+
+Custom web apps, client portals, dashboards and SaaS products designed, built, hosted and maintained by MK7 Media's developers for growing businesses.
+
+Web apps, portals, dashboards and SaaS products for work that off the shelf tools do not fit, built, hosted and maintained by our developers.
+
+**Who owns the code?** You do, once the project is paid. We agree ownership, hosting and access in writing before work starts.
+
+**Should I build custom software or use an existing tool?** Use an existing tool when one fits well enough. Build when your process is a real advantage or the workarounds cost more than building. We tell you honestly on the first call.
+
+**Can you add AI to the software?** Yes, where it helps: reading documents, sorting requests, drafting replies or answering questions from your data.
+
+**Do you maintain the software after launch?** Yes. We can host, monitor and keep improving it, or hand it over to your own team with documentation.
 
 ## Guides (blog)
 
