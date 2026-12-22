@@ -110,6 +110,7 @@ const LINKS = [
   { href: "/services/paid-ads", n: "Paid ads", l: "Facebook, Instagram and Google ads tracked to real jobs." },
   { href: "/services/crm", n: "CRM and lead follow-up", l: "Every lead answered and followed up automatically." },
   { href: "/services/websites", n: "Websites", l: "Fast sites built to get calls and quote requests." },
+  { href: "/blog/home-service-marketing-agencies-usa", n: "Agencies compared", l: "8 home service marketing agencies in the US, compared fairly." },
   { href: "/blog/meta-ads-learning-phase", n: "Meta ads learning phase", l: "Why new ad sets swing, and how to fix learning limited." },
   { href: "/white-label", n: "White label for agencies", l: "Ads and websites delivered under your agency's brand." },
 ];
