@@ -338,7 +338,7 @@ We cover the full method in [how to track WhatsApp sales from your Meta ads](/bl
 ## What mistakes should you avoid?
 
 - **Chasing cheap chats.** Cheap conversations from people who never buy are not cheap. Judge by cost per sale.
-- **Slow replies.** Speed is the biggest factor in whether a chat becomes a sale.
+- **Slow replies.** People who wait too long for an answer often buy somewhere else.
 - **A vague ad.** If the ad does not say what you sell and who it is for, you attract time wasters.
 - **Ignoring WhatsApp rules.** WhatsApp limits business messages sent after a short window since the customer last wrote, and approved templates are needed after that. Only message people who contacted you or agreed to hear from you.
 
