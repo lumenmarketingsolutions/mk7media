@@ -1,6 +1,6 @@
 ---
 title: "How to choose a digital marketing agency in Dubai"
-description: "Questions to ask, Dubai-based vs remote agency trade-offs, Arabic and English creative, tracking and red flags: a practical guide to hiring a marketing agency for a business in Dubai or the UAE."
+description: "Questions to ask, Dubai-based vs remote trade-offs, Arabic and English creative, tracking and red flags: a guide to hiring a marketing agency in Dubai."
 date: "2026-12-22"
 category: "Strategy"
 readMinutes: 8

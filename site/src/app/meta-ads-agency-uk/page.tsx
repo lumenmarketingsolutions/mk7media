@@ -14,7 +14,7 @@ const PATH = "/meta-ads-agency-uk";
 export const metadata: Metadata = {
   title: { absolute: "Meta Ads Agency for UK Brands | Facebook & Instagram Ads" },
   description:
-    "Facebook and Instagram ads for brands in London, Manchester, Birmingham and across the UK, run remotely from Beirut by MK7 Media, with consent-aware Conversions API tracking and sale periods planned early.",
+    "Facebook and Instagram ads for UK brands in London, Manchester and beyond, run remotely by MK7 Media, with consent-aware Conversions API tracking.",
   alternates: { canonical: PATH },
 };
 

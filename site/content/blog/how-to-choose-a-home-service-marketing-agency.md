@@ -1,5 +1,6 @@
 ---
 title: "How to choose a marketing agency for your home service business"
+seoTitle: "Choosing a Marketing Agency for Home Services"
 description: "What to look for in a home service marketing agency in the US: questions to ask, red flags, who owns the accounts and how to judge results by booked jobs."
 date: "2026-12-22"
 category: "Home Services"

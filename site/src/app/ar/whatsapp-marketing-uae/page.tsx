@@ -9,7 +9,7 @@ const EN = "/whatsapp-marketing-uae";
 export const metadata = arMetadata({
   title: "التسويق عبر WhatsApp للشركات في الإمارات | MK7 Media",
   description:
-    "منصة WhatsApp Business لشركات دبي وأبوظبي والشارقة: إعلانات النقر إلى WhatsApp، والردود الآلية، والكتالوج، والرسائل الجماعية بالموافقة المسبقة، ومبيعات WhatsApp المُرسلة إلى إعلانات Meta.",
+    "منصة WhatsApp Business لشركات الإمارات: إعلانات النقر إلى WhatsApp، وردود آلية، وكتالوج، ورسائل بموافقة مسبقة، ومبيعات تُرسل إلى إعلانات Meta.",
   path: PATH,
   enPath: EN,
   fr: false,

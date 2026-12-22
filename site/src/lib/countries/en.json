@@ -1,6 +1,16 @@
 [
  {
-  "slug": "uae", "pages": [{"href": "/meta-ads-agency-uae", "name": "Meta ads agency for UAE brands"}, {"href": "/meta-ads-real-estate-dubai", "name": "Meta ads for Dubai real estate"}],
+  "slug": "uae",
+  "pages": [
+   {
+    "href": "/meta-ads-agency-uae",
+    "name": "Meta ads agency for UAE brands"
+   },
+   {
+    "href": "/meta-ads-real-estate-dubai",
+    "name": "Meta ads for Dubai real estate"
+   }
+  ],
   "country": "United Arab Emirates",
   "in": "in the UAE",
   "cities": [
@@ -76,10 +86,30 @@
     "q": "Which time zone do you work in, and how do we talk?",
     "a": "We are in Beirut, and the UAE is ahead of us, but the working days overlap well. Expect scheduled calls, quick WhatsApp replies and a shared dashboard you can open any time."
    }
+  ],
+  "local": [
+   {
+    "n": "Prices in AED, with VAT",
+    "l": "Prices are shown in UAE dirhams (AED) and most consumer prices include 5% VAT. We set up your store, ads and reports in AED so results match your own books."
+   },
+   {
+    "n": "Advertising permits",
+    "l": "Paid social content falls under the UAE Media Council's rules, and influencers who promote products need an advertiser permit. Real estate ads in Dubai need a Trakheesi permit number. We check these before launch."
+   },
+   {
+    "n": "Customer data",
+    "l": "The UAE's federal Personal Data Protection Law sets rules for collecting and using personal data, so lead forms and WhatsApp follow ups are built with clear consent."
+   }
   ]
  },
  {
-  "slug": "saudi-arabia", "pages": [{"href": "/shopify-developer-saudi-arabia", "name": "Shopify developer for Saudi stores"}],
+  "slug": "saudi-arabia",
+  "pages": [
+   {
+    "href": "/shopify-developer-saudi-arabia",
+    "name": "Shopify developer for Saudi stores"
+   }
+  ],
   "country": "Saudi Arabia",
   "in": "in Saudi Arabia",
   "cities": [
@@ -155,10 +185,30 @@
     "q": "How fast will I see results?",
     "a": "Ads can start generating enquiries in the first weeks, once tracking and Arabic creative are live. SEO and AI search need more time. We cannot promise outcomes, but you will see what is working."
    }
+  ],
+  "local": [
+   {
+    "n": "Prices in SAR, with 15% VAT",
+    "l": "Saudi prices are in riyals (SAR) and include 15% VAT. Mada is the national debit network, so checkout needs it alongside Apple Pay, cards, Tabby, Tamara and cash on delivery."
+   },
+   {
+    "n": "Licensed influencers only",
+    "l": "Influencers who advertise in Saudi Arabia need a Mawthooq licence from the General Authority for Media Regulation. We only book licensed creators for paid collaborations."
+   },
+   {
+    "n": "Customer data",
+    "l": "Saudi Arabia's Personal Data Protection Law applies to data collected from residents, so forms, tracking and messaging are set up with consent."
+   }
   ]
  },
  {
-  "slug": "qatar", "pages": [{"href": "/meta-ads-agency-qatar", "name": "Meta ads agency for Qatar brands"}],
+  "slug": "qatar",
+  "pages": [
+   {
+    "href": "/meta-ads-agency-qatar",
+    "name": "Meta ads agency for Qatar brands"
+   }
+  ],
   "country": "Qatar",
   "in": "in Qatar",
   "cities": [
@@ -233,6 +283,16 @@
    {
     "q": "How quickly will we see results?",
     "a": "Ads can bring first enquiries within the first weeks once tracking and creative are live. Organic search and AI search build more slowly. We report honestly on progress and cannot promise outcomes."
+   }
+  ],
+  "local": [
+   {
+    "n": "Prices in QAR, no VAT",
+    "l": "Qatar prices are in riyals (QAR) and Qatar has not introduced VAT, so pricing is simpler than in most of the GCC. Cards, Apple Pay and cash on delivery are all common."
+   },
+   {
+    "n": "Customer data",
+    "l": "Qatar's Personal Data Privacy Protection Law (Law No. 13 of 2016) covers customer data, so lead forms and follow up messages need clear consent."
    }
   ]
  },
@@ -313,10 +373,26 @@
     "q": "How soon do results show up?",
     "a": "Instagram and TikTok ads can start bringing messages in the first weeks, once tracking and creative are in place. Search work takes longer. We cannot promise outcomes, but we show you what is working."
    }
+  ],
+  "local": [
+   {
+    "n": "Prices in KWD, KNET at checkout",
+    "l": "The Kuwaiti dinar (KWD) is one of the highest value currencies in the world, so small price differences matter. KNET is the local debit network most shoppers expect at checkout, next to cards, Apple Pay and cash on delivery."
+   },
+   {
+    "n": "No VAT",
+    "l": "Kuwait has not introduced VAT, so prices are usually shown as final, which keeps offers simple to communicate in ads."
+   }
   ]
  },
  {
-  "slug": "cyprus", "pages": [{"href": "/meta-ads-agency-cyprus", "name": "Meta ads agency for Cyprus brands"}],
+  "slug": "cyprus",
+  "pages": [
+   {
+    "href": "/meta-ads-agency-cyprus",
+    "name": "Meta ads agency for Cyprus brands"
+   }
+  ],
   "country": "Cyprus",
   "in": "in Cyprus",
   "cities": [
@@ -392,10 +468,26 @@
     "q": "When will we see results?",
     "a": "Ads can bring enquiries in the first weeks once tracking is live, though tourism seasons affect timing. SEO and AI search take longer. We cannot promise outcomes, but we report openly."
    }
+  ],
+  "local": [
+   {
+    "n": "Prices in EUR, with VAT",
+    "l": "Cyprus is in the eurozone. The standard VAT rate is 19%, and consumer prices must include it."
+   },
+   {
+    "n": "GDPR and consent",
+    "l": "As an EU country, Cyprus follows GDPR, so cookie consent, the Meta pixel and lead forms need proper consent before tracking or follow up."
+   }
   ]
  },
  {
-  "slug": "usa", "pages": [{"href": "/industries/home-services-usa", "name": "Marketing for US home service businesses"}],
+  "slug": "usa",
+  "pages": [
+   {
+    "href": "/industries/home-services-usa",
+    "name": "Marketing for US home service businesses"
+   }
+  ],
   "country": "United States",
   "in": "in the USA",
   "cities": [
@@ -472,10 +564,26 @@
     "q": "How soon will I see results?",
     "a": "Ads can start producing data and sales in the first weeks once the store, creative and tracking are in place. Scaling takes testing. We cannot promise outcomes, but you will always see the numbers."
    }
+  ],
+  "local": [
+   {
+    "n": "Sales tax varies by state",
+    "l": "US prices are shown in dollars before sales tax, which differs by state and sometimes by city. Shopify can calculate it automatically once your tax registrations are set."
+   },
+   {
+    "n": "Ad and messaging rules",
+    "l": "The FTC requires truthful ad claims and clear disclosure of paid endorsements. Marketing texts need prior written consent under the TCPA, and email follows CAN-SPAM."
+   }
   ]
  },
  {
-  "slug": "uk", "pages": [{"href": "/meta-ads-agency-uk", "name": "Meta ads agency for UK brands"}],
+  "slug": "uk",
+  "pages": [
+   {
+    "href": "/meta-ads-agency-uk",
+    "name": "Meta ads agency for UK brands"
+   }
+  ],
   "country": "United Kingdom",
   "in": "in the UK",
   "cities": [
@@ -552,10 +660,34 @@
     "q": "How soon will we see results?",
     "a": "Ads can produce early data in the first weeks, and the main gains come from testing creative and offers. SEO and AI search take longer. We cannot promise outcomes, but we report on what is working."
    }
+  ],
+  "local": [
+   {
+    "n": "Prices in GBP, with VAT",
+    "l": "UK consumer prices are in pounds and must include VAT, which has a standard rate of 20%."
+   }
   ]
  },
  {
-  "slug": "canada", "pages": [{"href": "/meta-ads-agency-canada", "name": "Meta ads agency for Canadian brands"}, {"href": "/shopify-developer-canada", "name": "Shopify developer for Canadian stores"}, {"href": "/blog/quebec-french-language-rules-for-online-ads", "name": "Quebec French rules for online ads"}, {"href": "/blog/casl-rules-for-email-sms-whatsapp-marketing", "name": "CASL rules for email, SMS and WhatsApp"}],
+  "slug": "canada",
+  "pages": [
+   {
+    "href": "/meta-ads-agency-canada",
+    "name": "Meta ads agency for Canadian brands"
+   },
+   {
+    "href": "/shopify-developer-canada",
+    "name": "Shopify developer for Canadian stores"
+   },
+   {
+    "href": "/blog/quebec-french-language-rules-for-online-ads",
+    "name": "Quebec French rules for online ads"
+   },
+   {
+    "href": "/blog/casl-rules-for-email-sms-whatsapp-marketing",
+    "name": "CASL rules for email, SMS and WhatsApp"
+   }
+  ],
   "country": "Canada",
   "in": "in Canada",
   "cities": [
@@ -632,10 +764,22 @@
     "q": "How fast will results come?",
     "a": "Ads can start producing sales data in the first weeks once the store, creative and tracking are live. SEO and AI search take longer. We cannot promise outcomes, but you will see the numbers."
    }
+  ],
+  "local": [
+   {
+    "n": "Prices in CAD, with GST or HST",
+    "l": "Canadian shoppers expect prices in Canadian dollars (CAD). GST or HST applies depending on the province, and Quebec adds QST, so tax settings matter for every store."
+   }
   ]
  },
  {
-  "slug": "australia", "pages": [{"href": "/meta-ads-agency-australia", "name": "Meta ads agency for Australian brands"}],
+  "slug": "australia",
+  "pages": [
+   {
+    "href": "/meta-ads-agency-australia",
+    "name": "Meta ads agency for Australian brands"
+   }
+  ],
   "country": "Australia",
   "in": "in Australia",
   "cities": [
@@ -711,6 +855,16 @@
    {
     "q": "How soon will I see results?",
     "a": "Ads can start producing data in the first weeks once the store and tracking are live. SEO and AI search take longer. We cannot promise outcomes, but we report honestly on what is working."
+   }
+  ],
+  "local": [
+   {
+    "n": "Prices in AUD, with GST",
+    "l": "Australian consumer prices are in AUD and must include the 10% GST where it applies."
+   },
+   {
+    "n": "Spam and ad rules",
+    "l": "The Spam Act 2003 requires consent and an unsubscribe link for marketing emails and texts, and Australian Consumer Law bans misleading ad claims."
    }
   ]
  },
@@ -791,6 +945,16 @@
     "q": "Can you help my Jordan tourism business reach visitors abroad?",
     "a": "Yes. With clients in 9 countries, we are used to marketing across borders. We build English-first websites, run SEO and AI search work, and aim Meta and Google ads at travellers in the countries that send you guests."
    }
+  ],
+  "local": [
+   {
+    "n": "General sales tax",
+    "l": "Jordan applies a general sales tax of 16% on most goods and services, usually included in shown prices, so offers and ads should quote the final price in JOD."
+   },
+   {
+    "n": "Customer data",
+    "l": "Jordan's Personal Data Protection Law of 2023 sets consent rules for collecting and using customer data, including lead forms and messaging."
+   }
   ]
  },
  {
@@ -869,6 +1033,12 @@
    {
     "q": "Can you create content in Kurdish for Erbil?",
     "a": "Our team writes in Arabic, English and French. For Kurdish, we recommend a native speaker to write or review the copy, and we handle the design, ads and tracking around it."
+   }
+  ],
+  "local": [
+   {
+    "n": "Prices in IQD and USD",
+    "l": "Many Iraqi businesses quote in both Iraqi dinars (IQD) and US dollars, and cash on delivery is still the most common way to pay online. Ads and landing pages should state the currency clearly to avoid lost orders."
    }
   ]
  },

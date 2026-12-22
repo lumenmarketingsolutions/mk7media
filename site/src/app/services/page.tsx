@@ -11,7 +11,7 @@ import { SERVICES, CTA_HREF, CTA_LABEL } from "@/lib/site";
 export const metadata: Metadata = {
   title: { absolute: "Digital Marketing & Advertising Agency | MK7 Media" },
   description:
-    "MK7 Media is an AI-powered digital marketing and advertising agency in Beirut: Meta and Google ads, websites, Shopify, WhatsApp, content, SEO, AI agents and software.",
+    "AI-powered digital marketing and advertising agency in Beirut: Meta and Google ads, websites, Shopify, WhatsApp, content, SEO, AI agents and software.",
   alternates: { canonical: "/services" },
 };
 

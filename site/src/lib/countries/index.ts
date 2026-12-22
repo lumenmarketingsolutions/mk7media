@@ -21,6 +21,8 @@ export type Country = {
   intro: string[];
   why: Item[];
   sectors: Item[];
+  /* Currency, tax and advertising or data rules for this market. */
+  local?: Item[];
   faq: { q: string; a: string }[];
   pages?: { href: string; name: string }[]; // country-specific service pages (English page only)
 };
@@ -54,8 +56,8 @@ export function countryLanguages(slug: string) {
   return langs;
 }
 
-export const LABELS: Record<Locale, { why: string; whyAccent: string; sectors: string; sectorsAccent: string; faq: string; ready: string; others: string; lang: string; cta: string }> = {
-  en: { why: "Why work with", whyAccent: "MK7.", sectors: "Where we", sectorsAccent: "can help.", faq: "Common", ready: "Ready to grow", others: "Other countries we work in", lang: "English", cta: "Book a free strategy call" },
-  ar: { why: "لماذا تعمل مع", whyAccent: "MK7؟", sectors: "القطاعات التي", sectorsAccent: "نخدمها.", faq: "أسئلة", ready: "جاهز للنمو", others: "دول أخرى نعمل فيها", lang: "العربية", cta: "احجز مكالمة استراتيجية مجانية" },
-  el: { why: "Γιατί να συνεργαστείτε με", whyAccent: "την MK7.", sectors: "Πού μπορούμε", sectorsAccent: "να βοηθήσουμε.", faq: "Συχνές", ready: "Έτοιμοι να αναπτυχθείτε", others: "Άλλες χώρες όπου εργαζόμαστε", lang: "Ελληνικά", cta: "Κλείστε δωρεάν κλήση στρατηγικής" },
+export const LABELS: Record<Locale, { why: string; whyAccent: string; sectors: string; sectorsAccent: string; local: string; faq: string; ready: string; others: string; lang: string; cta: string }> = {
+  en: { why: "Why work with", whyAccent: "MK7.", sectors: "Where we", sectorsAccent: "can help.", local: "Money and rules", faq: "Common", ready: "Ready to grow", others: "Other countries we work in", lang: "English", cta: "Book a free strategy call" },
+  ar: { why: "لماذا تعمل مع", whyAccent: "MK7؟", sectors: "القطاعات التي", sectorsAccent: "نخدمها.", local: "الأسعار والقوانين", faq: "أسئلة", ready: "جاهز للنمو", others: "دول أخرى نعمل فيها", lang: "العربية", cta: "احجز مكالمة استراتيجية مجانية" },
+  el: { why: "Γιατί να συνεργαστείτε με", whyAccent: "την MK7.", sectors: "Πού μπορούμε", sectorsAccent: "να βοηθήσουμε.", local: "Τιμές και κανόνες", faq: "Συχνές", ready: "Έτοιμοι να αναπτυχθείτε", others: "Άλλες χώρες όπου εργαζόμαστε", lang: "Ελληνικά", cta: "Κλείστε δωρεάν κλήση στρατηγικής" },
 };

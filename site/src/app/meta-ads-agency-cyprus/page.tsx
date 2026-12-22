@@ -15,7 +15,7 @@ const PATH = "/meta-ads-agency-cyprus";
 export const metadata: Metadata = {
   title: { absolute: "Meta Ads Agency for Cyprus Brands | Limassol & Nicosia" },
   description:
-    "Facebook and Instagram ads for businesses in Limassol, Nicosia, Larnaca and Paphos, run remotely from Beirut on the same clock as Cyprus by MK7 Media, with Conversions API and WhatsApp enquiry tracking.",
+    "Facebook and Instagram ads for Limassol, Nicosia, Larnaca and Paphos businesses, run by MK7 Media, with Conversions API and WhatsApp enquiry tracking.",
   alternates: { canonical: PATH },
 };
 

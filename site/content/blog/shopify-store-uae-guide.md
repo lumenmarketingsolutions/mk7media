@@ -1,6 +1,6 @@
 ---
 title: "Starting a Shopify store in the UAE: what to set up"
-description: "A practical checklist for launching a Shopify store in Dubai or the UAE: payments, Tabby and Tamara, cash on delivery, delivery by emirate, VAT questions for your accountant, an Arabic storefront and ad tracking."
+description: "A practical checklist for launching a Shopify store in the UAE: payments, Tabby and Tamara, cash on delivery, delivery by emirate, Arabic and tracking."
 date: "2026-12-22"
 category: "Ecommerce"
 readMinutes: 8

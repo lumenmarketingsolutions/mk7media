@@ -14,7 +14,7 @@ const PATH = "/tiktok-snapchat-ads-uae";
 export const metadata: Metadata = {
   title: { absolute: "TikTok and Snapchat Ads Agency for UAE Brands" },
   description:
-    "TikTok and Snapchat ads for brands in Dubai, Abu Dhabi and Sharjah: vertical video in English and Arabic, TikTok Events API and Snap Conversions API set up first, run remotely from Beirut.",
+    "TikTok and Snapchat ads for Dubai, Abu Dhabi and Sharjah brands: vertical video in English and Arabic, with TikTok Events API and Snap CAPI set up first.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
 };
 

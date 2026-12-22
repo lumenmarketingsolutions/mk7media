@@ -10,7 +10,7 @@ const EN = "/shopify-developer-canada";
 export const metadata = frMetadata({
   title: "Développeur Shopify au Canada et au Québec | MK7",
   description:
-    "Boutiques Shopify bilingues pour marques québécoises et canadiennes : TPS, TVQ et TVH, paiements, livraison et suivi des ventes, créées à distance depuis Beyrouth.",
+    "Boutiques Shopify bilingues pour marques québécoises et canadiennes : TPS, TVQ et TVH, paiements, livraison et suivi des ventes.",
   path: PATH,
   enPath: EN,
   noAr: true,

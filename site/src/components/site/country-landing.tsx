@@ -122,6 +122,22 @@ export function CountryLanding({ c, locale, city = false }: { c: Country; locale
         </div>
       </section>
 
+      {c.local && c.local.length > 0 && (
+        <section className="border-t border-line-soft py-16 md:py-20">
+          <div className="wrap">
+            <RevealHeading as="h2" className="h-section max-w-[18ch]" parts={[L.local, { t: `${c.in}.`, accent: true }]} />
+            <div className="mt-12 grid gap-px overflow-hidden rounded-[6px] border border-line bg-line sm:grid-cols-2">
+              {c.local.map((b) => (
+                <div key={b.n} className="bg-bg p-7 md:p-8">
+                  <h3 className="text-[19px] font-semibold tracking-[-0.025em]">{b.n}</h3>
+                  <p className="mt-3 text-[15px] leading-relaxed text-muted">{b.l}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       <section className="border-t border-line-soft py-16 md:py-20">
         <div className="wrap max-w-3xl">
           <RevealHeading as="h2" className="h-section" parts={[L.faq, { t: `${c.in}.`, accent: true }]} />

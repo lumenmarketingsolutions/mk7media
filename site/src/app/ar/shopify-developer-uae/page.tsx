@@ -9,7 +9,7 @@ const EN = "/shopify-developer-uae";
 export const metadata = arMetadata({
   title: "مطوّر Shopify للمتاجر في الإمارات | MK7 Media",
   description:
-    "متاجر Shopify للعلامات التي تبيع في دبي وأبوظبي والشارقة: واجهة عربية وإنجليزية، وتسعير بالدرهم الإماراتي، وTabby وTamara، والدفع عند الاستلام، والطلب عبر WhatsApp، وتتبّع الإعلانات.",
+    "متاجر Shopify لعلامات دبي وأبوظبي والشارقة: واجهة عربية وإنجليزية، تسعير بالدرهم، Tabby وTamara، الدفع عند الاستلام والطلب عبر WhatsApp.",
   path: PATH,
   enPath: EN,
   fr: false,

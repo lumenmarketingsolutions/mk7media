@@ -9,7 +9,7 @@ const EN = "/tiktok-snapchat-ads-uae";
 export const metadata = arMetadata({
   title: "إعلانات TikTok وSnapchat للعلامات الإماراتية | MK7 Media",
   description:
-    "إعلانات TikTok وSnapchat لعلامات دبي وأبوظبي والشارقة: فيديو عمودي بالعربية والإنجليزية، مع TikTok Events API وSnap Conversions API مُعدّين أولاً، وتشغيل عن بُعد من بيروت.",
+    "إعلانات TikTok وSnapchat لعلامات دبي وأبوظبي والشارقة: فيديو عمودي بالعربية والإنجليزية، مع TikTok Events API وSnap Conversions API.",
   path: PATH,
   enPath: EN,
   fr: false,

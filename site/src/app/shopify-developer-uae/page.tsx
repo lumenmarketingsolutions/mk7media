@@ -14,7 +14,7 @@ const PATH = "/shopify-developer-uae";
 export const metadata: Metadata = {
   title: { absolute: "Shopify Developer for UAE Brands: Dubai Store Setup" },
   description:
-    "Shopify stores for brands selling in Dubai, Abu Dhabi and Sharjah: Arabic and English storefront, AED pricing, Tabby and Tamara, cash on delivery, WhatsApp ordering and ad tracking.",
+    "Shopify stores for Dubai, Abu Dhabi and Sharjah brands: Arabic and English storefront, AED pricing, Tabby, Tamara, cash on delivery and WhatsApp ordering.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
 };
 

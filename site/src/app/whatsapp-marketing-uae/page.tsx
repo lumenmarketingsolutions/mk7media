@@ -15,7 +15,7 @@ const PATH = "/whatsapp-marketing-uae";
 export const metadata: Metadata = {
   title: { absolute: "WhatsApp Marketing for UAE Businesses | MK7 Media" },
   description:
-    "WhatsApp Business Platform for Dubai, Abu Dhabi and Sharjah businesses: click to WhatsApp ads, automated replies, catalogue, opt-in broadcasts and WhatsApp sales reported back to Meta ads.",
+    "WhatsApp Business Platform for UAE businesses: click to WhatsApp ads, automated replies, catalogue, opt-in broadcasts and WhatsApp sales sent to Meta ads.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
 };
 
