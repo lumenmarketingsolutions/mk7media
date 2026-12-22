@@ -57,6 +57,7 @@ const COLS = [
       { label: "Jordan", href: "/marketing-agency/jordan" },
       { label: "Iraq", href: "/marketing-agency/iraq" },
       { label: "Cyprus", href: "/marketing-agency/cyprus" },
+      { label: "Meta ads for Cyprus brands", href: "/meta-ads-agency-cyprus" },
       { label: "United States", href: "/marketing-agency/usa" },
       { label: "United Kingdom", href: "/marketing-agency/uk" },
       { label: "Canada", href: "/marketing-agency/canada" },
