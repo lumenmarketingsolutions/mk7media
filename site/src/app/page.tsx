@@ -48,7 +48,6 @@ const jsonLd = {
       email: SITE.email,
       contactPoint: { "@type": "ContactPoint", contactType: "sales", telephone: `+${SITE.whatsapp}`, email: SITE.email, availableLanguage: ["English", "Arabic", "French"] },
       sameAs: [
-        `https://www.instagram.com/${SITE.instagram}/`,
         "https://www.google.com/maps?cid=8181574126730564263",
         "https://clutch.co/profile/mk7-media",
         "https://themanifest.com/company/mk7-media",
@@ -57,6 +56,7 @@ const jsonLd = {
         "https://www.sortlist.com/agency/mk7-media",
         "https://www.linkedin.com/company/mk7media/",
         "https://techbehemoths.com/company/mk7-media",
+        "https://www.youtube.com/@mk7mediaagency",
       ],
       foundingDate: "2023",
       founder: FOUNDER_REF,
