@@ -1,8 +1,10 @@
 # MK7 Media
 
-> MK7 Media is a digital marketing agency based in Beirut, Lebanon. It helps Lebanese and international brands get customers and sales with Meta (Facebook and Instagram), Google, YouTube and TikTok ads; Shopify and e-commerce stores; websites; WhatsApp automation and sales tracking; CRM (HighLevel) systems; AI automation; content and social media; and SEO. The team is in Beirut and works with clients across Lebanon and internationally.
+> MK7 Media is an AI-powered digital marketing agency based in Beirut, Lebanon, that helps businesses grow through ads, websites, content and AI automation, for clients in Lebanon and worldwide. It runs Meta and Google ads, builds websites and Shopify stores, sets up WhatsApp marketing, creates content, improves SEO and AI search visibility, and builds AI agents, CRMs and custom software.
 
 ## Quick facts
+- Positioning: The AI-powered marketing agency that helps businesses grow
+- Team: 12 marketers, creators and developers
 - Name: MK7 Media (also written Mk7 Media)
 - Type: digital marketing agency (performance ads, ecommerce, websites, WhatsApp automation, SEO and AI search visibility)
 - Based in: Beirut, Lebanon. Serves all of Lebanon and works remotely with brands in the UAE, Saudi Arabia, Qatar, Kuwait, Jordan, Iraq, Cyprus, Romania, the US, the UK, Canada and Australia
@@ -391,6 +393,118 @@ Web apps, portals, dashboards and SaaS products for work that off the shelf tool
 **Do you maintain the software after launch?** Yes. We can host, monitor and keep improving it, or hand it over to your own team with documentation.
 
 ## Guides (blog)
+
+### What Does a Digital Marketing Agency Do? A Buyer's Guide
+URL: https://mk7media.com/blog/what-does-a-digital-marketing-agency-do · Published 2026-12-22 · By Marykate Ghazarian, founder of MK7 Media
+
+A digital marketing agency plans, builds and runs the online work that brings you customers: paid ads, your website or store, content and social media, search visibility, and the follow up that turns enquiries into sales. A good agency does this against a clear business goal, such as leads or orders, and shows you the numbers in plain language. If you are deciding whether to hire one, this guide explains what you are actually buying.
+
+## What services does a digital marketing agency cover?
+
+Agencies differ, but most of the work falls into six areas.
+
+**Paid ads.** Running campaigns on Meta (Facebook and Instagram), Google Search and Shopping, and sometimes TikTok or Snapchat. The agency handles targeting, creative, budgets and the weekly optimization. See our [Meta ads service](/services/meta-ads) for how that looks in practice.
+
+**Websites and online stores.** Building or fixing the place where ads and searches land. For many businesses the website is the biggest leak, because ads that send people to a slow or confusing page waste money.
+
+**Content and social media.** Posts, short videos, photos and captions that keep your brand visible and give your ads something credible to point to.
+
+**SEO and AI search.** Making your business easy to find when people search on Google, and increasingly when they ask AI tools for recommendations. This is slower work than ads, but it builds something you keep. Our [SEO service](/services/seo) covers the details.
+
+**WhatsApp and email follow up.** Replying fast, qualifying enquiries, reminding people who did not buy and keeping past customers warm. In many markets, including Lebanon and the Gulf, this is where a large share of sales actually close.
+
+**Automation and tracking.** Connecting forms, chats, your CRM and your ad accounts so leads are not lost and results are measured properly.
+
+You can see the full list on our [services page](/services). Few businesses need all six at once. A sensible agency starts with the one or two that will move your numbers most.
+
+## What does a good agency process look like?
+
+The process matters more than the pitch. In our experience, a good one looks like this:
+
+1. **Discovery.** The agency asks about your products, margins, customers, sales process and past marketing before proposing anything. If a proposal arrives after one short chat, be careful.
+2. **Goals and measurement.** You agree on what success means (for example, qualified leads or delivered orders) and how it will be tracked before any money is spent.
+3. **Setup.** Tracking, accounts, landing pages and creative are prepared. This stage is not glamorous, and it is where many failures start.
+4. **Launch and learning.** Campaigns go live with a small number of clear tests, not twenty things at once.
+5. **Regular reporting and calls.** You get a simple report and a conversation about what changed, what was learned and what happens next.
+6. **Ongoing improvement.** Budget moves toward what works, and what does not work is stopped.
+
+If an agency cannot describe its process in a few sentences, it probably does not have one.
+
+## What should you own?
+
+This is the part buyers forget, and it causes the most pain when a relationship ends. You should own:
+
+- **Your ad accounts.** The Meta ad account, Business portfolio and Google Ads account should be created under your business, with the agency added as a partner or user. Meta lets businesses share access with partners without handing over ownership, according to Meta's Business Help Center.
+- **Your domain and website hosting.** The domain should be registered in your name, with your email on the account.
+- **Your data.** Customer lists, analytics, pixel and dataset access, and your CRM should belong to you.
+- **Your creative files.** Photos, videos and designs made for you should be handed over, or at least clearly licensed for your use.
+- **Your payment method for ad spend.** Ideally ad spend is paid with your own card directly to the platform, so you can see exactly what was spent.
+
+A quick test: if the agency disappeared tomorrow, could you still log in to everything and keep running? If not, fix it now.
+
+## How should results be measured?
+
+Likes, reach and follower counts are easy to show and easy to inflate. They are not the goal. Ask to see:
+
+| What to ask for | Why it matters |
+| --- | --- |
+| Leads or sales generated | This is the reason you are spending money |
+| Cost per lead or cost per sale | Shows whether the maths works |
+| Return on ad spend (ROAS) | Compares revenue to ad cost, see our [ROAS calculator](/tools/roas-calculator) |
+| Lead quality | A cheap lead that never answers the phone is not cheap |
+| Delivered and paid orders | Especially if you sell with cash on delivery |
+
+Reports should connect to real business outcomes. Platform dashboards can overcount, so check them against your own orders, calls and bookings. No honest agency can guarantee a specific result, because ad auctions, competition and your own offer all play a part. What they can promise is clear tracking, regular testing and open reporting.
+
+## Agency, freelancer or in house team?
+
+There is no single right answer. It depends on your size and how much work you have.
+
+| Option | Strengths | Watch out for |
+| --- | --- | --- |
+| Freelancer | Flexible, direct contact, often good for one focused task | One person covers many skills, and availability can change |
+| Agency | A team with design, ads, development and strategy under one roof | Quality depends on who actually works on your account |
+| In house | Deep knowledge of your business, always available | Hiring, training and managing several roles takes time |
+
+Many small and mid sized businesses start with an agency because it gives access to several skills without hiring full time. As they grow, some bring parts in house and keep an agency for the rest. Marketing companies that need extra capacity sometimes use a partner for delivery too, which is what our [white label service](/white-label) is for.
+
+## What questions should you ask before hiring?
+
+Bring these to your first calls:
+
+- Who will work on my account day to day, and will I speak to them?
+- Which of my accounts and assets will be in my name?
+- How will you track sales or leads, and how do you handle cash on delivery or phone orders?
+- What will the first 30 days look like?
+- What do you need from me, and how fast do you need it?
+- How often will I get reports, and can I see the raw numbers?
+- What is the minimum commitment, and how do I leave if it is not working?
+- Can you explain a campaign that did not work and what you learned?
+- What would you not recommend for my business?
+
+Notice how they answer. Specific, honest answers beat confident promises every time.
+
+## Frequently asked questions
+
+### Do I need a digital marketing agency if I am a small business?
+
+Not always. If your marketing is simple and you have time, you can start on your own or with a freelancer. An agency makes sense when you want to grow faster, when ads and tracking have become too technical to manage well, or when you need several skills at once.
+
+### How long before I see results?
+
+Ads can produce real data within the first weeks, though they usually need some testing to improve. SEO and content take longer, often several months. Be wary of anyone who promises fast, guaranteed rankings or sales.
+
+### Can an agency work with me if we are in different countries?
+
+Yes. Most of the work is done online, through shared accounts, calls and messaging. What matters is that the agency understands your market, your language and how your customers buy.
+
+### Will the agency run my ad budget for me?
+
+The agency manages the campaigns, but the ad budget itself is money you spend on the platforms, separate from any agency fee. Keep the ad accounts in your name so you can always see where the spend goes.
+
+## Want help with this?
+
+If you are comparing options or are not sure which services your business needs first, we are happy to talk it through, with no pressure to hire us. [Book a free strategy call](/contact) or message us on WhatsApp, and we will tell you honestly where we think your marketing should start.
 
 ### Speed to lead: why home service businesses lose jobs by replying late
 URL: https://mk7media.com/blog/speed-to-lead-home-services · Published 2026-12-22 · By Marykate Ghazarian, founder of MK7 Media
@@ -900,6 +1014,101 @@ It is a starting point, not a finished ad. Have a native Quebec speaker review t
 
 We run English and French Meta and Google campaigns for Canadian brands remotely from Beirut. See [Meta ads for Canadian brands](/meta-ads-agency-canada) or [Shopify stores for Canada](/shopify-developer-canada).
 
+### Meta Ads vs Google Ads for Ecommerce: How to Use Both
+URL: https://mk7media.com/blog/meta-ads-vs-google-ads-for-ecommerce · Published 2026-12-22 · By Marykate Ghazarian, founder of MK7 Media
+
+For most online stores, Meta ads and Google ads do different jobs, so the question is rarely which one to pick. Google (Search, Shopping and Performance Max) captures people who are already looking for what you sell. Meta (Facebook and Instagram) creates interest in people who were not looking yet. Stores that last usually end up using both, in an order that fits their product.
+
+This guide is for ecommerce brands anywhere in the world. It explains how the two platforms differ, which products suit which, how they work together, and how to track and test them without fooling yourself.
+
+## What is the real difference between Meta ads and Google ads?
+
+The difference is intent. When someone types "waterproof hiking boots size 42" into Google, they have a need and are comparing options. Your ad appears at the moment they want to buy. This is demand capture: you are collecting demand that already exists.
+
+On Instagram or Facebook, people are scrolling through friends, videos and entertainment. Nobody is shopping. Your ad has to stop the scroll, show why the product matters and make them curious enough to click. This is demand creation: you are building demand that did not exist a minute ago.
+
+That one difference explains most of what follows:
+
+| | Google Search and Shopping | Meta ads |
+|---|---|---|
+| Mindset of the viewer | Looking to buy | Scrolling, not shopping |
+| What drives results | Product feed, search terms, price, reviews | Creative: the video, image and hook |
+| Ceiling | Limited by how many people search | Limited by how well your creative and offer land |
+| Typical role | Capture existing demand | Create new demand |
+
+## Which products suit Google ads, and which suit Meta ads?
+
+Think about whether people already know to search for the product.
+
+**Products that suit Google first.** Things people look for by name or by need: replacement parts, phone cases for a specific model, running shoes, mattresses, kitchen appliances, branded goods people compare on price. If the search is there, Google Shopping puts your product, image and price right in front of a buyer.
+
+**Products that suit Meta first.** New or unusual items nobody knows to search for, visual or lifestyle products (fashion, jewellery, home decor, beauty), gifts and impulse buys. If a customer would never type your product name into a search box, Google has little to capture, and Meta has to introduce it.
+
+**Everything in the middle.** A well known category with a new brand needs Google to catch searchers and Meta to build the brand. In our experience, the useful test is to search for your product the way a customer would. If plenty of competitors are bidding, there is demand to capture. If results are thin, lean on Meta to create it.
+
+## How do Meta and Google work together across the funnel?
+
+Think of the funnel as three stages.
+
+1. **Awareness.** Meta introduces the product to people who have never heard of you. Video and strong images do the work here.
+2. **Consideration.** Some of those people search for your brand or product on Google later. Meta ads can also retarget people who viewed a product but did not buy.
+3. **Purchase.** Google captures the search, often a brand search or a specific product search, from a person who is ready to buy.
+
+This is why Google sometimes looks like the hero in your reports while Meta did the introduction. If you switch Meta off and your brand searches slowly drop, you have seen the link. It is not a perfect cause and effect, but it is a common pattern.
+
+A few practical points:
+
+- **Brand search is not new demand.** Someone typing your brand name was probably already convinced. Judge Google on non brand terms too.
+- **Performance Max is mostly capture.** It works best with a clean product feed, good images and enough conversion data.
+- **Retargeting is a supporting act.** It feeds on the traffic your other campaigns bring in, so it will not grow the store alone.
+
+## How do you track Meta and Google properly?
+
+Both platforms need to know which orders came from which ads, and both claim credit for the same sale. Set this up before you compare anything.
+
+**On Meta:** install the pixel and the Conversions API so purchase events arrive from the browser and from your server. Meta's Business Help Center explains that sending the same event from both sources requires deduplication, which uses matching event names and event IDs so one sale is not counted twice. Shopify's Facebook and Instagram app handles much of this if you use Shopify.
+
+**On Google:** set up Google Analytics 4 and Google Ads conversion tracking, and connect your Merchant Center product feed if you run Shopping or Performance Max. Make sure the value and currency of each purchase are passed along, not just the fact that a purchase happened.
+
+**Across both:**
+
+- Track purchases with their real value, not just order count.
+- Expect the platforms to disagree. Each reports sales it influenced, so the total can exceed your real orders. Compare against your store's own data.
+- With cash on delivery or returns, a reported purchase is not always a kept sale.
+- Use consistent campaign names and UTM tags.
+
+Then check the numbers against what each sale really earns you. Our [break-even ROAS guide](/blog/break-even-roas) walks through how to find the return you need, and the [ROAS calculator](/tools/roas-calculator) does the math for you. A platform ROAS only means something once you know your break even.
+
+## How should you split testing between the two?
+
+The most common mistake is changing everything at once and then guessing what worked. A calmer approach:
+
+1. **Start where the demand is.** If your product is searched for, begin with Google Shopping or Performance Max plus a few search campaigns. If it is not, begin with Meta.
+2. **Test one thing at a time.** On Meta, test creative first: different hooks, formats and offers, because creative moves results more than small targeting changes. On Google, test the feed first: titles, images, prices and categories.
+3. **Give tests enough time and data.** Judging after a day or two is mostly noise. Both platforms need some conversions to settle, and Meta's Business Help Center describes a learning phase before delivery stabilizes.
+4. **Add the second platform once the first is stable.** Layering both at once makes it hard to see which one is helping.
+5. **Keep a simple log.** Write down what you changed, when, and what you expected.
+
+Before you scale either platform, check that purchase tracking is verified with a test order, your break even ROAS is known, product pages load fast on a phone, and your feed (Google) or creative angles (Meta) are ready.
+
+## Frequently asked questions
+
+### Should a new ecommerce store start with Meta or Google?
+
+It depends on whether people already search for your product. If they do, Google captures that demand quickly. If your product is new, visual or an impulse buy, Meta is usually the better first step because there is little search to capture.
+
+### Can I run only one of them?
+
+Yes, and many stores do at the start. Running one well beats running two badly. Over time, Google alone is limited by search volume, and Meta alone misses shoppers who are ready to buy right now.
+
+### Why do Meta and Google both report the same sale?
+
+Each platform counts orders it believes it influenced, using its own attribution rules. A customer might see a Meta ad, then click a Google ad and buy, so both claim it. Compare their reports against your store's real orders.
+
+## Want help with this?
+
+If you are not sure how to split your efforts between the two, we can look at your products, your tracking and your numbers and suggest a plan. You can read more about how we run [Meta ads](/services/meta-ads), [Google ads](/services/google-ads) and [ecommerce](/services/ecommerce) work, or [book a free strategy call](/contact) or message us on WhatsApp.
+
 ### Meta ads learning phase: what it is and how to fix learning limited
 URL: https://mk7media.com/blog/meta-ads-learning-phase · Published 2026-12-22 · By Marykate Ghazarian, founder of MK7 Media
 
@@ -1086,6 +1295,103 @@ Use call tracking, connect your website forms and ad leads to a CRM, and record 
 
 MK7 Media runs Google and Facebook ads, Google Business Profile work and lead follow-up for [home service businesses in the US](/industries/home-services-usa), including HVAC companies. [Book a free strategy call](/contact) and we will look at your area, your reviews and how your calls are handled today.
 
+### How to Get Your Business Recommended by ChatGPT
+URL: https://mk7media.com/blog/how-to-get-recommended-by-chatgpt · Published 2026-12-22 · By Marykate Ghazarian, founder of MK7 Media
+
+To get your business recommended by ChatGPT, make sure the facts about you are clear, consistent and easy to find on the open web: on your own site, in listings and directories, and in real customer reviews. AI assistants build their answers from sources like these, so the work looks a lot like good local and search marketing. Nobody can guarantee a recommendation, but you can make your business much easier to find, understand and trust.
+
+This guide is for businesses anywhere in the world. It explains where AI tools get their answers, what you can actually control, how to check what they say about you today, and what to avoid.
+
+## Where do ChatGPT, Gemini, Perplexity and Claude get their answers?
+
+They use two broad sources. The first is what the model learned during training, which is a snapshot of the past and is not something you can edit. The second is live web search, which many assistants use when a question needs current or local information, such as "best dentist near me" or "who builds Shopify stores in Dubai".
+
+When an assistant searches the web, it relies on search indexes and the pages they return. Different tools use different providers, and those arrangements change, so we will not claim a fixed list. In general, though, the sources look like this:
+
+- **Web search indexes**, including Google and Bing. If a search engine cannot find or understand your site, an assistant that depends on it will struggle too.
+- **Your own website**, especially pages that state plainly what you do, where, and for whom.
+- **Business listings and directories**, such as your Google Business Profile, maps listings and industry directories.
+- **Reviews and mentions**, on review platforms, news sites, social profiles and other places where real people talk about you.
+- **Consistent facts across all of the above.** When your name, address, services and description match everywhere, an assistant can be more confident about who you are.
+
+## What can a business actually control?
+
+More than most owners think, and nothing here is exotic. This is the practical list.
+
+| What you control | What to do |
+|---|---|
+| Your core facts | One clear page stating who you are, what you do, where you work and how to reach you |
+| Name, address, phone, description | Use the same wording everywhere, down to the spelling of the business name |
+| Listings | Claim and complete the main ones for your market and industry |
+| Reviews | Ask real customers for honest reviews and reply to them |
+| Answer-style pages | Pages that answer the questions customers ask, in plain language |
+| Site basics | Pages load, can be crawled, and are not blocked from search engines |
+| Mentions | Real coverage, partnerships and profiles that name you correctly |
+
+Notice what is not on the list: tricks. There is no secret prompt or code snippet that makes an assistant pick you. The businesses that come up tend to be the ones that are clear, well documented and well reviewed.
+
+## How do I write a page that AI tools can use?
+
+Start with a plain facts page. It can be your About page or a dedicated page, as long as it is easy to find and written for people first. Include:
+
+- The exact business name and what it does, in one or two sentences
+- Your location or the areas you serve
+- Your main services or products
+- Who you work with and what makes you different, stated honestly
+- Opening hours, phone, WhatsApp or email
+- Proof that is real: years in business, certifications, notable clients you have permission to name
+
+Then add answer-style pages. Look at the questions customers ask you on calls and in messages, such as "how long does delivery take" or "do you work with small businesses", and answer each one directly in the first sentence, then explain. Short headings phrased as questions work well because they match how people ask assistants.
+
+If you want help structuring this, our [SEO service](/services/seo) covers site structure and content, and our [GEO services](/geo-services-lebanon) page explains how we approach AI search visibility.
+
+## Do I need an llms.txt file?
+
+It is optional. An llms.txt file is a proposed convention: a plain text file at the root of your site that summarizes your business and points to your key pages in a format that is easy for language models to read. It is cheap to add and harmless.
+
+What we would say honestly is that we cannot promise any assistant reads it or that it changes what is recommended. Treat it as a small extra, not the foundation. A clear site, good listings and real reviews do far more.
+
+## How do I check what AI says about my business now?
+
+Do this before changing anything, so you have a baseline.
+
+1. Open ChatGPT, Gemini, Perplexity and Claude, and try each with web search switched on where the option exists.
+2. Ask direct questions: "What is [your business name]?", "Where is it located?", "What services does it offer?"
+3. Ask the discovery questions your customers would ask: "best [service] in [city]", "who can help with [problem] in [country]".
+4. Write down what each one says, which sources it cites, and what is wrong or missing.
+5. Repeat every month or two. Answers vary between tools and between days, so look for patterns, not a single result.
+
+Wrong facts usually trace back to a source: an old listing, a directory with a previous phone number, or a page that is out of date. Fix the source and the answer tends to improve over time.
+## What should I avoid?
+
+- **Fake reviews.** Platforms ban them, and Google's review policies prohibit fake and incentivized reviews. A business caught doing this risks losing its listing and its reputation.
+- **Spam and mass content.** Thousands of thin, auto-written pages to "feed" AI tools are what search spam policies are designed to catch.
+- **Keyword stuffing your business name** on listings. It breaks platform guidelines and confuses the very consistency you want.
+- **Inconsistent facts.** Three different phone numbers and two spellings of your name across the web make you harder to trust.
+- **Promises from anyone.** Be careful with agencies that guarantee a spot in ChatGPT answers. No one controls those systems.
+
+## Frequently asked questions
+
+### Can I pay to be recommended by ChatGPT?
+
+There is no standard way to buy a recommendation in the answers. What you can invest in is the work that makes your business easier to find and trust: your website, listings, reviews and content.
+
+### How long does it take to show up?
+
+It depends on your market, how competitive your category is and how much needs fixing. Some changes, like correcting a listing, can be picked up fairly quickly when an assistant searches live. Building reviews and a stronger web presence takes months. We do not promise a timeline.
+
+### Is this different from regular SEO?
+
+It overlaps a lot. Search visibility, local listings and strong content all feed AI answers. The extra focus is on clear facts, consistent information and pages that answer questions directly. If you are starting from zero, our [SEO agency](/seo-agency-lebanon) page describes where we begin, and our guide to your [Google Business Profile](/blog/google-business-profile-lebanon) covers one of the most important listings.
+
+### Does my business need to be big to be recommended?
+
+No. Small, local businesses can show up when their facts are clear and their reviews are real, particularly for specific local questions. A well documented small business can beat a larger one with messy information.
+
+## Want help with this?
+
+If you would like us to check what AI assistants say about your business today and fix what is holding it back, [book a free strategy call](/contact) or message us on WhatsApp.
+
 ### How to choose a marketing agency for your home service business
 URL: https://mk7media.com/blog/how-to-choose-a-home-service-marketing-agency · Published 2026-12-22 · By Marykate Ghazarian, founder of MK7 Media
 
@@ -1164,6 +1470,120 @@ Paid ads can bring leads within days or weeks. Google Business Profile improveme
 ## Want help with this?
 
 MK7 Media works with [home service businesses in the US](/industries/home-services-usa) on Google and Facebook ads, Google Business Profile, reviews and lead follow up, with every account in your name. [Book a free strategy call](/contact) and ask us any of the questions above.
+
+### How can AI agents help a small business?
+URL: https://mk7media.com/blog/how-ai-agents-help-small-business · Published 2026-12-22 · By Marykate Ghazarian, founder of MK7 Media
+
+An AI agent can help a small business by taking over repetitive conversations and admin: answering new enquiries on WhatsApp, asking the right questions to qualify them, booking appointments, checking order status, pulling together reports and sending follow ups. It does this around the clock and hands the conversation to a person when it should. It works best on narrow, well defined jobs, not as a replacement for your team.
+
+This guide is for owners anywhere who want an honest picture before they spend time or money.
+
+## What is an AI agent, and how is it different from a chatbot or automation?
+
+The three get mixed up, so here is the simple version.
+
+| | Automation | Chatbot | AI agent |
+|---|---|---|---|
+| How it works | Fixed rules: if this happens, do that | Scripted menus or fixed answers | Understands free text, decides the next step |
+| Handles unexpected questions | No | Poorly | Usually yes |
+| Can use your tools (calendar, CRM, order system) | Yes, if built to | Rarely | Yes, within limits you set |
+| Best for | Predictable steps | Simple FAQs | Conversations and tasks that vary |
+
+An **automation** follows a recipe: a form is submitted, a row is added to a sheet, an email goes out. It is reliable, but it cannot cope with anything it was not built for. An older style **chatbot** shows buttons and canned replies, and customers often hit a dead end.
+
+An **AI agent** reads what the customer actually wrote, works out what they want, and takes steps with the tools you connect, such as looking up an order, checking your calendar or saving a note in your CRM. Most good setups combine all three: automation for fixed steps, an agent for conversation, and a person for anything sensitive. Our [AI automation](/services/ai-automation) page covers the automation side.
+
+## What jobs can an AI agent realistically do for a small business?
+
+These six are the ones we see work best, because each has a clear goal and a clear end point.
+
+**1. Answer new leads on WhatsApp or your website.** Most enquiries are the same dozen questions. An agent can answer them in seconds, at any hour, and speed matters because people often message several businesses and reply to whoever answers first.
+
+**2. Qualify the lead.** The agent asks what the customer needs, where they are, their timing and whether you can help. You see a short summary instead of a blank chat.
+
+**3. Book appointments or calls.** Connected to your calendar, it can offer open times, confirm one and send a reminder.
+
+**4. Give order status.** "Where is my order?" is one of the most repeated questions in ecommerce. If the agent can read your order system, it can reply with the status and tracking link.
+
+**5. Do internal research and reports.** Not every agent talks to customers. One can summarise last week's enquiries, list leads that went quiet, or gather public competitor information into a short document for you to review.
+
+**6. Follow up.** Many sales are lost because nobody followed up. An agent can nudge after a quote or ask how an order went. On WhatsApp, messaging people first is subject to WhatsApp's rules on permission and approved templates, so use the official platform. See our [WhatsApp automation](/services/whatsapp-automation) page.
+
+## What should you NOT give an AI agent?
+
+Agents are good at routine work and risky at judgment calls. In our experience, keep these with people:
+
+- **Pricing exceptions, discounts and refunds.** Let it state your standard policy, and have a person approve anything else.
+- **Complaints and upset customers.** Hand these over early.
+- **Legal, medical, tax or financial advice.** It should say it cannot advise and pass the question on.
+- **Promises you have not approved,** such as delivery dates, guarantees or results.
+- **Decisions with real consequences,** like hiring or large payments.
+- **Anything you cannot check.** If you could not tell when it is wrong, it should not do that job yet.
+
+A good rule: give it the work you would trust a careful new employee with in their first week, with a script and a manager nearby.
+
+## How does human handover work?
+
+Handover is the most important part of the setup. A good agent knows when to stop and bring in a person.
+
+Decide these triggers in advance:
+
+- The customer asks for a person
+- The customer sounds angry or worried
+- The topic is money, refunds, health, legal matters or anything on your "never" list
+- The agent is unsure or has failed to help after a couple of tries
+- A high value lead is ready to buy
+
+When a trigger fires, the agent should tell the customer a team member will take over, pass along the conversation with a short summary, and notify you. The customer should never have to repeat themselves, and the agent should be honest about your reply hours.
+
+## Is it safe to give an AI agent my business data?
+
+It can be, if you set it up deliberately. Treat it like giving access to a new staff member.
+
+- **Give the minimum access.** If it only needs order status, do not let it edit orders or see payment details.
+- **Keep sensitive data out.** No card numbers, passwords or identity documents.
+- **Ask where data goes.** Find out who processes your conversations, where they are stored and whether they are used to train models. Providers publish this in their terms and privacy policies.
+- **Follow the rules for your market.** Privacy and messaging laws differ by country. Make sure customers agreed to be messaged, and tell them when they are talking to an AI. For legal questions, ask a local adviser.
+- **Read real conversations,** especially in the first weeks.
+- **Write down the limits:** what it may say, may do and must never do.
+
+## How do you start small?
+
+Do not try to automate the whole business at once. A sensible path:
+
+1. **Pick one job,** usually answering and qualifying new leads.
+2. **Collect your real questions** from recent chats, with your best answers.
+3. **Write the rules:** what it can say, what it must hand over, what tone to use.
+4. **Connect only what is needed.** A calendar and a [CRM](/services/crm) to save leads is often enough.
+5. **Try to break it.** Ask odd questions, be rude, ask for a discount.
+6. **Run it with a person watching.** Review every conversation at first, then sample.
+7. **Add a second job** only when the first is steady.
+
+A tidy CRM matters more than people expect: an agent that saves each lead with its source, status and notes gives you something to report on later.
+
+MK7 runs its own Claude powered WhatsApp agent for its leads, so we work with the limits and handover rules described here. To see what is possible for your business, start with our [AI agents](/services/ai-agents) service.
+
+## Frequently asked questions
+
+### Will an AI agent replace my staff?
+
+For most small businesses, no. It takes the repetitive first line of work so your people can focus on sales, service and cases that need judgment.
+
+### Do I need to be technical to use one?
+
+No, but someone needs to own it. That person sets the rules, reads conversations and updates answers when your offer changes. The technical setup can be done for you.
+
+### What if the agent says something wrong?
+
+It can happen, which is why we limit it to approved information, hand over when it is unsure and review real conversations. Each mistake you find is a prompt to fix its instructions.
+
+### Is an AI agent worth it for a very small business?
+
+If you answer the same questions all day or lose enquiries outside working hours, a small test is worth it. If you get a handful of messages a week, a good list of saved replies may be enough for now.
+
+## Want help with this?
+
+If you want to know which jobs an AI agent could take off your plate, and which it should not touch, we are happy to talk it through. [Book a free strategy call](/contact) or message us on WhatsApp and we will look at your setup together.
 
 ### How to choose a digital marketing agency for a Saudi brand
 URL: https://mk7media.com/blog/hiring-a-marketing-agency-saudi-arabia · Published 2026-12-22 · By Marykate Ghazarian, founder of MK7 Media
@@ -1618,6 +2038,117 @@ Yes, many owners start that way. The common problems are weak offers, poor targe
 ## Want help with this?
 
 MK7 Media runs Facebook, Instagram and Google ads for [home service businesses in the US](/industries/home-services-usa), with instant lead follow-up and reporting on booked jobs, not just leads. [Book a free strategy call](/contact) and we will look at your area, your offer and how your leads are handled today.
+
+### Custom Software vs Off the Shelf: How to Decide
+URL: https://mk7media.com/blog/custom-software-vs-off-the-shelf · Published 2026-12-22 · By Marykate Ghazarian, founder of MK7 Media
+
+For most businesses, off the shelf tools are the right answer: a CRM, a Shopify store or a booking app already does the job, is quicker to start and is maintained by someone else. Custom software makes sense when your process is what makes you different, or when no existing tool can do what you need without painful workarounds. In between sits a hybrid option, where you connect ready made tools with automation, and it solves more problems than people expect.
+
+## When are off the shelf tools enough?
+
+They are enough when your need is common. Thousands of businesses share the same problem, so someone has already built a good solution and improved it for years.
+
+- **Selling products online.** Shopify and similar platforms handle products, checkout, shipping and apps. Our [Shopify store guide](/blog/shopify-store-lebanon) covers what matters at launch.
+- **Managing leads and customers.** A CRM already tracks contacts, pipelines and follow ups. Our [CRM service](/services/crm) is mostly about setting one up properly, not building one.
+- **Taking bookings.** Booking tools cover calendars, reminders and cancellations.
+- **A marketing website.** A well built site on a standard platform is easier to edit and cheaper to keep running than a hand coded system. See our [website service](/services/websites).
+
+A good rule: if a stranger would recognize your need in one sentence ("I need to take bookings"), look for a tool first.
+
+## What are the signs you need custom software?
+
+- **Your process is your advantage.** The way you quote, dispatch or deliver is what customers pay for, and standard tools force you to change it.
+- **Workarounds have taken over.** Your team copies data between three tools or keeps a spreadsheet "just for this".
+- **You hit hard limits.** The tool cannot handle the users, roles, devices or data you need.
+- **You pay for many features you ignore** while the one you need is missing.
+- **The product itself is software.** If you want to sell a platform or app, you are building a product, not choosing a tool.
+
+One warning: "the tool feels clunky" is not a sign by itself. Many clunky tools just need better setup, or a different off the shelf option.
+
+## What is the hybrid option?
+
+The hybrid option keeps good ready made tools and connects them so they behave like one system. Instead of building a CRM, you connect your forms, WhatsApp, calendar, payments and CRM so data moves on its own.
+
+- A new lead fills in a form, lands in the CRM, gets a WhatsApp message and creates a task for sales.
+- An order in your store notifies the courier and updates your fulfilment sheet.
+- A missed appointment triggers a follow up.
+
+Our [AI and automation service](/services/ai-automation) is built around this idea. It is usually faster to start, easier to change and less risky than a custom build. If a hybrid setup solves most of the problem, you can live with the rest for a while, or build only that part later.
+
+| | Off the shelf | Hybrid | Custom |
+|---|---|---|---|
+| Time to start | Fast | Fast to medium | Slowest |
+| Fits your exact process | Partly | Mostly | Fully |
+| Who maintains it | The vendor | Vendor plus your automations | You or your developer |
+| Risk | Low | Low to medium | Higher |
+| Best for | Common needs | Common needs that must work together | Unique processes or your own product |
+
+## Who owns the code and the data?
+
+Ask this before you sign anything.
+
+**Off the shelf:** you can usually export your data, but you do not own the software. Check you can export contacts, orders and history in a normal format, and what happens to them if you cancel.
+
+**Custom:** ownership depends entirely on the agreement. Make sure it says in plain words:
+
+- You own the source code and the finished product, or exactly what licence you get.
+- You own your data and can export it at any time.
+- The code lives in a repository you control, not only on the developer's machine.
+- You receive the logins, hosting accounts and documentation, so another developer could take over.
+
+If a developer will not agree to these, treat that as a warning sign. Have a lawyer review the contract for anything important.
+
+## What about hosting and maintenance?
+
+Custom software is not finished on launch day. It runs on servers, depends on other software that keeps changing, and needs fixes as your business evolves. Plan for:
+
+- **Hosting:** who pays the provider, and whose name the account is in. Ideally yours.
+- **Updates and security:** someone must apply updates and watch for problems.
+- **Backups:** how often data is saved and how to restore it.
+- **Support:** who is alerted when it breaks, and how fast they respond.
+- **Changes:** how new requests are handled and agreed.
+
+Off the shelf tools include much of this in the subscription. With custom work you take it on, so plan time and attention for it from the start.
+
+## How do you scope a first version?
+
+The biggest custom software mistake is building everything at once. A small first version gets used sooner and shows you what really matters.
+
+1. **Write the problem, not the features.** For example: "Our team loses track of which leads were contacted."
+2. **Map how it works today.** List the steps, who does them and where it gets stuck.
+3. **Try existing tools first.** Keep only what is truly missing.
+4. **Pick the smallest useful version.** One type of user, one main workflow, the few screens it needs.
+5. **List what can wait.** Reports, extra roles and polish often fit in version two.
+6. **Define "done".** Agree how it will be tested and who will try it.
+7. **Release to a few real users** and adjust based on what they do.
+
+## When did custom make sense for us?
+
+We built the Profit Phones platform, a web app for posting videos from many real phones, with teams and scheduling. The workflow itself was the product: controlling a group of real devices, organizing people into teams and scheduling posts across them. That is a specific need at the center of the business, which is why a standard tool was not the better route.
+
+That is the pattern to look for. Custom made sense because the need was unusual and central, not because ready made tools were unpleasant. If you have a similar idea, see our [custom software service](/services/custom-software).
+
+## Frequently asked questions
+
+### Is custom software always more expensive than off the shelf?
+
+Usually the upfront work is larger, because you pay for something built only for you. Over time it depends on subscriptions, workarounds and lost time. Ask for a clear scope before comparing, and count maintenance as part of the real cost.
+
+### Can I start with off the shelf and move to custom later?
+
+Yes, and it is often the smartest path. You learn what your team really needs while using the tool, and your exported data and written process give a custom build a good starting point.
+
+### Do I need a custom website, or is a template enough?
+
+A template or standard platform is enough for most business websites. Custom makes sense when the site must do something unusual, such as a portal or a special booking flow.
+
+### How do I make sure a developer will not leave me stuck?
+
+Ask who owns the code, where it is stored and whether the hosting accounts are in your name. Ask for documentation and a handover plan, and get it in writing.
+
+## Want help with this?
+
+If you are weighing a ready made tool, an automation setup or a custom build, we can look at your process and tell you honestly which route fits. [Book a free strategy call](/contact) or message us on WhatsApp.
 
 ### Click to WhatsApp ads: how they work and how to set up
 URL: https://mk7media.com/blog/click-to-whatsapp-ads · Published 2026-12-22 · By Marykate Ghazarian, founder of MK7 Media
