@@ -60,6 +60,7 @@ const COLS = [
       { label: "Meta ads for Cyprus brands", href: "/meta-ads-agency-cyprus" },
       { label: "United States", href: "/marketing-agency/usa" },
       { label: "United Kingdom", href: "/marketing-agency/uk" },
+      { label: "Meta ads for UK brands", href: "/meta-ads-agency-uk" },
       { label: "Canada", href: "/marketing-agency/canada" },
       { label: "Meta ads for Canadian brands", href: "/meta-ads-agency-canada" },
       { label: "Shopify for Canadian stores", href: "/shopify-developer-canada" },

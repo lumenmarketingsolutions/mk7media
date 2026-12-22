@@ -58,6 +58,7 @@ const GULF = [
   { href: "/meta-ads-real-estate-dubai", name: "Meta ads for Dubai real estate", line: "Off-plan launches and investor leads for Dubai brokerages and developers, sent to WhatsApp." },
   { href: "/meta-ads-agency-qatar", name: "Meta ads agency for Qatar brands", line: "Facebook and Instagram ads for Doha brands, in Arabic and English, planned for a small, high-income market." },
   { href: "/meta-ads-agency-australia", name: "Meta ads agency for Australian brands", line: "Facebook and Instagram ads for Sydney, Melbourne and Brisbane brands, with Click Frenzy and Boxing Day planned early." },
+  { href: "/meta-ads-agency-uk", name: "Meta ads agency for UK brands", line: "Facebook and Instagram ads for London, Manchester and Birmingham brands, with consent-aware tracking and the January sales planned early." },
   { href: "/meta-ads-agency-cyprus", name: "Meta ads agency for Cyprus brands", line: "Facebook and Instagram ads for Limassol, Nicosia and Paphos businesses, on the same clock as Cyprus, planned around the season." },
   { href: "/meta-ads-agency-saudi-arabia", name: "Meta ads agency for Saudi brands", line: "Facebook and Instagram ads for KSA brands in Arabic and English, with WhatsApp, cash on delivery and Tabby or Tamara sales tracked." },
   { href: "/snapchat-ads-saudi-arabia", name: "Snapchat and TikTok ads for Saudi brands", line: "Vertical video ads for KSA brands, with Snap Pixel, Conversions API and TikTok Events API set up first." },
