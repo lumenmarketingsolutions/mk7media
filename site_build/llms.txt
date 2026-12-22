@@ -53,7 +53,7 @@
 
 ## Canada pages (run remotely from Beirut; no office in Canada; English and French campaigns)
 - Meta ads agency for Canadian brands (Toronto, Vancouver, Montreal; English and French; CASL-compliant lead follow up; Quebec French rules): https://mk7media.com/meta-ads-agency-canada (French: https://mk7media.com/fr/meta-ads-agency-canada)
-- Shopify developer for Canadian stores (English/French storefronts, GST/HST setup, Shopify Payments, shipping by province): https://mk7media.com/shopify-developer-canada
+- Shopify developer for Canadian stores (English/French storefronts, GST/HST setup, Shopify Payments, shipping by province): https://mk7media.com/shopify-developer-canada (French: https://mk7media.com/fr/shopify-developer-canada)
 - Guide: Quebec French language rules for online ads (Bill 96): https://mk7media.com/blog/quebec-french-language-rules-for-online-ads
 - Guide: CASL rules for email, SMS and WhatsApp marketing in Canada: https://mk7media.com/blog/casl-rules-for-email-sms-whatsapp-marketing
 
