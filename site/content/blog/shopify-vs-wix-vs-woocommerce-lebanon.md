@@ -1,78 +1,92 @@
 ---
-title: "Shopify vs Wix vs WooCommerce for Lebanese businesses"
-description: "Shopify, Wix or WooCommerce for an online store in Lebanon? A plain comparison of cash on delivery, Arabic, upkeep, apps and growth."
-date: "2026-12-20"
+title: "Shopify vs WordPress for businesses in Lebanon"
+seoTitle: "Shopify vs WordPress in Lebanon: Which to Pick?"
+description: "Shopify or WordPress (WooCommerce) for a Lebanese business? Compare cost, payments, cash on delivery, Arabic and upkeep. Checked December 2026."
+date: "2026-12-24"
 category: "Ecommerce"
 readMinutes: 7
 ---
 
-For most product brands in Lebanon that plan to run ads and grow, Shopify is the safest choice: it is hosted for you, supports cash on delivery out of the box, handles Arabic stores, and has the apps and tracking ads need. WooCommerce suits businesses that already run WordPress and have someone technical to maintain it. Wix works well for a simple site with a small catalogue. All three can sell in Lebanon; the right one depends on your catalogue, your team and how fast you want to grow.
+For a store that sells products in Lebanon, Shopify is the easier choice if you want little upkeep, and WooCommerce on WordPress is the better choice if you want full control over the site. For a normal business site with no store, WordPress is usually enough. Shopify Payments is not available in Lebanon, so plan your card payments first.
 
-This comparison is written by MK7 Media, a digital marketing agency in Beirut, Lebanon. We build most client stores on Shopify and some as custom coded sites, and we have moved stores between platforms, so the trade-offs below come from doing the work.
+This guide is by MK7 Media, a digital marketing agency in Beirut. We build Shopify stores and custom websites, with packages from $300. Facts below come from official pages we checked in December 2026.
 
-## Shopify vs Wix vs WooCommerce at a glance
+## What is the difference between Shopify and WordPress?
 
-| | Shopify | WooCommerce | Wix |
+**Shopify** is a store platform. You pay a monthly plan and build your store inside it.
+
+**WordPress** is website software. It is open source and licensed under the GPLv2, according to wordpress.org. **WooCommerce** is a free plugin that turns a WordPress site into a store. WordPress is also a good fit for a normal business site, such as a services site or a blog.
+
+## Shopify vs WordPress at a glance (checked December 2026)
+
+| | Shopify | WooCommerce (WordPress store) | WordPress (normal site) |
 |---|---|---|---|
-| What it is | Hosted online store platform | Free store plugin for WordPress | Hosted website builder with a store |
-| Hosting and security | Done for you | Your responsibility (hosting, updates, backups) | Done for you |
-| Cash on delivery | Yes, as a manual payment method | Yes, built in | Yes, as a manual or offline payment |
-| Arabic (right to left) | Yes, with an Arabic-ready theme | Yes, WordPress supports right to left | Yes |
-| More than one language | Yes, with Shopify's translation tools | Yes, with a translation plugin | Yes, with Wix Multilingual |
-| Ease for your team | Easy | Medium, needs some technical comfort | Easy |
-| Large catalogues and variants | Strong | Strong, if hosting is good | Fine for small to medium catalogues |
-| Apps and integrations | Very large app store | Very large plugin library | Smaller app market |
-| Tracking for Meta and Google ads | Strong, official integrations | Good, via plugins | Good for the basics |
-| Moving away later | Products and customers export cleanly | You own everything | Harder to move the design and content out |
+| Cost | Plans on shopify.com/pricing: Basic $27/mo, Grow $72/mo, Advanced $399/mo on monthly billing. Basic is $19/mo on yearly billing. No setup fees. | The plugin is free. Hosting, domain and paid extensions are extra. WordPress.com Commerce plan is $70/mo monthly or $45/mo billed yearly. | The software is free. Hosting is extra. WordPress.com paid plans start at $9/mo monthly or $4/mo billed yearly (Personal). |
+| Hosting | Part of the plan. | You choose any host. WordPress.org asks for PHP 8.3 or greater, MariaDB 10.11 or greater (or MySQL 8.4) and HTTPS. | Same as WooCommerce. WordPress.com paid plans include managed hosting. |
+| Card payments in Lebanon | Shopify Payments is not available in Lebanon. It is not in its list of 41 supported countries. You need a third-party provider. | WooCommerce says you can use 100+ payment gateways. WooPayments is limited to some countries and we could not confirm Lebanon. | Not a store, so not needed. |
+| Cash on delivery | Yes, as a manual payment method. The order stays unpaid until you mark it paid. | Yes. It is a built-in offline payment method in WooCommerce settings. | Not applicable. |
+| Arabic / RTL | Not stated on the Shopify help pages we read. Test your theme in Arabic. | WooCommerce is translated into 77 locales. Test right to left in your theme. | Test your theme in Arabic. |
+| Ease of use | Everything is in one admin. | More setup, more choices. | Easy for pages and blog posts. |
+| Maintenance | Platform side is handled for you. | You or your agency keep WordPress, plugins and the host updated. | Same as WooCommerce. |
 
-## When should you choose Shopify?
+Always check current prices on the official pages. They change.
 
-Pick Shopify if you sell physical products, want to run Meta or Google ads to the store, and don't want to deal with servers or plugin updates. Checkout, cash on delivery, delivery zones, discount codes and abandoned cart emails are all built in, and the Meta and Google tracking integrations are reliable, which matters when every ad dollar has to be measured.
+## Which is better for a store in Lebanon?
 
-Things to check: which card payment providers you can use depends on where your business and bank are registered, and some apps add monthly costs, so choose apps carefully. Our guide on [launching a Shopify store in Lebanon](/blog/shopify-store-lebanon) covers setup.
+Choose **Shopify** if you want one place to manage products, orders and ads tracking, and you do not want to manage a server. Check how you will take card payments, since Shopify Payments does not support Lebanon.
 
-## When should you choose WooCommerce?
+Choose **WooCommerce** if you already use WordPress, or you want to control every part of the site. Someone has to keep it updated and secure.
 
-Pick WooCommerce if you already have a WordPress website, want full control over every part of the site, and have a developer or agency to keep it updated and secure. It is flexible and you own all of it, but a slow host or an outdated plugin can break the checkout or the tracking without you noticing, so maintenance is not optional.
+Our [Shopify developer page](/shopify-developer-lebanon) explains how we build Shopify stores.
 
-## When should you choose Wix?
+## Which is better for a normal business site?
 
-Pick Wix if you need a good looking site quickly, sell a small number of products, and want to edit everything yourself with drag and drop. Many Lebanese businesses start on Wix. When the catalogue grows or ads become the main sales channel, some move to Shopify for stronger store features and tracking, so it is worth planning for that if you expect fast growth.
+For a site that shows services, contact details and a blog, WordPress is usually enough and the software itself is free. You still pay for hosting and a domain. See our [website design page](/website-design-lebanon) for how we scope these.
 
-## What matters most for selling in Lebanon?
+## How do payments and cash on delivery work in Lebanon?
 
-Whatever the platform, check these five things before you launch:
+Many buyers expect to pay when the order arrives. Card options depend on where your business and bank are registered. Pick the payment method before you pick the platform. Our guide on [how to sell online in Lebanon](/blog/how-to-sell-online-in-lebanon) covers payments, delivery and WhatsApp.
 
-1. **Cash on delivery** works smoothly and the order confirmation explains what happens next.
-2. **Delivery zones and costs** match your courier and show on the product page.
-3. **WhatsApp** is one tap away on every page, so buyers can ask before they order.
-4. **Arabic and English** are handled properly if your buyers use both.
-5. **Tracking** reports purchases to your ads, so you know which campaigns sell.
+## What about Wix?
 
-Our guide on [how to sell online in Lebanon](/blog/how-to-sell-online-in-lebanon) covers payments, delivery and WhatsApp in more detail.
+Wix is another website builder. It can suit a very small site you edit yourself. We did not compare its prices here.
 
-## Can you switch platforms later?
+## Can you switch later?
 
-Yes. Products, customers and orders can usually be moved, and the store design is rebuilt on the new platform. The parts that need the most care are keeping your URLs working (with redirects, so Google rankings are not lost) and reinstalling tracking. Plan a switch for a quiet sales period, not before a big season.
+Yes. Products and customers can usually be moved. Keep your old page addresses working with redirects so you do not lose Google rankings, and set up tracking again.
 
 ## Frequently asked questions
 
-### Which is better for a small business in Lebanon, Shopify or Wix?
+### Is Shopify better than WordPress in Lebanon?
 
-If you mainly sell products and plan to run ads, Shopify is usually the better long-term choice. If you have a few products and mostly need a nice site you can edit yourself, Wix is fine to start.
-
-### Does Shopify work in Lebanon?
-
-Yes. You can run a Shopify store from Lebanon, sell in US dollars, and offer cash on delivery as a payment method. Card payment options depend on where your business and bank account are registered.
+For a store with little upkeep, often yes. For a normal business site, WordPress is usually enough.
 
 ### Is WooCommerce free?
 
-The plugin itself is free, but you pay for hosting, a domain, and often premium plugins and maintenance. Budget for someone to keep it updated.
+The plugin is free. Hosting, a domain and some extensions cost extra.
 
-### Can my store be in Arabic?
+### Does Shopify Payments work in Lebanon?
 
-Yes, on all three. Use a theme that supports right to left layouts, and check the checkout, emails and WhatsApp messages in Arabic too, not only the home page.
+No. Lebanon is not on Shopify's list of supported countries, so you need another payment provider.
+
+### Can my site be in Arabic?
+
+Usually yes, but test right to left in your theme, checkout and emails.
 
 ## Want help with this?
 
-MK7 Media builds [Shopify stores in Lebanon](/shopify-developer-lebanon) and [ecommerce websites](/ecommerce-website-lebanon) with cash on delivery, WhatsApp ordering and ad tracking set up from day one. [Get in touch](/contact) for a free strategy call and we will tell you which platform fits your business.
+MK7 Media builds Shopify stores and custom websites, with packages from $300. [Get in touch](/contact) and tell us what you sell. We will say which platform fits.
+
+## Sources
+
+Checked December 2026.
+
+- Shopify pricing: https://www.shopify.com/pricing
+- Shopify Payments supported countries: https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries
+- WooCommerce: https://woocommerce.com/
+- WooCommerce on WordPress.org: https://wordpress.org/plugins/woocommerce/
+- Shopify manual payments (cash on delivery): https://help.shopify.com/en/manual/payments/manual-payments
+- WooCommerce cash on delivery: https://woocommerce.com/document/cash-on-delivery/
+- WordPress.com pricing: https://wordpress.com/pricing/
+- WordPress.org about: https://wordpress.org/about/
+- WordPress.org requirements: https://wordpress.org/about/requirements/
