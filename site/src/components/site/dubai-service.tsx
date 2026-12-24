@@ -6,20 +6,41 @@ import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import { PriceBlock, offerSchema } from "@/components/site/price-block";
 import { DUBAI_PAGES, DUBAI_BUSINESSES, type DubaiPage } from "@/lib/dubai";
 
-/* One template for the Dubai service pages. Content lives in lib/dubai.ts.
-   MK7 has no office in the UAE: the team works remotely from Beirut, and every page says so. */
+/* One template for the city service pages (Dubai in lib/dubai.ts, Doha/Qatar in lib/qatar.ts).
+   MK7 has no office in those countries: the team works remotely from Beirut, and every page says so.
+   Pass `area` for a city other than Dubai; Dubai is the default. */
+
+export type ServiceArea = {
+  city: string;
+  country: string;
+  hub: { href: string; name: string };
+  pages: { href: string; name: string }[];
+  businesses: string[];
+  /* "in Dubai" / "in Qatar": used in the businesses heading and the services strip. */
+  inPlace: string;
+};
+
+const DUBAI_AREA: ServiceArea = {
+  city: "Dubai",
+  country: "United Arab Emirates",
+  hub: { href: "/marketing-agency/uae", name: "Marketing agency for Dubai and the UAE" },
+  pages: DUBAI_PAGES,
+  businesses: DUBAI_BUSINESSES,
+  inPlace: "in Dubai",
+};
 
 const UPDATED = "22 December 2026";
 
-const STEPS = [
-  { n: "Strategy call", l: "A video call about your business, your customers in Dubai and what a good result looks like for you." },
+const steps = (place: string) => [
+  { n: "Strategy call", l: `A video call about your business, your customers ${place} and what a good result looks like for you.` },
   { n: "Plan and quote", l: "A written plan with the work, the timeline and a clear price for our part, before anything starts." },
   { n: "Build and launch", l: "We set everything up in your own accounts, in English and Arabic, and check the tracking before launch." },
   { n: "Report and improve", l: "Weekly updates in plain words by email or WhatsApp, and changes based on what brings customers." },
 ];
 
-export function DubaiService({ d }: { d: DubaiPage }) {
+export function DubaiService({ d, area = DUBAI_AREA }: { d: DubaiPage; area?: ServiceArea }) {
   const links = d.links;
+  const STEPS = steps(area.inPlace);
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -31,7 +52,7 @@ export function DubaiService({ d }: { d: DubaiPage }) {
         description: d.description,
         url: `${SITE.url}${d.path}`,
         provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
-        areaServed: [{ "@type": "City", name: "Dubai" }, { "@type": "Country", name: "United Arab Emirates" }],
+        areaServed: [{ "@type": "City", name: area.city }, { "@type": "Country", name: area.country }],
         ...(d.plans ? { offers: offerSchema(d.plans) } : {}),
       },
       {
@@ -42,7 +63,7 @@ export function DubaiService({ d }: { d: DubaiPage }) {
         "@type": "BreadcrumbList",
         itemListElement: [
           { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
-          { "@type": "ListItem", position: 2, name: "Marketing agency for Dubai and the UAE", item: `${SITE.url}/marketing-agency/uae` },
+          { "@type": "ListItem", position: 2, name: area.hub.name, item: `${SITE.url}${area.hub.href}` },
           { "@type": "ListItem", position: 3, name: d.svcName, item: `${SITE.url}${d.path}` },
         ],
       },
@@ -131,7 +152,7 @@ export function DubaiService({ d }: { d: DubaiPage }) {
         <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
           <FadeUp>
             <h2 className="h-section max-w-[14ch]">
-              Businesses we work with <span className="text-brand">in Dubai.</span>
+              Businesses we work with <span className="text-brand">{area.inPlace}.</span>
             </h2>
           </FadeUp>
           <div>
@@ -139,7 +160,7 @@ export function DubaiService({ d }: { d: DubaiPage }) {
               <p className="text-[16.5px] leading-relaxed text-muted">{d.bizIntro}</p>
             </FadeUp>
             <ul className="mt-8 grid gap-x-8 gap-y-3 sm:grid-cols-2">
-              {DUBAI_BUSINESSES.map((b) => (
+              {area.businesses.map((b) => (
                 <li key={b} className="border-t border-line pt-3 text-[15.5px]">{b}</li>
               ))}
             </ul>
@@ -219,9 +240,9 @@ export function DubaiService({ d }: { d: DubaiPage }) {
 
       <section className="border-t border-line-soft py-14">
         <div className="wrap">
-          <p className="text-[14px] text-faint">Our services in Dubai</p>
+          <p className="text-[14px] text-faint">Our services {area.inPlace}</p>
           <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[15px]">
-            {DUBAI_PAGES.filter((o) => o.href !== d.path).map((o) => (
+            {area.pages.filter((o) => o.href !== d.path).map((o) => (
               <li key={o.href}>
                 <Link href={o.href} className="text-muted hover:text-text">{o.name}</Link>
               </li>

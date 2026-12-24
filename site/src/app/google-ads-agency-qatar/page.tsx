@@ -1,0 +1,15 @@
+import type { Metadata } from "next";
+import { DubaiService } from "@/components/site/dubai-service";
+import { QATAR, QATAR_AREA } from "@/lib/qatar";
+
+const d = QATAR["google-ads-agency-qatar"];
+
+export const metadata: Metadata = {
+  title: { absolute: d.title },
+  description: d.description,
+  alternates: { canonical: d.path },
+};
+
+export default function Page() {
+  return <DubaiService d={d} area={QATAR_AREA} />;
+}

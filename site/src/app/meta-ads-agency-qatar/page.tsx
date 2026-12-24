@@ -120,6 +120,8 @@ const SVC = {
 
 const LINKS = [
   { href: "/marketing-agency/qatar", n: "Marketing agency for Qatar businesses", l: "Everything MK7 does for brands in Doha and across Qatar." },
+  { href: "/whatsapp-marketing-qatar", n: "WhatsApp marketing in Qatar", l: "Business Platform, Arabic and English chatbots and sales tracking." },
+  { href: "/ecommerce-website-qatar", n: "Ecommerce and Shopify stores in Qatar", l: "Stores built for card payments, Apple Pay and cash on delivery." },
   { href: "/meta-ads-agency-uae", n: "Meta ads agency for UAE brands", l: "The same Meta ads work for brands in Dubai and Abu Dhabi." },
   { href: "/shopify-developer-saudi-arabia", n: "Shopify developer for Saudi stores", l: "Stores built to sell across the Gulf." },
   { href: "/meta-ads-agency-lebanon", n: "Meta ads agency in Lebanon", l: "How we run Meta ads for brands at home in Beirut." },
