@@ -54,6 +54,7 @@ const OWN = {
 const COMMON_LINKS = [
   { href: "/marketing-agency/jordan", n: "Marketing agency for Jordan", l: "Everything MK7 does for businesses in Jordan." },
   { href: "/meta-ads-agency-jordan", n: "Meta ads agency for Jordan brands", l: "Facebook and Instagram ads judged on orders and leads." },
+  { href: "/blog/hiring-a-marketing-agency-jordan", n: "How to choose a digital marketing agency in Jordan", l: "What to measure, platforms, Arabic and English, budgets and red flags." },
 ];
 
 export const JORDAN: Record<string, DubaiPage> = {
@@ -369,6 +370,7 @@ export const JORDAN: Record<string, DubaiPage> = {
       { q: "Can you run ads for the store after launch?", a: "Yes. We run Meta, TikTok and Google ads for Jordan stores, tracked to real orders, including orders confirmed on WhatsApp." },
     ],
     links: [
+      { href: "/blog/sell-online-in-jordan", n: "How to start selling online in Jordan", l: "Store, CliQ, cash on delivery, sales tax and delivery." },
       { href: "/website-design-jordan", n: "Website design in Jordan", l: "Business websites without a store." },
       { href: "/whatsapp-marketing-jordan", n: "WhatsApp marketing in Jordan", l: "Confirm orders and answer shoppers on WhatsApp." },
       ...COMMON_LINKS,

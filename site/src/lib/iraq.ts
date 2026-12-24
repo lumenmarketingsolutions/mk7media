@@ -54,6 +54,7 @@ const OWN = {
 const COMMON_LINKS = [
   { href: "/marketing-agency/iraq", n: "Marketing agency for Iraq", l: "Everything MK7 does for businesses in Iraq." },
   { href: "/meta-ads-agency-iraq", n: "Meta ads agency for Iraq brands", l: "Facebook and Instagram ads judged on delivered orders." },
+  { href: "/blog/hiring-a-marketing-agency-iraq", n: "How to choose a digital marketing agency in Iraq", l: "Messages vs delivered orders, Arabic and Kurdish, and red flags." },
 ];
 
 export const IRAQ: Record<string, DubaiPage> = {
@@ -369,6 +370,7 @@ export const IRAQ: Record<string, DubaiPage> = {
       { q: "Can you run ads for the store after launch?", a: "Yes. We run Facebook, Instagram, TikTok and Google ads for Iraq stores, tracked to confirmed and delivered orders." },
     ],
     links: [
+      { href: "/blog/facebook-page-to-online-store-iraq", n: "From a Facebook page to an online store in Iraq", l: "Cash on delivery checkout, confirmation, wallets and ads." },
       { href: "/website-design-iraq", n: "Website design in Iraq", l: "Business websites without a store." },
       { href: "/whatsapp-marketing-iraq", n: "WhatsApp marketing in Iraq", l: "Confirm orders and answer shoppers on WhatsApp." },
       ...COMMON_LINKS,
