@@ -53,6 +53,7 @@ const OWN = {
 const COMMON_LINKS = [
   { href: "/marketing-agency/oman", n: "Marketing agency for Oman", l: "Everything MK7 does for businesses in Oman." },
   { href: "/meta-ads-agency-oman", n: "Meta ads agency for Oman brands", l: "Instagram and Facebook ads judged on orders and enquiries." },
+  { href: "/blog/hiring-a-marketing-agency-oman", n: "How to choose a digital marketing agency in Oman", l: "Arabic and English, Khareef timing, WhatsApp sales and red flags." },
 ];
 
 export const OMAN: Record<string, DubaiPage> = {
@@ -372,6 +373,7 @@ export const OMAN: Record<string, DubaiPage> = {
       { q: "Can you run ads for the store after launch?", a: "Yes. We run Meta, Snapchat, TikTok and Google ads for stores in Oman, tracked to real orders, including orders confirmed in WhatsApp." },
     ],
     links: [
+      { href: "/blog/sell-online-in-oman", n: "How to start selling online in Oman", l: "Store, card gateways, cash on delivery, VAT and delivery." },
       { href: "/website-design-oman", n: "Website design in Oman", l: "Business websites without a store." },
       { href: "/whatsapp-marketing-oman", n: "WhatsApp marketing in Oman", l: "Confirm orders and answer shoppers on WhatsApp." },
       { href: "/blog/cash-on-delivery-ecommerce-ads", n: "Cash on delivery and ecommerce ads", l: "How to run ads for stores that take cash on delivery." },

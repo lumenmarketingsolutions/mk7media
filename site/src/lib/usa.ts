@@ -54,6 +54,7 @@ const OWN = {
 const COMMON_LINKS = [
   { href: "/marketing-agency/usa", n: "Marketing agency for the US", l: "Everything MK7 does for businesses in the US." },
   { href: "/industries/home-services-usa", n: "Marketing for US home service businesses", l: "Ads, Google and instant follow-up for the trades." },
+  { href: "/blog/hiring-a-marketing-agency-usa", n: "How to choose a marketing agency for a US small business", l: "What to measure, account ownership, contracts and red flags." },
 ];
 
 export const USA: Record<string, DubaiPage> = {
@@ -210,6 +211,7 @@ export const USA: Record<string, DubaiPage> = {
       { q: "Do I own the Google Ads account?", a: "Yes. The account, billing and data stay in your name, and we work inside it with access you can remove at any time." },
     ],
     links: [
+      { href: "/blog/local-services-ads-vs-google-search-ads", n: "Local Services Ads vs Google Search Ads", l: "When home service businesses should use each." },
       { href: "/meta-ads-agency-usa", n: "Meta ads agency in the US", l: "Facebook and Instagram ads alongside search." },
       { href: "/crm-automation-usa", n: "CRM and lead follow-up in the US", l: "Answer every ad lead in minutes." },
       ...COMMON_LINKS,
@@ -314,6 +316,7 @@ export const USA: Record<string, DubaiPage> = {
       { q: "Will this work with my ads and website?", a: "Yes. Forms on your site and lead ads from Meta and Google can feed straight into the CRM, so every lead gets the same fast reply and shows up on the pipeline." },
     ],
     links: [
+      { href: "/blog/missed-call-text-back", n: "Missed call text back", l: "How US service businesses stop losing jobs to voicemail." },
       { href: "/meta-ads-agency-usa", n: "Meta ads agency in the US", l: "Ads that feed the pipeline." },
       { href: "/google-ads-agency-usa", n: "Google Ads agency in the US", l: "Search and Local Services leads that need fast follow-up." },
       ...COMMON_LINKS,

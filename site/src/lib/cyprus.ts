@@ -55,6 +55,7 @@ const OWN = {
 const COMMON_LINKS = [
   { href: "/marketing-agency/cyprus", n: "Marketing agency for Cyprus", l: "Everything MK7 does for businesses in Cyprus." },
   { href: "/meta-ads-agency-cyprus", n: "Meta ads agency for Cyprus businesses", l: "Facebook and Instagram ads judged on bookings and enquiries." },
+  { href: "/blog/hiring-a-marketing-agency-cyprus", n: "How to choose a digital marketing agency in Cyprus", l: "Languages, Google Maps, seasons, GDPR and red flags." },
 ];
 
 export const CYPRUS: Record<string, DubaiPage> = {
@@ -211,6 +212,7 @@ export const CYPRUS: Record<string, DubaiPage> = {
       { q: "Will you use bought followers?", a: "Never. Bought followers and engagement hurt reach and trust. We grow accounts with content and targeted ads, and report on enquiries, not vanity numbers." },
     ],
     links: [
+      { href: "/blog/tourism-marketing-cyprus", n: "Marketing a hotel, villa or restaurant in Cyprus", l: "Google profile, direct bookings, pre-season ads and WhatsApp." },
       { href: "/meta-ads-agency-cyprus", n: "Meta ads agency for Cyprus businesses", l: "Turn your best posts into ads." },
       { href: "/whatsapp-marketing-cyprus", n: "WhatsApp marketing in Cyprus", l: "Answer and track the enquiries your posts bring." },
       { href: "/marketing-agency/cyprus", n: "Marketing agency for Cyprus", l: "Everything MK7 does for businesses in Cyprus." },
@@ -368,6 +370,7 @@ export const CYPRUS: Record<string, DubaiPage> = {
       { q: "Can WhatsApp send booking reminders?", a: "Yes. Booking confirmations and reminders can be sent automatically with approved templates, which cuts no-shows." },
     ],
     links: [
+      { href: "/blog/tourism-marketing-cyprus", n: "Marketing a hotel, villa or restaurant in Cyprus", l: "Google profile, direct bookings, pre-season ads and WhatsApp." },
       { href: "/meta-ads-agency-cyprus", n: "Meta ads agency for Cyprus businesses", l: "Click-to-WhatsApp ads that bring enquiries." },
       { href: "/blog/track-whatsapp-sales-meta-ads", n: "How to track WhatsApp sales from Meta ads", l: "Which ad did each WhatsApp customer come from?" },
       { href: "/marketing-agency/cyprus", n: "Marketing agency for Cyprus", l: "Everything MK7 does for businesses in Cyprus." },

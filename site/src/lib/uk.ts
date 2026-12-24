@@ -54,6 +54,7 @@ const OWN = {
 const COMMON_LINKS = [
   { href: "/marketing-agency/uk", n: "Marketing agency for the UK", l: "Everything MK7 does for businesses in the UK." },
   { href: "/meta-ads-agency-uk", n: "Meta ads agency for UK brands", l: "Facebook and Instagram ads judged on sales, not clicks." },
+  { href: "/blog/hiring-a-marketing-agency-uk", n: "How to choose a digital marketing agency in the UK", l: "What to check, including remote and overseas agencies." },
 ];
 
 export const UK: Record<string, DubaiPage> = {
@@ -104,6 +105,7 @@ export const UK: Record<string, DubaiPage> = {
       { q: "Can you redesign my existing site instead of starting again?", a: "Yes. We review what already ranks and converts, keep the URLs that matter and set up redirects, so you do not lose the search visibility you have built." },
     ],
     links: [
+      { href: "/blog/uk-cookie-consent-for-ads", n: "Cookie consent, UK GDPR and PECR for ads", l: "How to track ads without breaking the rules." },
       { href: "/seo-agency-uk", n: "SEO agency in the UK", l: "Get the new site found on Google." },
       { href: "/ecommerce-website-uk", n: "Ecommerce and Shopify stores in the UK", l: "When you need to sell online, not just get enquiries." },
       ...COMMON_LINKS,
@@ -210,6 +212,7 @@ export const UK: Record<string, DubaiPage> = {
       { q: "Do I own the Google Ads account?", a: "Yes. The account, billing and data stay in your name, and we work inside it with access you can remove at any time." },
     ],
     links: [
+      { href: "/blog/uk-cookie-consent-for-ads", n: "Cookie consent, UK GDPR and PECR for ads", l: "How to track ads without breaking the rules." },
       { href: "/seo-agency-uk", n: "SEO agency in the UK", l: "Rank without paying for every click." },
       { href: "/website-design-uk", n: "Website design in the UK", l: "Landing pages that turn ad clicks into enquiries." },
       ...COMMON_LINKS,

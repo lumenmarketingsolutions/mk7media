@@ -53,6 +53,7 @@ const OWN = {
 const COMMON_LINKS = [
   { href: "/marketing-agency/bahrain", n: "Marketing agency for Bahrain", l: "Everything MK7 does for businesses in Bahrain." },
   { href: "/meta-ads-agency-bahrain", n: "Meta ads agency for Bahrain brands", l: "Instagram and Facebook ads judged on orders and enquiries." },
+  { href: "/blog/marketing-to-saudi-visitors-bahrain", n: "Reaching Saudi weekend visitors in Bahrain", l: "Targeting the Eastern Province before visitors cross the causeway." },
 ];
 
 export const BAHRAIN: Record<string, DubaiPage> = {
@@ -103,6 +104,7 @@ export const BAHRAIN: Record<string, DubaiPage> = {
       { q: "Should ads in Bahrain be in English or Arabic?", a: "English is very widely used in Bahrain alongside Arabic, so many brands run both. We test each and keep what brings more results, and ask you to review Bahraini wording before launch." },
     ],
     links: [
+      { href: "/blog/marketing-to-saudi-visitors-bahrain", n: "Reaching Saudi weekend visitors in Bahrain", l: "Targeting the Eastern Province before visitors cross the causeway." },
       { href: "/whatsapp-marketing-bahrain", n: "WhatsApp marketing in Bahrain", l: "Handle and track the chats your ads bring." },
       { href: "/social-media-marketing-bahrain", n: "Social media marketing in Bahrain", l: "Content that feeds your ads." },
       { href: "/blog/click-to-whatsapp-ads", n: "Click to WhatsApp ads", l: "How ads that open a chat work and when to use them." },
