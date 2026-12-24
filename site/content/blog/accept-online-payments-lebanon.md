@@ -5,7 +5,6 @@ description: "How to accept online payments in Lebanon: cash on delivery, local 
 date: "2026-12-24"
 category: "Ecommerce"
 readMinutes: 7
-draft: true
 ---
 
 To accept online payments in Lebanon, start with cash on delivery, then add card payments through a gateway offered by a Lebanese provider such as NetCommerce or Bank of Beirut. Shopify Payments is not available in Lebanon, and Stripe does not list Lebanon, so a local or third-party gateway is the usual route.

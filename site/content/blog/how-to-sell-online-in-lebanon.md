@@ -30,7 +30,7 @@ The usual path is: keep Instagram and WhatsApp, add an online store where people
 
 **Transfers and wallets.** Some customers prefer to pay by money transfer or a local wallet before delivery. If you accept this, write the steps clearly on the checkout or order confirmation page, and confirm payment on WhatsApp before you ship.
 
-**Cards.** Which card payment providers you can use depends on where your business and bank account are registered. Check your store platform's list of supported payment providers for your country and ask your bank what integrates with it. If you also sell to the Gulf or abroad, your options for those buyers may be different, so plan them separately.
+**Cards.** Which card payment providers you can use depends on where your business and bank account are registered. Check your store platform's list of supported payment providers for your country and ask your bank what integrates with it. If you also sell to the Gulf or abroad, your options for those buyers may be different, so plan them separately. Our guide on [how to accept online payments in Lebanon](/blog/accept-online-payments-lebanon) compares the options we could confirm.
 
 **Currency.** Most Lebanese stores price in US dollars, since that is how customers already think about prices. Whatever you choose, keep it the same on the store, in your ads and in your WhatsApp replies.
 

@@ -12,6 +12,7 @@ export type Plan = {
   unit?: string; // e.g. "/month", "setup"
   extra?: string; // second price line, e.g. "+ $300/month"
   features: string[];
+  monthly?: boolean; // for units written in another language
 };
 
 export const waLink = (text: string) => `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(text)}`;
@@ -23,12 +24,24 @@ export const offerSchema = (plans: Plan[]) =>
     name: p.name,
     price: p.price,
     priceCurrency: "USD",
-    ...(p.unit === "/month"
+    ...(p.unit === "/month" || p.monthly
       ? { priceSpecification: { "@type": "UnitPriceSpecification", price: p.price, priceCurrency: "USD", unitCode: "MON" } }
       : {}),
   }));
 
-export function PriceBlock({ plans, notes = [], waText }: { plans: Plan[]; notes?: string[]; waText: string }) {
+export function PriceBlock({
+  plans,
+  notes = [],
+  waText,
+  waLabel = "Message us on WhatsApp",
+  emailLabel = "Or send an email enquiry",
+}: {
+  plans: Plan[];
+  notes?: string[];
+  waText: string;
+  waLabel?: string;
+  emailLabel?: string;
+}) {
   return (
     <div>
       <div className={`grid gap-4 ${plans.length > 2 ? "lg:grid-cols-3" : plans.length === 2 ? "sm:grid-cols-2" : ""}`}>
@@ -60,10 +73,10 @@ export function PriceBlock({ plans, notes = [], waText }: { plans: Plan[]; notes
       )}
       <FadeUp delay={0.1} className="mt-8 flex w-full max-w-[340px] flex-col gap-3 md:w-auto md:max-w-none md:flex-row">
         <Cta href={waLink(waText)} size="lg" className="w-full md:w-auto">
-          Message us on WhatsApp
+          {waLabel}
         </Cta>
         <Cta href={CTA_HREF} variant="link" className="justify-center md:ml-4">
-          Or send an email enquiry
+          {emailLabel}
         </Cta>
       </FadeUp>
     </div>

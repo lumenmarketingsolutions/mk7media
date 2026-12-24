@@ -5,6 +5,7 @@ import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF } from "@/lib/site";
 import type { Part } from "@/lib/services";
 import { ArShell } from "./ar-shell";
+import { PriceBlock, offerSchema, type Plan } from "@/components/site/price-block";
 
 /* Shared template for the Arabic Lebanon landing pages. Mirrors the English landing pages section for section. */
 
@@ -33,6 +34,11 @@ export type ArLandingData = {
   faq: { q: string; a: string }[];
   svc: { name: string; type: string; description: string; crumb: string };
   links: ArLink[];
+  /* Optional price cards, WhatsApp text and audience list (mirrors the English pages). */
+  plans?: Plan[];
+  priceNotes?: string[];
+  waText?: string;
+  who?: string[];
   /* Country for the Service schema. Defaults to Lebanon. */
   areaServed?: string;
 };
@@ -149,6 +155,7 @@ export function ArLanding({ d }: { d: ArLandingData }) {
         inLanguage: "ar",
         provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
         areaServed: { "@type": "Country", name: d.areaServed ?? "Lebanon" },
+        ...(d.plans ? { offers: offerSchema(d.plans) } : {}),
       },
       {
         "@type": "FAQPage",
@@ -237,6 +244,28 @@ export function ArLanding({ d }: { d: ArLandingData }) {
         </div>
       </section>
 
+      {d.who && (
+        <section className="border-t border-line-soft py-16 md:py-20">
+          <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+            <FadeUp>
+              <h2 className="h-section max-w-[14ch]">
+                لمن هذه <span className="text-brand">الخدمة؟</span>
+              </h2>
+            </FadeUp>
+            <FadeUp>
+              <ul className="space-y-3 text-[16.5px] leading-loose text-muted">
+                {d.who.map((w) => (
+                  <li key={w} className="flex gap-3">
+                    <span aria-hidden className="text-brand">✓</span>
+                    <span>{w}</span>
+                  </li>
+                ))}
+              </ul>
+            </FadeUp>
+          </div>
+        </section>
+      )}
+
       {/* PRICING */}
       <section className="border-t border-line-soft py-16 md:py-20">
         <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
@@ -246,12 +275,18 @@ export function ArLanding({ d }: { d: ArLandingData }) {
             </h2>
           </FadeUp>
           <div>
-            <FadeUp>
-              <p className="text-[16.5px] leading-loose text-muted">{d.pricing}</p>
-            </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <ArCta />
-            </FadeUp>
+            {d.plans && d.waText ? (
+              <PriceBlock plans={d.plans} notes={d.priceNotes} waText={d.waText} waLabel="راسلنا على WhatsApp" emailLabel="أو أرسل استفسارك بالبريد الإلكتروني" />
+            ) : (
+              <>
+                <FadeUp>
+                  <p className="text-[16.5px] leading-loose text-muted">{d.pricing}</p>
+                </FadeUp>
+                <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
+                  <ArCta />
+                </FadeUp>
+              </>
+            )}
           </div>
         </div>
       </section>
