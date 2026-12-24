@@ -2,9 +2,9 @@ import Link from "next/link";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF } from "@/lib/site";
-import { DUBAI_PAGES } from "@/lib/dubai";
+import { DUBAI_PAGES, DUBAI_GUIDES } from "@/lib/dubai";
 import { PriceBlock, offerSchema } from "@/components/site/price-block";
-import { allPlans, overviewPlans, PRICE_LABELS } from "@/lib/prices";
+import { allPlans, overviewPlans, priceNotes, withAed, PRICE_LABELS } from "@/lib/prices";
 import { COUNTRIES, CITIES, ISO, LABELS, PRICE_SECTION, countryPath, cityPath, type Country, type Locale } from "@/lib/countries";
 
 /* Lebanon service pages, linked from the Lebanon city pages. */
@@ -150,7 +150,12 @@ export function CountryLanding({ c, locale, city = false }: { c: Country; locale
               <p className="mt-8 max-w-[60ch] text-[16.5px] leading-relaxed text-muted">{P.intro}</p>
             </FadeUp>
             <div className="mt-12">
-              <PriceBlock plans={overviewPlans(locale)} waText={P.wa(c.in)} {...PRICE_LABELS[locale]} />
+              {/* UAE (English and Arabic): approximate dirham amounts under the USD prices. */}
+              {c.slug === "uae" && (locale === "en" || locale === "ar") ? (
+                <PriceBlock plans={withAed(overviewPlans(locale), locale)} notes={priceNotes(locale, { aed: true }).slice(1)} waText={P.wa(c.in)} {...PRICE_LABELS[locale]} />
+              ) : (
+                <PriceBlock plans={overviewPlans(locale)} waText={P.wa(c.in)} {...PRICE_LABELS[locale]} />
+              )}
             </div>
           </div>
         </section>
@@ -178,6 +183,14 @@ export function CountryLanding({ c, locale, city = false }: { c: Country; locale
             <p className="text-[14px] text-faint">Our services in Dubai</p>
             <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[15px]">
               {DUBAI_PAGES.filter((o) => o.href !== "/marketing-agency/uae").map((o) => (
+                <li key={o.href}>
+                  <Link href={o.href} className="text-muted hover:text-text">{o.name}</Link>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-8 text-[14px] text-faint">Guides for Dubai businesses</p>
+            <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[15px]">
+              {DUBAI_GUIDES.map((o) => (
                 <li key={o.href}>
                   <Link href={o.href} className="text-muted hover:text-text">{o.name}</Link>
                 </li>

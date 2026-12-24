@@ -6,7 +6,7 @@ import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
 import { PriceBlock, offerSchema } from "@/components/site/price-block";
-import { websitePlans, priceNotes } from "@/lib/prices";
+import { websitePlans, priceNotes, withAed } from "@/lib/prices";
 
 /* Landing page for "shopify developer uae", "shopify expert dubai" and "shopify store abu dhabi" searches.
    MK7 has no office or trade licence in the UAE: the team builds remotely from Beirut, and the copy says so. */
@@ -24,9 +24,9 @@ const EYEBROW = "Shopify · UAE, built from Beirut";
 const LEDE =
   "Shopify stores for brands selling in Dubai, Abu Dhabi, Sharjah and the other emirates, built remotely by our team in Beirut: Arabic and English, priced in dirhams, set up for how UAE customers pay and ready for paid traffic from day one.";
 const PRICING =
-  "Our Shopify store packages are $300 for up to 200 products, $500 for a larger catalog and $1,000 for unlimited products with 3 months of store management included. Prices are in US dollars and the same in every country we work in. Shopify also charges its own monthly plan, and payment providers, buy now pay later apps and courier apps have their own fees and terms, paid directly to them.";
-const PLANS = websitePlans("en", { shopify: true });
-const PRICE_NOTES = priceNotes("en", { which: true });
+  "Our Shopify store packages are $300 (about AED 1,100) for up to 200 products, $500 (about AED 1,840) for a larger catalog and $1,000 (about AED 3,670) for unlimited products with 3 months of store management included. Prices are in US dollars and the same in every country we work in. Shopify also charges its own monthly plan, and payment providers, buy now pay later apps and courier apps have their own fees and terms, paid directly to them.";
+const PLANS = withAed(websitePlans("en", { shopify: true }));
+const PRICE_NOTES = priceNotes("en", { which: true, aed: true });
 const WA_TEXT = "Hi MK7, I'm in the UAE and I'd like a Shopify store. Can you tell me which package fits?";
 const H = {
   h1: ["Shopify developer", { t: "for UAE brands.", accent: true }],
@@ -82,7 +82,7 @@ const STEPS = [
 const FAQ = [
   {
     q: "How much does it cost to build a Shopify store in Dubai?",
-    a: "Our Shopify packages are $300 for up to 200 products, $500 for a larger catalog and $1,000 for unlimited products with 3 months of store management included, in US dollars. Shopify charges its own monthly plan, and payment and delivery apps have their own fees.",
+    a: "Our Shopify packages are $300 (about AED 1,100) for up to 200 products, $500 (about AED 1,840) for a larger catalog and $1,000 (about AED 3,670) for unlimited products with 3 months of store management included, in US dollars. Shopify charges its own monthly plan, and payment and delivery apps have their own fees. The dirham amounts are approximate, at the pegged rate of 3.6725 AED per US dollar.",
   },
   {
     q: "Can a Shopify store in the UAE be in Arabic and English?",
@@ -131,6 +131,7 @@ const LINKS = [
   { href: "/marketing-agency/uae", n: "Marketing agency for UAE businesses", l: "Everything MK7 does for brands in Dubai and the UAE." },
   { href: "/shopify-developer-saudi-arabia", n: "Shopify developer for Saudi stores", l: "Arabic stores for brands selling in KSA." },
   { href: "/blog/track-whatsapp-sales-meta-ads", n: "How to track WhatsApp sales back to your ads", l: "Click IDs and the Conversions API, explained." },
+  { href: "/blog/marketing-agency-cost-dubai", n: "How much a marketing agency costs in Dubai", l: "2026 market ranges in AED, with sources, next to our prices." },
   { href: "/blog/digital-marketing-agency-dubai-vs-lebanon", n: "Hiring a Lebanon agency for a Dubai business", l: "What to check before you work with a remote team." },
 ];
 

@@ -28,7 +28,7 @@ A note on who is writing this: MK7 Media is a digital marketing agency based in 
 - **What you already have.** A Shopify store, an in-house content creator, a WhatsApp number that already gets enquiries, an old ad account with history, and so on.
 - **How you sell.** Card payments, Apple Pay, Tabby or Tamara, cash on delivery, WhatsApp orders, bookings, or a mix.
 
-With this list in hand, you can quickly tell whether an agency's experience matches your business, and you will get proposals you can actually compare.
+With this list in hand, you can quickly tell whether an agency's experience matches your business, and you will get proposals you can actually compare. If you are hiring for one channel, our disclosed comparisons of [SEO agencies in Dubai](/blog/seo-agencies-dubai) and [Meta ads agencies in Dubai](/blog/meta-ads-agencies-dubai) list eight options each.
 
 ## Dubai-based agency or remote agency?
 
@@ -128,7 +128,7 @@ Yes, if Arabic is the team's first language and they work with Gulf audiences re
 
 ### How much does a digital marketing agency in Dubai cost?
 
-It varies a lot with the scope, the channels, how much content is needed and where the agency is based. Ask each agency for a written scope that separates their fee from the ad budget and any production costs, so you can compare like with like.
+It varies a lot with the scope, the channels, how much content is needed and where the agency is based. Ask each agency for a written scope that separates their fee from the ad budget and any production costs, so you can compare like with like. For 2026 market ranges in AED by service, with sources, see [how much a marketing agency costs in Dubai](/blog/marketing-agency-cost-dubai).
 
 ### Does a marketing agency need to be licensed in the UAE to work with me?
 

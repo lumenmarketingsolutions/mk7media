@@ -6,7 +6,7 @@ import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
 import { PriceBlock, offerSchema } from "@/components/site/price-block";
-import { adsPlans, priceNotes } from "@/lib/prices";
+import { adsPlans, priceNotes, withAed } from "@/lib/prices";
 
 /* Landing page for "tiktok ads agency dubai", "snapchat ads uae" and "tiktok ads abu dhabi" searches.
    MK7 has no office or trade licence in the UAE: the team works remotely from Beirut, and the copy says so. */
@@ -24,9 +24,9 @@ const EYEBROW = "TikTok and Snapchat ads · UAE, run from Beirut";
 const LEDE =
   "TikTok and Snapchat ads for brands in Dubai, Abu Dhabi, Sharjah and the other emirates: vertical video made for each app, in English and Arabic, with server side tracking set up first so the ads learn from real sales.";
 const PRICING =
-  "Running TikTok and Snapchat ads has two costs: the ad budget you pay to TikTok and Snapchat directly, and our ads management, which is $400 per month, in US dollars, the same price in every country we work in. On a free strategy call we look at your goal and suggest a realistic way to start.";
-const PLANS = adsPlans();
-const PRICE_NOTES = priceNotes("en", { platform: "TikTok and Snapchat" });
+  "Running TikTok and Snapchat ads has two costs: the ad budget you pay to TikTok and Snapchat directly, and our ads management, which is $400 per month (about AED 1,470), in US dollars, the same price in every country we work in. On a free strategy call we look at your goal and suggest a realistic way to start.";
+const PLANS = withAed(adsPlans());
+const PRICE_NOTES = priceNotes("en", { platform: "TikTok and Snapchat", aed: true });
 const WA_TEXT = "Hi MK7, I'm in the UAE and I'd like help with TikTok and Snapchat ads.";
 const H = {
   h1: ["TikTok and Snapchat ads", { t: "for UAE brands.", accent: true }],
@@ -86,7 +86,7 @@ const FAQ = [
   },
   {
     q: "How much should I spend on TikTok or Snapchat ads in the UAE?",
-    a: "There is no single right number. Enough budget is needed for each campaign to get results it can learn from, and that depends on your product price and goal. We suggest a starting budget on the strategy call after looking at your numbers. You pay the ad budget to TikTok and Snapchat directly. Our ads management fee is $400 per month, separate from the ad budget.",
+    a: "There is no single right number. Enough budget is needed for each campaign to get results it can learn from, and that depends on your product price and goal. We suggest a starting budget on the strategy call after looking at your numbers. You pay the ad budget to TikTok and Snapchat directly. Our ads management fee is $400 per month (about AED 1,470), separate from the ad budget. The dirham amounts are approximate, at the pegged rate of 3.6725 AED per US dollar.",
   },
   {
     q: "Should UAE ads be in Arabic or English?",
@@ -129,6 +129,7 @@ const LINKS = [
   { href: "/blog/hiring-a-marketing-agency-dubai", n: "How to choose a marketing agency in Dubai", l: "Questions to ask, and red flags to watch for." },
   { href: "/snapchat-ads-saudi-arabia", n: "Snapchat and TikTok ads for Saudi brands", l: "The same approach for brands selling in KSA." },
   { href: "/marketing-agency/uae", n: "Marketing agency for UAE businesses", l: "Everything MK7 does for brands in Dubai and the UAE." },
+  { href: "/blog/marketing-agency-cost-dubai", n: "How much a marketing agency costs in Dubai", l: "2026 market ranges in AED, with sources, next to our prices." },
   { href: "/blog/digital-marketing-agency-dubai-vs-lebanon", n: "Hiring a Lebanon agency for a Dubai business", l: "What to check before you work with a remote team." },
   { href: "/services/paid-ads", n: "Paid ads services", l: "Meta, Google, YouTube and TikTok ads, built around sales." },
 ];

@@ -1,5 +1,5 @@
 import { ArLanding, arMetadata, type ArLandingData } from "../_components/ar-landing";
-import { seoPlans, priceNotes } from "@/lib/prices";
+import { seoPlans, priceNotes, withAed } from "@/lib/prices";
 import AR from "@/lib/dubai-ar.json";
 
 /* Arabic version of /seo-agency-dubai. Content in lib/dubai-ar.json (Haiku translation of lib/dubai.ts). No UAE office: remote from Beirut. */
@@ -7,8 +7,8 @@ import AR from "@/lib/dubai-ar.json";
 const D = {
   ...(AR["seo-agency-dubai"] as unknown as ArLandingData & { title: string; description: string }),
   pricingLead: true,
-  plans: seoPlans("ar"),
-  priceNotes: priceNotes("ar"),
+  plans: withAed(seoPlans("ar"), "ar"),
+  priceNotes: priceNotes("ar", { aed: true }),
   waText: "مرحبا MK7، أنا في دبي وأريد مساعدة في SEO.",
 };
 

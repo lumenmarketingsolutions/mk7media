@@ -13,6 +13,7 @@ export type Plan = {
   features: string[];
   monthly?: boolean; // for units written in another language
   from?: string; // small label before the price, e.g. "From" when the card covers several prices
+  aed?: string; // approximate UAE dirham line under the price, UAE pages only (withAed in lib/prices.ts)
 };
 
 export const waLink = (text: string) => `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(text)}`;
@@ -54,6 +55,7 @@ export function PriceBlock({
               {p.unit && <span className="ml-1 text-[15px] font-normal text-muted">{p.unit}</span>}
             </p>
             {p.extra && <p className="text-[15px] text-muted">{p.extra}</p>}
+            {p.aed && <p className="mt-1 text-[14px] text-muted">{p.aed}</p>}
             <ul className="mt-5 space-y-2 text-[15px] leading-relaxed text-muted">
               {p.features.map((f) => (
                 <li key={f} className="flex gap-2">

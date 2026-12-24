@@ -16,6 +16,12 @@ export const PRICE = {
   video13: 1200,
 } as const;
 
+/* UAE dirham. The AED is pegged at 3.6725 per US dollar; amounts are rounded to the nearest 10 (300 -> AED 1,100).
+   Only the UAE pages show it (withAed + priceNotes({ aed: true })). Schema prices stay in USD. */
+export const AED_PER_USD = 3.6725;
+export const aed = (usd: number) => Math.round((usd * AED_PER_USD) / 10) * 10;
+export const fmtAed = (usd: number) => `AED ${aed(usd).toLocaleString("en-US")}`;
+
 /* Unit labels and the "monthly" flag. English uses "/month" (offerSchema reads it); the others set monthly: true. */
 const MONTH: Record<PriceLang, Pick<Plan, "unit" | "monthly">> = {
   en: { unit: "/month" },
@@ -47,6 +53,7 @@ const T = {
       videoF: ["7 videos: $700", "13 videos: $1,200"],
     },
     usd: "Prices in US dollars, the same in every country we work in.",
+    aedNote: "AED amounts are approximate: the UAE dirham is pegged at 3.6725 per US dollar.",
     budget: (p: string) => `Your ad budget is paid directly to ${p}, separate from our management fee.`,
     which: "Not sure which package fits? Send us on WhatsApp what you sell and roughly how many products you have, and we will tell you.",
   },
@@ -71,6 +78,7 @@ const T = {
       videoF: ["7 فيديوهات: 700$", "13 فيديو: 1,200$"],
     },
     usd: "الأسعار بالدولار الأميركي، وهي نفسها في كل البلدان التي نعمل فيها.",
+    aedNote: "المبالغ بالدرهم الإماراتي تقريبية: الدرهم مربوط بالدولار بسعر 3.6725 درهم لكل دولار أميركي.",
     budget: (p: string) => `ميزانية الإعلانات تُدفع مباشرةً إلى ${p}، وهي منفصلة عن رسوم الإدارة.`,
     which: "لست متأكداً أي باقة تناسبك؟ أخبرنا على WhatsApp بما تبيعه وبعدد منتجاتك تقريباً، وسنقترح عليك الباقة المناسبة.",
   },
@@ -205,9 +213,28 @@ export function overviewPlans(lang: PriceLang = "en"): Plan[] {
 }
 
 /* Notes under the price cards. platform: who receives the ad budget, e.g. "Meta" or "TikTok and Snapchat". */
-export function priceNotes(lang: PriceLang = "en", { platform, which = false }: { platform?: string; which?: boolean } = {}): string[] {
+export function priceNotes(
+  lang: PriceLang = "en",
+  { platform, which = false, aed: showAed = false }: { platform?: string; which?: boolean; aed?: boolean } = {},
+): string[] {
   const t = T[lang];
-  return [...(platform ? [t.budget(platform)] : []), t.usd, ...(which ? [t.which] : [])];
+  const aedNote = showAed && "aedNote" in t ? [t.aedNote] : [];
+  return [...(platform ? [t.budget(platform)] : []), t.usd, ...aedNote, ...(which ? [t.which] : [])];
+}
+
+/* UAE pages: adds the approximate dirham amount under each card's USD price ("About AED 1,100").
+   The only card with a second price (extra) is the SEO overview card, whose extra is the monthly SEO fee. English and Arabic only. */
+export function withAed(plans: Plan[], lang: "en" | "ar" = "en"): Plan[] {
+  return plans.map((p) => {
+    const monthly = p.unit === "/month" || p.monthly;
+    const n = aed(p.price).toLocaleString("en-US");
+    const m = aed(PRICE.seoMonthly).toLocaleString("en-US");
+    const line =
+      lang === "ar"
+        ? `حوالي ${n} درهم${monthly ? " شهرياً" : ""}${p.extra ? ` + ${m} درهم شهرياً` : ""}`
+        : `About AED ${n}${monthly ? "/month" : ""}${p.extra ? ` + AED ${m}/month` : ""}`;
+    return { ...p, aed: line };
+  });
 }
 
 /* Labels for the PriceBlock buttons in each language. */

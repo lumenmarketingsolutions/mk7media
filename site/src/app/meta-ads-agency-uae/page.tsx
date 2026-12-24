@@ -6,7 +6,7 @@ import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
 import { PriceBlock, offerSchema } from "@/components/site/price-block";
-import { adsPlans, priceNotes } from "@/lib/prices";
+import { adsPlans, priceNotes, withAed } from "@/lib/prices";
 
 /* Landing page for "meta ads agency uae", "facebook ads agency dubai" and "instagram ads abu dhabi" searches.
    MK7 has no office in the UAE: the team works remotely from Beirut, and the copy says so. */
@@ -25,9 +25,9 @@ const EYEBROW = "Meta ads · UAE, run from Beirut";
 const LEDE =
   "Facebook and Instagram ads for brands in Dubai, Abu Dhabi and the other emirates, planned and managed remotely by our Meta certified team in Beirut, in Arabic and English, and measured by the sales they bring in.";
 const PRICING =
-  "Our ads management is $400 per month, in US dollars, and the price is the same in every country we work in. Your ad budget is separate: you pay it directly to Meta from your own account, and on a free strategy call we look at your goal and your numbers and suggest a realistic starting budget.";
-const PLANS = adsPlans();
-const PRICE_NOTES = priceNotes("en", { platform: "Meta" });
+  "Our ads management is $400 per month (about AED 1,470), in US dollars, and the price is the same in every country we work in. Your ad budget is separate: you pay it directly to Meta from your own account, and on a free strategy call we look at your goal and your numbers and suggest a realistic starting budget.";
+const PLANS = withAed(adsPlans());
+const PRICE_NOTES = priceNotes("en", { platform: "Meta", aed: true });
 const WA_TEXT = "Hi MK7, I'm in the UAE and I'd like help with Meta ads (Facebook and Instagram).";
 const H = {
   h1: ["Meta ads agency", { t: "for UAE brands.", accent: true }],
@@ -83,7 +83,7 @@ const STEPS = [
 const FAQ = [
   {
     q: "How much do Meta ads cost in the UAE?",
-    a: "Our ads management is $400 per month, in US dollars. Your ad budget is paid directly to Meta, separate from our fee, and we suggest a realistic starting budget on a free strategy call once we know your goal.",
+    a: "Our ads management is $400 per month (about AED 1,470), in US dollars. Your ad budget is paid directly to Meta, separate from our fee, and we suggest a realistic starting budget on a free strategy call once we know your goal. The dirham amounts are approximate, at the pegged rate of 3.6725 AED per US dollar.",
   },
   {
     q: "Can a Lebanese agency run ads for a Dubai brand?",
@@ -129,6 +129,7 @@ const LINKS = [
   { href: "/blog/hiring-a-marketing-agency-dubai", n: "How to choose a marketing agency in Dubai", l: "Questions to ask, and red flags to watch for." },
   { href: "/meta-ads-real-estate-dubai", n: "Meta ads for Dubai real estate", l: "Off-plan launches and investor leads for brokerages and developers." },
   { href: "/marketing-agency/uae", n: "Marketing agency for UAE businesses", l: "Everything MK7 does for brands in Dubai and the UAE." },
+  { href: "/blog/marketing-agency-cost-dubai", n: "How much a marketing agency costs in Dubai", l: "2026 market ranges in AED, with sources, next to our prices." },
   { href: "/blog/digital-marketing-agency-dubai-vs-lebanon", n: "Hiring a Lebanon agency for a Dubai business", l: "What to check before you work with a remote team." },
   { href: "/meta-ads-agency-qatar", n: "Meta ads agency for Qatar brands", l: "Facebook and Instagram ads for brands in Doha." },
   { href: "/shopify-developer-saudi-arabia", n: "Shopify developer for Saudi stores", l: "Stores built to sell across the Gulf." },

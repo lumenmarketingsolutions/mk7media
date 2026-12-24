@@ -6,7 +6,7 @@ import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
 import { PriceBlock, offerSchema } from "@/components/site/price-block";
-import { adsPlans, priceNotes } from "@/lib/prices";
+import { adsPlans, priceNotes, withAed } from "@/lib/prices";
 
 /* Landing page for "real estate marketing agency dubai", "meta ads for dubai real estate",
    "facebook ads for off-plan projects" searches. MK7 has no office in the UAE: the team works remotely
@@ -26,9 +26,9 @@ const EYEBROW = "Real estate marketing · Dubai";
 const LEDE =
   "Meta ads for Dubai brokerages, independent agents and developers: off-plan launches and ready units advertised to buyers and investors in the UAE and abroad, with every lead sent to WhatsApp and qualified before it reaches your sales team.";
 const PRICING =
-  "A real estate campaign in Dubai has two costs: the ad budget you pay directly to Meta, and our ads management, which is $400 per month, in US dollars, the same price in every country we work in. Most clients start with one or two projects as a test, so you can judge the lead quality before you scale. On a free strategy call we look at your projects and your numbers and suggest a starting budget.";
-const PLANS = adsPlans();
-const PRICE_NOTES = priceNotes("en", { platform: "Meta" });
+  "A real estate campaign in Dubai has two costs: the ad budget you pay directly to Meta, and our ads management, which is $400 per month (about AED 1,470), in US dollars, the same price in every country we work in. Most clients start with one or two projects as a test, so you can judge the lead quality before you scale. On a free strategy call we look at your projects and your numbers and suggest a starting budget.";
+const PLANS = withAed(adsPlans());
+const PRICE_NOTES = priceNotes("en", { platform: "Meta", aed: true });
 const WA_TEXT = "Hi MK7, I'd like help with Meta ads for Dubai real estate.";
 const H = {
   h1: ["Meta ads for", { t: "Dubai real estate.", accent: true }],
@@ -100,7 +100,7 @@ const FAQ = [
   },
   {
     q: "How much does it cost to advertise property in Dubai on Meta?",
-    a: "Our ads management is $400 per month, in US dollars. The ad budget is paid directly to Meta, separate from our fee, and depends on the projects, the markets you target and how many leads your team can handle. Most brokerages start with one or two projects as a test.",
+    a: "Our ads management is $400 per month (about AED 1,470), in US dollars. The ad budget is paid directly to Meta, separate from our fee, and depends on the projects, the markets you target and how many leads your team can handle. Most brokerages start with one or two projects as a test. The dirham amounts are approximate, at the pegged rate of 3.6725 AED per US dollar.",
   },
   {
     q: "Can a Lebanese agency run real estate ads for a Dubai brokerage?",
@@ -126,6 +126,7 @@ const SVC = {
 const LINKS = [
   { href: "/meta-ads-agency-uae", n: "Meta ads agency for UAE brands", l: "Facebook and Instagram ads for every kind of business in Dubai and Abu Dhabi." },
   { href: "/marketing-agency/uae", n: "Marketing agency for UAE businesses", l: "Everything MK7 does for brands in Dubai and the UAE." },
+  { href: "/blog/marketing-agency-cost-dubai", n: "How much a marketing agency costs in Dubai", l: "2026 market ranges in AED, with sources, next to our prices." },
   { href: "/blog/digital-marketing-agency-dubai-vs-lebanon", n: "Hiring a Lebanon agency for a Dubai business", l: "What to check before you work with a remote team." },
   { href: "/blog/click-to-whatsapp-ads", n: "Click to WhatsApp ads", l: "How ads that open a chat work and when to use them." },
   { href: "/blog/track-whatsapp-sales-meta-ads", n: "How to track WhatsApp sales back to your Meta ads", l: "Click IDs and the Conversions API, explained." },
