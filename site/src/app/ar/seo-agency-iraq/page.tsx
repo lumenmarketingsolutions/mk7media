@@ -1,0 +1,19 @@
+import { ArLanding, arMetadata, type ArLandingData } from "../_components/ar-landing";
+import { seoPlans, priceNotes } from "@/lib/prices";
+import AR from "@/lib/iraq-ar.json";
+
+/* Arabic version of /seo-agency-iraq. Content in lib/iraq-ar.json (Haiku translation of lib/iraq.ts, 2026-12-24). No Iraq office: remote from Beirut. */
+
+const D = {
+  ...(AR["seo-agency-iraq"] as unknown as ArLandingData & { title: string; description: string }),
+  pricingLead: true,
+  plans: seoPlans("ar"),
+  priceNotes: priceNotes("ar"),
+  waText: "مرحبا MK7، أنا في العراق وأريد مساعدة في SEO.",
+};
+
+export const metadata = arMetadata({ title: D.title, description: D.description, path: D.path, enPath: D.enPath, fr: false });
+
+export default function Page() {
+  return <ArLanding d={D} />;
+}
