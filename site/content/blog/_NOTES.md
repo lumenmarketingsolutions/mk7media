@@ -118,3 +118,40 @@ Claims the owner should double check before publishing. All example numbers in t
 - VAT: only "ask an accountant" guidance, no thresholds or rates stated, on purpose.
 - Courier apps: no courier names given on purpose.
 - Shopify app names ("Facebook and Instagram", "TikTok", "Snapchat", "Google and YouTube"): confirm current app names in the Shopify App Store.
+
+## seo-agencies-lebanon (2026-12-24)
+Reviews and ratings checked on Clutch Dec 2026. Founding years skipped where sources conflict.
+- Adchievers: https://adchievers.me (Based in Beirut and Dubai, no street address; SEO + GEO; no reviews found; DesignRush https://www.designrush.com/agency/profile/adchievers)
+- Blu Edge: https://www.bluedge.me ; https://clutch.co/profile/blu-edge-marketing-agency (4.7, 19 reviews)
+- Hovi Digital Lab: https://thehovi.com ; https://clutch.co/profile/hovi-digital-lab (4.9, 9; AI search visibility is from Clutch description, not site)
+- L'Atelier Growth: https://lateliergrowth.com ; https://www.designrush.com/agency/profile/l-atelier-growth (Byblos; founded 2025 per DesignRush; no reviews shown)
+- Microbits: https://microbits.co ; https://clutch.co/profile/microbits (4.9, 21)
+- Nascode: https://www.nascode.com ; https://clutch.co/profile/nascode (5.0, 3). Site only lists SEO as an area of expertise.
+- RD Digital Agency: https://rabihdib.com ; https://www.designrush.com/agency/profile/rd-digital-agency-by-rabih-dib (no reviews found)
+- Dropped: Maps of Arabia (own site shows Dubai only, Amman HQ on Clutch), Wiz Consults (no Lebanon address on own site), Prestige Digital Services (SEO and Sin El Fil not confirmed).
+- Lists: https://clutch.co/lb/seo-firms ; https://www.designrush.com/agency/search-engine-optimization/lb
+- Confirm /seo-agency-lebanon, /geo-services-lebanon, /blog/how-much-does-seo-cost-in-lebanon and /blog/how-to-get-recommended-by-chatgpt exist.
+
+## web-design-companies-lebanon (2026-12-24)
+- Active Web: https://activeweb.me/ (Lebanon + Dubai, 25+ years claim, services); https://www.designrush.com/agency/profile/active-web-web-design-lebanon (Beirut address, services). No rating shown, "Not found". Founding year not stated in post (DesignRush says 2004, site gives none).
+- Blu Edge: https://www.bluedge.me/ (HQ Hazmieh, Riyadh/Doha/Florida, web dev); https://clutch.co/profile/blu-edge-marketing-agency (4.7, 19 reviews).
+- Microbits: https://clutch.co/profile/microbits (Hazmieh HQ, offices Dubai/Saudi/UK, 4.9, 21 reviews, services). Own site microbits.agency returned 403/login to the fetcher, so claims rest on Clutch only.
+- MK7 Media: facts supplied by MaryKate only.
+- Nascode: https://www.nascode.com/ (Sin El Fil + Adlieh, 2015, Shopify Partner, web/e-commerce); https://clutch.co/profile/nascode (5.0, 3 reviews).
+- Prestige Digital Services: https://prestigedigitalservices.com/ (Horch Tabet address, 2019, WordPress, languages); https://clutch.co/profile/prestige-digital-services (not yet reviewed).
+- Thirteencube: https://thirteencube.com/ ("Web Design and Development in Lebanon, Dubai, UAE, KSA..."); https://clutch.co/profile/thirteencube (HQ Sin El Fil, not yet reviewed). Site shows no street address.
+- Your Chameleon: https://www.yourchameleon.com/ (Beirut, UX/UI, software, AI); https://clutch.co/profile/your-chameleon (Beirut, 5.0, 10 reviews, web dev/design). Clutch founding year is inconsistent (2025/2026), so omitted.
+- Dropped: MakeIdea and The Tomorrow Agency (own site not found; domains guessed were parked/for sale), Endspace Mena (own site not confirmed; Clutch only), Unkoated (branding only, no Lebanon office/web service on site), Cloud Systems (site not found), Dotlogics (offices NY/Dubai/Lahore, not Lebanon), Web Synergy (domain parked), Polar Stork (no Lebanon location on site), Programi Tech (Oman/Lebanon, no address), Bold Studio (403).
+- Title says 8 (MK7 + 7), not 9.
+
+## meta-ads-agencies-lebanon (2026-12-24)
+Facts from each agency's own site, checked Dec 2026. Clutch and DesignRush pages could not be opened (blocked), so all review cells are "Not found". Earlier notes show Nascode 5.0 (3) and Microbits 4.9 (21) on Clutch; add back if re-verified.
+- Adchievers: https://adchievers.me ; https://adchievers.me/contact (teams in Beirut and Dubai, no street address; Meta ads, only paid ads, 270+ brands, clients own ad accounts)
+- Adperical: https://adperical.com/services ; https://adperical.com/about (offices Beirut and Irvine; Meta Ads Management with CAPI; media at cost)
+- Brighten Ads: https://www.brightenads.com ; https://brightenads.com/services (founded 2015, Beirut office Sin El Fil; Meta, TikTok, Snapchat, Google ads)
+- Creators Specialist: https://creatorsspecialist.com (since 2018, Jbeil; Meta Business Partner and Google Partner claim from own site)
+- Nascode: https://www.nascode.com ; https://www.nascode.com/contact (Beirut HQ Sin El Fil, since 2015; performance marketing on Google, Meta, TikTok, Snapchat, YouTube)
+- RD Digital Agency: https://www.rabihdib.com (Beirut, since 2011, 50+ brands; paid ads Google, Meta, TikTok)
+- Social Hive: https://socialhive.agency ; https://socialhive.agency/services (Naameh, since 2023, 350+ brands; Meta ads service)
+- Dropped: Hovi (hovi.digital suspended; not rechecked at thehovi.com), Microbits (own site shows paid ads and TikTok but Meta/Facebook ads not named; Hazmieh office confirmed), Setsail Marketing (no own site or Lebanon address found).
+- Confirm /blog/how-to-choose-a-meta-ads-agency-in-lebanon, /meta-ads-agency-lebanon and /blog/track-whatsapp-sales-meta-ads exist.
