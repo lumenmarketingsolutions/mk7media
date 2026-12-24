@@ -18,6 +18,8 @@ export type ServiceArea = {
   businesses: string[];
   /* "in Dubai" / "in Qatar": used in the businesses heading and the services strip. */
   inPlace: string;
+  /* Languages named in the "Build and launch" step. Default "English and Arabic". */
+  langs?: string;
 };
 
 const DUBAI_AREA: ServiceArea = {
@@ -31,16 +33,16 @@ const DUBAI_AREA: ServiceArea = {
 
 const UPDATED = "22 December 2026";
 
-const steps = (place: string) => [
+const steps = (place: string, langs = "English and Arabic") => [
   { n: "Strategy call", l: `A video call about your business, your customers ${place} and what a good result looks like for you.` },
   { n: "Plan and quote", l: "A written plan with the work, the timeline and a clear price for our part, before anything starts." },
-  { n: "Build and launch", l: "We set everything up in your own accounts, in English and Arabic, and check the tracking before launch." },
+  { n: "Build and launch", l: `We set everything up in your own accounts, in ${langs}, and check the tracking before launch.` },
   { n: "Report and improve", l: "Weekly updates in plain words by email or WhatsApp, and changes based on what brings customers." },
 ];
 
 export function DubaiService({ d, area = DUBAI_AREA }: { d: DubaiPage; area?: ServiceArea }) {
   const links = d.links;
-  const STEPS = steps(area.inPlace);
+  const STEPS = steps(area.inPlace, area.langs);
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [

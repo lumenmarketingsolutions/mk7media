@@ -1,0 +1,15 @@
+import type { Metadata } from "next";
+import { DubaiService } from "@/components/site/dubai-service";
+import { CYPRUS, CYPRUS_AREA } from "@/lib/cyprus";
+
+const d = CYPRUS["website-design-cyprus"];
+
+export const metadata: Metadata = {
+  title: { absolute: d.title },
+  description: d.description,
+  alternates: { canonical: d.path },
+};
+
+export default function Page() {
+  return <DubaiService d={d} area={CYPRUS_AREA} />;
+}

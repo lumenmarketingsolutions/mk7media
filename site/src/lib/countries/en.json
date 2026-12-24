@@ -478,10 +478,34 @@
  {
   "slug": "cyprus",
   "pages": [
-   {
-    "href": "/meta-ads-agency-cyprus",
-    "name": "Meta ads agency for Cyprus brands"
-   }
+    {
+      "href": "/meta-ads-agency-cyprus",
+      "name": "Meta ads agency for Cyprus businesses"
+    },
+    {
+      "href": "/website-design-cyprus",
+      "name": "Website design in Cyprus"
+    },
+    {
+      "href": "/seo-agency-cyprus",
+      "name": "SEO agency in Cyprus"
+    },
+    {
+      "href": "/social-media-marketing-cyprus",
+      "name": "Social media marketing in Cyprus"
+    },
+    {
+      "href": "/google-ads-agency-cyprus",
+      "name": "Google Ads agency in Cyprus"
+    },
+    {
+      "href": "/ecommerce-website-cyprus",
+      "name": "Ecommerce and Shopify stores in Cyprus"
+    },
+    {
+      "href": "/whatsapp-marketing-cyprus",
+      "name": "WhatsApp marketing in Cyprus"
+    }
   ],
   "country": "Cyprus",
   "in": "in Cyprus",
