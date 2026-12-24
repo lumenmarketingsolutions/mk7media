@@ -597,10 +597,30 @@
  {
   "slug": "usa",
   "pages": [
-   {
-    "href": "/industries/home-services-usa",
-    "name": "Marketing for US home service businesses"
-   }
+    {
+      "href": "/industries/home-services-usa",
+      "name": "Home service marketing in the US"
+    },
+    {
+      "href": "/website-design-usa",
+      "name": "Website design in the US"
+    },
+    {
+      "href": "/seo-agency-usa",
+      "name": "SEO agency in the US"
+    },
+    {
+      "href": "/google-ads-agency-usa",
+      "name": "Google Ads agency in the US"
+    },
+    {
+      "href": "/meta-ads-agency-usa",
+      "name": "Meta ads agency in the US"
+    },
+    {
+      "href": "/crm-automation-usa",
+      "name": "CRM and lead follow-up automation in the US"
+    }
   ],
   "country": "United States",
   "in": "in the USA",
@@ -701,10 +721,30 @@
  {
   "slug": "uk",
   "pages": [
-   {
-    "href": "/meta-ads-agency-uk",
-    "name": "Meta ads agency for UK brands"
-   }
+    {
+      "href": "/meta-ads-agency-uk",
+      "name": "Meta ads agency for UK brands"
+    },
+    {
+      "href": "/website-design-uk",
+      "name": "Website design in the UK"
+    },
+    {
+      "href": "/seo-agency-uk",
+      "name": "SEO agency in the UK"
+    },
+    {
+      "href": "/google-ads-agency-uk",
+      "name": "Google Ads agency in the UK"
+    },
+    {
+      "href": "/social-media-marketing-uk",
+      "name": "Social media marketing in the UK"
+    },
+    {
+      "href": "/ecommerce-website-uk",
+      "name": "Ecommerce and Shopify stores in the UK"
+    }
   ],
   "country": "United Kingdom",
   "in": "in the UK",
