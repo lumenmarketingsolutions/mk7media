@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Shell } from "@/components/site/shell";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
+import { PriceBlock, WorkStrip, offerSchema, type Plan } from "@/components/site/price-block";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
 
@@ -20,8 +21,41 @@ export const metadata: Metadata = {
 const EYEBROW = "Web design · Beirut, Lebanon";
 const LEDE =
   "Website design in Lebanon for businesses that want their site to bring in calls, bookings and orders. Designed, built and looked after by one team in Beirut.";
-const PRICING =
-  "Every website is quoted on its own scope. A one page site for a clinic, a company site with ten service pages and a booking system, and a full web app are very different builds. The price depends on the number of pages, the features you need, whether we write the copy, and how much ongoing care you want after launch. Book a free strategy call, tell us what the site has to do, and we will send a clear quote and timeline before anything starts.";
+const PLANS: Plan[] = [
+  {
+    "name": "Up to 200 products",
+    "price": 300,
+    "features": [
+      "Website or online store with up to 200 products"
+    ]
+  },
+  {
+    "name": "Larger catalog",
+    "price": 500,
+    "features": [
+      "For catalogs of more than 200 products"
+    ]
+  },
+  {
+    "name": "Unlimited products + management",
+    "price": 1000,
+    "features": [
+      "Unlimited products",
+      "3 months of website management included"
+    ]
+  }
+];
+const PRICE_NOTES = [
+  "Prices in US dollars.",
+  "Not sure which package fits? Send us on WhatsApp what you sell and roughly how many products you have, and we will tell you."
+];
+const WHO = [
+  "Online stores selling on Instagram or WhatsApp that want a proper store with cash on delivery",
+  "Clinics, salons and restaurants that need bookings or WhatsApp messages from their site",
+  "Service companies and contractors that want calls and quote requests",
+  "Businesses whose current site is slow, outdated or hard to update"
+];
+const WA_TEXT = "Hi MK7, I'd like a website. Can you tell me which package fits?";
 const H = {
   h1: ["Website design", { t: "in Lebanon.", accent: true }],
   intro: ["A website should", "earn its keep."],
@@ -35,7 +69,7 @@ const H = {
 const INTRO = [
   "Plenty of Lebanese businesses have a website that looks fine and does nothing. It loads slowly on a phone, buries the WhatsApp button, and nobody can tell which visitors became customers. A good site is not a digital brochure. It is the place your ads, your Google listing and your Instagram bio all send people to decide.",
   "MK7 Media is a web design company in Beirut that builds sites around one question: what should a visitor do next? For a clinic that is booking an appointment. For a contractor it is sending a WhatsApp message with photos of the job. For a store it is checking out. We design the page around that action, write copy that leads to it, and track it so you know the site is doing its job.",
-  "We build in two ways. Online stores run on Shopify, with a theme we custom code for your brand. Service sites, company sites, booking systems and web apps are custom coded by our developers and hosted by us.",
+  "We build in two ways. Online stores run on Shopify, with a theme we custom code for your brand. Service sites, company sites, booking systems and web apps are custom coded by our developers and hosted by us."
 ];
 
 const GET = [
@@ -62,20 +96,20 @@ const GET = [
   {
     n: "Hosting and care",
     l: "For custom builds we host the site and keep it updated. Shopify stores are hosted by Shopify, and we stay on hand for changes.",
-  },
+  }
 ];
 
 const STEPS = [
   { n: "Plan", l: "Your goals, the pages you need and the one action every visitor should take." },
   { n: "Design", l: "A design that fits your brand, shared with you for feedback before any code is written." },
   { n: "Build", l: "Shopify or custom code, fast, mobile first and tested on real phones." },
-  { n: "Launch and care", l: "Tracking, SEO basics, hosting and updates handled, so the site keeps working after launch." },
+  { n: "Launch and care", l: "Tracking, SEO basics, hosting and updates handled, so the site keeps working after launch." }
 ];
 
 const FAQ = [
   {
     q: "How much does a website cost in Lebanon?",
-    a: "It depends on the scope: how many pages, which features, who writes the content and whether you need a store or a web app. We do not quote blind. Book a free strategy call and we will give you a clear price for exactly what you need.",
+    a: "Our website packages are $300 for a site or store with up to 200 products, $500 for a larger catalog and $1,000 for unlimited products with 3 months of website management included.",
   },
   {
     q: "How long does it take to build a website?",
@@ -100,7 +134,7 @@ const FAQ = [
   {
     q: "Can you also bring traffic to the site?",
     a: "Yes. The same team runs Meta and Google ads, SEO and content, so the site and the traffic are planned together.",
-  },
+  }
 ];
 
 const SVC = {
@@ -117,7 +151,7 @@ const LINKS = [
   { href: "/blog/website-that-converts", n: "What makes a website turn visitors into customers", l: "Headlines, speed, proof and one clear next step." },
   { href: "/meta-ads-agency-lebanon", n: "Meta ads agency in Lebanon", l: "Send the right people to your new site." },
   { href: "/marketing-agency-lebanon", n: "Marketing agency in Lebanon", l: "Everything MK7 does for Lebanese brands." },
-  { href: "/work", n: "Our work", l: "Results from MK7 clients." },
+  { href: "/work", n: "Our work", l: "Results from MK7 clients." }
 ];
 
 const jsonLd = {
@@ -132,6 +166,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: { "@type": "Country", name: "Lebanon" },
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -141,9 +176,9 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
-        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` },
+        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` }
       ],
-    },
+    }
   ],
 };
 
@@ -223,6 +258,27 @@ export default function WebsiteDesignLebanon() {
         </div>
       </section>
 
+      {/* WHO */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              Who this is <span className="text-brand">for.</span>
+            </h2>
+          </FadeUp>
+          <FadeUp>
+            <ul className="space-y-3 text-[16.5px] leading-relaxed text-muted">
+              {WHO.map((w) => (
+                <li key={w} className="flex gap-3">
+                  <span aria-hidden className="text-brand">✓</span>
+                  <span>{w}</span>
+                </li>
+              ))}
+            </ul>
+          </FadeUp>
+        </div>
+      </section>
+
       {/* PRICING */}
       <section className="border-t border-line-soft py-16 md:py-20">
         <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
@@ -232,17 +288,20 @@ export default function WebsiteDesignLebanon() {
             </h2>
           </FadeUp>
           <div>
-            <FadeUp>
-              <p className="text-[16.5px] leading-relaxed text-muted">
-                {PRICING}
-              </p>
-            </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
           </div>
+        </div>
+      </section>
+
+      {/* WORK */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              Sites we <span className="text-brand">have built.</span>
+            </h2>
+          </FadeUp>
+          <WorkStrip slugs={["silvaura", "mk-atelier", "links-beirut", "nostalgia-fridge"]} />
         </div>
       </section>
 

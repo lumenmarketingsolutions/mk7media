@@ -1,6 +1,6 @@
 "use client";
 
-import createGlobe from "cobe";
+import type createGlobeT from "cobe";
 import { useEffect, useRef } from "react";
 
 const BEIRUT: [number, number] = [33.89, 35.5];
@@ -26,14 +26,20 @@ export function Globe({ className = "" }: { className?: string }) {
     const el = canvas.current;
     if (!el) return;
     let phi = 3.6; // starts just west of Beirut and rotates it into view
-    let globe: ReturnType<typeof createGlobe> | null = null;
+    let globe: ReturnType<typeof createGlobeT> | null = null;
+    let loading = false;
+    let dead = false;
     let raf = 0;
     let visible = true;
     const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-    const start = () => {
+    /* cobe is loaded only when the globe scrolls into view, keeping it out of the first page load. */
+    const start = async () => {
       const w = el.offsetWidth;
-      if (!w || globe) return;
+      if (!w || globe || loading) return;
+      loading = true;
+      const createGlobe = (await import("cobe")).default;
+      if (dead) return;
       const dpr = Math.min(window.devicePixelRatio || 1, 2);
       globe = createGlobe(el, {
         devicePixelRatio: dpr,
@@ -69,12 +75,13 @@ export function Globe({ className = "" }: { className?: string }) {
     const io = new IntersectionObserver(([e]) => {
       visible = e.isIntersecting;
       if (visible) {
-        start();
+        void start();
         if (!raf) tick();
       }
     });
     io.observe(el);
     return () => {
+      dead = true;
       io.disconnect();
       cancelAnimationFrame(raf);
       globe?.destroy();

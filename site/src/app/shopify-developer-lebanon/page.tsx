@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Shell } from "@/components/site/shell";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
+import { PriceBlock, WorkStrip, offerSchema, type Plan } from "@/components/site/price-block";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
 
@@ -20,8 +21,41 @@ export const metadata: Metadata = {
 const EYEBROW = "Shopify · Beirut, Lebanon";
 const LEDE =
   "Shopify stores built in Lebanon for Lebanese and Gulf buyers: fast, easy to manage, and set up for how people here actually pay and order.";
-const PRICING =
-  "There is no fixed Shopify package that fits every store. The price depends on the number of products, the design, the languages, and the apps and integrations you need. On a free strategy call we look at what you sell and how you sell it, then give you a clear scope and a quote before any work starts.";
+const PLANS: Plan[] = [
+  {
+    "name": "Shopify store: up to 200 products",
+    "price": 300,
+    "features": [
+      "Website or online store with up to 200 products"
+    ]
+  },
+  {
+    "name": "Shopify store: larger catalog",
+    "price": 500,
+    "features": [
+      "For catalogs of more than 200 products"
+    ]
+  },
+  {
+    "name": "Shopify store: unlimited products + management",
+    "price": 1000,
+    "features": [
+      "Unlimited products",
+      "3 months of website management included"
+    ]
+  }
+];
+const PRICE_NOTES = [
+  "Prices in US dollars.",
+  "Not sure which package fits? Send us on WhatsApp what you sell and roughly how many products you have, and we will tell you."
+];
+const WHO = [
+  "Brands selling on Instagram or WhatsApp that are ready for a real online store",
+  "Stores moving to Shopify from another platform",
+  "Shops with a big catalog that need it organised and easy to browse",
+  "Owners who want to add products and handle orders themselves after launch"
+];
+const WA_TEXT = "Hi MK7, I'd like a Shopify store. Can you tell me which package fits?";
 const H = {
   h1: ["Shopify developer", { t: "in Lebanon.", accent: true }],
   intro: ["A store that", "sells while you sleep."],
@@ -34,7 +68,7 @@ const H = {
 
 const INTRO = [
   "Selling online in Lebanon has its own rules. Many customers pay cash on delivery, ask questions on WhatsApp before they buy, and switch between Arabic and English. A store built for another market misses all of that.",
-  "MK7 Media builds Shopify stores in Beirut for brands in Lebanon and the Gulf. We design the store, set up products, delivery and payment options, connect WhatsApp, and add tracking for your ads, so the store is ready to take orders and to scale with paid traffic.",
+  "MK7 Media builds Shopify stores in Beirut for brands in Lebanon and the Gulf. We design the store, set up products, delivery and payment options, connect WhatsApp, and add tracking for your ads, so the store is ready to take orders and to scale with paid traffic."
 ];
 
 const GET = [
@@ -57,20 +91,20 @@ const GET = [
   {
     n: "Tracking for ads",
     l: "Meta pixel, Conversions API and Google tags installed properly, so your ads learn from real purchases from the first day.",
-  },
+  }
 ];
 
 const STEPS = [
   { n: "Plan", l: "We agree on the products, pages, languages, delivery and payment options before design starts." },
   { n: "Design and build", l: "We build the store, load your products and connect apps, WhatsApp and tracking." },
   { n: "Test", l: "Orders, delivery rates, payments and emails are tested end to end on phone and desktop." },
-  { n: "Launch and grow", l: "The store goes live, we show you how to run it, and we can drive traffic with ads and SEO." },
+  { n: "Launch and grow", l: "The store goes live, we show you how to run it, and we can drive traffic with ads and SEO." }
 ];
 
 const FAQ = [
   {
     q: "How much does a Shopify store cost in Lebanon?",
-    a: "It depends on the number of products, the design and the features you need. Shopify also charges its own monthly plan. Book a free strategy call and we will scope it before you commit.",
+    a: "Our Shopify packages are $300 for up to 200 products, $500 for a larger catalog and $1,000 for unlimited products with 3 months of store management included.",
   },
   {
     q: "Can Shopify stores in Lebanon take cash on delivery?",
@@ -91,7 +125,7 @@ const FAQ = [
   {
     q: "Can you also run ads for the store?",
     a: "Yes. MK7 runs Meta and Google ads, and we set up tracking during the build so the store is ready for ads on day one.",
-  },
+  }
 ];
 
 const SVC = {
@@ -108,7 +142,7 @@ const LINKS = [
   { href: "/meta-ads-agency-lebanon", n: "Meta ads agency in Lebanon", l: "Bring buyers to your new store." },
   { href: "/blog/whatsapp-marketing-lebanon", n: "WhatsApp marketing in Lebanon", l: "Turn chats into orders." },
   { href: "/work", n: "Our work", l: "Stores and results from MK7 clients." },
-  { href: "/shopify-developer-saudi-arabia", n: "Shopify developer for Saudi stores", l: "Arabic Shopify stores built to sell in KSA." },
+  { href: "/shopify-developer-saudi-arabia", n: "Shopify developer for Saudi stores", l: "Arabic Shopify stores built to sell in KSA." }
 ];
 
 const jsonLd = {
@@ -123,6 +157,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: { "@type": "Country", name: "Lebanon" },
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -132,9 +167,9 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
-        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` },
+        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` }
       ],
-    },
+    }
   ],
 };
 
@@ -214,6 +249,27 @@ export default function ShopifyDeveloperLebanon() {
         </div>
       </section>
 
+      {/* WHO */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              Who this is <span className="text-brand">for.</span>
+            </h2>
+          </FadeUp>
+          <FadeUp>
+            <ul className="space-y-3 text-[16.5px] leading-relaxed text-muted">
+              {WHO.map((w) => (
+                <li key={w} className="flex gap-3">
+                  <span aria-hidden className="text-brand">✓</span>
+                  <span>{w}</span>
+                </li>
+              ))}
+            </ul>
+          </FadeUp>
+        </div>
+      </section>
+
       {/* PRICING */}
       <section className="border-t border-line-soft py-16 md:py-20">
         <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
@@ -223,17 +279,20 @@ export default function ShopifyDeveloperLebanon() {
             </h2>
           </FadeUp>
           <div>
-            <FadeUp>
-              <p className="text-[16.5px] leading-relaxed text-muted">
-                {PRICING}
-              </p>
-            </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
           </div>
+        </div>
+      </section>
+
+      {/* WORK */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              Sites we <span className="text-brand">have built.</span>
+            </h2>
+          </FadeUp>
+          <WorkStrip slugs={["mk-atelier", "links-beirut", "nostalgia-fridge"]} />
         </div>
       </section>
 

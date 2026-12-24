@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Shell } from "@/components/site/shell";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
+import { PriceBlock, offerSchema, type Plan } from "@/components/site/price-block";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
 
@@ -21,8 +22,34 @@ const EYEBROW = "SEO · Beirut, Lebanon";
 const UPDATED = "22 December 2026";
 const LEDE =
   "SEO services in Lebanon that get your business found on Google, on Google Maps and in AI answers, by the people already searching for what you sell.";
-const PRICING =
-  "There is no fixed SEO package that fits every business. The price depends on how many pages you have, how many competitors want the same searches, and whether you need local SEO, content, technical fixes or all three. On a free strategy call we look at your site and your market, then give you a clear scope and a quote before any work starts.";
+const PLANS: Plan[] = [
+  {
+    "name": "SEO setup",
+    "price": 650,
+    "unit": "one-time",
+    "features": [
+      "Paid once, at the start"
+    ]
+  },
+  {
+    "name": "Monthly SEO",
+    "price": 300,
+    "unit": "/month",
+    "features": [
+      "Ongoing SEO work after the setup"
+    ]
+  }
+];
+const PRICE_NOTES = [
+  "Prices in US dollars."
+];
+const WHO = [
+  "Businesses that want to show up on Google and Google Maps in Lebanon",
+  "Online stores that want product and category pages to rank",
+  "Companies that want to be mentioned in AI answers like ChatGPT",
+  "Sites that lost traffic after a redesign or never ranked at all"
+];
+const WA_TEXT = "Hi MK7, I'd like help with SEO.";
 const H = {
   h1: ["SEO company", { t: "in Lebanon.", accent: true }],
   intro: ["Search is where", "buying starts."],
@@ -37,7 +64,7 @@ const H = {
 
 const INTRO = [
   "When someone in Lebanon needs a dentist in Jounieh, a caterer in Beirut or a supplier in Zahle, they type it into Google or ask ChatGPT. The businesses that show up in those first answers get the call. Everyone else waits for the next ad to run.",
-  "MK7 Media is an SEO company based in Beirut. We make your website easy for Google to read, put your business on the map where local buyers look, write the pages that answer their questions, and give AI tools clear facts they can repeat about you. The goal is simple: more customers who find you on their own, without paying for every click.",
+  "MK7 Media is an SEO company based in Beirut. We make your website easy for Google to read, put your business on the map where local buyers look, write the pages that answer their questions, and give AI tools clear facts they can repeat about you. The goal is simple: more customers who find you on their own, without paying for every click."
 ];
 
 const GET = [
@@ -60,14 +87,14 @@ const GET = [
   {
     n: "Monthly reporting in plain words",
     l: "Which searches you rank for, how many visitors came from Google and which pages brought enquiries. No jargon, just what moved and what comes next.",
-  },
+  }
 ];
 
 const STEPS = [
   { n: "Audit", l: "We look at your site, your Google listing and your competitors to see what Google sees today and what is holding you back." },
   { n: "Fix the foundations", l: "Speed, structure, indexing and schema come first, because content cannot rank on a site Google struggles to read." },
   { n: "Build visibility", l: "Business profile, service pages, articles and the facts AI tools rely on, planned around the searches that bring buyers." },
-  { n: "Grow and report", l: "New content every month, links where they make sense, and a short report on rankings, traffic and leads." },
+  { n: "Grow and report", l: "New content every month, links where they make sense, and a short report on rankings, traffic and leads." }
 ];
 
 const CHOOSE = [
@@ -76,7 +103,7 @@ const CHOOSE = [
   { n: "They write for Lebanese searches", l: "People in Lebanon search in English, Arabic and Arabizi, and often by area, like Achrafieh, Jounieh or Zahle. Your content should match how your customers actually type." },
   { n: "They cover Google Maps, not only the website", l: "For most local businesses, the map listing and reviews bring more calls than the website itself. Ask how they handle your Google Business Profile." },
   { n: "They report in plain words", l: "You should see which searches you rank for, how many visitors came from Google and which pages brought enquiries, every month, without jargon." },
-  { n: "You own everything", l: "Your website, your Google listing and your content stay yours. If you ever leave, nothing should be locked in the agency's name." },
+  { n: "You own everything", l: "Your website, your Google listing and your content stay yours. If you ever leave, nothing should be locked in the agency's name." }
 ];
 
 const LOCAL = [
@@ -87,7 +114,7 @@ const LOCAL = [
   { href: "/marketing-agency-lebanon/byblos", n: "Byblos (Jbeil)" },
   { href: "/marketing-agency-lebanon/tripoli", n: "Tripoli" },
   { href: "/marketing-agency-lebanon/saida", n: "Saida" },
-  { href: "/marketing-agency-lebanon/zahle", n: "Zahle" },
+  { href: "/marketing-agency-lebanon/zahle", n: "Zahle" }
 ];
 
 const FAQ = [
@@ -101,7 +128,7 @@ const FAQ = [
   },
   {
     q: "How much does SEO cost in Lebanon?",
-    a: "It depends on the size of your site, how competitive your searches are and how much content you need. A local clinic and a national online store need very different work. Book a free strategy call and we will scope it honestly before you commit to anything.",
+    a: "Our SEO is a one-time $650 setup, then $300 per month.",
   },
   {
     q: "How long does SEO take to work?",
@@ -134,7 +161,7 @@ const FAQ = [
   {
     q: "Do you write the content yourselves?",
     a: "Yes. We plan and write the pages and articles around what your customers search, then publish them on your site.",
-  },
+  }
 ];
 
 const SVC = {
@@ -153,7 +180,7 @@ const LINKS = [
   { href: "/marketing-agency-lebanon", n: "Marketing agency in Lebanon", l: "Everything MK7 does for Lebanese brands." },
   { href: "/blog/how-to-promote-your-business-online", n: "How to promote a new business online", l: "Free profiles, content and reviews to set up first." },
   { href: "/blog/website-that-converts", n: "What makes a website turn visitors into customers", l: "Ranking is half the job. Converting is the other half." },
-  { href: "/work", n: "Our work", l: "Results from MK7 clients." },
+  { href: "/work", n: "Our work", l: "Results from MK7 clients." }
 ];
 
 const jsonLd = {
@@ -168,6 +195,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: { "@type": "Country", name: "Lebanon" },
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -177,9 +205,9 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
-        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` },
+        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` }
       ],
-    },
+    }
   ],
 };
 
@@ -307,6 +335,27 @@ export default function SeoAgencyLebanon() {
         </div>
       </section>
 
+      {/* WHO */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              Who this is <span className="text-brand">for.</span>
+            </h2>
+          </FadeUp>
+          <FadeUp>
+            <ul className="space-y-3 text-[16.5px] leading-relaxed text-muted">
+              {WHO.map((w) => (
+                <li key={w} className="flex gap-3">
+                  <span aria-hidden className="text-brand">✓</span>
+                  <span>{w}</span>
+                </li>
+              ))}
+            </ul>
+          </FadeUp>
+        </div>
+      </section>
+
       {/* PRICING */}
       <section className="border-t border-line-soft py-16 md:py-20">
         <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
@@ -316,16 +365,7 @@ export default function SeoAgencyLebanon() {
             </h2>
           </FadeUp>
           <div>
-            <FadeUp>
-              <p className="text-[16.5px] leading-relaxed text-muted">
-                {PRICING}
-              </p>
-            </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
           </div>
         </div>
       </section>

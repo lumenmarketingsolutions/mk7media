@@ -1,6 +1,7 @@
 ---
 title: "Google Business Profile for contractors: how to show up in the map results"
-description: "A practical Google Business Profile guide for US contractors and home service businesses: categories, service areas, photos, reviews, posts and avoiding suspensions."
+seoTitle: "Google Business Profile for Contractors: Rank in Maps"
+description: "Google Business Profile guide for US contractors: categories, service areas, photos, reviews, posts and how to avoid suspensions."
 date: "2026-12-22"
 category: "Home Services"
 readMinutes: 7

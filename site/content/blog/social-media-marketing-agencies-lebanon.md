@@ -1,6 +1,6 @@
 ---
 title: "Social media marketing agencies in Lebanon: 8 to compare (2026)"
-seoTitle: "Best Social Media Marketing Agencies in Lebanon: 8 to Compare (2026)"
+seoTitle: "Social Media Marketing Agencies in Lebanon: 8 Compared"
 description: "A fair look at 8 social media agencies in Beirut and Lebanon, what each says it offers, and how to choose the right one for your business."
 date: "2026-12-24"
 category: "Social Media"

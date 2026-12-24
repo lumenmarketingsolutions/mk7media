@@ -33,7 +33,6 @@ const jsonLd = {
       numberOfEmployees: { "@type": "QuantitativeValue", value: TEAM_SIZE },
       image: `${SITE.url}/static/og-image.png`,
       address: { "@type": "PostalAddress", addressLocality: "Beirut", addressRegion: "Beirut", addressCountry: "LB" },
-      geo: { "@type": "GeoCoordinates", latitude: 33.8938, longitude: 35.5018 },
       hasMap: "https://www.google.com/maps?cid=8181574126730564263",
       /* Matches the Google Business Profile (open 24 hours, replies on WhatsApp) */
       openingHoursSpecification: {

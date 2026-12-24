@@ -18,7 +18,7 @@ const TRANSLATED = [
 ];
 
 /* Gulf pages: Arabic version only, no French. */
-const AR_ONLY = ["/website-design-dubai", "/seo-agency-dubai", "/social-media-marketing-dubai", "/google-ads-agency-dubai", "/meta-ads-agency-uae", "/shopify-developer-saudi-arabia", "/meta-ads-agency-qatar", "/meta-ads-agency-saudi-arabia", "/snapchat-ads-saudi-arabia", "/shopify-developer-uae", "/tiktok-snapchat-ads-uae", "/whatsapp-marketing-uae"];
+const AR_ONLY = ["/website-design-dubai", "/seo-agency-dubai", "/social-media-marketing-dubai", "/google-ads-agency-dubai", "/meta-ads-agency-uae", "/shopify-developer-saudi-arabia", "/meta-ads-agency-qatar", "/meta-ads-agency-saudi-arabia", "/snapchat-ads-saudi-arabia", "/shopify-developer-uae", "/tiktok-snapchat-ads-uae", "/whatsapp-marketing-uae", "/marketing-agency/uae", "/marketing-agency/saudi-arabia", "/marketing-agency/qatar", "/marketing-agency/kuwait", "/marketing-agency/jordan", "/marketing-agency/iraq"];
 
 /* Pages with a French version only (Canada). */
 const FR_ONLY = ["/meta-ads-agency-canada", "/shopify-developer-canada"];
@@ -30,6 +30,14 @@ export function LangLinks() {
       <p className="text-[13px] text-muted">
         <Link href={`/ro${path}`} lang="ro" hrefLang="ro" className="underline decoration-line underline-offset-4 hover:text-text">
           Citiți această pagină în română
+        </Link>
+      </p>
+    );
+  if (path === "/marketing-agency/cyprus")
+    return (
+      <p className="text-[13px] text-muted">
+        <Link href={`/el${path}`} lang="el" hrefLang="el" className="underline decoration-line underline-offset-4 hover:text-text">
+          Διαβάστε αυτή τη σελίδα στα ελληνικά
         </Link>
       </p>
     );

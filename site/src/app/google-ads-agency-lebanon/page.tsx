@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Shell } from "@/components/site/shell";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
+import { PriceBlock, offerSchema, type Plan } from "@/components/site/price-block";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
 
@@ -21,8 +22,29 @@ const UPDATED = "20 December 2026";
 const EYEBROW = "Google Ads · Beirut, Lebanon";
 const LEDE =
   "Google Ads management in Lebanon for businesses that want to show up the moment someone searches for what they sell, and pay only for clicks that can turn into customers.";
-const PRICING =
-  "There is no fixed Google Ads package that fits every business. Your ad budget is paid to Google, and our management depends on how many campaigns, products and markets you run. On a free strategy call we look at your account or your plans, then give you a clear scope and a quote before anything starts.";
+const PLANS: Plan[] = [
+  {
+    "name": "Ads management",
+    "price": 400,
+    "unit": "/month",
+    "features": [
+      "Campaigns planned, built and managed",
+      "New creative tested regularly",
+      "Weekly report on spend, cost per result and sales"
+    ]
+  }
+];
+const PRICE_NOTES = [
+  "Your ad budget is paid directly to Google, separate from our management fee.",
+  "Prices in US dollars."
+];
+const WHO = [
+  "Businesses people already search for on Google, like clinics, contractors and services",
+  "Online stores that want their products on Google Shopping",
+  "Companies that want calls and enquiries from people ready to buy",
+  "Brands running Google Ads today without clear results"
+];
+const WA_TEXT = "Hi MK7, I'd like help with Google Ads.";
 const H = {
   h1: ["Google Ads agency", { t: "in Lebanon.", accent: true }],
   intro: ["People search.", "You show up."],
@@ -35,7 +57,7 @@ const H = {
 
 const INTRO = [
   "Someone in Lebanon who types \"furniture store Beirut\" or \"best dentist in Jounieh\" into Google is ready to act. Google Ads puts your business at the top of that page, on YouTube and across Google Shopping, at the moment the buyer is looking.",
-  "MK7 Media is a digital marketing agency in Beirut that runs Google Ads around sales, not clicks. We set up conversion tracking first, build campaigns around the searches that bring buyers, and report what each campaign returned, so every dollar you give Google has a job.",
+  "MK7 Media is a digital marketing agency in Beirut that runs Google Ads around sales, not clicks. We set up conversion tracking first, build campaigns around the searches that bring buyers, and report what each campaign returned, so every dollar you give Google has a job."
 ];
 
 const GET = [
@@ -58,14 +80,14 @@ const GET = [
   {
     n: "Monthly reporting in plain words",
     l: "What you spent, what it brought in and what we change next. No jargon, just the numbers that matter for your business.",
-  },
+  }
 ];
 
 const STEPS = [
   { n: "Audit", l: "We review your account or your plans, your competitors and the searches that bring buyers in your market." },
   { n: "Track first", l: "Conversion tracking goes in before money is spent, so every campaign is judged on results." },
   { n: "Launch and test", l: "Campaigns go live with clear budgets, and we test keywords, ads and landing pages to find what converts." },
-  { n: "Scale and report", l: "We move budget to what works, cut what does not, and send a short report every month." },
+  { n: "Scale and report", l: "We move budget to what works, cut what does not, and send a short report every month." }
 ];
 
 const FAQ = [
@@ -79,7 +101,7 @@ const FAQ = [
   },
   {
     q: "How much does Google Ads cost in Lebanon?",
-    a: "You set the ad budget, which is paid directly to Google, and you can start small. Our management fee depends on the size of the account. Book a free strategy call and we will scope it before you commit.",
+    a: "Our ads management is $400 per month. Your ad budget is paid directly to Google, separate from our fee, and we recommend a starting budget once we know your goal.",
   },
   {
     q: "Google Ads or Meta ads: which is better?",
@@ -120,7 +142,7 @@ const FAQ = [
   {
     q: "Do you run Google Ads for other agencies (white label)?",
     a: "Yes. We manage Google Ads and build websites under your agency's name for your clients, so you can offer the service without hiring a team.",
-  },
+  }
 ];
 
 const SVC = {
@@ -140,7 +162,7 @@ const LINKS = [
   { href: "/blog/google-ads-basics", n: "Google Ads basics", l: "When search ads beat social ads, in plain words." },
   { href: "/blog/meta-ads-vs-google-ads-lebanon", n: "Meta ads vs Google Ads in Lebanon", l: "Where to start with your budget." },
   { href: "/blog/track-whatsapp-sales-meta-ads", n: "Track WhatsApp sales from your ads", l: "See which ad each buyer came from." },
-  { href: "/blog/digital-marketing-agencies-beirut", n: "Digital marketing agencies in Beirut, compared", l: "A fair look at your options before you hire." },
+  { href: "/blog/digital-marketing-agencies-beirut", n: "Digital marketing agencies in Beirut, compared", l: "A fair look at your options before you hire." }
 ];
 
 const jsonLd = {
@@ -155,6 +177,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: { "@type": "Country", name: "Lebanon" },
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -164,9 +187,9 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
-        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` },
+        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` }
       ],
-    },
+    }
   ],
 };
 
@@ -249,6 +272,27 @@ export default function GoogleAdsAgencyLebanon() {
         </div>
       </section>
 
+      {/* WHO */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              Who this is <span className="text-brand">for.</span>
+            </h2>
+          </FadeUp>
+          <FadeUp>
+            <ul className="space-y-3 text-[16.5px] leading-relaxed text-muted">
+              {WHO.map((w) => (
+                <li key={w} className="flex gap-3">
+                  <span aria-hidden className="text-brand">✓</span>
+                  <span>{w}</span>
+                </li>
+              ))}
+            </ul>
+          </FadeUp>
+        </div>
+      </section>
+
       {/* PRICING */}
       <section className="border-t border-line-soft py-16 md:py-20">
         <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
@@ -258,16 +302,7 @@ export default function GoogleAdsAgencyLebanon() {
             </h2>
           </FadeUp>
           <div>
-            <FadeUp>
-              <p className="text-[16.5px] leading-relaxed text-muted">
-                {PRICING}
-              </p>
-            </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
           </div>
         </div>
       </section>

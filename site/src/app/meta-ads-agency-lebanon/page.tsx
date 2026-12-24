@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Shell } from "@/components/site/shell";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
+import { PriceBlock, offerSchema, type Plan } from "@/components/site/price-block";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
 
@@ -21,8 +22,29 @@ const UPDATED = "20 December 2026";
 const EYEBROW = "Meta ads · Beirut, Lebanon";
 const LEDE =
   "Facebook and Instagram ads for businesses in Lebanon, planned, built and managed by a Meta certified team in Beirut, and measured by the sales they bring in.";
-const PRICING =
-  "Two things decide the cost of Meta ads: the budget you spend on Meta itself, and the work needed to run it well. That work changes with how many products or services you advertise, how much creative you need each month and how your tracking is set up today. We do not publish one price for everyone. On a free strategy call we look at your goal and your numbers, recommend a starting budget and give you a clear quote for our side.";
+const PLANS: Plan[] = [
+  {
+    "name": "Ads management",
+    "price": 400,
+    "unit": "/month",
+    "features": [
+      "Campaigns planned, built and managed",
+      "New creative tested regularly",
+      "Weekly report on spend, cost per result and sales"
+    ]
+  }
+];
+const PRICE_NOTES = [
+  "Your ad budget is paid directly to Meta, separate from our management fee.",
+  "Prices in US dollars."
+];
+const WHO = [
+  "Online stores that want sales, not just likes and messages",
+  "Businesses that close sales on WhatsApp or Instagram DMs",
+  "Restaurants, clinics and services that want bookings and leads",
+  "Brands that boosted posts before and could not tell what worked"
+];
+const WA_TEXT = "Hi MK7, I'd like help with Meta ads (Facebook and Instagram).";
 const H = {
   h1: ["Meta ads agency", { t: "in Lebanon.", accent: true }],
   intro: ["What are", "Meta ads?"],
@@ -36,7 +58,7 @@ const H = {
 const INTRO = [
   "Meta ads are the paid ads you see on Facebook, Instagram and Messenger. They all run from one place, Meta Ads Manager, and you choose who sees them by location, age, interests and behaviour, or by people who already visited your website or messaged your page.",
   "Every Meta ad sits inside three layers. The campaign sets the goal, like sales, leads or messages. The ad set decides the audience, the budget and where the ads appear. The ad is what people actually see: a video, a photo or a carousel with a caption and a button. The pixel and the Conversions API report back what people did after they clicked, so Meta learns who to show your ads to next.",
-  "In Lebanon this matters more than most places. A large share of sales start as an Instagram DM or a WhatsApp chat and end with cash on delivery, so a campaign that only counts clicks misses the real result. We set up Meta ads so the sale itself is what gets reported and optimised.",
+  "In Lebanon this matters more than most places. A large share of sales start as an Instagram DM or a WhatsApp chat and end with cash on delivery, so a campaign that only counts clicks misses the real result. We set up Meta ads so the sale itself is what gets reported and optimised."
 ];
 
 const GET = [
@@ -63,20 +85,20 @@ const GET = [
   {
     n: "Weekly reports in plain words",
     l: "Spend, cost per result, sales and what we are changing next, written for a business owner and not an ads specialist.",
-  },
+  }
 ];
 
 const STEPS = [
   { n: "Strategy call", l: "Your offer, your margins, your market and what a good result looks like for you." },
   { n: "Tracking first", l: "Pixel, Conversions API, events and WhatsApp tracking checked before a single dollar goes out." },
   { n: "Launch", l: "Campaigns, audiences and creative set up around one clear objective, in your own ad account." },
-  { n: "Improve every week", l: "Budget moves to what sells, new creative goes in, and you get a report on what changed." },
+  { n: "Improve every week", l: "Budget moves to what sells, new creative goes in, and you get a report on what changed." }
 ];
 
 const FAQ = [
   {
     q: "How much do Facebook and Instagram ads cost in Lebanon?",
-    a: "There is no single price. Your ad budget depends on your goal, your product and how fast you want to grow, and our management depends on the scope of work. Book a free strategy call and we will recommend a realistic starting budget and quote our part honestly.",
+    a: "Our ads management is $400 per month. Your ad budget is paid directly to Meta, separate from our fee, and we recommend a starting budget once we know your goal.",
   },
   {
     q: "What is the difference between Facebook ads and Meta ads?",
@@ -125,7 +147,7 @@ const FAQ = [
   {
     q: "Who is behind MK7's Meta ads?",
     a: "MK7 Media was founded in Beirut in 2023 by Marykate Ghazarian, who leads the paid ads work and builds the websites the ads send people to, so the ad, the page and the tracking are planned together.",
-  },
+  }
 ];
 
 const SVC = {
@@ -148,7 +170,7 @@ const LINKS = [
   { href: "/work", n: "Our work", l: "Results from MK7 ad campaigns." },
   { href: "/meta-ads-agency-uae", n: "Meta ads agency for UAE brands", l: "The same Meta ads work for brands in Dubai and Abu Dhabi." },
   { href: "/blog/instagram-ads-lebanon", n: "Instagram ads in Lebanon", l: "Formats, targeting and what works for local shops." },
-  { href: "/blog/meta-ads-vs-google-ads-lebanon", n: "Meta ads vs Google Ads in Lebanon", l: "Where to start with your budget." },
+  { href: "/blog/meta-ads-vs-google-ads-lebanon", n: "Meta ads vs Google Ads in Lebanon", l: "Where to start with your budget." }
 ];
 
 const jsonLd = {
@@ -163,6 +185,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: { "@type": "Country", name: "Lebanon" },
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -172,9 +195,9 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
-        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` },
+        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` }
       ],
-    },
+    }
   ],
 };
 
@@ -257,6 +280,27 @@ export default function MetaAdsAgencyLebanon() {
         </div>
       </section>
 
+      {/* WHO */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              Who this is <span className="text-brand">for.</span>
+            </h2>
+          </FadeUp>
+          <FadeUp>
+            <ul className="space-y-3 text-[16.5px] leading-relaxed text-muted">
+              {WHO.map((w) => (
+                <li key={w} className="flex gap-3">
+                  <span aria-hidden className="text-brand">✓</span>
+                  <span>{w}</span>
+                </li>
+              ))}
+            </ul>
+          </FadeUp>
+        </div>
+      </section>
+
       {/* PRICING */}
       <section className="border-t border-line-soft py-16 md:py-20">
         <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
@@ -266,16 +310,7 @@ export default function MetaAdsAgencyLebanon() {
             </h2>
           </FadeUp>
           <div>
-            <FadeUp>
-              <p className="text-[16.5px] leading-relaxed text-muted">
-                {PRICING}
-              </p>
-            </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
           </div>
         </div>
       </section>
