@@ -86,6 +86,36 @@
         "n": "GDPR και συγκατάθεση",
         "l": "Ως χώρα της ΕΕ, η Κύπρος εφαρμόζει τον GDPR, επομένως η συγκατάθεση για cookies, το Meta pixel και οι φόρμες επαφής (lead forms) χρειάζονται σωστή συγκατάθεση πριν από οποιαδήποτε παρακολούθηση ή επικοινωνία."
       }
+    ],
+    "pages": [
+      {
+        "href": "/el/website-design-cyprus",
+        "name": "Κατασκευή ιστοσελίδων"
+      },
+      {
+        "href": "/el/seo-agency-cyprus",
+        "name": "SEO"
+      },
+      {
+        "href": "/el/social-media-marketing-cyprus",
+        "name": "Social media marketing"
+      },
+      {
+        "href": "/el/google-ads-agency-cyprus",
+        "name": "Διαφήμιση Google Ads"
+      },
+      {
+        "href": "/el/ecommerce-website-cyprus",
+        "name": "Ηλεκτρονικά καταστήματα και Shopify"
+      },
+      {
+        "href": "/el/whatsapp-marketing-cyprus",
+        "name": "WhatsApp marketing"
+      },
+      {
+        "href": "/meta-ads-agency-cyprus",
+        "name": "Διαφήμιση Meta (στα αγγλικά)"
+      }
     ]
   }
 ]

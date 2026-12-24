@@ -5,6 +5,8 @@ import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import { PriceBlock, offerSchema } from "@/components/site/price-block";
 import { DUBAI_PAGES, DUBAI_BUSINESSES, type DubaiPage } from "@/lib/dubai";
+import { ElShell } from "@/app/el/_components/el-shell";
+import { PRICE_LABELS } from "@/lib/prices";
 
 /* One template for the city service pages (Dubai in lib/dubai.ts, Doha/Qatar in lib/qatar.ts).
    MK7 has no office in those countries: the team works remotely from Beirut, and every page says so.
@@ -40,9 +42,25 @@ const steps = (place: string, langs = "English and Arabic") => [
   { n: "Report and improve", l: "Weekly updates in plain words by email or WhatsApp, and changes based on what brings customers." },
 ];
 
-export function DubaiService({ d, area = DUBAI_AREA }: { d: DubaiPage; area?: ServiceArea }) {
+const stepsEl = (place: string, langs = "στα ελληνικά και στα αγγλικά") => [
+  { n: "Κλήση στρατηγικής", l: `Μια βιντεοκλήση για την επιχείρησή σας, τους πελάτες σας ${place} και το τι θεωρείτε καλό αποτέλεσμα.` },
+  { n: "Πλάνο και προσφορά", l: "Ένα γραπτό πλάνο με τις εργασίες, το χρονοδιάγραμμα και καθαρή τιμή για τη δική μας δουλειά, πριν ξεκινήσει οτιδήποτε." },
+  { n: "Υλοποίηση και έναρξη", l: `Στήνουμε τα πάντα στους δικούς σας λογαριασμούς, ${langs}, και ελέγχουμε τη μέτρηση πριν την έναρξη.` },
+  { n: "Αναφορές και βελτίωση", l: "Εβδομαδιαία ενημέρωση με απλά λόγια μέσω email ή WhatsApp, και αλλαγές με βάση ό,τι φέρνει πελάτες." },
+];
+
+/* Interface words for the Greek pages (lang="el"). Page copy itself comes from the data. */
+const UI = {
+  en: { by: "By", founder: "founder of MK7 Media", updated: "Updated", step: "Step", biz: "Businesses we work with", read: ["Keep", "reading."], ours: "Our services", home: "Home", cta: CTA_LABEL },
+  el: { by: "Από τη", founder: "ιδρύτρια της MK7 Media", updated: "Ενημέρωση", step: "Βήμα", biz: "Επιχειρήσεις με τις οποίες συνεργαζόμαστε", read: ["Διαβάστε", "επίσης."], ours: "Οι υπηρεσίες μας", home: "Αρχική", cta: "Κλείστε δωρεάν κλήση στρατηγικής" },
+};
+
+export function DubaiService({ d, area = DUBAI_AREA, lang = "en", enHref }: { d: DubaiPage; area?: ServiceArea; lang?: "en" | "el"; enHref?: string }) {
   const links = d.links;
-  const STEPS = steps(area.inPlace, area.langs);
+  const t = UI[lang];
+  const STEPS = lang === "el" ? stepsEl(area.inPlace, area.langs) : steps(area.inPlace, area.langs);
+  const Wrap = ({ children }: { children: React.ReactNode }) =>
+    lang === "el" ? <ElShell enHref={enHref ?? "/"}>{children}</ElShell> : <Shell>{children}</Shell>;
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -64,7 +82,7 @@ export function DubaiService({ d, area = DUBAI_AREA }: { d: DubaiPage; area?: Se
       {
         "@type": "BreadcrumbList",
         itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
+          { "@type": "ListItem", position: 1, name: t.home, item: SITE.url },
           { "@type": "ListItem", position: 2, name: area.hub.name, item: `${SITE.url}${area.hub.href}` },
           { "@type": "ListItem", position: 3, name: d.svcName, item: `${SITE.url}${d.path}` },
         ],
@@ -72,7 +90,7 @@ export function DubaiService({ d, area = DUBAI_AREA }: { d: DubaiPage; area?: Se
     ],
   };
   return (
-    <Shell>
+    <Wrap>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <section className="pt-32 pb-12 md:pt-44 md:pb-16">
@@ -86,12 +104,12 @@ export function DubaiService({ d, area = DUBAI_AREA }: { d: DubaiPage; area?: Se
               {d.lede}
             </p>
             <p className="mt-5 text-[13.5px] text-faint">
-              By <Link href="/about#founder" className="underline decoration-line underline-offset-4 hover:text-text">Marykate Ghazarian</Link>, founder of MK7 Media · Updated {UPDATED}
+              {t.by} <Link href="/about#founder" className="underline decoration-line underline-offset-4 hover:text-text">Marykate Ghazarian</Link>, {t.founder} · {t.updated} {lang === "el" ? "25 Δεκεμβρίου 2026" : UPDATED}
             </p>
           </FadeUp>
           <FadeUp instant delay={0.55} className="mt-10 w-full max-w-[340px] md:w-auto md:max-w-none">
             <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-              {CTA_LABEL}
+              {t.cta}
             </Cta>
           </FadeUp>
         </div>
@@ -140,7 +158,7 @@ export function DubaiService({ d, area = DUBAI_AREA }: { d: DubaiPage; area?: Se
           <ol className="mt-12 grid gap-8 sm:grid-cols-2 md:mt-16 lg:grid-cols-4">
             {STEPS.map((s, i) => (
               <FadeUp as="li" key={s.n} delay={i * 0.06} className="border-t border-line pt-6">
-                  <p className="font-mono text-[12px] text-brand">Step {i + 1}</p>
+                  <p className="font-mono text-[12px] text-brand">{t.step} {i + 1}</p>
                   <h3 className="mt-4 text-[19px] font-semibold tracking-[-0.025em] md:text-[21px]">{s.n}</h3>
                   <p className="mt-2 text-[15px] leading-relaxed text-muted">{s.l}</p>
                 </FadeUp>
@@ -154,7 +172,7 @@ export function DubaiService({ d, area = DUBAI_AREA }: { d: DubaiPage; area?: Se
         <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
           <FadeUp>
             <h2 className="h-section max-w-[14ch]">
-              Businesses we work with <span className="text-brand">{area.inPlace}.</span>
+              {t.biz} <span className="text-brand">{area.inPlace}.</span>
             </h2>
           </FadeUp>
           <div>
@@ -186,12 +204,12 @@ export function DubaiService({ d, area = DUBAI_AREA }: { d: DubaiPage; area?: Se
             </FadeUp>
             {d.plans && d.waText ? (
               <div className="mt-8">
-                <PriceBlock plans={d.plans} notes={d.priceNotes} waText={d.waText} />
+                <PriceBlock plans={d.plans} notes={d.priceNotes} waText={d.waText} {...(lang === "el" ? PRICE_LABELS.el : {})} />
               </div>
             ) : (
               <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
                 <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                  {CTA_LABEL}
+                  {t.cta}
                 </Cta>
               </FadeUp>
             )}
@@ -221,7 +239,7 @@ export function DubaiService({ d, area = DUBAI_AREA }: { d: DubaiPage; area?: Se
         <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
           <FadeUp>
             <h2 className="h-section max-w-[14ch]">
-              Keep <span className="text-brand">reading.</span>
+              {t.read[0]} <span className="text-brand">{t.read[1]}</span>
             </h2>
           </FadeUp>
           <ul>
@@ -242,7 +260,7 @@ export function DubaiService({ d, area = DUBAI_AREA }: { d: DubaiPage; area?: Se
 
       <section className="border-t border-line-soft py-14">
         <div className="wrap">
-          <p className="text-[14px] text-faint">Our services {area.inPlace}</p>
+          <p className="text-[14px] text-faint">{t.ours} {area.inPlace}</p>
           <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[15px]">
             {area.pages.filter((o) => o.href !== d.path).map((o) => (
               <li key={o.href}>
@@ -258,11 +276,11 @@ export function DubaiService({ d, area = DUBAI_AREA }: { d: DubaiPage; area?: Se
           <RevealHeading className="h-section max-w-[16ch]" parts={d.h.closer} />
           <FadeUp delay={0.2} className="mt-10 w-full max-w-[340px] md:w-auto md:max-w-none">
             <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-              {CTA_LABEL}
+              {t.cta}
             </Cta>
           </FadeUp>
         </div>
       </section>
-    </Shell>
+    </Wrap>
   );
 }

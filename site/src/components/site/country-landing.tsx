@@ -215,10 +215,10 @@ export function CountryLanding({ c, locale, city = false }: { c: Country; locale
         </section>
       )}
 
-      {!city && locale === "en" && c.pages?.length ? (
+      {!city && (locale === "en" || locale === "el") && c.pages?.length ? (
         <section className="border-t border-line-soft py-14">
           <div className="wrap">
-            <p className="text-[14px] text-faint">Our services {c.in}</p>
+            <p className="text-[14px] text-faint">{locale === "el" ? "Οι υπηρεσίες μας" : "Our services"} {c.in}</p>
             <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[15px]">
               {c.pages.map((o) => (
                 <li key={o.href}>
