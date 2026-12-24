@@ -79,6 +79,8 @@ Full list: https://mk7media.com/services
 - Google Ads agency in Jordan (Search, Maps and YouTube tracked to calls, bookings and sales): https://mk7media.com/google-ads-agency-jordan (Arabic: https://mk7media.com/ar/google-ads-agency-jordan)
 - Ecommerce and Shopify stores in Jordan (Stores with cards, CliQ and cash on delivery): https://mk7media.com/ecommerce-website-jordan (Arabic: https://mk7media.com/ar/ecommerce-website-jordan)
 - WhatsApp marketing in Jordan (WhatsApp Business Platform, bilingual chatbots and chat sales tracking): https://mk7media.com/whatsapp-marketing-jordan (Arabic: https://mk7media.com/ar/whatsapp-marketing-jordan)
+- Guide: how to choose a digital marketing agency in Jordan: https://mk7media.com/blog/hiring-a-marketing-agency-jordan
+- Guide: how to start selling online in Jordan (CliQ, cash on delivery, sales tax, delivery): https://mk7media.com/blog/sell-online-in-jordan
 - Meta ads agency for Iraq brands (Facebook and Instagram ads judged on confirmed, delivered cash on delivery orders): https://mk7media.com/meta-ads-agency-iraq (Arabic: https://mk7media.com/ar/meta-ads-agency-iraq)
 - Website design in Iraq (Arabic and English business websites with WhatsApp, forms and tracking): https://mk7media.com/website-design-iraq (Arabic: https://mk7media.com/ar/website-design-iraq)
 - SEO agency in Iraq (Google, Google Maps and AI search for Iraq businesses): https://mk7media.com/seo-agency-iraq (Arabic: https://mk7media.com/ar/seo-agency-iraq)
@@ -86,6 +88,8 @@ Full list: https://mk7media.com/services
 - Google Ads agency in Iraq (Search, Maps and YouTube tracked to calls, WhatsApp chats and orders): https://mk7media.com/google-ads-agency-iraq (Arabic: https://mk7media.com/ar/google-ads-agency-iraq)
 - Ecommerce and online stores in Iraq (Stores built for cash on delivery, with WhatsApp order confirmation): https://mk7media.com/ecommerce-website-iraq (Arabic: https://mk7media.com/ar/ecommerce-website-iraq)
 - WhatsApp marketing in Iraq (WhatsApp Business Platform, Arabic chatbots and order confirmation): https://mk7media.com/whatsapp-marketing-iraq (Arabic: https://mk7media.com/ar/whatsapp-marketing-iraq)
+- Guide: how to choose a digital marketing agency in Iraq: https://mk7media.com/blog/hiring-a-marketing-agency-iraq
+- Guide: from a Facebook page to an online store in Iraq (cash on delivery checkout, confirmation, wallets): https://mk7media.com/blog/facebook-page-to-online-store-iraq
 - Website design in Doha and Qatar (English and Arabic business websites with WhatsApp, bookings and tracking): https://mk7media.com/website-design-qatar (Arabic: https://mk7media.com/ar/website-design-qatar)
 - SEO agency in Doha and Qatar (Google, Google Maps and AI search for Qatar businesses): https://mk7media.com/seo-agency-qatar (Arabic: https://mk7media.com/ar/seo-agency-qatar)
 - Social media marketing in Qatar (Instagram, TikTok and Snapchat content in English and Arabic): https://mk7media.com/social-media-marketing-qatar (Arabic: https://mk7media.com/ar/social-media-marketing-qatar)
@@ -1538,6 +1542,88 @@ Start where your customers already spend time. For most consumer products in Qat
 
 MK7 builds Shopify stores and runs ads for brands in Qatar, remotely from Beirut, with published prices that are the same in every country. See [ecommerce and Shopify stores in Qatar](/ecommerce-website-qatar), [WhatsApp marketing in Qatar](/whatsapp-marketing-qatar) and [Meta ads for Qatar brands](/meta-ads-agency-qatar), or read our guide on [choosing a marketing agency for a Qatar business](/blog/hiring-a-marketing-agency-qatar).
 
+### How to start selling online in Jordan: store, CliQ, cash on delivery and ads
+URL: https://mk7media.com/blog/sell-online-in-jordan · Published 2026-12-24 · By Marykate Ghazarian, founder of MK7 Media
+
+Online shopping in Jordan has grown fast, and many brands start the same way: a Facebook or Instagram page, orders by message, cash collected at the door. That is a fine way to start. But once orders grow, a proper online store saves hours, reduces mistakes and makes your ads measurable. This guide covers the decisions that matter when you start selling online in Jordan.
+
+A note on who is writing this: MK7 Media is a digital marketing agency based in Beirut, Lebanon. We build stores and run ads for brands in Jordan remotely, and we do not have an office there. Rules, taxes and providers change, so confirm details with the official bodies, your accountant and your providers before you launch.
+
+## Quick answer
+
+- **Register properly first.** Selling as a business normally needs a registered company or establishment and the right licence, and payment providers ask for these documents.
+- **Shopify works in Jordan,** but Shopify Payments is not offered there, so card payments go through a third-party gateway that supports Jordanian businesses.
+- **Offer the payments people use:** cash on delivery, cards and CliQ instant transfers.
+- **Price in Jordanian dinars (JOD)** and show the final price. Jordan applies a 16% general sales tax on most goods and services; ask your accountant how it applies to you.
+- **Keep WhatsApp** for questions and order confirmation.
+- **Track orders before you scale ads.**
+
+## Step 1: Registration and paperwork
+
+Before building anything, make sure your business can legally sell and get paid. That usually means a registered company or establishment, a licence that covers your products, a tax number and a business bank account. Payment gateways will ask for these before approving you, and approval can take longer than building the store. We are not legal or tax advisers; the Ministry of Industry, Trade and Supply, the tax department and your accountant are the right people to confirm your case.
+
+## Step 2: Choose a platform
+
+**Shopify** is the simplest reliable choice for most Jordan brands. It handles products, variants, stock, discounts, shipping rates and order emails, works in Arabic and English, and your team can run it without a developer. A **custom build** makes sense when your workflow is unusual, for example made-to-order furniture or complex bookings.
+
+Whatever you choose, check:
+
+- **Arabic and English**, with right to left layout done properly for Arabic.
+- **Mobile speed.** Most visitors arrive on a phone from Facebook, Instagram or TikTok.
+- **Ownership.** The store, domain and customer data should be in your name.
+
+## Step 3: Payments in Jordan
+
+Shoppers in Jordan use three main ways to pay online:
+
+- **Cash on delivery.** Still the most common, especially for a first order from a new brand. It lifts conversion but brings refused deliveries.
+- **Cards.** Shopify Payments is not available to Jordanian businesses, so you connect a third-party gateway. Compare fees, payout times, required documents and whether it connects to your platform directly.
+- **CliQ.** Jordan's instant bank transfer system is widely used. You can offer it as a payment option with clear instructions and confirm the transfer before shipping.
+
+Many stores offer all three and nudge repeat customers toward prepaid options with a small perk, such as faster dispatch.
+
+## Step 4: Prices and sales tax
+
+Show prices in JOD and make the final price clear, including delivery. Jordan applies a general sales tax of 16% on most goods and services, with different rates for some categories. Shoppers expect the shown price to be what they pay, so decide with your accountant how tax is included and make sure your store settings match.
+
+Because the dinar is pegged to the US dollar, imported costs priced in dollars are more predictable than in many nearby markets, which makes it easier to set margins and run offers.
+
+## Step 5: Delivery across Jordan
+
+Decide early:
+
+- **Who delivers.** A local courier company, your own driver for Amman, or both. Ask couriers how they collect cash and how fast they pay it out.
+- **Zones and fees.** Amman is usually fastest; set clear times and fees for Irbid, Zarqa, Aqaba and other governorates.
+- **Confirmation before dispatch.** A short WhatsApp message to confirm the order and address cuts refused deliveries a lot.
+- **Returns and exchanges.** Write a clear, simple policy, especially for fashion where size exchanges are common.
+
+## Step 6: Keep WhatsApp in the loop
+
+Many Jordan shoppers want to ask about sizes, stock or delivery before they pay. Add a **WhatsApp button** on product pages with a ready message, use **quick replies** or an Arabic and English chatbot for common questions, and move to the **WhatsApp Business Platform** when several people answer. Send offers only to customers who **opted in**: WhatsApp restricts numbers that spam, and Jordan's Personal Data Protection Law expects consent.
+
+## Step 7: Your first ads
+
+For most consumer products in Jordan, start with Facebook and Instagram, add TikTok for younger customers, and use Google for products people search for by name.
+
+- **Set up tracking first:** the Meta pixel and Conversions API, the TikTok pixel and Google Analytics, tested with a real order.
+- **Count delivered orders,** not just placed ones, if you offer cash on delivery. Our guide to [cash on delivery ecommerce ads](/blog/cash-on-delivery-ecommerce-ads) explains how.
+- **Start small** and raise budgets only while the cost per delivered order holds.
+- **Plan around the calendar:** Ramadan and Eid, back to school, Black Friday and the end of year.
+
+## Launch checklist
+
+1. Business registered, licence and tax number confirmed.
+2. Card gateway approved; cash on delivery and CliQ rules set.
+3. Store live in Arabic and English, prices in JOD, tax settings checked.
+4. Delivery zones, fees and times shown clearly.
+5. WhatsApp button and order confirmation ready.
+6. Pixels and Analytics tested with a real order.
+7. First ads live with small budgets and fresh creative.
+
+## Need help?
+
+MK7 builds Shopify stores and runs ads for brands in Jordan, remotely from Beirut, with published prices that are the same in every country. See [ecommerce and Shopify stores in Jordan](/ecommerce-website-jordan), [WhatsApp marketing in Jordan](/whatsapp-marketing-jordan) and [Meta ads for Jordan brands](/meta-ads-agency-jordan), or read [how to choose a digital marketing agency in Jordan](/blog/hiring-a-marketing-agency-jordan).
+
 ### Meta ads agencies in Lebanon: 8 to compare (2026)
 URL: https://mk7media.com/blog/meta-ads-agencies-lebanon · Published 2026-12-24 · By Marykate Ghazarian, founder of MK7 Media
 
@@ -2220,6 +2306,246 @@ For a remote team, check three things: time zone overlap, how they will get phot
 We run Meta, Snapchat, TikTok and Google ads for Kuwait businesses, build Arabic and English websites and Shopify stores with KNET checkout, manage social media and set up WhatsApp so chat orders are tracked back to the ads that started them. Our prices are published and the same in every country, and ad budgets go directly to the platforms. See [our Kuwait marketing agency page](/marketing-agency/kuwait), [Meta ads for Kuwait brands](/meta-ads-agency-kuwait), [WhatsApp marketing in Kuwait](/whatsapp-marketing-kuwait), [social media in Kuwait](/social-media-marketing-kuwait) or [Google Ads in Kuwait](/google-ads-agency-kuwait).
 
 Whoever you hire, ask the DM question first. The answer tells you most of what you need to know.
+
+### How to choose a digital marketing agency in Jordan
+URL: https://mk7media.com/blog/hiring-a-marketing-agency-jordan · Published 2026-12-24 · By Marykate Ghazarian, founder of MK7 Media
+
+Jordan is a market where good marketing can go a long way. Ad costs are lower than in the Gulf, many competitors still rely on a Facebook page and a few boosted posts, and customers in Amman move easily between Arabic and English. That also means the agency you choose matters: a team that understands what drives sales in Jordan can grow a business quickly, while a team that only posts and boosts will spend your budget without telling you what it bought.
+
+A note on who is writing this: MK7 Media is a digital marketing agency based in Beirut, Lebanon. We work remotely with businesses in Jordan and we do not have an office there. We are one option among many, and the checklist below works for any agency you talk to, including us.
+
+## Quick answer
+
+- **Ask what they will measure.** Orders, bookings, calls and qualified leads, not likes, reach or "engagement".
+- **Pick platforms by customer.** Facebook still reaches a very wide audience in Jordan, Instagram is strong for lifestyle, food and fashion, TikTok for younger customers, and Google for services people search for.
+- **Check their Arabic and their English.** Many Amman customers use both, and the tone matters.
+- **Separate the fee from the ad budget.** The fee pays the agency; the budget goes to Meta or Google.
+- **Keep every account in your name**: Facebook page, Instagram, ad account, pixel, website, domain and WhatsApp number.
+- **Walk away** from guaranteed results, bought followers and agencies that run your ads from their own accounts.
+
+## Start with what a customer means to you
+
+Before you speak to any agency, write down what a good result looks like. For a clinic it is a booked appointment. For a store it is a delivered order. For a training centre it is an enrolled student. For a hotel it is a confirmed booking. Then ask each agency how they will count that result, and how they will report it.
+
+This sounds obvious, but it is where most agency relationships go wrong in Jordan. Many businesses take orders and bookings on WhatsApp or Messenger, so the ad platform never sees the sale. If the agency reports only messages or clicks, you cannot tell good campaigns from bad ones. A good agency will either connect your chats to the ad platform or set up a simple way to label where each customer came from.
+
+## Facebook, Instagram, TikTok or Google?
+
+Facebook is still one of the most used platforms in Jordan, across a wide age range, and it remains strong for local services, offers and older customers. Instagram is where many Amman restaurants, cafes, salons and fashion brands are discovered. TikTok is growing quickly for younger audiences. Google matters most when people search for what you offer: clinics and dentists, schools and courses, contractors, real estate, car services and hotels.
+
+A good agency will ask where your current customers come from before recommending a platform, and will test a new channel with a small budget instead of moving all your spend at once.
+
+## Arabic, English, or both?
+
+In Amman many customers read both, and the right choice depends on the audience. Local services and offers often work best in Arabic, ideally with a natural Levantine tone rather than stiff formal Arabic. Universities, medical providers, premium brands and anything aimed at expats or visitors often need English too. Ask the agency:
+
+- Who writes the Arabic, and does it sound natural to Jordanian customers?
+- Will they test Arabic and English versions side by side?
+- Can they adapt one idea for both languages instead of translating word for word?
+
+## Budgets in Jordan
+
+Ad costs in Jordan are usually lower than in the Gulf, which is good news, but it also makes it easy to waste money on cheap clicks and messages that never buy. Ask for a starting budget based on your audience and goal, and agree a rule for when the budget goes up: for example, only while the cost per booking or order stays under a figure you can afford.
+
+The Jordanian dinar is pegged to the US dollar, so agency fees quoted in dollars stay stable. Make sure you know exactly what the fee covers, and that the ad budget is paid directly to the platforms from an account in your name.
+
+## If you sell to visitors from abroad
+
+Jordan attracts tourists to Petra, Wadi Rum, the Dead Sea and Aqaba, and patients and students from other countries. If those are your customers, the marketing happens before they arrive: English websites, Google searches, travel and medical guides, and ads aimed at the countries that send you guests. Ask the agency whether they have worked across borders and how they would reach people who have not yet booked a flight.
+
+## Questions to ask before you sign
+
+1. **Which businesses like mine have you worked with, and what did you measure?**
+2. **How will you track sales that happen on WhatsApp, Messenger or by phone?**
+3. **Who will run my account day to day, and how fast do they reply?**
+4. **How often will you refresh creative?**
+5. **What does the monthly report look like?** Ask for a sample.
+6. **What is the fee, what is the ad budget, and what is the minimum term?**
+7. **If I leave, what do I keep?** The answer should be everything.
+
+## Local agency or remote team?
+
+An Amman agency can visit your business, organise shoots and meet in person. A remote agency can bring experience from other markets and is often more affordable. Both can work if the process is clear. For a remote team, check time zones, how they will get photos and video from your location, and whether they work inside accounts you own. Beirut, for example, shares Jordan's clock in summer and is one hour behind in winter, and the two countries share a Levantine dialect, which makes calls and copywriting easier.
+
+## Red flags
+
+- **Guaranteed followers, sales or first place on Google.** Nobody controls the platforms.
+- **Bought followers or engagement.** It damages reach and trust.
+- **Ad accounts or pages registered to the agency.** Leaving becomes painful.
+- **Reports with only reach and likes.** No orders, bookings or cost per result.
+- **Messaging people who never opted in.** WhatsApp restricts numbers that spam, and Jordan's Personal Data Protection Law expects consent.
+
+## How MK7 fits
+
+We run Meta, Google and TikTok ads for businesses in Jordan, build Arabic and English websites and Shopify stores, manage social media and set up WhatsApp so chat sales are tracked back to the ads that started them. Our prices are published and the same in every country, and ad budgets go directly to the platforms. See [our Jordan marketing agency page](/marketing-agency/jordan), [Meta ads for Jordan brands](/meta-ads-agency-jordan), [Google Ads in Jordan](/google-ads-agency-jordan), [SEO in Jordan](/seo-agency-jordan) or [WhatsApp marketing in Jordan](/whatsapp-marketing-jordan).
+
+Whoever you hire, decide first what a customer means to you, and ask every agency how they will count it.
+
+### How to choose a digital marketing agency in Iraq
+URL: https://mk7media.com/blog/hiring-a-marketing-agency-iraq · Published 2026-12-24 · By Marykate Ghazarian, founder of MK7 Media
+
+In Iraq, almost every business advertises on Facebook and Instagram, and almost every page gets messages. That is exactly why choosing a marketing agency is harder than it looks. Many agencies can bring messages cheaply. Far fewer can bring customers who confirm the order, open the door and pay. This guide explains what to look for, whichever agency you choose.
+
+A note on who is writing this: MK7 Media is a digital marketing agency based in Beirut, Lebanon. We work remotely with businesses in Iraq and we do not have an office there. We are one option among many, and the questions below work for any agency you speak to, including us.
+
+## Quick answer
+
+- **Judge results by delivered and paid orders,** or by real customers for services, not by messages, likes or followers.
+- **Ask how they reduce refused cash on delivery orders.** A good agency has a clear answer.
+- **Check the language.** Natural Iraqi-friendly Arabic, and Kurdish written or reviewed by a native speaker if you sell in the Kurdistan Region.
+- **Do not ignore Google.** Competition is often light, which makes it cheap for services people search for.
+- **Keep every account in your name**: page, ad account, pixel, website and WhatsApp number.
+- **Avoid** guaranteed results, bought followers and agencies that run ads from their own accounts.
+
+## The message trap
+
+Here is a pattern many Iraqi shops know. An agency launches ads and the inbox fills up. The report says hundreds of messages at a very low cost each. But many people only ask the price and disappear, some orders are never confirmed, and some customers refuse the package at the door. At the end of the month the shop has paid for ads, delivery and staff time, and made little money.
+
+The fix is to measure the right thing. When you interview an agency, ask:
+
+- **What do you optimise for?** Messages are easy. Confirmed orders are better. Delivered orders are what pays.
+- **How will I see cost per delivered order by campaign?** Even a simple shared sheet is better than nothing.
+- **What do you do about price-only messages?** Clear prices and delivery terms in the ad cut time-wasters.
+- **Can you report confirmed orders back to Meta?** This teaches the ads to find buyers instead of chatters.
+
+Our guide to [cash on delivery ecommerce ads](/blog/cash-on-delivery-ecommerce-ads) goes deeper on this.
+
+## Arabic, Kurdish and English
+
+Iraq is not one audience. Baghdad, Basra and most of the country read Arabic, and copy that sounds like it came from another country's dialect or a translation tool will feel foreign. Erbil, Sulaymaniyah and Duhok also use Kurdish, and Kurdish ads and posts often perform better there. Companies and B2B buyers may want English.
+
+Ask who writes each language. An honest agency will tell you if they do not write Kurdish themselves and how they handle it, for example with a native reviewer. We write Arabic and English and work with native Kurdish reviewers.
+
+## Facebook, Instagram, TikTok or Google?
+
+Facebook still reaches the widest audience in Iraq, Instagram is strong for fashion, beauty and food, and TikTok is growing fast with younger customers. Google is the most overlooked channel. People search it for hospitals, universities, companies, hotels and car services, and because few Iraqi businesses advertise there, clicks are often cheap. A good agency will look at your product and ask where buyers already come from before picking platforms.
+
+## What happens after the click
+
+In Iraq, the sale is often won or lost in the chat. Ask the agency:
+
+- Who answers messages, and how fast? A reply after an hour loses many buyers.
+- Is there a reply script with price, delivery time and how to order?
+- Is every order confirmed by WhatsApp or phone before dispatch?
+- Can chats from Messenger, Instagram and WhatsApp be handled in one inbox?
+
+Even the best ads fail if this part is weak, so a good agency will want to see it.
+
+## Questions to ask before you sign
+
+1. **Which businesses like mine have you worked with, and what did you measure?**
+2. **How will you report cost per confirmed and per delivered order?**
+3. **Who writes the Arabic, and the Kurdish if I need it?**
+4. **Who runs my account day to day, and how do I reach them?**
+5. **How often will you refresh creative?**
+6. **What is the fee, what is the ad budget, and what is the minimum term?**
+7. **If I leave, what do I keep?** The answer should be everything.
+
+## Local agency or remote team?
+
+An agency in Baghdad or Erbil can visit you and organise shoots. A remote agency can bring experience from other markets and stricter measurement. Both can work. For a remote team, check time zones, how they will get photos and video from you, and whether they work inside accounts you own. Beirut, for example, shares Iraq's clock in summer and is one hour behind in winter.
+
+## Red flags
+
+- **Reports that show only messages, reach and likes.**
+- **Guaranteed sales or followers.**
+- **Pages or ad accounts owned by the agency.** If they disappear, so does your history.
+- **Bought followers or fake engagement.**
+- **Messaging people who never opted in.** WhatsApp restricts numbers that spam.
+
+## How MK7 fits
+
+We run Facebook, Instagram, TikTok and Google ads for businesses in Iraq, build websites and online stores designed for cash on delivery, and set up WhatsApp order confirmation and tracking so you see which ads bring paid orders. Our prices are published and the same in every country, and ad budgets go directly to the platforms. See [our Iraq marketing agency page](/marketing-agency/iraq), [Meta ads for Iraq brands](/meta-ads-agency-iraq), [WhatsApp marketing in Iraq](/whatsapp-marketing-iraq) or [Google Ads in Iraq](/google-ads-agency-iraq).
+
+Whoever you hire, ask one question first: how much did each delivered order cost? The answer tells you most of what you need to know.
+
+### From a Facebook page to an online store in Iraq: a practical guide
+URL: https://mk7media.com/blog/facebook-page-to-online-store-iraq · Published 2026-12-24 · By Marykate Ghazarian, founder of MK7 Media
+
+Most online shops in Iraq start on Facebook. A page, some photos, a price in the comments and orders taken one by one in Messenger, Instagram DMs or WhatsApp. It is cheap and fast. It also gets messy as soon as orders grow: messages go unanswered, addresses arrive incomplete, nobody remembers which orders were confirmed, and you cannot tell which ads brought customers who actually paid. This guide explains when to move to an online store and how to build one that fits the way Iraqis buy.
+
+A note on who is writing this: MK7 Media is a digital marketing agency based in Beirut, Lebanon. We build stores and run ads for brands in Iraq remotely, and we do not have an office there. Rules and providers change, so confirm details with your providers before launch.
+
+## Quick answer
+
+- **Move when chat orders slow you down**, not when you reach a follower number.
+- **Build for cash on delivery.** It is still how most Iraqis pay online.
+- **Ask for the address the Iraqi way:** governorate, area and a nearby landmark, plus a phone number that answers.
+- **Confirm every order on WhatsApp** before it ships.
+- **Add wallets such as Zain Cash or FastPay** where your providers allow, but do not depend on them.
+- **Keep your Facebook page.** The store does the routine orders; the page keeps bringing customers.
+
+## Signs it is time for a store
+
+- You answer "how much?" dozens of times a day.
+- Orders get lost between Messenger, Instagram and WhatsApp.
+- Drivers call customers who never confirmed or gave the wrong area.
+- Refused deliveries are eating your profit.
+- You run ads but cannot tell which ones bring paid orders.
+
+If several of these sound familiar, a store will likely pay for itself in saved time and fewer failed deliveries.
+
+## Step 1: Choose a platform
+
+You have two practical routes. **Shopify** gives you a polished store, product management, discounts and ad tracking out of the box, and can run with cash on delivery. Shopify Payments is not offered in Iraq and card gateways are limited, so plan on cash on delivery first. A **lighter custom store** can make sense when you want a very simple order form, full control over the checkout fields or Kurdish pages. Either way, the store, domain and customer list should be in your name.
+
+## Step 2: A checkout built for cash on delivery
+
+Iraqi shoppers will not fill in a long form. Keep checkout short:
+
+- **Name and phone number**, with the phone checked for the right length.
+- **Governorate and area** from a list, so addresses are consistent for the courier.
+- **Nearest landmark**, because many addresses are given that way.
+- **The full price including delivery**, shown before the customer presses order.
+
+Show the price in Iraqi dinars, US dollars or both, but be consistent everywhere: in the ad, on the product page and at checkout. Surprises at the door are a common reason for refused orders.
+
+## Step 3: Confirm every order
+
+Confirmation is the single biggest lever for a cash on delivery store. When an order arrives:
+
+1. Send a WhatsApp message with the items, total price and address, asking the customer to confirm.
+2. If there is no reply within a few hours, call once.
+3. Ship only confirmed orders, and flag numbers that refused before.
+
+This will not remove every refusal, but it cuts the losses on delivery fees, stock and staff time. On the WhatsApp Business Platform, these messages can be sent automatically with approved templates.
+
+## Step 4: Delivery
+
+Choose a courier that covers the governorates you sell to, collects cash reliably and pays it out on a clear schedule. Ask about their return process and fees for refused orders. Show realistic delivery times for Baghdad, Basra, Erbil and other cities on the product page, and keep the promise. Tell customers when their order is on the way so they are ready to receive it.
+
+## Step 5: Payments beyond cash
+
+Mobile wallets such as Zain Cash and FastPay are growing, and some customers prefer to pay in advance. Where the provider supports your business, add them as an option or as a transfer with confirmation. Do not make them the only option: cash on delivery is still what most first-time buyers trust.
+
+## Step 6: Keep Facebook and chat working for you
+
+Your page is still where customers find you. Keep posting, keep answering comments, and use the store to finish the sale:
+
+- Reply to price questions with the price **and** the product link.
+- Put the store link in your page, Instagram bio and WhatsApp profile.
+- Handle Messenger, Instagram and WhatsApp in **one shared inbox** when several people answer.
+- Send offers only to customers who **opted in**. WhatsApp restricts numbers that spam.
+
+## Step 7: Ads that count paid orders
+
+Once the store is live, set up the Meta pixel and Conversions API, the TikTok pixel and Google Analytics. Then go one step further: mark orders as confirmed and delivered, and send that information back to Meta, so the ads learn who actually pays. Our guide to [cash on delivery ecommerce ads](/blog/cash-on-delivery-ecommerce-ads) explains the numbers to watch.
+
+Start with modest budgets, refresh creative often, and raise spend only while the cost per delivered order holds. Plan bigger pushes around Ramadan and Eid, back to school and seasonal sales, and Nowruz for shops in the Kurdistan Region.
+
+## Launch checklist
+
+1. Store live with short cash on delivery checkout, prices clear in IQD or USD.
+2. Governorate, area and landmark fields working.
+3. WhatsApp order confirmation set up; unconfirmed orders held.
+4. Courier chosen, delivery times shown, cash payout schedule agreed.
+5. Wallet options added where available.
+6. Pixels tested with a real order; confirmed and delivered orders tracked.
+7. Facebook page, Instagram and WhatsApp all link to the store.
+
+## Need help?
+
+MK7 builds online stores and runs ads for brands in Iraq, remotely from Beirut, with published prices that are the same in every country. See [ecommerce and online stores in Iraq](/ecommerce-website-iraq), [WhatsApp marketing in Iraq](/whatsapp-marketing-iraq) and [Meta ads for Iraq brands](/meta-ads-agency-iraq), or read [how to choose a digital marketing agency in Iraq](/blog/hiring-a-marketing-agency-iraq).
 
 ### How to accept online payments in Lebanon (2026)
 URL: https://mk7media.com/blog/accept-online-payments-lebanon · Published 2026-12-24 · By Marykate Ghazarian, founder of MK7 Media
