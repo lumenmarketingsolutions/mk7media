@@ -88,7 +88,7 @@ If you plan to run ads, see how we run [Meta ads for UAE brands](/meta-ads-agenc
 
 A simple store with a few products in one language is very doable on your own. It gets harder when you need two languages, several payment methods, delivery by emirate, WhatsApp ordering and tracking for three or four ad platforms, all working together. If you hire someone, ask them to show you every item on this checklist working before launch.
 
-MK7 builds Shopify stores for UAE brands with all of this set up. See our [Shopify developer for UAE brands](/shopify-developer-uae) page, or read [how to choose a digital marketing agency in Dubai](/blog/hiring-a-marketing-agency-dubai) if you are comparing options.
+MK7 builds Shopify stores for UAE brands with all of this set up. See our [Shopify developer for UAE brands](/shopify-developer-uae) page, or read [how to choose a digital marketing agency in Dubai](/blog/hiring-a-marketing-agency-dubai) if you are comparing options. For build prices, Shopify's plan fees and payment costs in dirhams, read [how much a Shopify store costs in the UAE](/blog/shopify-store-cost-uae).
 
 ## Frequently asked questions
 
@@ -98,7 +98,7 @@ Yes. Shopify works in the UAE, supports AED pricing, multiple languages includin
 
 ### Does Shopify Payments work in the UAE?
 
-Shopify Payments availability by country changes over time. Check Shopify's current list of supported countries and your store's payment settings. If it is not available for your business, you can use a third party gateway that supports UAE businesses.
+Yes. Shopify lists the United Arab Emirates as a supported country for [Shopify Payments](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/united-arab-emirates), with card rates that depend on your Shopify plan, and you may need to verify personal and business details. If your business isn't eligible, you can use a third party gateway that supports UAE businesses. See [how much a Shopify store costs in the UAE](/blog/shopify-store-cost-uae) for current rates.
 
 ### Can I offer Tabby or Tamara on Shopify?
 

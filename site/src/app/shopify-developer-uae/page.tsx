@@ -123,6 +123,7 @@ const SVC = {
 
 const LINKS = [
   { href: "/blog/shopify-store-uae-guide", n: "Starting a Shopify store in the UAE", l: "Payments, delivery, Arabic and tracking: what to set up first." },
+  { href: "/blog/shopify-store-cost-uae", n: "How much a Shopify store costs in the UAE", l: "Build prices, Shopify plan fees, Tabby, Tamara and domain costs in AED." },
   { href: "/meta-ads-agency-uae", n: "Meta ads agency for UAE brands", l: "Facebook and Instagram ads with Conversions API and WhatsApp tracking." },
   { href: "/tiktok-snapchat-ads-uae", n: "TikTok and Snapchat ads for UAE brands", l: "Vertical video ads with Events API and Snap Conversions API." },
   { href: "/whatsapp-marketing-uae", n: "WhatsApp marketing for UAE businesses", l: "Click to WhatsApp ads, automated replies and sales tracking." },

@@ -48,7 +48,7 @@ Published ranges for an online store:
 
 On top of the build, Shopify charges its own monthly plan, and payment providers such as Tabby and Tamara, apps and delivery companies have their own fees. Those are paid to them, not to the agency.
 
-**MK7 Media:** the same packages as websites: $300 (about AED 1,100) for up to 200 products, $500 (about AED 1,840) for a larger catalog, or $1,000 (about AED 3,670) for unlimited products with 3 months of store management. See [Shopify developer for UAE brands](/shopify-developer-uae) and [ecommerce stores in Dubai](/ecommerce-website-dubai).
+**MK7 Media:** the same packages as websites: $300 (about AED 1,100) for up to 200 products, $500 (about AED 1,840) for a larger catalog, or $1,000 (about AED 3,670) for unlimited products with 3 months of store management. See [Shopify developer for UAE brands](/shopify-developer-uae) and [ecommerce stores in Dubai](/ecommerce-website-dubai). For Shopify plan fees, card rates, Tabby, Tamara and domain costs, read [how much a Shopify store costs in the UAE](/blog/shopify-store-cost-uae).
 
 ## Meta ads management fee in Dubai
 
@@ -86,7 +86,7 @@ SEO takes months to show results, so compare the monthly fee over at least six m
 
 We found only one source we could read and check for this service, so treat it as one agency's view. Prices depend on the number of platforms, posts and stories per month, who films and photographs, and whether community management is included.
 
-**MK7 Media:** social media management (static posts and stories) is $300 per month (about AED 1,100). See [social media marketing in Dubai](/social-media-marketing-dubai).
+**MK7 Media:** social media management (static posts and stories) is $300 per month (about AED 1,100). See [social media marketing in Dubai](/social-media-marketing-dubai). For more sources, video and influencer costs, read [how much social media management costs in Dubai](/blog/social-media-management-cost-dubai).
 
 ## Video content cost in Dubai
 
@@ -118,7 +118,7 @@ Dubai agency price guides list about AED 8,000 to 30,000 for a small business we
 
 ### How much does a Shopify store cost in the UAE?
 
-Published 2026 ranges for a basic or theme-based store in Dubai are about AED 10,000 to 35,000, with custom builds costing much more. Shopify's own plan, apps and payment fees are extra. MK7 Media builds stores for $300 (about AED 1,100), $500 (about AED 1,840) or $1,000 (about AED 3,670).
+Published 2026 ranges for a basic or theme-based store in Dubai are about AED 10,000 to 35,000, with custom builds costing much more. Shopify's own plan, apps and payment fees are extra. MK7 Media builds stores for $300 (about AED 1,100), $500 (about AED 1,840) or $1,000 (about AED 3,670). See [how much a Shopify store costs in the UAE](/blog/shopify-store-cost-uae) for Shopify's own fees.
 
 ### Is the ad budget included in the agency fee?
 

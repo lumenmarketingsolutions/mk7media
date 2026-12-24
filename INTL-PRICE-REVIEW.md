@@ -135,3 +135,24 @@ Added on 2026-12-24 when MK7's USD prices were put on every country page (MaryKa
 ## Not yet used on any page (in lib/prices.ts for later)
 
 - Greek and Romanian single-service card text (ads, SEO, social, website packages) and the French SEO/social/overview text exist in `lib/prices.ts` but no page shows them yet.
+
+## AED text reviewed by Claude 2026-12-24 at MaryKate's request
+
+Scope: Arabic strings added or changed by commit 781c91e8 ("UAE: AED amounts next to USD prices…") in
+`site/src/lib/prices.ts`, `site/src/lib/dubai-ar.json`, `site/src/lib/countries/ar.json` (UAE entry) and the
+/ar UAE/Dubai pages (meta-ads-agency-uae, shopify-developer-uae, tiktok-snapchat-ads-uae; the Google Ads, SEO,
+social media and website-design pages read their text from dubai-ar.json). No number, price or claim changed;
+the digits in all six files were compared before and after and are identical.
+
+One style for AED everywhere: "نحو N درهم" (was "حوالي N درهم"), placed after the USD amount and its period word.
+
+- AED approximation word, all strings and the price-card line in `withAed`: "(حوالي 1,100 درهم)" → "(نحو 1,100 درهم)"; card line "حوالي 1,100 درهم شهرياً" → "نحو 1,100 درهم شهرياً"
+- AED amount no longer splits the USD price from its period/currency words:
+  "400$ (حوالي 1,470 درهم) شهرياً بالدولار الأميركي" → "400$ شهرياً بالدولار الأميركي (نحو 1,470 درهم)";
+  "300$ (حوالي 1,100 درهم) شهرياً" → "300$ شهرياً (نحو 1,100 درهم)" (same for 400$ monthly in the Google Ads FAQ)
+- FAQ exchange-rate sentence: "المبالغ بالدرهم تقريبية، على سعر الربط الثابت 3.6725 درهم لكل دولار أميركي." →
+  "المبالغ بالدرهم تقريبية، محسوبة على سعر الربط الثابت البالغ 3.6725 درهم للدولار الأميركي الواحد."
+- Price-card note (`aedNote`): "المبالغ بالدرهم الإماراتي تقريبية: الدرهم مربوط بالدولار بسعر 3.6725 درهم لكل دولار أميركي." →
+  "المبالغ بالدرهم الإماراتي تقريبية، فالدرهم مربوط بالدولار الأميركي بسعر ثابت قدره 3.6725 درهم للدولار."
+- New Dubai FAQ questions (website, SEO, social media): "كم تكلفة … في دبي مع MK7؟" → "كم تبلغ تكلفة … في دبي مع MK7؟"
+- Whitespace only: the three new dubai-ar.json FAQ entries were indented with 5 spaces; now 4 like the rest of the file.

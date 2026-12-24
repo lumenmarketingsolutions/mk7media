@@ -58,6 +58,8 @@ export const DUBAI_PAGES = [
 /* Dubai and UAE guides on the blog, for the UAE hub page (/marketing-agency/uae). */
 export const DUBAI_GUIDES = [
   { href: "/blog/marketing-agency-cost-dubai", name: "How much a marketing agency costs in Dubai (AED)" },
+  { href: "/blog/social-media-management-cost-dubai", name: "How much social media management costs in Dubai (AED)" },
+  { href: "/blog/shopify-store-cost-uae", name: "How much a Shopify store costs in the UAE (AED)" },
   { href: "/blog/hiring-a-marketing-agency-dubai", name: "How to choose a marketing agency in Dubai" },
   { href: "/blog/seo-agencies-dubai", name: "SEO agencies in Dubai, 8 compared" },
   { href: "/blog/meta-ads-agencies-dubai", name: "Meta ads agencies in Dubai, 8 compared" },
@@ -254,6 +256,7 @@ export const DUBAI: Record<string, DubaiPage> = {
     links: [
       { href: "/meta-ads-agency-uae", n: "Meta ads agency for Dubai and the UAE", l: "Facebook and Instagram ads built around sales." },
       { href: "/whatsapp-marketing-dubai", n: "WhatsApp marketing in Dubai", l: "Turn DMs and chats into orders." },
+      { href: "/blog/social-media-management-cost-dubai", n: "How much social media management costs in Dubai", l: "2026 ranges in AED for management, video and ad budgets, with sources." },
       ...COMMON_LINKS,
       { href: "/services/content-social", n: "Content and social services", l: "How MK7 plans and produces content." },
     ],
@@ -364,6 +367,7 @@ export const DUBAI: Record<string, DubaiPage> = {
       { href: "/website-design-dubai", n: "Website design in Dubai", l: "Business websites in English and Arabic." },
       { href: "/meta-ads-agency-uae", n: "Meta ads agency for Dubai and the UAE", l: "Ads that bring buyers to your store." },
       { href: "/shopify-developer-saudi-arabia", n: "Shopify developer for Saudi stores", l: "Selling across the Gulf." },
+      { href: "/blog/shopify-store-cost-uae", n: "How much a Shopify store costs in the UAE", l: "Build prices, Shopify plan fees, Tabby, Tamara and domain costs in AED." },
       ...COMMON_LINKS,
     ],
   },
