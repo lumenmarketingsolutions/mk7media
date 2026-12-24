@@ -81,3 +81,11 @@ Searches run 2026-12-24 ("website design Beirut Lebanon price", "SEO services Le
 8. Prices in USD only? Payment terms (e.g. 50% upfront)?
 9. Case studies (each of mkatelier.club, silvaura.org, linksbeirut.com, nostalgiafridge.com): client's goal, your exact role, any results you can share, and permission to feature them (MK Atelier is your own brand; please confirm).
 10. Should prices also appear on the Dubai/UAE and other country pages, or Lebanon only?
+
+## 7. Progress (2026-12-24, branch seo-audit-2026-12, not pushed)
+
+- Phase 2 DONE: geo removed from schema, 2 titles + 4 descriptions shortened, Arabic/Greek country pages linked, globe library lazy-loaded, social agencies post linked.
+- Phase 3 DONE (publishable, confirmed facts only): prices + WhatsApp button + Offer schema + "Who this is for" on the 6 Lebanon service pages (website design, Shopify, Meta ads, Google ads, SEO, social); work cards on website + Shopify pages; FAQ cost answers give real prices. Package details still unknown (section 6), so they are not shown.
+- Phase 4 CHECKED: the 4 case studies match the live sites (platforms, cash on delivery, free delivery, early bird, warranty, collections) and claim no results. Goal, role, results and permission still needed from MaryKate.
+- Phase 5 DRAFTS (unpublished, `site/content/drafts/`, not built): how-much-does-a-website-cost-in-lebanon (new version with MK7 prices + sourced market range), shopify-vs-wordpress-lebanon (replaces shopify-vs-wix-vs-woocommerce-lebanon; needs a 301 when published), accept-online-payments-lebanon (official sources only; areeba, PayPal, OMT, Whish not confirmed).
+- Next: MaryKate approves -> merge to main and push (deploy). Phase 6 Arabic after English approval. Phase 7 checks + OFF-SITE-TASKS.md.
