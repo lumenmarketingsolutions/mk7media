@@ -179,3 +179,36 @@ Checked Dec 2026. Title says 8 (7 others + MK7).
 - Nascode: https://nascode.com (Sin El Fil + Adlieh, "Shopify Partner" in site markup only, no badge); Clutch 5.0 (3) from earlier research, not rechecked
 - Rarï: https://www.shopify.com/partners/directory/partner/yn-agency (Beirut, partner since 2023, team 1-10, no rating shown)
 - Dropped: LUMINA (Clutch entity is UAE, no Lebanon office stated), Anzimaty (Shopify directory page now 404), Weezli/TEDMOB/Bitwize/Webspot (Shopify not clear or not confirmed), Origin (Clutch profile is Watford, England), Amana Commerce (site 403), RD Digital (not rechecked)
+
+## web-design-companies-dubai (2026-12-24)
+- Branex: https://www.branex.ae (JLT office, services); Clutch listing https://clutch.co/ae/web-designers (4.8, 22)
+- Designocracy: https://clutch.co/profile/designocracy (Dover HQ + Dubai office, services, 10-49 team; 5.0, 30). Own site redirects to another domain, not verified there.
+- Digital Gravity: https://www.digitalgravity.ae (Sheikh Zayed Rd office, founded 2014, services); Clutch listing (4.9, 14)
+- Dot IT: https://dotit.ae (Dubai Silicon Oasis, services); Clutch listing (4.7, 24)
+- Emirates Graphic: https://emiratesgraphic.com (JLT office, services); Clutch listing (4.9, 32)
+- Norrspark: https://norrspark.io/ (Sobha Ivory 1, services); Clutch listing (4.9, 7)
+- Tequila Branding & Web Design: https://tequila.ae (Business Bay, founded 2021, services); Clutch listing (5.0, 9)
+- Clutch ratings all from https://clutch.co/ae/web-designers
+- Dropped: Blue Beetle (site says remote, no office), Matrix Bricks (no Dubai address found), ExpandX (site shows no web services)
+
+## shopify-developers-uae (2026-12-24)
+- Clicko Digital: https://www.shopify.com/partners/directory/partner/clickodigital (Dubai, since 2014, Select Partner; no rating shown)
+- Creative971: https://www.shopify.com/partners/directory/partner/creative971 (Dubai, since 2016, Plus/Premier; no rating shown)
+- i.o agency: https://www.shopify.com/partners/directory/partner/the-i-o-agency-plus (Dubai, since 2025; no rating shown)
+- LUMINA: https://www.shopify.com/partners/directory/partner/lumina_commerce ; Clutch rating 5.0 (28) from https://clutch.co/ae/developers/shopify/dubai
+- M A Q Computer Services: https://www.shopify.com/partners/directory/partner/m-a-q-computer-services-llc (Business Bay; no rating on Shopify page)
+- Right Media: https://www.shopify.com/partners/directory/partner/right-media-advertising (primary location Sharjah, text says Dubai; a search snippet said 5.0 from 16 reviews but not seen on page, so "Not found")
+- Team Rhino Marketing: https://www.shopify.com/partners/directory/partner/team-rhino-marketing-consultants-fze (Dubai, since 2022; no rating shown)
+- MK7 Media: facts supplied by MaryKate; no UAE office stated in article.
+- Skipped: Designocracy (no Shopify partner entry), ExpandX (Dubai office unconfirmed), Web Souq and Techify (directory pages 404), epixels (page shows Frenco.ae).
+
+## meta-ads-agencies-dubai (2026-12-24)
+- Adchievers: https://adchievers.me (Beirut and Dubai teams, 270+ brands, Meta partner, Meta/Google/TikTok/LinkedIn/X/Snapchat). Own site fetched via curl; reviews Not found.
+- Brighten Ads: https://brightenads.com (Dubai, Beirut links), https://www.sortlist.com/agency/brighten-ads and https://www.designrush.com/agency/profile/brighten-ads (founded 2015, offices Dubai/Riyadh/Beirut/Erbil, Meta/TikTok/Snapchat/Google). Own site did not name founding year or Meta ads; those come from directory profiles and the Lebanon post. No reviews found.
+- Encore Media: https://encoremedia.hr (Dubai office IFZA Business Park, 100+ clients), https://clutch.co/profile/encore-media (5.0, 23 reviews, founded 2012).
+- Legend1st Marketing: https://www.legend1st.com (Silver Tower Business Bay, since 2015, 1,000+ clients, AED 2,400/mo packages), Clutch list https://clutch.co/ae/agencies/social-media-marketing/facebook (5.0, 15 reviews). Own Google 5.0 (450+) claim not used in table.
+- Matrix Bricks: https://www.matrixbricks.com (Facebook Ads, Instagram Ads, 14+ years; site shows only Colorado address), https://clutch.co/profile/matrix-bricks (Dubai office, HQ Mumbai, 4.8, 38 reviews).
+- Si3 Digital Marketing Agency: https://clutch.co/profile/si3-digital-marketing-agency (HQ Dubai Opal Tower, Sharjah, founded 2009, 5.0, 22 reviews; Facebook/Instagram advertising). Own site https://www.si3.ae/ not fetched.
+- Web Tonic: https://www.webtonic.io, https://www.webtonic.io/office/dubai (IFZA Business Park, Meta ads, Arabic/English), https://clutch.co/profile/web-tonic (5.0, 78 reviews, founded 2018).
+- MK7: facts supplied by MaryKate.
+- Considered, not used: ExpandX (Dubai office only on Clutch), Optivio Media (0 reviews).
