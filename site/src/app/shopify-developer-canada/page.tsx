@@ -6,7 +6,7 @@ import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
 import { PriceBlock, offerSchema } from "@/components/site/price-block";
-import { websitePlans, priceNotes } from "@/lib/prices";
+import { websitePlans, priceNotes, usdLabel } from "@/lib/prices";
 
 /* Landing page for "shopify developer canada", "shopify agency toronto", "shopify expert montreal". Remote from Beirut, says so. No prices (MaryKate rule). Tax/language points are general guidance. */
 
@@ -24,8 +24,8 @@ const EYEBROW = "Shopify · Canada, built from Beirut";
 const LEDE =
   "Shopify stores for Canadian brands, built remotely by our team in Beirut: bilingual English and French storefronts, the payment options Canadians expect, clear shipping and tax messaging, and tracking that counts every sale.";
 const PRICING =
-  "Our Shopify store packages are $300 for up to 200 products, $500 for a larger catalog and $1,000 for unlimited products with 3 months of store management included. Prices are in US dollars and the same in every country we work in. Shopify's own plan and app fees are paid directly to Shopify.";
-const PLANS = websitePlans("en", { shopify: true });
+  "Our Shopify store packages are US$300 for up to 200 products, US$500 for a larger catalog and US$1,000 for unlimited products with 3 months of store management included. Prices are in US dollars and the same in every country we work in. Shopify's own plan and app fees are paid directly to Shopify.";
+const PLANS = usdLabel(websitePlans("en", { shopify: true }));
 const PRICE_NOTES = priceNotes("en", { which: true });
 const WA_TEXT = "Hi MK7, I'm in Canada and I'd like a Shopify store. Can you tell me which package fits?";
 const H = {
@@ -94,7 +94,7 @@ const STEPS = [
 const FAQ = [
   {
     "q": "How much does a Shopify store cost in Canada?",
-    "a": "Our Shopify packages are $300 for up to 200 products, $500 for a larger catalog and $1,000 for unlimited products with 3 months of store management included, in US dollars. Shopify's plan fees go to Shopify."
+    "a": "Our Shopify packages are US$300 for up to 200 products, US$500 for a larger catalog and US$1,000 for unlimited products with 3 months of store management included, in US dollars. Shopify's plan fees go to Shopify."
   },
   {
     "q": "Can a Shopify developer in Lebanon build my Canadian store?",

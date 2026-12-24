@@ -1,4 +1,4 @@
-import { websitePlans, priceNotes } from "@/lib/prices";
+import { websitePlans, priceNotes, usdLabel } from "@/lib/prices";
 import { FrLanding, frMetadata, type FrLandingData } from "../_components/fr-landing";
 
 /* Page française pour « développeur Shopify Québec », « agence Shopify Montréal », « boutique Shopify bilingue ».
@@ -26,7 +26,7 @@ const D: FrLandingData = {
   lede: "Des boutiques Shopify pour les marques québécoises et canadiennes, créées à distance par notre équipe à Beyrouth : vitrine en français et en anglais, modes de paiement attendus par les Canadiens, livraison et taxes claires, et un suivi qui compte chaque vente.",
   pricing:
     "Nos forfaits de boutique Shopify coûtent 300 $ US jusqu’à 200 produits, 500 $ US pour un catalogue plus grand et 1 000 $ US pour des produits illimités avec 3 mois de gestion de la boutique inclus. Ces prix sont les mêmes dans tous les pays où nous travaillons. L’abonnement Shopify et les applications payantes sont payés directement à Shopify.",
-  plans: websitePlans("fr", { shopify: true }),
+  plans: usdLabel(websitePlans("fr", { shopify: true })),
   priceNotes: priceNotes("fr", { which: true }),
   waText: "Bonjour MK7, je suis au Canada et j’aimerais une boutique Shopify. Quel forfait me convient ?",
   h: {

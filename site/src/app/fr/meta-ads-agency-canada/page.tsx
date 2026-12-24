@@ -1,4 +1,4 @@
-import { adsPlans, priceNotes } from "@/lib/prices";
+import { adsPlans, priceNotes, usdLabel } from "@/lib/prices";
 import { FrLanding, frMetadata, type FrLandingData } from "../_components/fr-landing";
 
 /* Page française pour « agence Meta Ads Canada », « agence publicité Facebook Québec », « agence publicité Instagram Montréal ».
@@ -29,7 +29,7 @@ const D: FrLandingData = {
   lede: "Publicités Facebook et Instagram pour les marques de Montréal, Québec, Toronto et partout au Canada, planifiées et gérées à distance par notre équipe certifiée Meta à Beyrouth, en français et en anglais, et mesurées sur les ventes qu’elles génèrent.",
   pricing:
     "Notre gestion des publicités coûte 400 $ US par mois, et ce prix est le même dans tous les pays où nous travaillons. Votre budget publicitaire est à part : vous le payez directement à Meta depuis votre propre compte, et, lors d’un appel stratégique gratuit, nous examinons votre objectif et vos chiffres pour vous proposer un budget de départ réaliste en dollars canadiens.",
-  plans: adsPlans("fr"),
+  plans: usdLabel(adsPlans("fr")),
   priceNotes: priceNotes("fr", { platform: "Meta" }),
   waText: "Bonjour MK7, je suis au Canada et j’aimerais de l’aide pour mes publicités Meta (Facebook et Instagram).",
   h: {

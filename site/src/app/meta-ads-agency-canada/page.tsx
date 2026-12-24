@@ -6,7 +6,7 @@ import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
 import { PriceBlock, offerSchema } from "@/components/site/price-block";
-import { adsPlans, priceNotes } from "@/lib/prices";
+import { adsPlans, priceNotes, usdLabel } from "@/lib/prices";
 
 /* Landing page for "meta ads agency canada", "facebook ads agency toronto", "instagram ads agency montreal". MK7 has no office in Canada: the team works remotely from Beirut, and the copy says so. Legal points (Quebec French rules, CASL, Law 25) are stated as general guidance with a "check with a lawyer" note. */
 
@@ -24,8 +24,8 @@ const EYEBROW = "Meta ads · Canada, run from Beirut";
 const LEDE =
   "Facebook and Instagram ads for brands in Toronto, Vancouver, Montreal and across Canada, planned and managed remotely by our Meta certified team in Beirut, in English and French, and measured by the sales they bring in.";
 const PRICING =
-  "Our ads management is $400 per month, in US dollars, and the price is the same in every country we work in. Your ad budget is separate: you pay it directly to Meta from your own account, and on a free strategy call we look at your goal and your numbers and suggest a realistic starting budget in Canadian dollars.";
-const PLANS = adsPlans();
+  "Our ads management is US$400 per month, and the price is the same in every country we work in. Your ad budget is separate: you pay it directly to Meta from your own account, and on a free strategy call we look at your goal and your numbers and suggest a realistic starting budget in Canadian dollars.";
+const PLANS = usdLabel(adsPlans());
 const PRICE_NOTES = priceNotes("en", { platform: "Meta" });
 const WA_TEXT = "Hi MK7, I'm in Canada and I'd like help with Meta ads (Facebook and Instagram).";
 const H = {
@@ -94,7 +94,7 @@ const STEPS = [
 const FAQ = [
   {
     "q": "How much do Meta ads cost in Canada?",
-    "a": "Our ads management is $400 per month, in US dollars. Your ad budget is paid directly to Meta, separate from our fee, and we suggest a realistic starting budget on a free strategy call once we know your goal."
+    "a": "Our ads management is US$400 per month. Your ad budget is paid directly to Meta, separate from our fee, and we suggest a realistic starting budget on a free strategy call once we know your goal."
   },
   {
     "q": "Can an agency in Lebanon run ads for a Canadian brand?",

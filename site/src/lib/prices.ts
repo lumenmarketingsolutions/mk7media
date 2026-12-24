@@ -237,6 +237,12 @@ export function withAed(plans: Plan[], lang: "en" | "ar" = "en"): Plan[] {
   });
 }
 
+/* Canada pages: Canadians also use "$", so cards show "US$400" instead of "$400" (and "$300" in card text becomes "US$300"). */
+const usd = (t: string) => t.replace(/(^|[^A-Z])\$(?=\d)/g, (_m, pre) => `${pre}US$`);
+export function usdLabel(plans: Plan[]): Plan[] {
+  return plans.map((p) => ({ ...p, cur: "US$", extra: p.extra && usd(p.extra), features: p.features.map(usd) }));
+}
+
 /* Labels for the PriceBlock buttons in each language. */
 export const PRICE_LABELS: Record<PriceLang, { waLabel: string; emailLabel: string }> = {
   en: { waLabel: "Message us on WhatsApp", emailLabel: "Or send an email enquiry" },

@@ -4,7 +4,7 @@ import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF } from "@/lib/site";
 import { DUBAI_PAGES, DUBAI_GUIDES } from "@/lib/dubai";
 import { PriceBlock, offerSchema } from "@/components/site/price-block";
-import { allPlans, overviewPlans, priceNotes, withAed, PRICE_LABELS } from "@/lib/prices";
+import { allPlans, overviewPlans, priceNotes, usdLabel, withAed, PRICE_LABELS } from "@/lib/prices";
 import { COUNTRIES, CITIES, ISO, LABELS, PRICE_SECTION, countryPath, cityPath, type Country, type Locale } from "@/lib/countries";
 
 /* Lebanon service pages, linked from the Lebanon city pages. */
@@ -154,7 +154,7 @@ export function CountryLanding({ c, locale, city = false }: { c: Country; locale
               {c.slug === "uae" && (locale === "en" || locale === "ar") ? (
                 <PriceBlock plans={withAed(overviewPlans(locale), locale)} notes={priceNotes(locale, { aed: true }).slice(1)} waText={P.wa(c.in)} {...PRICE_LABELS[locale]} />
               ) : (
-                <PriceBlock plans={overviewPlans(locale)} waText={P.wa(c.in)} {...PRICE_LABELS[locale]} />
+                <PriceBlock plans={c.slug === "canada" ? usdLabel(overviewPlans(locale)) : overviewPlans(locale)} waText={P.wa(c.in)} {...PRICE_LABELS[locale]} />
               )}
             </div>
           </div>

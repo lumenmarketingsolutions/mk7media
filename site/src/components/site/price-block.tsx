@@ -14,6 +14,7 @@ export type Plan = {
   monthly?: boolean; // for units written in another language
   from?: string; // small label before the price, e.g. "From" when the card covers several prices
   aed?: string; // approximate UAE dirham line under the price, UAE pages only (withAed in lib/prices.ts)
+  cur?: string; // currency symbol shown before the price, default "$" ("US$" on Canada pages, usdLabel in lib/prices.ts)
 };
 
 export const waLink = (text: string) => `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(text)}`;
@@ -51,7 +52,8 @@ export function PriceBlock({
             <h3 className="text-[15px] font-medium text-text">{p.name}</h3>
             <p className="mt-3 text-[34px] font-medium tracking-[-0.02em] text-text">
               {p.from && <span className="mr-1.5 text-[15px] font-normal text-muted">{p.from}</span>}
-              ${p.price.toLocaleString("en-US")}
+              {p.cur ?? "$"}
+              {p.price.toLocaleString("en-US")}
               {p.unit && <span className="ml-1 text-[15px] font-normal text-muted">{p.unit}</span>}
             </p>
             {p.extra && <p className="text-[15px] text-muted">{p.extra}</p>}
