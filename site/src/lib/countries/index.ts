@@ -37,7 +37,7 @@ export const cityPath = (slug: string) => `/marketing-agency-lebanon/${slug}`;
 
 /* ISO codes for schema areaServed */
 export const ISO: Record<string, string> = {
-  uae: "AE", "saudi-arabia": "SA", qatar: "QA", kuwait: "KW", cyprus: "CY", usa: "US", uk: "GB", canada: "CA", australia: "AU", jordan: "JO", iraq: "IQ", romania: "RO",
+  uae: "AE", "saudi-arabia": "SA", qatar: "QA", kuwait: "KW", cyprus: "CY", usa: "US", uk: "GB", canada: "CA", australia: "AU", jordan: "JO", iraq: "IQ", oman: "OM", bahrain: "BH", romania: "RO",
 };
 
 export function getCountry(locale: Locale, slug: string) {
