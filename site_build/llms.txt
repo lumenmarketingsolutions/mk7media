@@ -143,11 +143,8 @@ Full list: https://mk7media.com/services
 ## Free tools
 - Meta ads budget calculator, ROAS / break-even calculator, website cost calculator: https://mk7media.com/tools
 
-## Case studies (stores MK7 built)
+## Case study (MK7's own store; client names are kept private)
 - MK Atelier (MK7's own in-house brand), Shopify store for luxury sculpture and décor shipped worldwide: https://mk7media.com/work/mk-atelier
-- Silvaura, custom coded jewellery store built in Next.js: https://mk7media.com/work/silvaura
-- Nostalgia Fridge, Shopify launch for a retro fridge brand in Lebanon with cash on delivery: https://mk7media.com/work/nostalgia-fridge
-- Links Beirut, Shopify jewellery store for Lebanon with free delivery and a lifetime warranty: https://mk7media.com/work/links-beirut
 - All work: https://mk7media.com/work
 
 ## Guides (answers to common questions)
