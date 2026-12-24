@@ -94,6 +94,22 @@
         "n": "بيانات العملاء",
         "l": "يضع القانون الاتحادي لحماية البيانات الشخصية في الإمارات قواعد لجمع البيانات الشخصية واستخدامها، لذلك نبني نماذج العملاء المحتملين ومتابعات WhatsApp بموافقة واضحة."
       }
+    ],
+    "pages": [
+      { "href": "/ar/website-design-dubai", "name": "تصميم المواقع في دبي" },
+      { "href": "/ar/seo-agency-dubai", "name": "خدمات SEO في دبي" },
+      { "href": "/ar/social-media-marketing-dubai", "name": "تسويق وسائل التواصل الاجتماعي في دبي" },
+      { "href": "/ar/meta-ads-agency-uae", "name": "إعلانات Meta في الإمارات" },
+      { "href": "/ar/google-ads-agency-dubai", "name": "إدارة إعلانات Google في دبي" },
+      { "href": "/ar/ecommerce-website-dubai", "name": "المتاجر الإلكترونية في دبي" },
+      { "href": "/ar/whatsapp-marketing-dubai", "name": "تسويق WhatsApp وأتمتته في دبي" },
+      { "href": "/ar/whatsapp-marketing-uae", "name": "تسويق WhatsApp في الإمارات" },
+      { "href": "/ar/tiktok-snapchat-ads-uae", "name": "إعلانات TikTok وSnapchat في الإمارات" },
+      { "href": "/ar/shopify-developer-uae", "name": "مطور Shopify في الإمارات" },
+      { "href": "/ar/industries/restaurants-dubai", "name": "تسويق المطاعم في دبي" },
+      { "href": "/ar/industries/clinics-dubai", "name": "تسويق العيادات والرعاية الصحية في دبي" },
+      { "href": "/ar/industries/beauty-salons-dubai", "name": "تسويق صالونات التجميل والسبا في دبي" },
+      { "href": "/ar/industries/home-services-dubai", "name": "تسويق خدمات المنازل في دبي" }
     ]
   },
   {
