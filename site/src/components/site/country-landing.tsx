@@ -154,7 +154,7 @@ export function CountryLanding({ c, locale, city = false }: { c: Country; locale
               {c.slug === "uae" && (locale === "en" || locale === "ar") ? (
                 <PriceBlock plans={withAed(overviewPlans(locale), locale)} notes={priceNotes(locale, { aed: true }).slice(1)} waText={P.wa(c.in)} {...PRICE_LABELS[locale]} />
               ) : (
-                <PriceBlock plans={c.slug === "canada" ? usdLabel(overviewPlans(locale)) : overviewPlans(locale)} waText={P.wa(c.in)} {...PRICE_LABELS[locale]} />
+                <PriceBlock plans={(c.slug === "canada" || c.slug === "australia") ? usdLabel(overviewPlans(locale)) : overviewPlans(locale)} waText={P.wa(c.in)} {...PRICE_LABELS[locale]} />
               )}
             </div>
           </div>
