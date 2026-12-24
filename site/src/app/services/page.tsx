@@ -112,6 +112,11 @@ const GULF = [
   { href: "/meta-ads-agency-saudi-arabia", name: "Meta ads agency for Saudi brands", line: "Facebook and Instagram ads for KSA brands in Arabic and English, with WhatsApp, cash on delivery and Tabby or Tamara sales tracked." },
   { href: "/snapchat-ads-saudi-arabia", name: "Snapchat and TikTok ads for Saudi brands", line: "Vertical video ads for KSA brands, with Snap Pixel, Conversions API and TikTok Events API set up first." },
   { href: "/shopify-developer-saudi-arabia", name: "Shopify developer for Saudi stores", line: "Arabic Shopify stores with cash on delivery, WhatsApp ordering and local payment options." },
+  { href: "/website-design-saudi-arabia", name: "Website design in Saudi Arabia", line: "Arabic-first websites with WhatsApp, bookings and tracking." },
+  { href: "/seo-agency-saudi-arabia", name: "SEO agency in Saudi Arabia", line: "Arabic SEO, Google Maps and AI search for Saudi businesses." },
+  { href: "/social-media-marketing-saudi-arabia", name: "Social media marketing in Saudi Arabia", line: "Snapchat, TikTok, Instagram and X content in Arabic, licensed creators only." },
+  { href: "/google-ads-agency-saudi-arabia", name: "Google Ads agency in Saudi Arabia", line: "Arabic and English search, YouTube and shopping tracked to sales." },
+  { href: "/whatsapp-marketing-saudi-arabia", name: "WhatsApp marketing in Saudi Arabia", line: "WhatsApp Business Platform, Arabic chatbots and chat sales tracking." },
 ];
 
 export default function Services() {
