@@ -51,7 +51,7 @@ const OWN = {
 
 const COMMON_LINKS = [
   { href: "/marketing-agency/qatar", n: "Marketing agency for Doha and Qatar", l: "Everything MK7 does for businesses in Qatar." },
-  { href: "/meta-ads-agency-qatar", n: "Meta ads agency for Qatar brands", l: "Facebook and Instagram ads sized for a small, high-income market." },
+  { href: "/meta-ads-agency-qatar", n: "Meta ads agency for Qatar brands", l: "Facebook and Instagram ads sized for a small, high-income market." },  { href: "/blog/hiring-a-marketing-agency-qatar", n: "How to choose a marketing agency for a Qatar business", l: "Questions to ask, small-market budgets and red flags." },
 ];
 
 export const QATAR: Record<string, DubaiPage> = {
@@ -319,6 +319,7 @@ export const QATAR: Record<string, DubaiPage> = {
     ],
     links: [
       { href: "/website-design-qatar", n: "Website design in Doha and Qatar", l: "Business websites without a store." },
+      { href: "/blog/sell-online-in-qatar", n: "How to start selling online in Qatar", l: "Store, payments, delivery, WhatsApp and first ads." },
       { href: "/whatsapp-marketing-qatar", n: "WhatsApp marketing in Qatar", l: "Confirm orders and answer shoppers on WhatsApp." },
       ...COMMON_LINKS,
       { href: "/services/shopify-development", n: "Shopify development", l: "How MK7 builds and launches Shopify stores." },
