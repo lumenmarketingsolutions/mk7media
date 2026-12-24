@@ -52,7 +52,7 @@ const OWN = {
 
 const COMMON_LINKS = [
   { href: "/marketing-agency/kuwait", n: "Marketing agency for Kuwait", l: "Everything MK7 does for businesses in Kuwait." },
-  { href: "/meta-ads-agency-kuwait", n: "Meta ads agency for Kuwait brands", l: "Instagram and Facebook ads judged on orders, including DM sales." },
+  { href: "/meta-ads-agency-kuwait", n: "Meta ads agency for Kuwait brands", l: "Instagram and Facebook ads judged on orders, including DM sales." },  { href: "/blog/hiring-a-marketing-agency-kuwait", n: "How to choose a digital marketing agency in Kuwait", l: "The DM question, Arabic creative, budgets and red flags." },
 ];
 
 export const KUWAIT: Record<string, DubaiPage> = {
@@ -373,6 +373,7 @@ export const KUWAIT: Record<string, DubaiPage> = {
     ],
     links: [
       { href: "/website-design-kuwait", n: "Website design in Kuwait", l: "Business websites without a store." },
+      { href: "/blog/instagram-to-online-store-kuwait", n: "From Instagram orders to an online store in Kuwait", l: "When to move, KNET payments, delivery and keeping WhatsApp." },
       { href: "/whatsapp-marketing-kuwait", n: "WhatsApp marketing in Kuwait", l: "Confirm orders and answer shoppers on WhatsApp." },
       ...COMMON_LINKS,
       { href: "/services/shopify-development", n: "Shopify development", l: "How MK7 builds and launches Shopify stores." },
