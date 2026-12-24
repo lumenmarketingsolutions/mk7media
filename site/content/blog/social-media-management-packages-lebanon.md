@@ -107,7 +107,7 @@ Watch for these when comparing packages:
 - **Pressure to sign fast.** A good fit is still a good fit after a day to think.
 - **No plan for messages.** Content that gets attention but no reply system leaks sales.
 
-It also helps to read our advice on [how to choose a Meta ads agency in Lebanon](/blog/how-to-choose-a-meta-ads-agency-in-lebanon), since many of the same checks apply to social media work.
+It also helps to read our advice on [how to choose a Meta ads agency in Lebanon](/blog/how-to-choose-a-meta-ads-agency-in-lebanon), since many of the same checks apply to social media work. To see which agencies offer social media management in Lebanon, read our comparison of [social media marketing agencies in Lebanon](/blog/social-media-marketing-agencies-lebanon).
 
 ## Want help with this?
 

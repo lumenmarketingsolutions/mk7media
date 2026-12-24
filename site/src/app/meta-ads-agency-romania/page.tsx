@@ -13,7 +13,7 @@ const PATH = "/meta-ads-agency-romania";
 export const metadata: Metadata = {
   title: { absolute: "Meta Ads Agency for Romanian Brands | Bucharest & Romania" },
   description:
-    "Facebook and Instagram ads for Romanian brands in Romanian, with cash on delivery (ramburs) tracking and Conversions API, run by MK7 Media from Beirut on the same clock as Bucharest.",
+    "Facebook and Instagram ads in Romanian for Romanian brands, with cash on delivery (ramburs) tracking, run by MK7 Media from Beirut on Bucharest time.",
   alternates: { canonical: PATH },
 };
 

@@ -14,7 +14,7 @@ const PATH = "/industries/cleaning-business-marketing";
 export const metadata: Metadata = {
   title: { absolute: "Cleaning Business Marketing Agency: Ads, Google and Booked Cleans" },
   description:
-    "Marketing for US cleaning companies: Facebook and Google ads, Google Business Profile, reviews, instant lead follow-up and websites that turn quote requests into recurring clients.",
+    "Marketing for US cleaning companies: Facebook and Google ads, Google Business Profile, reviews and fast lead follow-up that turns quotes into recurring clients.",
   alternates: { canonical: PATH },
 };
 
