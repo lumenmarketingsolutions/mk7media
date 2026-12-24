@@ -28,7 +28,7 @@ const D: FrLandingData = {
   eyebrow: "Publicité Meta · Canada et Québec, depuis Beyrouth",
   lede: "Publicités Facebook et Instagram pour les marques de Montréal, Québec, Toronto et partout au Canada, planifiées et gérées à distance par notre équipe certifiée Meta à Beyrouth, en français et en anglais, et mesurées sur les ventes qu’elles génèrent.",
   pricing:
-    "Notre gestion des publicités coûte 400 $ US par mois, et ce prix est le même dans tous les pays où nous travaillons. Votre budget publicitaire est à part : vous le payez directement à Meta depuis votre propre compte, et lors d’un appel stratégique gratuit nous examinons votre objectif et vos chiffres pour vous proposer un budget de départ réaliste en dollars canadiens.",
+    "Notre gestion des publicités coûte 400 $ US par mois, et ce prix est le même dans tous les pays où nous travaillons. Votre budget publicitaire est à part : vous le payez directement à Meta depuis votre propre compte, et, lors d’un appel stratégique gratuit, nous examinons votre objectif et vos chiffres pour vous proposer un budget de départ réaliste en dollars canadiens.",
   plans: adsPlans("fr"),
   priceNotes: priceNotes("fr", { platform: "Meta" }),
   waText: "Bonjour MK7, je suis au Canada et j’aimerais de l’aide pour mes publicités Meta (Facebook et Instagram).",
@@ -37,7 +37,7 @@ const D: FrLandingData = {
     intro: ["Publicités Meta au Canada,", "gérées depuis Beyrouth."],
     get: ["Ce que notre équipe fait", { t: "pour les marques canadiennes.", accent: true }],
     steps: ["Comment nous travaillons", { t: "à distance.", accent: true }],
-    pricing: ["Combien coûtent les publicités Meta", "au Canada ?"],
+    pricing: ["Combien coûtent les publicités Meta", "au Canada ?"],
     faq: ["Publicités Meta au Canada,", { t: "questions-réponses.", accent: true }],
     closer: ["Faisons en sorte que vos publicités", { t: "se rentabilisent.", accent: true }],
   },
@@ -62,7 +62,7 @@ const D: FrLandingData = {
     { n: "Amélioration chaque semaine", l: "Le budget va vers ce qui vend, de nouveaux créatifs sont ajoutés, et vous recevez un rapport chaque semaine." },
   ],
   faq: [
-    { q: "Combien coûtent les publicités Meta au Canada ?", a: "Notre gestion des publicités coûte 400 $ US par mois. Votre budget publicitaire est payé directement à Meta, séparément de nos honoraires, et nous vous proposons un budget de départ réaliste lors d’un appel stratégique gratuit, une fois votre objectif connu." },
+    { q: "Combien coûtent les publicités Meta au Canada ?", a: "Notre gestion des publicités coûte 400 $ US par mois. Votre budget publicitaire est payé directement à Meta, séparément de nos honoraires, et nous vous proposons un budget de départ réaliste lors d’un appel stratégique gratuit, une fois votre objectif connu." },
     { q: "Une agence au Liban peut-elle gérer les publicités d’une marque québécoise ?", a: "Oui. Les publicités Meta se gèrent en ligne. Vous nous ajoutez comme partenaire dans votre Business Manager, les annonces tournent dans votre propre compte publicitaire et vous restez propriétaire du compte, du pixel et des données." },
     { q: "Avez-vous un bureau à Montréal ou à Toronto ?", a: "Non. Notre équipe est à Beyrouth et travaille à distance avec les marques canadiennes. Montréal et Toronto ont sept heures de retard sur Beyrouth, donc nous nous rencontrons le matin chez vous à une heure fixe chaque semaine." },
     { q: "Mes publicités doivent-elles être en français au Québec ?", a: "Si vous faites de la publicité auprès des Québécois, la Charte de la langue française exige en général que votre publicité commerciale soit offerte en français, et une autre langue ne peut pas y être plus visible. Nous créons des campagnes françaises distinctes pour le Québec. Les règles ont changé avec la loi 96, alors validez votre situation avec un avocat québécois." },

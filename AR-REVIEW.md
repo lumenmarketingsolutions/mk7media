@@ -1,5 +1,16 @@
 # Arabic text to review (native speaker)
 
+Reviewed by Claude 2026-12-24 at MaryKate's request; fixes applied in source.
+
+- Register kept as on the existing pages: Modern Standard Arabic with "السوشيال ميديا"/"ستوريز", prices written "300$", "بـ650$", "لـ7 فيديوهات" (no space; "بـ 650$" fixed everywhere).
+- Ads cards: تقرير أسبوعي عن الصرف وتكلفة النتيجة والمبيعات → تقرير أسبوعي عن الإنفاق وتكلفة كل نتيجة والمبيعات
+- "Not sure" note: أرسل لنا على WhatsApp ماذا تبيع وكم منتجاً عندك تقريباً، وسنخبرك → أخبرنا على WhatsApp بما تبيعه وبعدد منتجاتك تقريباً، وسنقترح عليك الباقة المناسبة
+- "العلامات التي…" (ambiguous: marks/signs) → "العلامات التجارية التي…" in the Shopify, Meta, Google and social "who" lists
+- Meta who: التي تُغلق مبيعاتها على WhatsApp (English calque of "close") → التي تُتمّ مبيعاتها عبر WhatsApp
+- Website/Google who: اتصالات → مكالمات; الأعمال التي موقعها الحالي بطيء أو قديم أو صعب التعديل → الأعمال التي لديها موقع بطيء أو قديم أو يصعب تعديله
+- SEO who: أن تتصدّر صفحات منتجاتها وفئاتها (missing object) → …نتائج البحث; إجابات الذكاء الاصطناعي → إجابات أدوات الذكاء الاصطناعي; خسرت زياراتها بعد إعادة تصميم أو لم تظهر أبداً → فقدت زياراتها بعد إعادة التصميم، أو التي لم تظهر في نتائج البحث أصلاً
+- WhatsApp messages and "كم تكلفة…" FAQ questions left as is (customer voice / how people search).
+
 New Arabic text added on 2026-12-24 to the 6 Arabic Lebanon service pages. Everything else on these pages was already live before. Please check wording, tone and the Lebanese audience fit, then tell Claude what to change.
 
 Shared labels (all pages): "لمن هذه الخدمة؟" (section title), "راسلنا على WhatsApp" (button), "أو أرسل استفسارك بالبريد الإلكتروني" (email link).

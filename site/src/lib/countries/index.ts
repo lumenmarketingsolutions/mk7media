@@ -72,8 +72,8 @@ export const PRICE_SECTION: Record<Locale, { prices: string; intro: string; wa: 
   },
   el: {
     prices: "Οι τιμές μας",
-    intro: "Οι τιμές μας είναι ίδιες σε όλες τις χώρες όπου εργαζόμαστε, σε δολάρια ΗΠΑ. Ο προϋπολογισμός διαφήμισης πληρώνεται απευθείας στις πλατφόρμες, χωριστά από την αμοιβή μας.",
-    wa: (i) => `Γεια σας MK7, είμαι ${i} και θα ήθελα να μάθω ποιες υπηρεσίες σας ταιριάζουν στην επιχείρησή μου.`,
+    intro: "Οι τιμές μας είναι ίδιες σε όλες τις χώρες όπου δραστηριοποιούμαστε, σε δολάρια ΗΠΑ. Ο προϋπολογισμός διαφήμισης πληρώνεται απευθείας στις πλατφόρμες, χωριστά από την αμοιβή μας.",
+    wa: (i) => `Γεια σας, MK7! Είμαι ${i} και θα ήθελα να μάθω ποιες υπηρεσίες σας ταιριάζουν στην επιχείρησή μου.`,
   },
   ro: {
     prices: "Prețurile noastre",
@@ -85,6 +85,6 @@ export const PRICE_SECTION: Record<Locale, { prices: string; intro: string; wa: 
 export const LABELS: Record<Locale, { why: string; whyAccent: string; sectors: string; sectorsAccent: string; local: string; faq: string; ready: string; others: string; lang: string; cta: string }> = {
   en: { why: "Why work with", whyAccent: "MK7.", sectors: "Where we", sectorsAccent: "can help.", local: "Money and rules", faq: "Common", ready: "Ready to grow", others: "Other countries we work in", lang: "English", cta: "Book a free strategy call" },
   ar: { why: "لماذا تعمل مع", whyAccent: "MK7؟", sectors: "القطاعات التي", sectorsAccent: "نخدمها.", local: "الأسعار والقوانين", faq: "أسئلة", ready: "جاهز للنمو", others: "دول أخرى نعمل فيها", lang: "العربية", cta: "احجز مكالمة استراتيجية مجانية" },
-  el: { why: "Γιατί να συνεργαστείτε με", whyAccent: "την MK7.", sectors: "Πού μπορούμε", sectorsAccent: "να βοηθήσουμε.", local: "Τιμές και κανόνες", faq: "Συχνές", ready: "Έτοιμοι να αναπτυχθείτε", others: "Άλλες χώρες όπου εργαζόμαστε", lang: "Ελληνικά", cta: "Κλείστε δωρεάν κλήση στρατηγικής" },
+  el: { why: "Γιατί να συνεργαστείτε με", whyAccent: "την MK7.", sectors: "Πού μπορούμε", sectorsAccent: "να βοηθήσουμε.", local: "Τιμές και κανόνες", faq: "Συχνές", ready: "Έτοιμοι να αναπτυχθείτε", others: "Άλλες χώρες όπου δραστηριοποιούμαστε", lang: "Ελληνικά", cta: "Κλείστε δωρεάν κλήση στρατηγικής" },
   ro: { why: "De ce să lucrați cu", whyAccent: "MK7.", sectors: "Unde vă putem", sectorsAccent: "ajuta.", local: "Bani și reguli", faq: "Întrebări frecvente", ready: "Pregătiți să creșteți", others: "Alte țări în care lucrăm", lang: "Română", cta: "Programați un apel de strategie gratuit" },
 };

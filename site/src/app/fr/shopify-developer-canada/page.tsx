@@ -25,16 +25,16 @@ const D: FrLandingData = {
   eyebrow: "Shopify · Canada et Québec, depuis Beyrouth",
   lede: "Des boutiques Shopify pour les marques québécoises et canadiennes, créées à distance par notre équipe à Beyrouth : vitrine en français et en anglais, modes de paiement attendus par les Canadiens, livraison et taxes claires, et un suivi qui compte chaque vente.",
   pricing:
-    "Nos forfaits de boutique Shopify coûtent 300 $ US jusqu’à 200 produits, 500 $ US pour un catalogue plus grand et 1 000 $ US pour des produits illimités avec 3 mois de gestion de la boutique inclus. Ces prix sont les mêmes dans tous les pays où nous travaillons. L’abonnement Shopify et les applications payantes sont payés directement à Shopify.",
+    "Nos forfaits de boutique Shopify coûtent 300 $ US jusqu’à 200 produits, 500 $ US pour un catalogue plus grand et 1 000 $ US pour des produits illimités avec 3 mois de gestion de la boutique inclus. Ces prix sont les mêmes dans tous les pays où nous travaillons. L’abonnement Shopify et les applications payantes sont payés directement à Shopify.",
   plans: websitePlans("fr", { shopify: true }),
   priceNotes: priceNotes("fr", { which: true }),
-  waText: "Bonjour MK7, je suis au Canada et j’aimerais une boutique Shopify. Quel forfait me convient ?",
+  waText: "Bonjour MK7, je suis au Canada et j’aimerais une boutique Shopify. Quel forfait me convient ?",
   h: {
     h1: ["Développeur Shopify", { t: "au Canada et au Québec.", accent: true }],
     intro: ["Des boutiques Shopify pour le Canada,", "créées depuis Beyrouth."],
     get: ["Ce que notre équipe Shopify", { t: "construit pour vous.", accent: true }],
     steps: ["Comment se déroule", { t: "un projet Shopify.", accent: true }],
-    pricing: ["Combien coûte une boutique Shopify", "au Canada ?"],
+    pricing: ["Combien coûte une boutique Shopify", "au Canada ?"],
     faq: ["Shopify au Canada,", { t: "questions-réponses.", accent: true }],
     closer: ["Construisons une boutique", { t: "où les Canadiens achètent.", accent: true }],
   },
@@ -59,7 +59,7 @@ const D: FrLandingData = {
     { n: "Croissance après le lancement", l: "Publicité, référencement et optimisation des conversions en option, pour que la boutique continue de s’améliorer." },
   ],
   faq: [
-    { q: "Combien coûte une boutique Shopify au Canada ?", a: "Nos forfaits Shopify coûtent 300 $ US jusqu’à 200 produits, 500 $ US pour un catalogue plus grand et 1 000 $ US pour des produits illimités avec 3 mois de gestion de la boutique inclus. Les frais d’abonnement vont à Shopify." },
+    { q: "Combien coûte une boutique Shopify au Canada ?", a: "Nos forfaits Shopify coûtent 300 $ US jusqu’à 200 produits, 500 $ US pour un catalogue plus grand et 1 000 $ US pour des produits illimités avec 3 mois de gestion de la boutique inclus. L’abonnement Shopify est payé directement à Shopify." },
     { q: "Un développeur Shopify au Liban peut-il créer ma boutique québécoise ?", a: "Oui. Shopify est entièrement en ligne. Vous nous invitez comme collaborateur dans votre boutique, nous travaillons dans votre compte et vous restez propriétaire de la boutique, du thème et des données." },
     { q: "Ma boutique Shopify doit-elle être en français ?", a: "Si vous vendez à des Québécois, la loi linguistique du Québec s’attend en général à ce que le contenu commercial qui leur est destiné, y compris le site Web, soit offert en français. Nous configurons une version française complète. Validez votre situation avec un avocat québécois." },
     { q: "Configurez-vous la TPS, la TVQ et la TVH dans Shopify ?", a: "Oui. Nous paramétrons les taxes canadiennes dans Shopify selon les provinces où vous êtes inscrit. Votre comptable doit confirmer les inscriptions et les taux pour votre entreprise." },

@@ -1,5 +1,18 @@
 # Non-English price text to review (native speakers)
 
+Reviewed by Claude 2026-12-24 at MaryKate's request; fixes applied in source.
+
+- Arabic: same card/note fixes as AR-REVIEW.md (shared in lib/prices.ts); بـ 650$ → بـ650$ everywhere; SEO Dubai "SEO عندنا إعداد" → "SEO عندنا: إعداد"
+- Arabic Qatar: ونقترح ميزانية بدء يستطيع تحمّلها (unclear subject) → ونقترح ميزانية بداية يستوعبها هذا الجمهور
+- Arabic TikTok/Snapchat UAE: تدفع ميزانية الإعلانات لـ TikTok وSnapchat مباشرة، ورسوم… → تدفع ميزانية الإعلانات مباشرةً إلى TikTok وSnapchat، أما رسوم… فهي 400$ شهرياً
+- Arabic Google Dubai: تدفعها لـ Google → تدفعها إلى Google; ، والسعر نفسه → ، وهو السعر نفسه; نراجع عمليات البحث الخاصة بك → نراجع عبارات البحث في مجالك
+- Arabic Shopify UAE/Saudi: كما تفرض Shopify باقتها الشهرية الخاصة → كما تتقاضى Shopify اشتراكها الشهري الخاص; وللدفع والتوصيل رسوم خاصة بتطبيقاتهما → ولتطبيقات الدفع والتوصيل رسومها الخاصة
+- Arabic Snapchat Saudi FAQ: ومنافستك → والمنافسة في مجالك
+- French: non-breaking spaces before : ? and $ and in 1 000 / 1 200 / "$ US" (prices.ts fr block, Canada pages); "Boutique Shopify : Jusqu’à" → "Boutique Shopify : jusqu’à" (lower case after colon, also el/ro Shopify card names); "Écrivez-nous… et nous vous le dirons" → "Dites-nous… et nous vous indiquerons le bon forfait"; "les mêmes dans tous les pays" → "identiques dans tous les pays"; "Publications fixes" → "Publications statiques"; "payé directement à la plateforme, à part" → "payé séparément, directement à la plateforme"; added commas around "lors d’un appel stratégique gratuit"; "Les frais d’abonnement vont à Shopify." → "L’abonnement Shopify est payé directement à Shopify."
+- Greek: "όπου εργαζόμαστε" → "όπου δραστηριοποιούμαστε"; "Γεια σας MK7, είμαι…" → "Γεια σας, MK7! Είμαι…"; ads cards rewritten as noun phrases (Σχεδιασμός, στήσιμο και διαχείριση καμπανιών / Τακτικές δοκιμές νέων διαφημίσεων / αναφορά για τη δαπάνη, το κόστος…); "3 μήνες διαχείρισης" → "Περιλαμβάνονται 3 μήνες διαχείρισης"; budget note "στη ${platform}" (wrong for TikTok) → "στην πλατφόρμα ${platform}"; "θα σας πούμε" → "θα σας προτείνουμε το κατάλληλο πακέτο"
+- Romanian: diacritics already correct (ș/ț with comma); "despre buget cheltuit, cost pe rezultat" → "despre bugetul cheltuit, costul pe rezultat"; "Muncă SEO continuă" → "Optimizare SEO continuă"; "și vă spunem noi" → "și vă recomandăm pachetul potrivit"
+- Unchanged by design: the big card price stays "$400" (site-wide component format); no prices, features or claims changed.
+
 Added on 2026-12-24 when MK7's USD prices were put on every country page (MaryKate's decision). Only the new text is listed, grouped by URL. Please check wording and tone, then tell Claude what to change. The numbers are fixed; only the words need checking. Shared card text lives in `site/src/lib/prices.ts`.
 
 ## Shared Arabic text (all Arabic Gulf, Dubai and country pages)
