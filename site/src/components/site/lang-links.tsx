@@ -18,7 +18,7 @@ const TRANSLATED = [
 ];
 
 /* Gulf pages: Arabic version only, no French. */
-const AR_ONLY = ["/website-design-qatar", "/seo-agency-qatar", "/social-media-marketing-qatar", "/google-ads-agency-qatar", "/ecommerce-website-qatar", "/whatsapp-marketing-qatar", "/website-design-dubai", "/seo-agency-dubai", "/social-media-marketing-dubai", "/google-ads-agency-dubai", "/meta-ads-agency-uae", "/shopify-developer-saudi-arabia", "/meta-ads-agency-qatar", "/meta-ads-agency-saudi-arabia", "/snapchat-ads-saudi-arabia", "/shopify-developer-uae", "/tiktok-snapchat-ads-uae", "/whatsapp-marketing-uae", "/marketing-agency/uae", "/marketing-agency/saudi-arabia", "/marketing-agency/qatar", "/marketing-agency/kuwait", "/marketing-agency/jordan", "/marketing-agency/iraq"];
+const AR_ONLY = ["/meta-ads-agency-kuwait", "/website-design-kuwait", "/seo-agency-kuwait", "/social-media-marketing-kuwait", "/google-ads-agency-kuwait", "/ecommerce-website-kuwait", "/whatsapp-marketing-kuwait", "/website-design-qatar", "/seo-agency-qatar", "/social-media-marketing-qatar", "/google-ads-agency-qatar", "/ecommerce-website-qatar", "/whatsapp-marketing-qatar", "/website-design-dubai", "/seo-agency-dubai", "/social-media-marketing-dubai", "/google-ads-agency-dubai", "/meta-ads-agency-uae", "/shopify-developer-saudi-arabia", "/meta-ads-agency-qatar", "/meta-ads-agency-saudi-arabia", "/snapchat-ads-saudi-arabia", "/shopify-developer-uae", "/tiktok-snapchat-ads-uae", "/whatsapp-marketing-uae", "/marketing-agency/uae", "/marketing-agency/saudi-arabia", "/marketing-agency/qatar", "/marketing-agency/kuwait", "/marketing-agency/jordan", "/marketing-agency/iraq"];
 
 /* Pages with a French version only (Canada). */
 const FR_ONLY = ["/meta-ads-agency-canada", "/shopify-developer-canada"];
