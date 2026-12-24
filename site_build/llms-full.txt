@@ -61,6 +61,8 @@ Full list: https://mk7media.com/services
 ## Gulf pages (run remotely from Beirut; no office in the Gulf)
 - Meta ads agency for UAE brands (Dubai, Abu Dhabi): https://mk7media.com/meta-ads-agency-uae (Arabic: https://mk7media.com/ar/meta-ads-agency-uae)
 - Meta ads agency for Qatar brands (Doha, Lusail): https://mk7media.com/meta-ads-agency-qatar (Arabic: https://mk7media.com/ar/meta-ads-agency-qatar)
+- Guide: how to choose a digital marketing agency for a Qatar business: https://mk7media.com/blog/hiring-a-marketing-agency-qatar
+- Guide: how to start selling online in Qatar (store, payments, delivery, ads): https://mk7media.com/blog/sell-online-in-qatar
 - Website design in Doha and Qatar (English and Arabic business websites with WhatsApp, bookings and tracking): https://mk7media.com/website-design-qatar (Arabic: https://mk7media.com/ar/website-design-qatar)
 - SEO agency in Doha and Qatar (Google, Google Maps and AI search for Qatar businesses): https://mk7media.com/seo-agency-qatar (Arabic: https://mk7media.com/ar/seo-agency-qatar)
 - Social media marketing in Qatar (Instagram, TikTok and Snapchat content in English and Arabic): https://mk7media.com/social-media-marketing-qatar (Arabic: https://mk7media.com/ar/social-media-marketing-qatar)
@@ -1425,6 +1427,94 @@ Clutch, DesignRush, Sortlist, GoodFirms and Google Maps all list agencies in the
 
 If you want SEO with published prices, in English and Arabic, [talk to MK7 Media](/contact) about a free call. If another agency on this list fits you better, we would rather you choose them than the wrong fit.
 
+### How to start selling online in Qatar: store, payments, delivery and ads
+URL: https://mk7media.com/blog/sell-online-in-qatar · Published 2026-12-24 · By Marykate Ghazarian, founder of MK7 Media
+
+Qatar is a small market with high spending power, and shoppers are used to ordering everything from their phones. Many businesses start by taking orders on Instagram and WhatsApp, then move to a proper online store when the messages become hard to manage. This guide covers the decisions that matter when you start selling online in Qatar: the store, payments, delivery, WhatsApp and your first ads.
+
+A note on who is writing this: MK7 Media is a digital marketing agency based in Beirut, Lebanon. We build stores and run ads for brands in Qatar remotely, and we do not have an office in Doha. Rules and providers change, so check licensing and payment details with the official bodies and providers before you launch.
+
+## Quick answer
+
+- **Get the business side right first.** Selling as a business in Qatar normally needs the right commercial licence, and payment providers ask for your documents before approving you. Check your case with the Ministry of Commerce and Industry.
+- **Shopify works in Qatar, with one difference:** Shopify Payments is not offered to Qatar businesses, so you connect a third-party payment gateway that supports Qatar.
+- **Offer the payment methods people expect:** cards, Apple Pay where your gateway supports it, and cash on delivery for first-time buyers if you can handle it.
+- **Show prices in Qatari riyals (QAR).** Qatar has not introduced VAT, which keeps pricing simple.
+- **Plan for WhatsApp.** Many shoppers ask a question before they pay. A fast reply often decides the sale.
+- **Start ads small and track real orders**, then grow the budget only while the cost per order holds.
+
+## Step 1: Licence and paperwork
+
+Before you build anything, make sure you can legally sell and get paid. In most cases that means a commercial registration and a licence that covers the products you sell. Payment gateways usually ask for these documents, plus a bank account in the business's name, before they approve you. Approval can take longer than building the store, so start it first.
+
+We are not lawyers or licensing advisers. The Ministry of Commerce and Industry and your bank are the right places to confirm what your business needs.
+
+## Step 2: Choose your store platform
+
+For most new brands in Qatar, **Shopify** is the simplest reliable choice. It handles products, stock, discounts, shipping rates and order emails, works in English and Arabic, and your team can run it without a developer. A **custom site** makes sense when your products or workflow do not fit a standard store, for example made-to-order items with complex options.
+
+Whichever you choose, check:
+
+- **Arabic and English.** Product pages, checkout and order emails in both languages, with proper right to left layout for Arabic.
+- **Mobile speed.** Most visitors will be on a phone, often coming from Instagram or TikTok.
+- **Ownership.** The store, domain and customer data should be in your name.
+
+## Step 3: Payments
+
+This is where Qatar differs from some other markets. **Shopify Payments, Shopify's own payment service, is not available to businesses in Qatar.** That does not stop you using Shopify; it means checkout runs through a third-party payment gateway that supports Qatar businesses and connects to Shopify.
+
+When you compare gateways, ask each one:
+
+- Which cards they accept, and whether they support **Apple Pay**.
+- Their **fees** per transaction and any monthly or setup charges.
+- How long **payouts** take to reach your bank account.
+- Which **documents** they need and how long approval takes.
+- Whether they connect to **your platform** directly or need custom work.
+
+**Cash on delivery** is still common in Qatar, especially for first orders from a new brand. It can lift conversion, but it brings failed deliveries and cash handling. Many stores confirm every cash order on WhatsApp before dispatch, which cuts failed deliveries a lot.
+
+## Step 4: Delivery across Qatar
+
+Shoppers in Qatar are used to fast delivery from apps such as Talabat and Snoonu, so they notice slow or unclear delivery. Decide early:
+
+- **Who delivers.** Your own driver, a local courier company, or a mix. Ask couriers about cash collection if you offer cash on delivery.
+- **Delivery zones and fees.** Doha and Lusail are usually quickest; set clear times and fees for areas further out, such as Al Khor or Mesaieed.
+- **Delivery times you can keep.** Show them on the product page and at checkout, and keep the promise.
+- **What happens if no one is home.** A WhatsApp message before the driver leaves saves many failed trips.
+
+## Step 5: WhatsApp is part of the store
+
+Many Qatar shoppers want to ask about sizes, stock, delivery time or a gift message before they pay. Make that easy:
+
+- A **WhatsApp button** on product pages with a ready message that includes the product name.
+- **Quick replies** for common questions, or a chatbot in Arabic and English for busy stores.
+- The **WhatsApp Business Platform** if several people answer from one number, so chats are not lost on personal phones.
+- **Opt-in only** for marketing messages. WhatsApp restricts numbers that send spam, and Qatar's Personal Data Privacy Protection Law expects clear consent.
+
+## Step 6: Your first ads
+
+Start where your customers already spend time. For most consumer products in Qatar that means Instagram and Facebook (Meta), TikTok and Snapchat, with Google for products people search for by name.
+
+- **Set up tracking first:** the Meta pixel and Conversions API, Google Analytics and conversion tracking, so ads learn from real orders.
+- **Start small.** As an example, many stores test with a modest daily budget per campaign, then raise it only while the cost per order stays where they need it. In a small market, more budget is not always more sales.
+- **Refresh creative often.** Qatar audiences are small, so the same ad wears out faster than in big countries.
+- **Track WhatsApp orders too.** If sales close in chat, make sure they are reported back to the ad platform, or your best ads will look like failures.
+- **Plan around the calendar:** Ramadan and Eid, Qatar National Day on 18 December, back to school and the cooler months usually bring stronger demand; summer is often quieter as many residents travel.
+
+## A simple launch checklist
+
+1. Licence confirmed and payment gateway approved.
+2. Store live in English and Arabic, prices in QAR, fast on mobile.
+3. Card payments tested, Apple Pay if supported, cash on delivery rules set.
+4. Delivery zones, fees and times shown clearly.
+5. WhatsApp button and quick replies ready.
+6. Pixel, Conversions API and Analytics tested with a real order.
+7. First ads running with small budgets and fresh creative.
+
+## Need help?
+
+MK7 builds Shopify stores and runs ads for brands in Qatar, remotely from Beirut, with published prices that are the same in every country. See [ecommerce and Shopify stores in Qatar](/ecommerce-website-qatar), [WhatsApp marketing in Qatar](/whatsapp-marketing-qatar) and [Meta ads for Qatar brands](/meta-ads-agency-qatar), or read our guide on [choosing a marketing agency for a Qatar business](/blog/hiring-a-marketing-agency-qatar).
+
 ### Meta ads agencies in Lebanon: 8 to compare (2026)
 URL: https://mk7media.com/blog/meta-ads-agencies-lebanon · Published 2026-12-24 · By Marykate Ghazarian, founder of MK7 Media
 
@@ -1860,6 +1950,86 @@ Checked December 2026.
 - Creative4all, Web design cost in Lebanon: https://creative4all.com/en/blog/web-design-cost-in-lebanon/
 - Sortlist, Web design agencies in Lebanon: https://www.sortlist.com/s/web-design/lebanon-lb
 - DesignRush, Website design and development agencies in Lebanon: https://www.designrush.com/agency/website-design-development/lb
+
+### How to choose a digital marketing agency for a Qatar business
+URL: https://mk7media.com/blog/hiring-a-marketing-agency-qatar · Published 2026-12-24 · By Marykate Ghazarian, founder of MK7 Media
+
+Hiring a marketing agency in Qatar is different from hiring one in a big market. Qatar has about three million people, most of them in and around Doha, so audiences are small, word of mouth is strong and a bad campaign can tire out the same customers within weeks. The right agency understands that, writes well in the languages your customers use, tracks real sales and tells you honestly what is working.
+
+A note on who is writing this: MK7 Media is a digital marketing agency based in Beirut, Lebanon. We work remotely with businesses in Qatar and we do not have an office in Doha. We are one option among many, and everything below applies to any agency you talk to, including us.
+
+## Quick answer
+
+- **Start with one clear goal**, such as online orders, WhatsApp enquiries, bookings or quote requests, and choose an agency that has delivered that kind of result before.
+- **Ask how they plan for a small market.** A good agency sizes your real audience in Qatar before it sets a budget, and watches how often the same people see your ads.
+- **Check the languages.** Your customers may be Qatari, Arab residents or expatriates who read English. Ask who writes and reviews each language.
+- **Local or remote can both work.** A Doha agency is easier to meet in person; a remote team can cost less and work just as well online, especially if time zones overlap.
+- **Keep ownership.** Ad accounts, pixels, your website, your Google Business Profile and your WhatsApp number should all be in your name.
+- **Walk away** from guaranteed results, reports full of reach and likes but no sales, or anyone who wants to own your accounts.
+
+## Start with what you actually need
+
+"Digital marketing" covers paid ads, social media content, SEO, websites, online stores, WhatsApp automation and more. Few agencies are equally strong at all of it. Before you contact anyone, write down:
+
+- **Your main goal for the next six months.** More online orders, more WhatsApp chats, more clinic bookings, more quote requests.
+- **Where your customers find you.** For most consumer businesses in Qatar that is Instagram, TikTok, Snapchat, Google and Google Maps. B2B firms often rely more on Google and LinkedIn.
+- **How you sell.** Card payments, Apple Pay, cash on delivery, orders taken on WhatsApp, or bookings by phone.
+- **What you already have.** A website, a store, a photographer, an active Instagram account, a WhatsApp number that already gets orders.
+
+With that on one page, you can tell quickly whether an agency is listening to your business or pitching a standard package.
+
+## Why a small market changes the plan
+
+In a large country you can spend more and simply reach more new people. In Qatar the pool of likely buyers for many products is small, so pushing a bigger budget often means showing the same ad to the same people again and again. Costs rise, results fall and the audience starts ignoring you.
+
+Ask every agency how they deal with that. Good answers include:
+
+- **Sizing the audience first.** Estimating how many people in Qatar could realistically buy from you before suggesting a budget.
+- **Watching frequency.** Tracking how many times each person sees an ad each week and refreshing creative before it wears out.
+- **Rotating creative on a schedule.** New videos and images every few weeks, not one ad that runs for months.
+- **Planning around the calendar.** Ramadan and Eid, Qatar National Day on 18 December, back to school, the cooler months from October to April, and the quieter summer when many residents travel.
+
+If an agency answers with "we just need a bigger budget", be careful.
+
+## Arabic, English or both
+
+Qatari nationals are a minority of residents, and many of your customers may be Arab, South Asian, Filipino or Western residents. That means the right language depends on who buys from you:
+
+- **Premium, government-facing and family brands** often need strong Arabic that sounds natural to Qatari and Gulf readers.
+- **Many retail, food and service businesses** sell mostly in English, with Arabic for key campaigns.
+- **Some brands serve one community**, such as a specific expatriate group, and do best with ads written for that audience.
+
+Ask who writes the Arabic, who checks it, and whether they test languages side by side. A translated English ad rarely performs as well as one written for the reader.
+
+## Questions to ask every agency
+
+1. **What results have you delivered for a business like mine, and how did you measure them?** Look for orders, leads or bookings, not only reach.
+2. **How will you track sales that happen on WhatsApp or by phone?** Many Qatar sales are confirmed in a chat. Without a plan for that, ads are judged on clicks.
+3. **Who will actually run my account?** A named person, how often they check it, and how you reach them.
+4. **How will you report?** Weekly or monthly, in plain words, showing spend, cost per lead or sale, and what changes next.
+5. **Whose name are the accounts in?** The answer should be yours, with the agency added as a partner.
+6. **What is your fee, and what is the ad budget?** The fee is for the agency's work; the ad budget goes to Meta, Google, TikTok or Snapchat. Both should be clear before you start.
+7. **What happens if I leave?** You should keep every account, pixel, page and piece of content.
+
+## Local agency or remote agency?
+
+Both can work well. A Doha-based agency can meet you in person, visit your branch and organise local shoots more easily. A remote agency can bring experience from other markets and often costs less.
+
+If you consider a remote team, check three things: how much your working hours overlap, how they get photos and videos from your location, and whether they work inside accounts you own. Lebanon, for example, is on the same clock as Doha in summer and one hour behind in winter, so the working day overlaps almost completely. Remember that Qatar's weekend is Friday and Saturday, and make sure the agency plans launches and replies around it.
+
+## Red flags
+
+- **Guaranteed rankings, followers or sales.** Nobody controls Google or Meta's results.
+- **The agency owns your ad account, page or domain.** This makes leaving painful and puts your data at risk.
+- **Reports with no money in them.** Reach and likes without leads, orders or cost per sale.
+- **One campaign copied from another country.** Qatar needs its own audience, language and timing decisions.
+- **Messaging customers who never opted in.** Qatar's Personal Data Privacy Protection Law (Law No. 13 of 2016) expects clear consent, and WhatsApp restricts numbers that send spam.
+
+## How MK7 fits
+
+We manage Meta, Google, TikTok and Snapchat ads, build English and Arabic websites and Shopify stores, set up WhatsApp marketing and run SEO for businesses in Qatar, all remotely from Beirut. Our prices are published and the same in every country, and ad budgets are paid directly to the platforms. You can see what we do for Qatar on our [Qatar marketing agency page](/marketing-agency/qatar), or go straight to [Meta ads for Qatar brands](/meta-ads-agency-qatar), [website design in Qatar](/website-design-qatar), [SEO in Qatar](/seo-agency-qatar), [Google Ads in Qatar](/google-ads-agency-qatar), [social media in Qatar](/social-media-marketing-qatar) or [WhatsApp marketing in Qatar](/whatsapp-marketing-qatar).
+
+Whoever you choose, use the questions above. The right agency will be happy to answer every one of them.
 
 ### How to accept online payments in Lebanon (2026)
 URL: https://mk7media.com/blog/accept-online-payments-lebanon · Published 2026-12-24 · By Marykate Ghazarian, founder of MK7 Media
