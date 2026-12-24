@@ -74,6 +74,9 @@ const D: ArLandingData = {
   },
   links: [
     { href: "/ar/marketing-agency/qatar", n: "شركة تسويق للأعمال في قطر", l: "كل ما تقدّمه MK7 للعلامات في الدوحة وقطر." },
+    { href: "/ar/whatsapp-marketing-qatar", n: "تسويق WhatsApp في قطر", l: "واجهة WhatsApp للأعمال وروبوتات دردشة بالعربية والإنجليزية وتتبّع المبيعات." },
+    { href: "/ar/ecommerce-website-qatar", n: "متاجر إلكترونية وShopify في قطر", l: "متاجر بالدفع بالبطاقة وApple Pay والدفع عند الاستلام." },
+    { href: "/ar/website-design-qatar", n: "تصميم مواقع في الدوحة وقطر", l: "مواقع سريعة بالعربية والإنجليزية." },
     { href: "/ar/meta-ads-agency-uae", n: "شركة إعلانات Meta للعلامات في الإمارات", l: "إعلانات Facebook وInstagram لعلامات دبي وأبوظبي." },
     { href: "/ar/shopify-developer-saudi-arabia", n: "مطوّر Shopify للمتاجر السعودية", l: "متاجر مبنية لتبيع في أنحاء الخليج." },
     { href: "/ar/meta-ads-agency-lebanon", n: "شركة إعلانات Meta في لبنان", l: "كيف ندير إعلانات Meta للعلامات في بيروت." },

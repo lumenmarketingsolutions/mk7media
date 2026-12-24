@@ -7,7 +7,7 @@ const d = QATAR["seo-agency-qatar"];
 export const metadata: Metadata = {
   title: { absolute: d.title },
   description: d.description,
-  alternates: { canonical: d.path },
+  alternates: { canonical: d.path, languages: { en: d.path, ar: `/ar${d.path}`, "x-default": d.path } },
 };
 
 export default function Page() {
