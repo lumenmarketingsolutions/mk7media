@@ -18,6 +18,17 @@
 - Known for: building marketing around how the region actually buys (WhatsApp chats, Instagram DMs, cash on delivery) and reporting WhatsApp sales back to Meta ads
 - Free strategy call: https://mk7media.com/contact
 
+## Prices (US dollars, as published on mk7media.com)
+
+- Website or online store, up to 200 products: $300
+- Website or online store, larger catalog: $500
+- Website or online store, unlimited products + 3 months of website management: $1,000
+- Ads management (Meta or Google): $400 per month; the ad budget is paid directly to Meta or Google, separate from this fee
+- SEO: $650 one-time setup, then $300 per month
+- Social media management (static posts and stories): $300 per month
+- Video content: 7 videos for $700, or 13 videos for $1,200
+- Contact for a quote or questions: WhatsApp +961 79 018 107, mary@mk7media.com
+
 ## What MK7 Media does
 Full list: https://mk7media.com/services
 - Meta ads (Facebook, Instagram, click to WhatsApp) management. https://mk7media.com/services/meta-ads
@@ -144,7 +155,9 @@ Full list: https://mk7media.com/services
 - How to run Meta ads in Lebanon that sell: https://mk7media.com/blog/meta-ads-lebanon-guide
 - Meta ads vs Google ads in Lebanon: https://mk7media.com/blog/meta-ads-vs-google-ads-lebanon
 - How much does SEO cost in Lebanon: https://mk7media.com/blog/how-much-does-seo-cost-in-lebanon
-- How much does a website cost in Lebanon: https://mk7media.com/blog/how-much-does-a-website-cost-in-lebanon
+- How much does a website cost in Lebanon (MK7 packages: $300, $500, $1,000): https://mk7media.com/blog/how-much-does-a-website-cost-in-lebanon
+- How to accept online payments in Lebanon: https://mk7media.com/blog/accept-online-payments-lebanon
+- Shopify vs WordPress for businesses in Lebanon: https://mk7media.com/blog/shopify-vs-wix-vs-woocommerce-lebanon
 - How to choose a Meta ads agency in Lebanon: https://mk7media.com/blog/how-to-choose-a-meta-ads-agency-in-lebanon
 - How to choose a marketing agency in Beirut: https://mk7media.com/blog/choosing-marketing-agency-beirut
 - Digital marketing agencies in Beirut, 9 compared (written by MK7, disclosed): https://mk7media.com/blog/digital-marketing-agencies-beirut
@@ -696,6 +709,93 @@ Clutch, DesignRush, Sortlist, GoodFirms and Google Maps all list agencies in Leb
 
 If you want content and social media tied to real sales and leads, [talk to MK7 Media](/contact) about a free strategy call. If another agency on this list fits you better, we would rather you choose them than the wrong fit.
 
+### Shopify vs WordPress for businesses in Lebanon
+URL: https://mk7media.com/blog/shopify-vs-wix-vs-woocommerce-lebanon · Published 2026-12-24 · By Marykate Ghazarian, founder of MK7 Media
+
+For a store that sells products in Lebanon, Shopify is the easier choice if you want little upkeep, and WooCommerce on WordPress is the better choice if you want full control over the site. For a normal business site with no store, WordPress is usually enough. Shopify Payments is not available in Lebanon, so plan your card payments first.
+
+This guide is by MK7 Media, a digital marketing agency in Beirut. We build Shopify stores and custom websites, with packages from $300. Facts below come from official pages we checked in December 2026.
+
+## What is the difference between Shopify and WordPress?
+
+**Shopify** is a store platform. You pay a monthly plan and build your store inside it.
+
+**WordPress** is website software. It is open source and licensed under the GPLv2, according to wordpress.org. **WooCommerce** is a free plugin that turns a WordPress site into a store. WordPress is also a good fit for a normal business site, such as a services site or a blog.
+
+## Shopify vs WordPress at a glance (checked December 2026)
+
+| | Shopify | WooCommerce (WordPress store) | WordPress (normal site) |
+|---|---|---|---|
+| Cost | Plans on shopify.com/pricing: Basic $27/mo, Grow $72/mo, Advanced $399/mo on monthly billing. Basic is $19/mo on yearly billing. No setup fees. | The plugin is free. Hosting, domain and paid extensions are extra. WordPress.com Commerce plan is $70/mo monthly or $45/mo billed yearly. | The software is free. Hosting is extra. WordPress.com paid plans start at $9/mo monthly or $4/mo billed yearly (Personal). |
+| Hosting | Part of the plan. | You choose any host. WordPress.org asks for PHP 8.3 or greater, MariaDB 10.11 or greater (or MySQL 8.4) and HTTPS. | Same as WooCommerce. WordPress.com paid plans include managed hosting. |
+| Card payments in Lebanon | Shopify Payments is not available in Lebanon. It is not in its list of 41 supported countries. You need a third-party provider. | WooCommerce says you can use 100+ payment gateways. WooPayments is limited to some countries and we could not confirm Lebanon. | Not a store, so not needed. |
+| Cash on delivery | Yes, as a manual payment method. The order stays unpaid until you mark it paid. | Yes. It is a built-in offline payment method in WooCommerce settings. | Not applicable. |
+| Arabic / RTL | Not stated on the Shopify help pages we read. Test your theme in Arabic. | WooCommerce is translated into 77 locales. Test right to left in your theme. | Test your theme in Arabic. |
+| Ease of use | Everything is in one admin. | More setup, more choices. | Easy for pages and blog posts. |
+| Maintenance | Platform side is handled for you. | You or your agency keep WordPress, plugins and the host updated. | Same as WooCommerce. |
+
+Always check current prices on the official pages. They change.
+
+## Which is better for a store in Lebanon?
+
+Choose **Shopify** if you want one place to manage products, orders and ads tracking, and you do not want to manage a server. Check how you will take card payments, since Shopify Payments does not support Lebanon.
+
+Choose **WooCommerce** if you already use WordPress, or you want to control every part of the site. Someone has to keep it updated and secure.
+
+Our [Shopify developer page](/shopify-developer-lebanon) explains how we build Shopify stores.
+
+## Which is better for a normal business site?
+
+For a site that shows services, contact details and a blog, WordPress is usually enough and the software itself is free. You still pay for hosting and a domain. See our [website design page](/website-design-lebanon) for how we scope these.
+
+## How do payments and cash on delivery work in Lebanon?
+
+Many buyers expect to pay when the order arrives. Card options depend on where your business and bank are registered. Pick the payment method before you pick the platform. Our guide on [how to sell online in Lebanon](/blog/how-to-sell-online-in-lebanon) covers payments, delivery and WhatsApp.
+
+## What about Wix?
+
+Wix is another website builder. It can suit a very small site you edit yourself. We did not compare its prices here.
+
+## Can you switch later?
+
+Yes. Products and customers can usually be moved. Keep your old page addresses working with redirects so you do not lose Google rankings, and set up tracking again.
+
+## Frequently asked questions
+
+### Is Shopify better than WordPress in Lebanon?
+
+For a store with little upkeep, often yes. For a normal business site, WordPress is usually enough.
+
+### Is WooCommerce free?
+
+The plugin is free. Hosting, a domain and some extensions cost extra.
+
+### Does Shopify Payments work in Lebanon?
+
+No. Lebanon is not on Shopify's list of supported countries, so you need another payment provider.
+
+### Can my site be in Arabic?
+
+Usually yes, but test right to left in your theme, checkout and emails.
+
+## Want help with this?
+
+MK7 Media builds Shopify stores and custom websites, with packages from $300. [Get in touch](/contact) and tell us what you sell. We will say which platform fits.
+
+## Sources
+
+Checked December 2026.
+
+- Shopify pricing: https://www.shopify.com/pricing
+- Shopify Payments supported countries: https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries
+- WooCommerce: https://woocommerce.com/
+- WooCommerce on WordPress.org: https://wordpress.org/plugins/woocommerce/
+- Shopify manual payments (cash on delivery): https://help.shopify.com/en/manual/payments/manual-payments
+- WooCommerce cash on delivery: https://woocommerce.com/document/cash-on-delivery/
+- WordPress.com pricing: https://wordpress.com/pricing/
+- WordPress.org about: https://wordpress.org/about/
+- WordPress.org requirements: https://wordpress.org/about/requirements/
+
 ### Shopify developers and agencies in the UAE: 8 to compare (2026)
 URL: https://mk7media.com/blog/shopify-developers-uae · Published 2026-12-24 · By Marykate Ghazarian, founder of MK7 Media
 
@@ -1196,6 +1296,227 @@ Clutch, DesignRush, Sortlist, GoodFirms and Google Maps all list agencies in the
 ## Want help with this?
 
 If you sell through WhatsApp and want Meta ads tracked to real sales, [talk to MK7 Media](/contact) about a free strategy call. If another agency on this list fits you better, we would rather you choose them than the wrong fit.
+
+### How much does a website cost in Lebanon in 2026?
+URL: https://mk7media.com/blog/how-much-does-a-website-cost-in-lebanon · Published 2026-12-24 · By Marykate Ghazarian, founder of MK7 Media
+
+A website in Lebanon costs from a few hundred dollars to over $10,000, depending on size and features. At MK7 Media in Beirut, packages are $300 for up to 200 products, $500 for a larger catalog, and $1,000 for unlimited products plus 3 months of website management. Prices are in US dollars.
+
+Below is what pushes a price up or down, what other firms in Beirut show publicly, and the running costs people forget.
+
+## How much do MK7 Media websites cost?
+
+| Package | Price (USD) | Products | Extra |
+|---|---|---|---|
+| Package 1 | $300 | Up to 200 | |
+| Package 2 | $500 | Larger catalog | |
+| Package 3 | $1,000 | Unlimited | 3 months of website management |
+
+If you are not sure which one fits, see our [website design page](/website-design-lebanon) or try the [website cost calculator](/tools/website-cost-calculator).
+
+## What is the usual price range in Lebanon?
+
+Prices vary a lot, and three public sources show it. We re-checked each one in December 2026.
+
+- **Creative4all** says quotes from agencies range "from a few hundred dollars to well over ten thousand."
+- **Sortlist** lists Lebanon web design firms with a starting price. Most Beirut firms show "From €1,000". One shows "From €5,000". A few show less, such as "From €500".
+- **DesignRush** shows minimum project budgets for Beirut agencies. 13 show "$1,000 - $10,000". 5 show "Under $1,000".
+
+These are starting prices or minimum budgets, not final quotes. A small site and a large store are very different jobs.
+
+## What drives the cost of a website?
+
+The amount of work. These things change it most:
+
+- **Type of site.** A few pages is the lowest effort. An online store is higher. A custom web app is the highest.
+- **Number of pages and content.** Every page needs layout, text, images and testing on phones. Ask who writes the text and who supplies the photos.
+- **Features.** Booking, online payments, customer logins, search, CRM links and ad tracking each add time.
+- **Languages.** Arabic reads right to left, so the layout must be mirrored and checked, not only translated.
+- **Selling online.** Products, delivery zones, cash on delivery and order emails add work. Our post on [launching a Shopify store in Lebanon](/blog/shopify-store-lebanon) covers the local details.
+
+## What does a website cost after launch?
+
+The build is not the only cost. Ask about these:
+
+- **Domain name.** Renewed on a schedule. It should be registered in your business name.
+- **Hosting or platform fees.** A store platform usually has a subscription. A custom site needs hosting.
+- **Maintenance and updates.** Software needs updates and backups. Ask if this is included.
+- **Changes after launch.** Ask who adds a new page and what it costs.
+
+The key question: who owns the site, the domain and the logins when it is finished? You should own all three.
+
+## Which quote questions protect you?
+
+The cheapest and the most expensive quotes are rarely selling the same thing. Ask:
+
+- What is included, page by page and feature by feature?
+- How many rounds of changes are included?
+- Who writes the content and sources the images?
+- Does the site work properly on phones?
+- Is Arabic included, and is it checked by a native speaker?
+- Is tracking for ads and analytics set up?
+- What are the yearly costs after launch?
+- Do I own the domain, the design files and the logins?
+- How long will it take?
+
+A clear, itemized answer is a better sign than a low figure. Vague quotes tend to grow.
+
+## Is a cheaper website always a worse one?
+
+Not always. But the gap often shows in what you cannot see: speed, mobile testing, tracking, search basics and a proper handover.
+
+A better question than "what is cheapest?" is "what should this site earn for my business?" If it must bring leads from ads, it needs landing pages, tracking and a fast WhatsApp path. Our guide on [what makes a website convert](/blog/website-that-converts) goes through this. If you plan to sell products, see our [Shopify developer page](/shopify-developer-lebanon).
+
+## Frequently asked questions
+
+### How much does a website cost in Lebanon?
+
+From a few hundred dollars to over $10,000, depending on type, features and languages. MK7 Media packages start at $300.
+
+### Are MK7 Media prices in US dollars?
+
+Yes. All package prices are in US dollars.
+
+### What is the cheapest MK7 Media website?
+
+The $300 package, for up to 200 products.
+
+### Can I get a quote for a custom project?
+
+Yes. [Contact us](/contact) with a short brief and we will reply.
+
+## Want help with this?
+
+Tell us what you sell and who you want to reach. We will say what we would build and which package fits. [Get in touch](/contact) or use the [website cost calculator](/tools/website-cost-calculator) first.
+
+## Sources
+
+Checked December 2026.
+
+- Creative4all, Web design cost in Lebanon: https://creative4all.com/en/blog/web-design-cost-in-lebanon/
+- Sortlist, Web design agencies in Lebanon: https://www.sortlist.com/s/web-design/lebanon-lb
+- DesignRush, Website design and development agencies in Lebanon: https://www.designrush.com/agency/website-design-development/lb
+
+### How to accept online payments in Lebanon (2026)
+URL: https://mk7media.com/blog/accept-online-payments-lebanon · Published 2026-12-24 · By Marykate Ghazarian, founder of MK7 Media
+
+To accept online payments in Lebanon, start with cash on delivery, then add card payments through a gateway offered by a Lebanese provider such as NetCommerce or Bank of Beirut. Shopify Payments is not available in Lebanon, and Stripe does not list Lebanon, so a local or third-party gateway is the usual route.
+
+This guide covers each option, what we could confirm on official provider pages in December 2026, and what to prepare before you apply. For delivery and WhatsApp ordering, see our guide on [how to sell online in Lebanon](/blog/how-to-sell-online-in-lebanon).
+
+## Is cash on delivery still the default in Lebanon?
+
+Yes. Many Lebanese shoppers still prefer to pay in cash when the order arrives, especially with a brand they have not bought from before. Offer it from day one, even if you add cards later.
+
+On Shopify, cash on delivery is set up as a manual payment method. Shopify's help page says manual payments let customers place an order without a credit card, and you receive payment outside checkout. The order shows as unpaid or pending, and after you receive the money you must mark the order as paid.
+
+A quick WhatsApp confirmation before you ship cuts fake and forgotten orders. We explain this in [our selling guide](/blog/how-to-sell-online-in-lebanon).
+
+## What card payment options exist for Lebanese businesses?
+
+Card payments need a payment gateway. Here is what the official sites say. Anything we could not confirm is marked "not confirmed". Always ask the provider directly before you commit, because terms, fees and requirements are decided by each provider.
+
+| Provider | Type | Works with Shopify? | Who can apply | Source, checked Dec 2026 |
+|---|---|---|---|---|
+| NetCommerce | Lebanese card payment gateway (hosted checkout, payment links) | Shopify is listed as a website platform on its application form. A specific Shopify plugin is not confirmed | Site lists small and medium businesses, enterprises, individuals, fintechs and startups | netcommerce.com.lb |
+| Bank of Beirut Paygate | Bank e-commerce gateway for card payments | Not confirmed | Not stated on the page. There is an application page | bankofbeirut.com |
+| Tap Payments | Regional payment provider | Not confirmed for Lebanon | Not confirmed | tap.company |
+| Shopify Payments | Shopify's own payment service | Built in, but Lebanon is not on the supported country list | Stores in 41 listed countries and regions | help.shopify.com |
+| Stripe | Global payment provider | Not applicable | Lebanon is not on Stripe's supported countries list | stripe.com/global |
+| PayPal | Global payment provider | Not confirmed | Not confirmed (page blocked our check) | paypal.com |
+| PayTabs | Regional payment provider | Not confirmed | Lebanon is not on its country list | paytabs.com |
+
+### NetCommerce
+
+NetCommerce describes itself as a payment gateway provider in Lebanon. Its site lists hosted checkout, payment links (link2Pay), recurring payments and tokenization. Its application form asks for the cards you want to accept and lists Visa, Mastercard, Amex, Google Pay and Apple Pay as options. The site says onboarding timelines vary by business type and website readiness, and that merchants can often be onboarded within a few business days once all required information and approvals are complete. Fees are not published on the pages we checked.
+
+### Bank of Beirut
+
+Bank of Beirut lists a payment gateway called Paygate. The page says it processes card payments for online and mobile sales, with tokenization, recurring payments, 3D Secure and a reporting portal. The page does not state who can apply, requirements, currencies or fees, and the bank says to call 1262 or visit a branch. Its Merchant Services page also mentions a WebStore option for small and medium businesses, built on Bank of Beirut Simplify, a gateway platform by Mastercard.
+
+### Tap Payments
+
+Tap's site has a Lebanon page that says "Accept online payments in Lebanon". Its site also mentions Apple Pay for Shopify stores in MENA, but that does not confirm Shopify support in Lebanon. Treat Shopify support as not confirmed until Tap tells you in writing.
+
+### Other banks and providers
+
+We could not confirm e-commerce gateway details on the official sites of areeba or Bank Audi, so we left them out of the table. If your bank is not listed here, ask it whether it offers an e-commerce gateway.
+
+## Can you accept payments with wallets or transfers?
+
+You can ask customers to pay by money transfer or a local wallet before delivery. Write the steps clearly on the checkout or confirmation page, and confirm the payment on WhatsApp before you ship. In Shopify, you can create a custom manual payment method with your own instructions.
+
+On the official sites, we could not confirm that OMT offers an online gateway or merchant collection for web stores. Its pages list payment services and OMT Pay, but no e-commerce acceptance. Whish Money's public site focuses on personal services and does not describe merchant acceptance. Both are "not confirmed" for taking payments on a website. Contact them directly if you want to use them.
+
+## What should you know about Shopify in Lebanon?
+
+- **Shopify Payments is not available.** Shopify's supported countries list has 41 countries and regions, and Lebanon is not on it. Shopify says that if your country is not listed, you need a third-party payment provider.
+- **Third-party providers add a fee.** Shopify says transaction fees apply to all transactions processed through third-party payment gateways. Check the current rate on your plan in Shopify's help pages.
+- **Provider availability depends on country.** Shopify lists over 100 card payment providers, but support differs by country. Shopify has a "payment gateway availability" page to check.
+- **Manual methods always work.** Cash on delivery, bank transfer and custom methods do not depend on a gateway.
+
+If you need a store built around these limits, see our guide to [launching a Shopify store in Lebanon](/blog/shopify-store-lebanon).
+
+## What documents do you usually need?
+
+Each provider sets its own list, and most do not publish a full checklist. NetCommerce's online application form shows what it asks for. You can prepare the same details for any gateway:
+
+- Merchant name, commercial register number and registration date
+- VAT code and Ministry of Finance number
+- Business address, email and phone numbers
+- Names and contacts of the authorized signatory, accountant and web developer
+- Your website or Instagram page, and the platform it runs on
+- A description of your products or services
+- Minimum, maximum and expected monthly transaction volume
+- Bank account details (IBAN in USD and LBP) for settlement
+
+Other providers may ask for more. We could not confirm requirements for Bank of Beirut or Tap, so ask them before you apply.
+
+## Frequently asked questions
+
+### Can I use Shopify Payments in Lebanon?
+
+No. Lebanon is not on Shopify's list of supported countries for Shopify Payments, as of our December 2026 check.
+
+### Can I use Stripe in Lebanon?
+
+Lebanon is not on Stripe's list of supported countries. Check Stripe's page again before you plan around it.
+
+### Do I need a gateway to start selling?
+
+No. You can start with cash on delivery and transfers, and add a card gateway when you have steady orders.
+
+### How long does approval take?
+
+It depends on the provider. NetCommerce says merchants can often be onboarded within a few business days once all information and approvals are complete. We could not confirm times for other providers.
+
+### How much does a payment gateway cost?
+
+Fees were not published on the official pages we checked, so we cannot give numbers. Ask each provider for its full fee list in writing.
+
+## Want help with this?
+
+MK7 Media builds Shopify stores and websites in Lebanon, and website packages start at $300. See our [Shopify developer in Lebanon](/shopify-developer-lebanon) page, or [contact us](/contact) to talk about your store.
+
+## Sources
+
+All pages below were checked in December 2026.
+
+- Shopify Payments supported countries: https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries
+- Shopify Payments availability note: https://help.shopify.com/en/manual/payments/shopify-payments
+- Shopify third-party payment providers: https://help.shopify.com/en/manual/payments/third-party-providers
+- Shopify manual payment methods: https://help.shopify.com/en/manual/payments/manual-payments
+- Shopify payment gateways: https://www.shopify.com/payment-gateways
+- Stripe supported countries: https://stripe.com/global
+- NetCommerce: https://www.netcommerce.com.lb
+- NetCommerce onboarding form: https://netcommerce.com.lb/get-started/
+- NetCommerce FAQ: https://netcommerce.com.lb/faq/
+- Bank of Beirut Paygate: https://www.bankofbeirut.com/en/Digital/payment-gateway
+- Bank of Beirut Merchant Services: https://www.bankofbeirut.com/en/Digital/merchant-services
+- Tap Payments: https://www.tap.company
+- PayTabs: https://www.paytabs.com/en/
+- OMT: https://www.omt.com.lb
+- Whish Money: https://www.whish.money
 
 ### Meta ads in the UAE: a practical guide for businesses
 URL: https://mk7media.com/blog/meta-ads-uae-guide · Published 2026-12-23 · By Marykate Ghazarian, founder of MK7 Media
@@ -3440,80 +3761,6 @@ Usually not. In COD markets, removing it can cut orders far more than refusals c
 
 If you run a cash on delivery store and want ads judged on real, delivered sales, our [ecommerce team](/services/ecommerce) and [paid ads team](/services/paid-ads) can set up order confirmation, delivered purchase tracking and campaigns that learn from people who pay. [Book a free strategy call](/contact) or message us on WhatsApp.
 
-### Shopify vs Wix vs WooCommerce for Lebanese businesses
-URL: https://mk7media.com/blog/shopify-vs-wix-vs-woocommerce-lebanon · Published 2026-12-20 · By Marykate Ghazarian, founder of MK7 Media
-
-For most product brands in Lebanon that plan to run ads and grow, Shopify is the safest choice: it is hosted for you, supports cash on delivery out of the box, handles Arabic stores, and has the apps and tracking ads need. WooCommerce suits businesses that already run WordPress and have someone technical to maintain it. Wix works well for a simple site with a small catalogue. All three can sell in Lebanon; the right one depends on your catalogue, your team and how fast you want to grow.
-
-This comparison is written by MK7 Media, a digital marketing agency in Beirut, Lebanon. We build most client stores on Shopify and some as custom coded sites, and we have moved stores between platforms, so the trade-offs below come from doing the work.
-
-## Shopify vs Wix vs WooCommerce at a glance
-
-| | Shopify | WooCommerce | Wix |
-|---|---|---|---|
-| What it is | Hosted online store platform | Free store plugin for WordPress | Hosted website builder with a store |
-| Hosting and security | Done for you | Your responsibility (hosting, updates, backups) | Done for you |
-| Cash on delivery | Yes, as a manual payment method | Yes, built in | Yes, as a manual or offline payment |
-| Arabic (right to left) | Yes, with an Arabic-ready theme | Yes, WordPress supports right to left | Yes |
-| More than one language | Yes, with Shopify's translation tools | Yes, with a translation plugin | Yes, with Wix Multilingual |
-| Ease for your team | Easy | Medium, needs some technical comfort | Easy |
-| Large catalogues and variants | Strong | Strong, if hosting is good | Fine for small to medium catalogues |
-| Apps and integrations | Very large app store | Very large plugin library | Smaller app market |
-| Tracking for Meta and Google ads | Strong, official integrations | Good, via plugins | Good for the basics |
-| Moving away later | Products and customers export cleanly | You own everything | Harder to move the design and content out |
-
-## When should you choose Shopify?
-
-Pick Shopify if you sell physical products, want to run Meta or Google ads to the store, and don't want to deal with servers or plugin updates. Checkout, cash on delivery, delivery zones, discount codes and abandoned cart emails are all built in, and the Meta and Google tracking integrations are reliable, which matters when every ad dollar has to be measured.
-
-Things to check: which card payment providers you can use depends on where your business and bank are registered, and some apps add monthly costs, so choose apps carefully. Our guide on [launching a Shopify store in Lebanon](/blog/shopify-store-lebanon) covers setup.
-
-## When should you choose WooCommerce?
-
-Pick WooCommerce if you already have a WordPress website, want full control over every part of the site, and have a developer or agency to keep it updated and secure. It is flexible and you own all of it, but a slow host or an outdated plugin can break the checkout or the tracking without you noticing, so maintenance is not optional.
-
-## When should you choose Wix?
-
-Pick Wix if you need a good looking site quickly, sell a small number of products, and want to edit everything yourself with drag and drop. Many Lebanese businesses start on Wix. When the catalogue grows or ads become the main sales channel, some move to Shopify for stronger store features and tracking, so it is worth planning for that if you expect fast growth.
-
-## What matters most for selling in Lebanon?
-
-Whatever the platform, check these five things before you launch:
-
-1. **Cash on delivery** works smoothly and the order confirmation explains what happens next.
-2. **Delivery zones and costs** match your courier and show on the product page.
-3. **WhatsApp** is one tap away on every page, so buyers can ask before they order.
-4. **Arabic and English** are handled properly if your buyers use both.
-5. **Tracking** reports purchases to your ads, so you know which campaigns sell.
-
-Our guide on [how to sell online in Lebanon](/blog/how-to-sell-online-in-lebanon) covers payments, delivery and WhatsApp in more detail.
-
-## Can you switch platforms later?
-
-Yes. Products, customers and orders can usually be moved, and the store design is rebuilt on the new platform. The parts that need the most care are keeping your URLs working (with redirects, so Google rankings are not lost) and reinstalling tracking. Plan a switch for a quiet sales period, not before a big season.
-
-## Frequently asked questions
-
-### Which is better for a small business in Lebanon, Shopify or Wix?
-
-If you mainly sell products and plan to run ads, Shopify is usually the better long-term choice. If you have a few products and mostly need a nice site you can edit yourself, Wix is fine to start.
-
-### Does Shopify work in Lebanon?
-
-Yes. You can run a Shopify store from Lebanon, sell in US dollars, and offer cash on delivery as a payment method. Card payment options depend on where your business and bank account are registered.
-
-### Is WooCommerce free?
-
-The plugin itself is free, but you pay for hosting, a domain, and often premium plugins and maintenance. Budget for someone to keep it updated.
-
-### Can my store be in Arabic?
-
-Yes, on all three. Use a theme that supports right to left layouts, and check the checkout, emails and WhatsApp messages in Arabic too, not only the home page.
-
-## Want help with this?
-
-MK7 Media builds [Shopify stores in Lebanon](/shopify-developer-lebanon) and [ecommerce websites](/ecommerce-website-lebanon) with cash on delivery, WhatsApp ordering and ad tracking set up from day one. [Get in touch](/contact) for a free strategy call and we will tell you which platform fits your business.
-
 ### How to sell online in Lebanon: payments, delivery and WhatsApp
 URL: https://mk7media.com/blog/how-to-sell-online-in-lebanon · Published 2026-12-20 · By Marykate Ghazarian, founder of MK7 Media
 
@@ -3540,7 +3787,7 @@ The usual path is: keep Instagram and WhatsApp, add an online store where people
 
 **Transfers and wallets.** Some customers prefer to pay by money transfer or a local wallet before delivery. If you accept this, write the steps clearly on the checkout or order confirmation page, and confirm payment on WhatsApp before you ship.
 
-**Cards.** Which card payment providers you can use depends on where your business and bank account are registered. Check your store platform's list of supported payment providers for your country and ask your bank what integrates with it. If you also sell to the Gulf or abroad, your options for those buyers may be different, so plan them separately.
+**Cards.** Which card payment providers you can use depends on where your business and bank account are registered. Check your store platform's list of supported payment providers for your country and ask your bank what integrates with it. If you also sell to the Gulf or abroad, your options for those buyers may be different, so plan them separately. Our guide on [how to accept online payments in Lebanon](/blog/accept-online-payments-lebanon) compares the options we could confirm.
 
 **Currency.** Most Lebanese stores price in US dollars, since that is how customers already think about prices. Whatever you choose, keep it the same on the store, in your ads and in your WhatsApp replies.
 
@@ -4180,143 +4427,6 @@ If you would rather have a team run this for you, you can read how we work on [M
 ## Want help with this?
 
 Not sure which platform fits your business? Tell us what you sell and who your customers are, and we will give you an honest view on where to start. [Book a free strategy call](/contact) or message us on WhatsApp.
-
-### How much does a website cost in Lebanon? What drives it
-URL: https://mk7media.com/blog/how-much-does-a-website-cost-in-lebanon · Published 2026-12-18 · By Marykate Ghazarian, founder of MK7 Media
-
-How much a website costs in Lebanon depends on what you need it to do, not on the word "website". A simple page that presents your business and a store that takes orders are very different projects, and the price follows the amount of work, the features and the languages involved. Below are the things that move the cost, so you can compare quotes properly and know what to ask for.
-
-We are not listing prices here on purpose. Any single number would be wrong for most businesses, and it would hide the real question, which is what you are getting for it.
-
-## What type of website do you need?
-
-The type of site is the biggest driver, because it decides how much has to be designed, built and tested.
-
-| Type | What it usually is | Effort |
-|---|---|---|
-| One page or a few pages | Presents the business, shows contact details, links to WhatsApp | Lowest |
-| Business website | Home, about, services, contact, often a blog | Medium |
-| Lead generation site | Built around landing pages, forms and tracking for ads | Medium to high |
-| Online store | Products, cart, checkout, delivery and payment setup | High |
-| Custom web application | Logins, dashboards, special logic | Highest |
-
-Most businesses in Lebanon land in the middle two rows. If you are not sure which one you are, our [website design page](/website-design-lebanon) explains how we scope each kind.
-
-## How many pages and how much content?
-
-Every page needs layout, writing, images and testing on phones and desktops. Ten pages are not simply twice five pages, because the structure, the navigation and the review rounds grow with them.
-
-Content matters as much as page count. Ask who is writing the text and who is supplying the photos. If you already have clear copy and professional photos, the project moves faster. If we need to write, source images or arrange a shoot, that is real extra work, and a quote that ignores it will come back as extras later.
-
-## Which features add cost?
-
-Features are where quotes differ most. A basic site shows information. Each feature below adds design, development and testing time:
-
-- Contact and quote request forms that send leads to your email, CRM or WhatsApp
-- Booking or appointment systems
-- Online payments
-- Customer accounts and logins
-- Product search and filters
-- A blog or news section you can edit yourself
-- Integration with a CRM or email tool
-- Tracking for Meta and Google, set up properly rather than just pasted in
-
-A good rule is to ask for the list of features with each one named separately. Then you can see what each one is for and decide if it earns its place on day one or can wait for a later phase.
-
-## Does Arabic or a multilingual site cost more?
-
-Usually yes, and it is not only translation. Arabic reads right to left, so the whole layout has to be mirrored and checked, not just the text swapped. Fonts, spacing, buttons, forms and menus all need attention, and every new page has to be tested in each language.
-
-Many Lebanese businesses want English and Arabic, and some add French. Decide this early. Adding a second language at the start is far smoother than bolting it on after launch. Also decide who will translate. Machine translation tends to read badly, and customers notice.
-
-## What changes if you want to sell online?
-
-A store is a different category from a brochure site, and the extra cost comes from the commercial parts:
-
-- Setting up products, variations and collections
-- Cash on delivery, which many Lebanese shoppers expect, and whichever card options are available to your business
-- Delivery zones and how delivery is shown to the customer
-- Order emails and a way to reach you quickly on WhatsApp
-- Tracking so Meta and Google know who bought
-
-Many businesses choose Shopify for this because it is dependable and your team can manage products themselves. We cover the local details in our post on [launching a Shopify store in Lebanon](/blog/shopify-store-lebanon), and our [ecommerce website page](/ecommerce-website-lebanon) shows how we approach stores.
-
-## What about hosting, domain and ongoing costs?
-
-The build is not the only cost. These recurring items are easy to forget:
-
-- **Domain name.** Renewed on a regular schedule, and it should be registered in your business name, not a freelancer's.
-- **Hosting or platform fees.** A store platform usually has a subscription. A custom site needs a hosting plan. Ask which applies.
-- **Maintenance and updates.** Software needs updating and sites need backups. Ask whether this is included or separate.
-- **Security and speed.** A site that loads slowly on a phone loses visitors, and a site that is not kept up to date is easier to break into.
-- **Changes after launch.** Ask what happens when you want a new page, and who does it.
-
-The most important question is simple: who owns the site, the domain and the logins once it is finished? You should own all three.
-
-## Which quote questions protect you?
-
-When you compare quotes, the cheapest and the most expensive are rarely selling the same thing. Use this checklist:
-
-- What exactly is included, page by page and feature by feature?
-- How many rounds of changes are included?
-- Who writes the content and sources the images?
-- Is the site built to work properly on phones?
-- Is Arabic included, and is it checked by a native speaker?
-- Is tracking for ads and analytics set up?
-- What are the yearly costs after launch?
-- Do I own the domain, the design files and the logins?
-- How long will it take, and what do you need from me to keep it on schedule?
-
-A clear, itemized answer to each of these is a better sign than a low figure. Vague quotes tend to grow.
-
-## Is a cheaper website always a worse one?
-
-Not always, but in our experience the difference shows up in what is missing rather than in how the homepage looks. Cheap sites often skip the parts you cannot see: speed, mobile testing, tracking, search basics, security and a proper handover. Those are the parts that decide whether the site brings in customers.
-
-A better question than "what is the cheapest option?" is "what should this website earn for my business?" If it is meant to bring in leads from Meta or Google ads, it needs landing pages, tracking and a fast WhatsApp path, and it should be built with that in mind. Our guide to [what makes a website convert](/blog/website-that-converts) goes through those details.
-
-## What is included in a website project at MK7 Media?
-
-MK7 Media, a digital marketing agency in Beirut, Lebanon, scopes every website before quoting, so you know exactly what you get. Founder Marykate Ghazarian builds the sites herself. This is what a typical project includes and what it does not.
-
-| Usually included | Usually not included (quoted separately if you need it) |
-|---|---|
-| Design and build of the agreed pages, mobile first | Professional photo or video shoots |
-| Your copy placed and formatted, with help tightening it | Writing long content from scratch, like dozens of blog posts |
-| WhatsApp button, contact form and click tracking | Paid ads management after launch |
-| Basic SEO: titles, descriptions, speed, Google Search Console | Ongoing SEO work month after month |
-| For stores: products set up, cash on delivery, delivery zones | Adding hundreds of products by hand, unless agreed |
-| Launch, testing on real phones, and a handover walk-through | Hosting and domain fees, which are paid to the provider |
-
-You can see live websites and stores we built on our [work page](/work).
-
-## How can you get a realistic estimate?
-
-Start by writing down a short brief: your business, who the site is for, the pages you think you need, whether you want to sell online, which languages, and what a good result looks like in six months. With that, any agency can give you a meaningful answer instead of a guess.
-
-You can also try our [website cost calculator](/tools/website-cost-calculator). It walks through the same factors in this post, so you can see how your choices change the scope before you talk to anyone.
-
-## Frequently asked questions
-
-### How much does a website cost in Lebanon?
-
-It depends on the type of site, the number of pages, the features, the languages and whether you sell online. A one page site and an online store are very different projects. The fastest way to a real number is a short brief and a scoped quote.
-
-### Why don't you publish website prices?
-
-Because one number would be wrong for most projects and would hide what you are actually getting. We scope your project first and then give you a clear quote that lists what is included.
-
-### How long does it take to build a website in Lebanon?
-
-A simple site is much quicker than a store or a custom app. Most of the waiting usually comes from content, like product photos and text, so having those ready speeds things up a lot.
-
-### Can you build my website in Arabic and English?
-
-Yes. We build sites in English, Arabic and French, with right to left layouts for Arabic.
-
-## Want help with this?
-
-If you would like a straight answer for your own project, [get in touch](/contact) for a free strategy call. Tell us what you sell and who you want to reach, and we will tell you what we would build, what can wait and what to watch for in any quote you receive. You can also message us on WhatsApp from the contact page.
 
 ### Break-even ROAS: what it is and how to work it out
 URL: https://mk7media.com/blog/break-even-roas · Published 2026-12-16 · By Marykate Ghazarian, founder of MK7 Media
