@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Shell } from "@/components/site/shell";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
+import { PriceBlock, offerSchema, type Plan } from "@/components/site/price-block";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
 
@@ -21,8 +22,30 @@ const UPDATED = "20 December 2026";
 const EYEBROW = "Meta ads · Beirut, Lebanon";
 const LEDE =
   "Facebook and Instagram ads for businesses in Lebanon, planned, built and managed by a Meta certified team in Beirut, and measured by the sales they bring in.";
-const PRICING =
-  "Two things decide the cost of Meta ads: the budget you spend on Meta itself, and the work needed to run it well. That work changes with how many products or services you advertise, how much creative you need each month and how your tracking is set up today. We do not publish one price for everyone. On a free strategy call we look at your goal and your numbers, recommend a starting budget and give you a clear quote for our side.";
+const PLANS: Plan[] = [
+  {
+    "name": "Ads management",
+    "price": 400,
+    "unit": "/month",
+    "features": [
+      "Campaigns planned, built and managed",
+      "New creative tested regularly",
+      "Weekly report on spend, cost per result and sales",
+      "[NEEDS INFO: Meta only, Google only, or both for $400?]"
+    ]
+  }
+];
+const PRICE_NOTES = [
+  "[NEEDS INFO: is the ad budget paid separately to Meta/Google, and is there a minimum?]",
+  "Prices in US dollars."
+];
+const WHO = [
+  "Online stores that want sales, not just likes and messages",
+  "Businesses that close sales on WhatsApp or Instagram DMs",
+  "Restaurants, clinics and services that want bookings and leads",
+  "Brands that boosted posts before and could not tell what worked"
+];
+const WA_TEXT = "Hi MK7, I'd like help with Meta ads (Facebook and Instagram).";
 const H = {
   h1: ["Meta ads agency", { t: "in Lebanon.", accent: true }],
   intro: ["What are", "Meta ads?"],
@@ -76,7 +99,7 @@ const STEPS = [
 const FAQ = [
   {
     q: "How much do Facebook and Instagram ads cost in Lebanon?",
-    a: "There is no single price. Your ad budget depends on your goal, your product and how fast you want to grow, and our management depends on the scope of work. Book a free strategy call and we will recommend a realistic starting budget and quote our part honestly.",
+    a: "Our ads management is $400 per month. [NEEDS INFO: ad budget paid separately? minimum? Meta and Google together?]",
   },
   {
     q: "What is the difference between Facebook ads and Meta ads?",
@@ -163,6 +186,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: { "@type": "Country", name: "Lebanon" },
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -257,6 +281,27 @@ export default function MetaAdsAgencyLebanon() {
         </div>
       </section>
 
+      {/* WHO */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              Who this is <span className="text-brand">for.</span>
+            </h2>
+          </FadeUp>
+          <FadeUp>
+            <ul className="space-y-3 text-[16.5px] leading-relaxed text-muted">
+              {WHO.map((w) => (
+                <li key={w} className="flex gap-3">
+                  <span aria-hidden className="text-brand">✓</span>
+                  <span>{w}</span>
+                </li>
+              ))}
+            </ul>
+          </FadeUp>
+        </div>
+      </section>
+
       {/* PRICING */}
       <section className="border-t border-line-soft py-16 md:py-20">
         <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
@@ -266,17 +311,22 @@ export default function MetaAdsAgencyLebanon() {
             </h2>
           </FadeUp>
           <div>
-            <FadeUp>
-              <p className="text-[16.5px] leading-relaxed text-muted">
-                {PRICING}
-              </p>
-            </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
           </div>
+        </div>
+      </section>
+
+      {/* WORK */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              Our <span className="text-brand">work.</span>
+            </h2>
+          </FadeUp>
+          <FadeUp>
+            <p className="text-[16.5px] leading-relaxed text-muted">[NEEDS INFO: which clients you did this service for, what you did and whether they can be named] See the sites we have built on our <Link href="/work" className="underline decoration-line underline-offset-4 hover:text-text">work page</Link>.</p>
+          </FadeUp>
         </div>
       </section>
 

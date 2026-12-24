@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Shell } from "@/components/site/shell";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
+import { PriceBlock, offerSchema, type Plan } from "@/components/site/price-block";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
 
@@ -21,8 +22,30 @@ const UPDATED = "20 December 2026";
 const EYEBROW = "Google Ads · Beirut, Lebanon";
 const LEDE =
   "Google Ads management in Lebanon for businesses that want to show up the moment someone searches for what they sell, and pay only for clicks that can turn into customers.";
-const PRICING =
-  "There is no fixed Google Ads package that fits every business. Your ad budget is paid to Google, and our management depends on how many campaigns, products and markets you run. On a free strategy call we look at your account or your plans, then give you a clear scope and a quote before anything starts.";
+const PLANS: Plan[] = [
+  {
+    "name": "Ads management",
+    "price": 400,
+    "unit": "/month",
+    "features": [
+      "Campaigns planned, built and managed",
+      "New creative tested regularly",
+      "Weekly report on spend, cost per result and sales",
+      "[NEEDS INFO: Meta only, Google only, or both for $400?]"
+    ]
+  }
+];
+const PRICE_NOTES = [
+  "[NEEDS INFO: is the ad budget paid separately to Meta/Google, and is there a minimum?]",
+  "Prices in US dollars."
+];
+const WHO = [
+  "Businesses people already search for on Google, like clinics, contractors and services",
+  "Online stores that want their products on Google Shopping",
+  "Companies that want calls and enquiries from people ready to buy",
+  "Brands running Google Ads today without clear results"
+];
+const WA_TEXT = "Hi MK7, I'd like help with Google Ads.";
 const H = {
   h1: ["Google Ads agency", { t: "in Lebanon.", accent: true }],
   intro: ["People search.", "You show up."],
@@ -79,7 +102,7 @@ const FAQ = [
   },
   {
     q: "How much does Google Ads cost in Lebanon?",
-    a: "You set the ad budget, which is paid directly to Google, and you can start small. Our management fee depends on the size of the account. Book a free strategy call and we will scope it before you commit.",
+    a: "Our ads management is $400 per month. [NEEDS INFO: ad budget paid separately? minimum? Meta and Google together?]",
   },
   {
     q: "Google Ads or Meta ads: which is better?",
@@ -155,6 +178,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: { "@type": "Country", name: "Lebanon" },
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -249,6 +273,27 @@ export default function GoogleAdsAgencyLebanon() {
         </div>
       </section>
 
+      {/* WHO */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              Who this is <span className="text-brand">for.</span>
+            </h2>
+          </FadeUp>
+          <FadeUp>
+            <ul className="space-y-3 text-[16.5px] leading-relaxed text-muted">
+              {WHO.map((w) => (
+                <li key={w} className="flex gap-3">
+                  <span aria-hidden className="text-brand">✓</span>
+                  <span>{w}</span>
+                </li>
+              ))}
+            </ul>
+          </FadeUp>
+        </div>
+      </section>
+
       {/* PRICING */}
       <section className="border-t border-line-soft py-16 md:py-20">
         <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
@@ -258,17 +303,22 @@ export default function GoogleAdsAgencyLebanon() {
             </h2>
           </FadeUp>
           <div>
-            <FadeUp>
-              <p className="text-[16.5px] leading-relaxed text-muted">
-                {PRICING}
-              </p>
-            </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
           </div>
+        </div>
+      </section>
+
+      {/* WORK */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              Our <span className="text-brand">work.</span>
+            </h2>
+          </FadeUp>
+          <FadeUp>
+            <p className="text-[16.5px] leading-relaxed text-muted">[NEEDS INFO: which clients you did this service for, what you did and whether they can be named] See the sites we have built on our <Link href="/work" className="underline decoration-line underline-offset-4 hover:text-text">work page</Link>.</p>
+          </FadeUp>
         </div>
       </section>
 

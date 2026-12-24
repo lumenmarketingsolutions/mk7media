@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Shell } from "@/components/site/shell";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
+import { PriceBlock, WorkStrip, offerSchema, type Plan } from "@/components/site/price-block";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
 
@@ -20,8 +21,45 @@ export const metadata: Metadata = {
 const EYEBROW = "Web design · Beirut, Lebanon";
 const LEDE =
   "Website design in Lebanon for businesses that want their site to bring in calls, bookings and orders. Designed, built and looked after by one team in Beirut.";
-const PRICING =
-  "Every website is quoted on its own scope. A one page site for a clinic, a company site with ten service pages and a booking system, and a full web app are very different builds. The price depends on the number of pages, the features you need, whether we write the copy, and how much ongoing care you want after launch. Book a free strategy call, tell us what the site has to do, and we will send a clear quote and timeline before anything starts.";
+const PLANS: Plan[] = [
+  {
+    "name": "Up to 200 products",
+    "price": 300,
+    "features": [
+      "Website or online store with up to 200 products",
+      "[NEEDS INFO: pages, Arabic/English, delivery time]"
+    ]
+  },
+  {
+    "name": "Larger catalog",
+    "price": 500,
+    "features": [
+      "[NEEDS INFO: up to how many products?]",
+      "[NEEDS INFO: what else is included]"
+    ]
+  },
+  {
+    "name": "Unlimited products + management",
+    "price": 1000,
+    "features": [
+      "Unlimited products",
+      "3 months of website management included",
+      "[NEEDS INFO: what management covers]"
+    ]
+  }
+];
+const PRICE_NOTES = [
+  "Prices in US dollars. [NEEDS INFO: payment terms, e.g. 50% upfront]",
+  "[NEEDS INFO: who pays the Shopify plan, domain and hosting each month]",
+  "[NEEDS INFO: price for a site without products, like a clinic or company site]"
+];
+const WHO = [
+  "Online stores selling on Instagram or WhatsApp that want a proper store with cash on delivery",
+  "Clinics, salons and restaurants that need bookings or WhatsApp messages from their site",
+  "Service companies and contractors that want calls and quote requests",
+  "Businesses whose current site is slow, outdated or hard to update"
+];
+const WA_TEXT = "Hi MK7, I'd like a website. Can you tell me which package fits?";
 const H = {
   h1: ["Website design", { t: "in Lebanon.", accent: true }],
   intro: ["A website should", "earn its keep."],
@@ -75,7 +113,7 @@ const STEPS = [
 const FAQ = [
   {
     q: "How much does a website cost in Lebanon?",
-    a: "It depends on the scope: how many pages, which features, who writes the content and whether you need a store or a web app. We do not quote blind. Book a free strategy call and we will give you a clear price for exactly what you need.",
+    a: "Our website packages are $300 for a site or store with up to 200 products, $500 for a larger catalog and $1,000 for unlimited products with 3 months of website management included. [NEEDS INFO: what each package includes]",
   },
   {
     q: "How long does it take to build a website?",
@@ -132,6 +170,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: { "@type": "Country", name: "Lebanon" },
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -223,6 +262,27 @@ export default function WebsiteDesignLebanon() {
         </div>
       </section>
 
+      {/* WHO */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              Who this is <span className="text-brand">for.</span>
+            </h2>
+          </FadeUp>
+          <FadeUp>
+            <ul className="space-y-3 text-[16.5px] leading-relaxed text-muted">
+              {WHO.map((w) => (
+                <li key={w} className="flex gap-3">
+                  <span aria-hidden className="text-brand">✓</span>
+                  <span>{w}</span>
+                </li>
+              ))}
+            </ul>
+          </FadeUp>
+        </div>
+      </section>
+
       {/* PRICING */}
       <section className="border-t border-line-soft py-16 md:py-20">
         <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
@@ -232,17 +292,20 @@ export default function WebsiteDesignLebanon() {
             </h2>
           </FadeUp>
           <div>
-            <FadeUp>
-              <p className="text-[16.5px] leading-relaxed text-muted">
-                {PRICING}
-              </p>
-            </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
           </div>
+        </div>
+      </section>
+
+      {/* WORK */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              Sites we <span className="text-brand">have built.</span>
+            </h2>
+          </FadeUp>
+          <WorkStrip slugs={["silvaura", "mk-atelier", "links-beirut", "nostalgia-fridge"]} />
         </div>
       </section>
 

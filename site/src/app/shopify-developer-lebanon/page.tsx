@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Shell } from "@/components/site/shell";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
+import { PriceBlock, WorkStrip, offerSchema, type Plan } from "@/components/site/price-block";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
 
@@ -20,8 +21,45 @@ export const metadata: Metadata = {
 const EYEBROW = "Shopify · Beirut, Lebanon";
 const LEDE =
   "Shopify stores built in Lebanon for Lebanese and Gulf buyers: fast, easy to manage, and set up for how people here actually pay and order.";
-const PRICING =
-  "There is no fixed Shopify package that fits every store. The price depends on the number of products, the design, the languages, and the apps and integrations you need. On a free strategy call we look at what you sell and how you sell it, then give you a clear scope and a quote before any work starts.";
+const PLANS: Plan[] = [
+  {
+    "name": "Shopify store: up to 200 products",
+    "price": 300,
+    "features": [
+      "Website or online store with up to 200 products",
+      "[NEEDS INFO: pages, Arabic/English, delivery time]"
+    ]
+  },
+  {
+    "name": "Shopify store: larger catalog",
+    "price": 500,
+    "features": [
+      "[NEEDS INFO: up to how many products?]",
+      "[NEEDS INFO: what else is included]"
+    ]
+  },
+  {
+    "name": "Shopify store: unlimited products + management",
+    "price": 1000,
+    "features": [
+      "Unlimited products",
+      "3 months of website management included",
+      "[NEEDS INFO: what management covers]"
+    ]
+  }
+];
+const PRICE_NOTES = [
+  "Prices in US dollars. [NEEDS INFO: payment terms, e.g. 50% upfront]",
+  "[NEEDS INFO: who pays the Shopify plan, domain and hosting each month]",
+  "[NEEDS INFO: price for a site without products, like a clinic or company site]"
+];
+const WHO = [
+  "Brands selling on Instagram or WhatsApp that are ready for a real online store",
+  "Stores moving to Shopify from another platform",
+  "Shops with a big catalog that need it organised and easy to browse",
+  "Owners who want to add products and handle orders themselves after launch"
+];
+const WA_TEXT = "Hi MK7, I'd like a Shopify store. Can you tell me which package fits?";
 const H = {
   h1: ["Shopify developer", { t: "in Lebanon.", accent: true }],
   intro: ["A store that", "sells while you sleep."],
@@ -70,7 +108,7 @@ const STEPS = [
 const FAQ = [
   {
     q: "How much does a Shopify store cost in Lebanon?",
-    a: "It depends on the number of products, the design and the features you need. Shopify also charges its own monthly plan. Book a free strategy call and we will scope it before you commit.",
+    a: "Our Shopify packages are $300 for up to 200 products, $500 for a larger catalog and $1,000 for unlimited products with 3 months of store management included. Shopify's own monthly plan is [NEEDS INFO: paid by the client? included?]",
   },
   {
     q: "Can Shopify stores in Lebanon take cash on delivery?",
@@ -123,6 +161,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: { "@type": "Country", name: "Lebanon" },
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -214,6 +253,27 @@ export default function ShopifyDeveloperLebanon() {
         </div>
       </section>
 
+      {/* WHO */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              Who this is <span className="text-brand">for.</span>
+            </h2>
+          </FadeUp>
+          <FadeUp>
+            <ul className="space-y-3 text-[16.5px] leading-relaxed text-muted">
+              {WHO.map((w) => (
+                <li key={w} className="flex gap-3">
+                  <span aria-hidden className="text-brand">✓</span>
+                  <span>{w}</span>
+                </li>
+              ))}
+            </ul>
+          </FadeUp>
+        </div>
+      </section>
+
       {/* PRICING */}
       <section className="border-t border-line-soft py-16 md:py-20">
         <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
@@ -223,17 +283,20 @@ export default function ShopifyDeveloperLebanon() {
             </h2>
           </FadeUp>
           <div>
-            <FadeUp>
-              <p className="text-[16.5px] leading-relaxed text-muted">
-                {PRICING}
-              </p>
-            </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
           </div>
+        </div>
+      </section>
+
+      {/* WORK */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              Sites we <span className="text-brand">have built.</span>
+            </h2>
+          </FadeUp>
+          <WorkStrip slugs={["mk-atelier", "links-beirut", "nostalgia-fridge"]} />
         </div>
       </section>
 

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Shell } from "@/components/site/shell";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
+import { PriceBlock, offerSchema, type Plan } from "@/components/site/price-block";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
 
@@ -21,8 +22,43 @@ const UPDATED = "20 December 2026";
 const EYEBROW = "Social media · Beirut, Lebanon";
 const LEDE =
   "Social media marketing in Lebanon that does more than fill a feed. We shoot, edit and post content people stop for, and turn the best of it into ads that sell.";
-const PRICING =
-  "Social media management is priced on what you need each month: how many Reels and posts, whether we shoot on location or work with your footage, whether we manage comments and messages, and whether ad creative is part of the package. A café posting a few times a week and a brand launching a new collection every month need different setups. Book a free strategy call and we will suggest a plan that fits your goals and give you a clear quote.";
+const PLANS: Plan[] = [
+  {
+    "name": "Social media management",
+    "price": 300,
+    "unit": "/month",
+    "features": [
+      "Static posts and stories",
+      "[NEEDS INFO: how many posts and stories per month]"
+    ]
+  },
+  {
+    "name": "Content: 7 videos",
+    "price": 700,
+    "features": [
+      "7 videos",
+      "[NEEDS INFO: per month or one-off? shooting included?]"
+    ]
+  },
+  {
+    "name": "Content: 13 videos",
+    "price": 1200,
+    "features": [
+      "13 videos",
+      "[NEEDS INFO: per month or one-off? shooting included?]"
+    ]
+  }
+];
+const PRICE_NOTES = [
+  "Prices in US dollars."
+];
+const WHO = [
+  "Businesses that want their pages posted on regularly without doing it themselves",
+  "Brands that need Reels and videos that look professional",
+  "Restaurants, shops and clinics that want a consistent look on Instagram",
+  "Companies that plan to run ads and need content to run them with"
+];
+const WA_TEXT = "Hi MK7, I'd like help with social media management.";
 const H = {
   h1: ["Social media agency", { t: "in Lebanon.", accent: true }],
   intro: ["A social media agency", "built for sales."],
@@ -83,7 +119,7 @@ const STEPS = [
 const FAQ = [
   {
     q: "How much does social media management cost in Lebanon?",
-    a: "It depends on how much content you need each month, whether we shoot it, and whether page management and ad creative are included. Book a free strategy call and we will recommend a plan and give you an honest quote.",
+    a: "Social media management is $300 per month for static posts and stories. Video content is $700 for 7 videos or $1,200 for 13 videos. [NEEDS INFO: posts per month; videos per month or one-off]",
   },
   {
     q: "Do you offer social media management packages?",
@@ -179,6 +215,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: { "@type": "Country", name: "Lebanon" },
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -288,6 +325,27 @@ export default function SocialMediaMarketingLebanon() {
         </div>
       </section>
 
+      {/* WHO */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              Who this is <span className="text-brand">for.</span>
+            </h2>
+          </FadeUp>
+          <FadeUp>
+            <ul className="space-y-3 text-[16.5px] leading-relaxed text-muted">
+              {WHO.map((w) => (
+                <li key={w} className="flex gap-3">
+                  <span aria-hidden className="text-brand">✓</span>
+                  <span>{w}</span>
+                </li>
+              ))}
+            </ul>
+          </FadeUp>
+        </div>
+      </section>
+
       {/* PRICING */}
       <section className="border-t border-line-soft py-16 md:py-20">
         <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
@@ -297,17 +355,22 @@ export default function SocialMediaMarketingLebanon() {
             </h2>
           </FadeUp>
           <div>
-            <FadeUp>
-              <p className="text-[16.5px] leading-relaxed text-muted">
-                {PRICING}
-              </p>
-            </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
           </div>
+        </div>
+      </section>
+
+      {/* WORK */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              Our <span className="text-brand">work.</span>
+            </h2>
+          </FadeUp>
+          <FadeUp>
+            <p className="text-[16.5px] leading-relaxed text-muted">[NEEDS INFO: which clients you did this service for, what you did and whether they can be named] See the sites we have built on our <Link href="/work" className="underline decoration-line underline-offset-4 hover:text-text">work page</Link>.</p>
+          </FadeUp>
         </div>
       </section>
 
