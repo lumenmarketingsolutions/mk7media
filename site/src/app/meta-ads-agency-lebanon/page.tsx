@@ -30,13 +30,12 @@ const PLANS: Plan[] = [
     "features": [
       "Campaigns planned, built and managed",
       "New creative tested regularly",
-      "Weekly report on spend, cost per result and sales",
-      "[NEEDS INFO: Meta only, Google only, or both for $400?]"
+      "Weekly report on spend, cost per result and sales"
     ]
   }
 ];
 const PRICE_NOTES = [
-  "[NEEDS INFO: is the ad budget paid separately to Meta/Google, and is there a minimum?]",
+  "Your ad budget is paid directly to Meta, separate from our management fee.",
   "Prices in US dollars."
 ];
 const WHO = [
@@ -59,7 +58,7 @@ const H = {
 const INTRO = [
   "Meta ads are the paid ads you see on Facebook, Instagram and Messenger. They all run from one place, Meta Ads Manager, and you choose who sees them by location, age, interests and behaviour, or by people who already visited your website or messaged your page.",
   "Every Meta ad sits inside three layers. The campaign sets the goal, like sales, leads or messages. The ad set decides the audience, the budget and where the ads appear. The ad is what people actually see: a video, a photo or a carousel with a caption and a button. The pixel and the Conversions API report back what people did after they clicked, so Meta learns who to show your ads to next.",
-  "In Lebanon this matters more than most places. A large share of sales start as an Instagram DM or a WhatsApp chat and end with cash on delivery, so a campaign that only counts clicks misses the real result. We set up Meta ads so the sale itself is what gets reported and optimised.",
+  "In Lebanon this matters more than most places. A large share of sales start as an Instagram DM or a WhatsApp chat and end with cash on delivery, so a campaign that only counts clicks misses the real result. We set up Meta ads so the sale itself is what gets reported and optimised."
 ];
 
 const GET = [
@@ -86,20 +85,20 @@ const GET = [
   {
     n: "Weekly reports in plain words",
     l: "Spend, cost per result, sales and what we are changing next, written for a business owner and not an ads specialist.",
-  },
+  }
 ];
 
 const STEPS = [
   { n: "Strategy call", l: "Your offer, your margins, your market and what a good result looks like for you." },
   { n: "Tracking first", l: "Pixel, Conversions API, events and WhatsApp tracking checked before a single dollar goes out." },
   { n: "Launch", l: "Campaigns, audiences and creative set up around one clear objective, in your own ad account." },
-  { n: "Improve every week", l: "Budget moves to what sells, new creative goes in, and you get a report on what changed." },
+  { n: "Improve every week", l: "Budget moves to what sells, new creative goes in, and you get a report on what changed." }
 ];
 
 const FAQ = [
   {
     q: "How much do Facebook and Instagram ads cost in Lebanon?",
-    a: "Our ads management is $400 per month. [NEEDS INFO: ad budget paid separately? minimum? Meta and Google together?]",
+    a: "Our ads management is $400 per month. Your ad budget is paid directly to Meta, separate from our fee, and we recommend a starting budget once we know your goal.",
   },
   {
     q: "What is the difference between Facebook ads and Meta ads?",
@@ -148,7 +147,7 @@ const FAQ = [
   {
     q: "Who is behind MK7's Meta ads?",
     a: "MK7 Media was founded in Beirut in 2023 by Marykate Ghazarian, who leads the paid ads work and builds the websites the ads send people to, so the ad, the page and the tracking are planned together.",
-  },
+  }
 ];
 
 const SVC = {
@@ -171,7 +170,7 @@ const LINKS = [
   { href: "/work", n: "Our work", l: "Results from MK7 ad campaigns." },
   { href: "/meta-ads-agency-uae", n: "Meta ads agency for UAE brands", l: "The same Meta ads work for brands in Dubai and Abu Dhabi." },
   { href: "/blog/instagram-ads-lebanon", n: "Instagram ads in Lebanon", l: "Formats, targeting and what works for local shops." },
-  { href: "/blog/meta-ads-vs-google-ads-lebanon", n: "Meta ads vs Google Ads in Lebanon", l: "Where to start with your budget." },
+  { href: "/blog/meta-ads-vs-google-ads-lebanon", n: "Meta ads vs Google Ads in Lebanon", l: "Where to start with your budget." }
 ];
 
 const jsonLd = {
@@ -196,9 +195,9 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
-        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` },
+        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` }
       ],
-    },
+    }
   ],
 };
 
@@ -313,20 +312,6 @@ export default function MetaAdsAgencyLebanon() {
           <div>
             <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
           </div>
-        </div>
-      </section>
-
-      {/* WORK */}
-      <section className="border-t border-line-soft py-16 md:py-20">
-        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
-          <FadeUp>
-            <h2 className="h-section max-w-[14ch]">
-              Our <span className="text-brand">work.</span>
-            </h2>
-          </FadeUp>
-          <FadeUp>
-            <p className="text-[16.5px] leading-relaxed text-muted">[NEEDS INFO: which clients you did this service for, what you did and whether they can be named] See the sites we have built on our <Link href="/work" className="underline decoration-line underline-offset-4 hover:text-text">work page</Link>.</p>
-          </FadeUp>
         </div>
       </section>
 

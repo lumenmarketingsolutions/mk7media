@@ -26,16 +26,14 @@ const PLANS: Plan[] = [
     "name": "Up to 200 products",
     "price": 300,
     "features": [
-      "Website or online store with up to 200 products",
-      "[NEEDS INFO: pages, Arabic/English, delivery time]"
+      "Website or online store with up to 200 products"
     ]
   },
   {
     "name": "Larger catalog",
     "price": 500,
     "features": [
-      "[NEEDS INFO: up to how many products?]",
-      "[NEEDS INFO: what else is included]"
+      "For catalogs of more than 200 products"
     ]
   },
   {
@@ -43,15 +41,13 @@ const PLANS: Plan[] = [
     "price": 1000,
     "features": [
       "Unlimited products",
-      "3 months of website management included",
-      "[NEEDS INFO: what management covers]"
+      "3 months of website management included"
     ]
   }
 ];
 const PRICE_NOTES = [
-  "Prices in US dollars. [NEEDS INFO: payment terms, e.g. 50% upfront]",
-  "[NEEDS INFO: who pays the Shopify plan, domain and hosting each month]",
-  "[NEEDS INFO: price for a site without products, like a clinic or company site]"
+  "Prices in US dollars.",
+  "Not sure which package fits? Send us on WhatsApp what you sell and roughly how many products you have, and we will tell you."
 ];
 const WHO = [
   "Online stores selling on Instagram or WhatsApp that want a proper store with cash on delivery",
@@ -73,7 +69,7 @@ const H = {
 const INTRO = [
   "Plenty of Lebanese businesses have a website that looks fine and does nothing. It loads slowly on a phone, buries the WhatsApp button, and nobody can tell which visitors became customers. A good site is not a digital brochure. It is the place your ads, your Google listing and your Instagram bio all send people to decide.",
   "MK7 Media is a web design company in Beirut that builds sites around one question: what should a visitor do next? For a clinic that is booking an appointment. For a contractor it is sending a WhatsApp message with photos of the job. For a store it is checking out. We design the page around that action, write copy that leads to it, and track it so you know the site is doing its job.",
-  "We build in two ways. Online stores run on Shopify, with a theme we custom code for your brand. Service sites, company sites, booking systems and web apps are custom coded by our developers and hosted by us.",
+  "We build in two ways. Online stores run on Shopify, with a theme we custom code for your brand. Service sites, company sites, booking systems and web apps are custom coded by our developers and hosted by us."
 ];
 
 const GET = [
@@ -100,20 +96,20 @@ const GET = [
   {
     n: "Hosting and care",
     l: "For custom builds we host the site and keep it updated. Shopify stores are hosted by Shopify, and we stay on hand for changes.",
-  },
+  }
 ];
 
 const STEPS = [
   { n: "Plan", l: "Your goals, the pages you need and the one action every visitor should take." },
   { n: "Design", l: "A design that fits your brand, shared with you for feedback before any code is written." },
   { n: "Build", l: "Shopify or custom code, fast, mobile first and tested on real phones." },
-  { n: "Launch and care", l: "Tracking, SEO basics, hosting and updates handled, so the site keeps working after launch." },
+  { n: "Launch and care", l: "Tracking, SEO basics, hosting and updates handled, so the site keeps working after launch." }
 ];
 
 const FAQ = [
   {
     q: "How much does a website cost in Lebanon?",
-    a: "Our website packages are $300 for a site or store with up to 200 products, $500 for a larger catalog and $1,000 for unlimited products with 3 months of website management included. [NEEDS INFO: what each package includes]",
+    a: "Our website packages are $300 for a site or store with up to 200 products, $500 for a larger catalog and $1,000 for unlimited products with 3 months of website management included.",
   },
   {
     q: "How long does it take to build a website?",
@@ -138,7 +134,7 @@ const FAQ = [
   {
     q: "Can you also bring traffic to the site?",
     a: "Yes. The same team runs Meta and Google ads, SEO and content, so the site and the traffic are planned together.",
-  },
+  }
 ];
 
 const SVC = {
@@ -155,7 +151,7 @@ const LINKS = [
   { href: "/blog/website-that-converts", n: "What makes a website turn visitors into customers", l: "Headlines, speed, proof and one clear next step." },
   { href: "/meta-ads-agency-lebanon", n: "Meta ads agency in Lebanon", l: "Send the right people to your new site." },
   { href: "/marketing-agency-lebanon", n: "Marketing agency in Lebanon", l: "Everything MK7 does for Lebanese brands." },
-  { href: "/work", n: "Our work", l: "Results from MK7 clients." },
+  { href: "/work", n: "Our work", l: "Results from MK7 clients." }
 ];
 
 const jsonLd = {
@@ -180,9 +176,9 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
-        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` },
+        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` }
       ],
-    },
+    }
   ],
 };
 

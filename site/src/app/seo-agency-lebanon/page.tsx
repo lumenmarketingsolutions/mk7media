@@ -28,7 +28,7 @@ const PLANS: Plan[] = [
     "price": 650,
     "unit": "one-time",
     "features": [
-      "[NEEDS INFO: what the setup covers]"
+      "Paid once, at the start"
     ]
   },
   {
@@ -36,12 +36,12 @@ const PLANS: Plan[] = [
     "price": 300,
     "unit": "/month",
     "features": [
-      "[NEEDS INFO: what is done each month]"
+      "Ongoing SEO work after the setup"
     ]
   }
 ];
 const PRICE_NOTES = [
-  "Prices in US dollars. [NEEDS INFO: minimum number of months, if any]"
+  "Prices in US dollars."
 ];
 const WHO = [
   "Businesses that want to show up on Google and Google Maps in Lebanon",
@@ -64,7 +64,7 @@ const H = {
 
 const INTRO = [
   "When someone in Lebanon needs a dentist in Jounieh, a caterer in Beirut or a supplier in Zahle, they type it into Google or ask ChatGPT. The businesses that show up in those first answers get the call. Everyone else waits for the next ad to run.",
-  "MK7 Media is an SEO company based in Beirut. We make your website easy for Google to read, put your business on the map where local buyers look, write the pages that answer their questions, and give AI tools clear facts they can repeat about you. The goal is simple: more customers who find you on their own, without paying for every click.",
+  "MK7 Media is an SEO company based in Beirut. We make your website easy for Google to read, put your business on the map where local buyers look, write the pages that answer their questions, and give AI tools clear facts they can repeat about you. The goal is simple: more customers who find you on their own, without paying for every click."
 ];
 
 const GET = [
@@ -87,14 +87,14 @@ const GET = [
   {
     n: "Monthly reporting in plain words",
     l: "Which searches you rank for, how many visitors came from Google and which pages brought enquiries. No jargon, just what moved and what comes next.",
-  },
+  }
 ];
 
 const STEPS = [
   { n: "Audit", l: "We look at your site, your Google listing and your competitors to see what Google sees today and what is holding you back." },
   { n: "Fix the foundations", l: "Speed, structure, indexing and schema come first, because content cannot rank on a site Google struggles to read." },
   { n: "Build visibility", l: "Business profile, service pages, articles and the facts AI tools rely on, planned around the searches that bring buyers." },
-  { n: "Grow and report", l: "New content every month, links where they make sense, and a short report on rankings, traffic and leads." },
+  { n: "Grow and report", l: "New content every month, links where they make sense, and a short report on rankings, traffic and leads." }
 ];
 
 const CHOOSE = [
@@ -103,7 +103,7 @@ const CHOOSE = [
   { n: "They write for Lebanese searches", l: "People in Lebanon search in English, Arabic and Arabizi, and often by area, like Achrafieh, Jounieh or Zahle. Your content should match how your customers actually type." },
   { n: "They cover Google Maps, not only the website", l: "For most local businesses, the map listing and reviews bring more calls than the website itself. Ask how they handle your Google Business Profile." },
   { n: "They report in plain words", l: "You should see which searches you rank for, how many visitors came from Google and which pages brought enquiries, every month, without jargon." },
-  { n: "You own everything", l: "Your website, your Google listing and your content stay yours. If you ever leave, nothing should be locked in the agency's name." },
+  { n: "You own everything", l: "Your website, your Google listing and your content stay yours. If you ever leave, nothing should be locked in the agency's name." }
 ];
 
 const LOCAL = [
@@ -114,7 +114,7 @@ const LOCAL = [
   { href: "/marketing-agency-lebanon/byblos", n: "Byblos (Jbeil)" },
   { href: "/marketing-agency-lebanon/tripoli", n: "Tripoli" },
   { href: "/marketing-agency-lebanon/saida", n: "Saida" },
-  { href: "/marketing-agency-lebanon/zahle", n: "Zahle" },
+  { href: "/marketing-agency-lebanon/zahle", n: "Zahle" }
 ];
 
 const FAQ = [
@@ -128,7 +128,7 @@ const FAQ = [
   },
   {
     q: "How much does SEO cost in Lebanon?",
-    a: "Our SEO is a one-time $650 setup, then $300 per month. [NEEDS INFO: what is included]",
+    a: "Our SEO is a one-time $650 setup, then $300 per month.",
   },
   {
     q: "How long does SEO take to work?",
@@ -161,7 +161,7 @@ const FAQ = [
   {
     q: "Do you write the content yourselves?",
     a: "Yes. We plan and write the pages and articles around what your customers search, then publish them on your site.",
-  },
+  }
 ];
 
 const SVC = {
@@ -180,7 +180,7 @@ const LINKS = [
   { href: "/marketing-agency-lebanon", n: "Marketing agency in Lebanon", l: "Everything MK7 does for Lebanese brands." },
   { href: "/blog/how-to-promote-your-business-online", n: "How to promote a new business online", l: "Free profiles, content and reviews to set up first." },
   { href: "/blog/website-that-converts", n: "What makes a website turn visitors into customers", l: "Ranking is half the job. Converting is the other half." },
-  { href: "/work", n: "Our work", l: "Results from MK7 clients." },
+  { href: "/work", n: "Our work", l: "Results from MK7 clients." }
 ];
 
 const jsonLd = {
@@ -205,9 +205,9 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
-        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` },
+        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` }
       ],
-    },
+    }
   ],
 };
 
@@ -367,20 +367,6 @@ export default function SeoAgencyLebanon() {
           <div>
             <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
           </div>
-        </div>
-      </section>
-
-      {/* WORK */}
-      <section className="border-t border-line-soft py-16 md:py-20">
-        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
-          <FadeUp>
-            <h2 className="h-section max-w-[14ch]">
-              Our <span className="text-brand">work.</span>
-            </h2>
-          </FadeUp>
-          <FadeUp>
-            <p className="text-[16.5px] leading-relaxed text-muted">[NEEDS INFO: which clients you did this service for, what you did and whether they can be named] See the sites we have built on our <Link href="/work" className="underline decoration-line underline-offset-4 hover:text-text">work page</Link>.</p>
-          </FadeUp>
         </div>
       </section>
 

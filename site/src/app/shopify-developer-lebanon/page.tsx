@@ -26,16 +26,14 @@ const PLANS: Plan[] = [
     "name": "Shopify store: up to 200 products",
     "price": 300,
     "features": [
-      "Website or online store with up to 200 products",
-      "[NEEDS INFO: pages, Arabic/English, delivery time]"
+      "Website or online store with up to 200 products"
     ]
   },
   {
     "name": "Shopify store: larger catalog",
     "price": 500,
     "features": [
-      "[NEEDS INFO: up to how many products?]",
-      "[NEEDS INFO: what else is included]"
+      "For catalogs of more than 200 products"
     ]
   },
   {
@@ -43,15 +41,13 @@ const PLANS: Plan[] = [
     "price": 1000,
     "features": [
       "Unlimited products",
-      "3 months of website management included",
-      "[NEEDS INFO: what management covers]"
+      "3 months of website management included"
     ]
   }
 ];
 const PRICE_NOTES = [
-  "Prices in US dollars. [NEEDS INFO: payment terms, e.g. 50% upfront]",
-  "[NEEDS INFO: who pays the Shopify plan, domain and hosting each month]",
-  "[NEEDS INFO: price for a site without products, like a clinic or company site]"
+  "Prices in US dollars.",
+  "Not sure which package fits? Send us on WhatsApp what you sell and roughly how many products you have, and we will tell you."
 ];
 const WHO = [
   "Brands selling on Instagram or WhatsApp that are ready for a real online store",
@@ -72,7 +68,7 @@ const H = {
 
 const INTRO = [
   "Selling online in Lebanon has its own rules. Many customers pay cash on delivery, ask questions on WhatsApp before they buy, and switch between Arabic and English. A store built for another market misses all of that.",
-  "MK7 Media builds Shopify stores in Beirut for brands in Lebanon and the Gulf. We design the store, set up products, delivery and payment options, connect WhatsApp, and add tracking for your ads, so the store is ready to take orders and to scale with paid traffic.",
+  "MK7 Media builds Shopify stores in Beirut for brands in Lebanon and the Gulf. We design the store, set up products, delivery and payment options, connect WhatsApp, and add tracking for your ads, so the store is ready to take orders and to scale with paid traffic."
 ];
 
 const GET = [
@@ -95,20 +91,20 @@ const GET = [
   {
     n: "Tracking for ads",
     l: "Meta pixel, Conversions API and Google tags installed properly, so your ads learn from real purchases from the first day.",
-  },
+  }
 ];
 
 const STEPS = [
   { n: "Plan", l: "We agree on the products, pages, languages, delivery and payment options before design starts." },
   { n: "Design and build", l: "We build the store, load your products and connect apps, WhatsApp and tracking." },
   { n: "Test", l: "Orders, delivery rates, payments and emails are tested end to end on phone and desktop." },
-  { n: "Launch and grow", l: "The store goes live, we show you how to run it, and we can drive traffic with ads and SEO." },
+  { n: "Launch and grow", l: "The store goes live, we show you how to run it, and we can drive traffic with ads and SEO." }
 ];
 
 const FAQ = [
   {
     q: "How much does a Shopify store cost in Lebanon?",
-    a: "Our Shopify packages are $300 for up to 200 products, $500 for a larger catalog and $1,000 for unlimited products with 3 months of store management included. Shopify's own monthly plan is [NEEDS INFO: paid by the client? included?]",
+    a: "Our Shopify packages are $300 for up to 200 products, $500 for a larger catalog and $1,000 for unlimited products with 3 months of store management included.",
   },
   {
     q: "Can Shopify stores in Lebanon take cash on delivery?",
@@ -129,7 +125,7 @@ const FAQ = [
   {
     q: "Can you also run ads for the store?",
     a: "Yes. MK7 runs Meta and Google ads, and we set up tracking during the build so the store is ready for ads on day one.",
-  },
+  }
 ];
 
 const SVC = {
@@ -146,7 +142,7 @@ const LINKS = [
   { href: "/meta-ads-agency-lebanon", n: "Meta ads agency in Lebanon", l: "Bring buyers to your new store." },
   { href: "/blog/whatsapp-marketing-lebanon", n: "WhatsApp marketing in Lebanon", l: "Turn chats into orders." },
   { href: "/work", n: "Our work", l: "Stores and results from MK7 clients." },
-  { href: "/shopify-developer-saudi-arabia", n: "Shopify developer for Saudi stores", l: "Arabic Shopify stores built to sell in KSA." },
+  { href: "/shopify-developer-saudi-arabia", n: "Shopify developer for Saudi stores", l: "Arabic Shopify stores built to sell in KSA." }
 ];
 
 const jsonLd = {
@@ -171,9 +167,9 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
-        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` },
+        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` }
       ],
-    },
+    }
   ],
 };
 

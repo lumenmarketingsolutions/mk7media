@@ -28,24 +28,21 @@ const PLANS: Plan[] = [
     "price": 300,
     "unit": "/month",
     "features": [
-      "Static posts and stories",
-      "[NEEDS INFO: how many posts and stories per month]"
+      "Static posts and stories"
     ]
   },
   {
     "name": "Content: 7 videos",
     "price": 700,
     "features": [
-      "7 videos",
-      "[NEEDS INFO: per month or one-off? shooting included?]"
+      "7 videos"
     ]
   },
   {
     "name": "Content: 13 videos",
     "price": 1200,
     "features": [
-      "13 videos",
-      "[NEEDS INFO: per month or one-off? shooting included?]"
+      "13 videos"
     ]
   }
 ];
@@ -74,7 +71,7 @@ const INTRO = [
   "In Lebanon, Instagram is the shop window. People discover a brand on Reels, check the page to see if it looks real, then send a DM or a WhatsApp message to order. If your page is quiet or your content looks like everyone else's, that customer scrolls on.",
   "MK7 Media is a social media agency in Beirut that treats content as part of the sales system. We plan formats around what performs, shoot and edit Reels with a hook in the first second, keep a steady posting calendar, and manage comments and messages so nobody waits for an answer. Across client Reels, our content has passed 30 million views.",
   "Because the same team runs paid ads, the content that works organically becomes ad creative, and what we learn from the ads shapes the next round of posts. Each one feeds the other.",
-  "As a social media marketing agency, we work with restaurants and cafés, clinics, fashion and jewellery brands, online stores selling through WhatsApp and cash on delivery, and service businesses across Lebanon, from Beirut and the Metn to Jounieh, Byblos, Tripoli, Saida and Zahle. Content can be in English, Arabic or the mix your customers actually speak.",
+  "As a social media marketing agency, we work with restaurants and cafés, clinics, fashion and jewellery brands, online stores selling through WhatsApp and cash on delivery, and service businesses across Lebanon, from Beirut and the Metn to Jounieh, Byblos, Tripoli, Saida and Zahle. Content can be in English, Arabic or the mix your customers actually speak."
 ];
 
 const GET = [
@@ -97,7 +94,7 @@ const GET = [
   {
     n: "Ad creative",
     l: "The strongest pieces cut into ads for Meta and TikTok, built to sell and tested against each other.",
-  },
+  }
 ];
 
 const MONTH = [
@@ -106,20 +103,20 @@ const MONTH = [
   { n: "Reels, Stories and posts", l: "Edited for phones with captions and a hook in the first second, then scheduled on a steady calendar." },
   { n: "Comments and messages", l: "Replies to comments and DMs so questions turn into orders, with WhatsApp handover when needed." },
   { n: "Ad creative", l: "The best performing pieces cut into ads for Meta and TikTok, ready to test." },
-  { n: "Monthly report", l: "What we posted, what performed, what came in through DMs and WhatsApp, and the plan for next month." },
+  { n: "Monthly report", l: "What we posted, what performed, what came in through DMs and WhatsApp, and the plan for next month." }
 ];
 
 const STEPS = [
   { n: "Strategy call", l: "Your brand, your audience, your goals and what you are comfortable showing on camera." },
   { n: "Plan", l: "A content calendar with formats, hooks and topics, agreed with you before anything is shot." },
   { n: "Shoot and edit", l: "Content produced in batches, edited for Reels, Stories and ads." },
-  { n: "Post and improve", l: "Content goes live on schedule, and what performs shapes next month's plan." },
+  { n: "Post and improve", l: "Content goes live on schedule, and what performs shapes next month's plan." }
 ];
 
 const FAQ = [
   {
     q: "How much does social media management cost in Lebanon?",
-    a: "Social media management is $300 per month for static posts and stories. Video content is $700 for 7 videos or $1,200 for 13 videos. [NEEDS INFO: posts per month; videos per month or one-off]",
+    a: "Social media management is $300 per month for static posts and stories. Video content is $700 for 7 videos or $1,200 for 13 videos.",
   },
   {
     q: "Do you offer social media management packages?",
@@ -176,7 +173,7 @@ const FAQ = [
   {
     q: "Do you do social media for restaurants and cafés in Lebanon?",
     a: "Yes. For restaurants and cafés we plan food and behind the scenes Reels, menu and offer launches, and Stories that drive bookings and delivery orders, with WhatsApp or DM ordering made easy from the page.",
-  },
+  }
 ];
 
 const SVC = {
@@ -200,7 +197,7 @@ const LINKS = [
   { href: "/marketing-agency-lebanon", n: "Marketing agency in Lebanon", l: "Everything MK7 does for Lebanese brands." },
   { href: "/work", n: "Our work", l: "Results from MK7 clients." },
   { href: "/blog/social-media-management-packages-lebanon", n: "Social media management packages in Lebanon", l: "What a package should include and what to ask." },
-  { href: "/blog/instagram-ads-lebanon", n: "Instagram ads in Lebanon", l: "Turning Reels into WhatsApp messages and sales." },
+  { href: "/blog/instagram-ads-lebanon", n: "Instagram ads in Lebanon", l: "Turning Reels into WhatsApp messages and sales." }
 ];
 
 const jsonLd = {
@@ -225,9 +222,9 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
-        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` },
+        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` }
       ],
-    },
+    }
   ],
 };
 
@@ -357,20 +354,6 @@ export default function SocialMediaMarketingLebanon() {
           <div>
             <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
           </div>
-        </div>
-      </section>
-
-      {/* WORK */}
-      <section className="border-t border-line-soft py-16 md:py-20">
-        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
-          <FadeUp>
-            <h2 className="h-section max-w-[14ch]">
-              Our <span className="text-brand">work.</span>
-            </h2>
-          </FadeUp>
-          <FadeUp>
-            <p className="text-[16.5px] leading-relaxed text-muted">[NEEDS INFO: which clients you did this service for, what you did and whether they can be named] See the sites we have built on our <Link href="/work" className="underline decoration-line underline-offset-4 hover:text-text">work page</Link>.</p>
-          </FadeUp>
         </div>
       </section>
 

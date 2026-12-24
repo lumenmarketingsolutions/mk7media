@@ -30,13 +30,12 @@ const PLANS: Plan[] = [
     "features": [
       "Campaigns planned, built and managed",
       "New creative tested regularly",
-      "Weekly report on spend, cost per result and sales",
-      "[NEEDS INFO: Meta only, Google only, or both for $400?]"
+      "Weekly report on spend, cost per result and sales"
     ]
   }
 ];
 const PRICE_NOTES = [
-  "[NEEDS INFO: is the ad budget paid separately to Meta/Google, and is there a minimum?]",
+  "Your ad budget is paid directly to Google, separate from our management fee.",
   "Prices in US dollars."
 ];
 const WHO = [
@@ -58,7 +57,7 @@ const H = {
 
 const INTRO = [
   "Someone in Lebanon who types \"furniture store Beirut\" or \"best dentist in Jounieh\" into Google is ready to act. Google Ads puts your business at the top of that page, on YouTube and across Google Shopping, at the moment the buyer is looking.",
-  "MK7 Media is a digital marketing agency in Beirut that runs Google Ads around sales, not clicks. We set up conversion tracking first, build campaigns around the searches that bring buyers, and report what each campaign returned, so every dollar you give Google has a job.",
+  "MK7 Media is a digital marketing agency in Beirut that runs Google Ads around sales, not clicks. We set up conversion tracking first, build campaigns around the searches that bring buyers, and report what each campaign returned, so every dollar you give Google has a job."
 ];
 
 const GET = [
@@ -81,14 +80,14 @@ const GET = [
   {
     n: "Monthly reporting in plain words",
     l: "What you spent, what it brought in and what we change next. No jargon, just the numbers that matter for your business.",
-  },
+  }
 ];
 
 const STEPS = [
   { n: "Audit", l: "We review your account or your plans, your competitors and the searches that bring buyers in your market." },
   { n: "Track first", l: "Conversion tracking goes in before money is spent, so every campaign is judged on results." },
   { n: "Launch and test", l: "Campaigns go live with clear budgets, and we test keywords, ads and landing pages to find what converts." },
-  { n: "Scale and report", l: "We move budget to what works, cut what does not, and send a short report every month." },
+  { n: "Scale and report", l: "We move budget to what works, cut what does not, and send a short report every month." }
 ];
 
 const FAQ = [
@@ -102,7 +101,7 @@ const FAQ = [
   },
   {
     q: "How much does Google Ads cost in Lebanon?",
-    a: "Our ads management is $400 per month. [NEEDS INFO: ad budget paid separately? minimum? Meta and Google together?]",
+    a: "Our ads management is $400 per month. Your ad budget is paid directly to Google, separate from our fee, and we recommend a starting budget once we know your goal.",
   },
   {
     q: "Google Ads or Meta ads: which is better?",
@@ -143,7 +142,7 @@ const FAQ = [
   {
     q: "Do you run Google Ads for other agencies (white label)?",
     a: "Yes. We manage Google Ads and build websites under your agency's name for your clients, so you can offer the service without hiring a team.",
-  },
+  }
 ];
 
 const SVC = {
@@ -163,7 +162,7 @@ const LINKS = [
   { href: "/blog/google-ads-basics", n: "Google Ads basics", l: "When search ads beat social ads, in plain words." },
   { href: "/blog/meta-ads-vs-google-ads-lebanon", n: "Meta ads vs Google Ads in Lebanon", l: "Where to start with your budget." },
   { href: "/blog/track-whatsapp-sales-meta-ads", n: "Track WhatsApp sales from your ads", l: "See which ad each buyer came from." },
-  { href: "/blog/digital-marketing-agencies-beirut", n: "Digital marketing agencies in Beirut, compared", l: "A fair look at your options before you hire." },
+  { href: "/blog/digital-marketing-agencies-beirut", n: "Digital marketing agencies in Beirut, compared", l: "A fair look at your options before you hire." }
 ];
 
 const jsonLd = {
@@ -188,9 +187,9 @@ const jsonLd = {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: SITE.url },
-        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` },
+        { "@type": "ListItem", position: 2, name: SVC.crumb, item: `${SITE.url}${PATH}` }
       ],
-    },
+    }
   ],
 };
 
@@ -305,20 +304,6 @@ export default function GoogleAdsAgencyLebanon() {
           <div>
             <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
           </div>
-        </div>
-      </section>
-
-      {/* WORK */}
-      <section className="border-t border-line-soft py-16 md:py-20">
-        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
-          <FadeUp>
-            <h2 className="h-section max-w-[14ch]">
-              Our <span className="text-brand">work.</span>
-            </h2>
-          </FadeUp>
-          <FadeUp>
-            <p className="text-[16.5px] leading-relaxed text-muted">[NEEDS INFO: which clients you did this service for, what you did and whether they can be named] See the sites we have built on our <Link href="/work" className="underline decoration-line underline-offset-4 hover:text-text">work page</Link>.</p>
-          </FadeUp>
         </div>
       </section>
 
