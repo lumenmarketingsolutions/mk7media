@@ -330,6 +330,36 @@
  },
  {
   "slug": "kuwait",
+  "pages": [
+    {
+      "href": "/meta-ads-agency-kuwait",
+      "name": "Meta ads agency for Kuwait brands"
+    },
+    {
+      "href": "/website-design-kuwait",
+      "name": "Website design in Kuwait"
+    },
+    {
+      "href": "/seo-agency-kuwait",
+      "name": "SEO agency in Kuwait"
+    },
+    {
+      "href": "/social-media-marketing-kuwait",
+      "name": "Social media marketing in Kuwait"
+    },
+    {
+      "href": "/google-ads-agency-kuwait",
+      "name": "Google Ads agency in Kuwait"
+    },
+    {
+      "href": "/ecommerce-website-kuwait",
+      "name": "Ecommerce and Shopify stores in Kuwait"
+    },
+    {
+      "href": "/whatsapp-marketing-kuwait",
+      "name": "WhatsApp marketing in Kuwait"
+    }
+  ],
   "country": "Kuwait",
   "in": "in Kuwait",
   "cities": [
