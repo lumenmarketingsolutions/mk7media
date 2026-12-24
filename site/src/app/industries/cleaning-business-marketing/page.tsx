@@ -23,7 +23,7 @@ const EYEBROW = "Cleaning companies · United States";
 const LEDE =
   "MK7 Media is a marketing agency for cleaning businesses in the United States. We run Facebook, Instagram and Google ads, grow your Google Business Profile and reviews, and follow up every quote request within minutes, so more first cleans turn into recurring clients.";
 const PRICING =
-  "A solo house cleaner, a growing residential team and a commercial janitorial company need very different things. We don't publish one price for everyone. On a free strategy call we look at your service area, your Google listing, your website and how quote requests are handled today, then give you a clear scope and quote.";
+  "A solo house cleaner, a growing residential team and a commercial janitorial company need very different things. Our published prices are in US dollars: ads management is $400 per month plus your ad budget, and websites start at $300. On a free strategy call we look at your service area, your Google listing, your website and how quote requests are handled today, then give you a clear scope and quote.";
 const H = {
   h1: ["Marketing for", { t: "cleaning businesses.", accent: true }],
   intro: ["Cleaning clients are won once", "and kept for years."],

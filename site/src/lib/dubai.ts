@@ -1,7 +1,10 @@
 import type { Part } from "@/lib/services";
+import type { Plan } from "@/components/site/price-block";
+import { websitePlans, adsPlans, seoPlans, socialPlans, priceNotes } from "@/lib/prices";
 
 /* Dubai service pages. Rendered by components/site/dubai-service.tsx, one small page.tsx per route.
-   Rules: MK7 has no office in the UAE (say so), no prices (MaryKate: "no price"), no client numbers. */
+   Rules: MK7 has no office in the UAE (say so), no client numbers. Prices: the published USD prices from lib/prices.ts
+   (same in every country, MaryKate 2026-12-24); never invent other prices. */
 
 export type DubaiPage = {
   path: string;
@@ -24,6 +27,10 @@ export type DubaiPage = {
   get: { n: string; l: string }[];
   bizIntro: string;
   pricing: string;
+  /* Price cards under the pricing text (service pages only). */
+  plans?: Plan[];
+  priceNotes?: string[];
+  waText?: string;
   faq: { q: string; a: string }[];
   links: { href: string; n: string; l: string }[];
 };
@@ -109,9 +116,12 @@ export const DUBAI: Record<string, DubaiPage> = {
     bizIntro:
       "We design websites for every kind of business in Dubai, from a single clinic or cafe to a company with several branches. A few of the sites we have built: mkatelier.club, silvaura.org, linksbeirut.com and nostalgiafridge.com.",
     pricing:
-      "The price of a website in Dubai depends on how many pages you need, whether it is in one language or two, whether you need bookings, a store or a client login, and who writes the content and takes the photos. We do not publish one price for every business. On a free call we go through what you need and send a clear quote with the timeline before any work starts.",
+      "Our website packages are the same in every country we work in, priced in US dollars, and they depend on how many products you sell. Pick the one that matches your catalog, or send us a message with what you need and we will tell you which fits.",
+    plans: websitePlans(),
+    priceNotes: priceNotes("en", { which: true }),
+    waText: "Hi MK7, I'm in Dubai and I'd like a website. Can you tell me which package fits?",
     faq: [
-      { q: "How long does it take to build a website for a Dubai business?", a: "A business website with a few pages usually takes two to four weeks once we have your content. Larger sites with bookings, two languages or many service pages take longer. You get a timeline with the quote." },
+      { q: "How long does it take to build a website for a Dubai business?", a: "A business website with a few pages usually takes two to four weeks once we have your content. Larger sites with bookings, two languages or many service pages take longer. You get a timeline before work starts." },
       { q: "Do you build websites in Arabic?", a: "Yes. Our team writes and builds in English and Arabic, with proper right to left layout for the Arabic pages, so both versions look and read naturally." },
       { q: "Will my website show up on Google in Dubai?", a: "Every site is built with clean page structure, titles, descriptions, schema and a sitemap, and connected to Google Search Console. Ranking for competitive searches takes ongoing SEO work, which we also offer." },
       { q: "Can customers contact me on WhatsApp from the website?", a: "Yes. We add WhatsApp chat buttons with a ready message, click to call and forms that reach you instantly, and we track which pages bring the most chats." },
@@ -160,7 +170,10 @@ export const DUBAI: Record<string, DubaiPage> = {
     bizIntro:
       "SEO works for almost any business that customers search for in Dubai, from a dental clinic in Jumeirah to a cleaning company covering the whole city or an online store selling across the UAE.",
     pricing:
-      "SEO in Dubai is priced by the work it needs, not by a fixed package. The cost depends on how competitive your searches are, how many services and areas you cover, whether you need English and Arabic content, and the state of your website today. We do not publish one price for every business. After a free audit call we send a plan and a clear monthly quote.",
+      "Our SEO is a one-time $650 setup, then $300 per month, in US dollars. The price is the same in every country we work in, for English or Arabic content.",
+    plans: seoPlans(),
+    priceNotes: priceNotes(),
+    waText: "Hi MK7, I'm in Dubai and I'd like help with SEO.",
     faq: [
       { q: "How long does SEO take in Dubai?", a: "Technical fixes and Google Maps improvements can show results within weeks. Ranking for competitive Dubai searches usually takes three to six months of steady work, depending on your competitors and your starting point." },
       { q: "Do you do SEO in Arabic?", a: "Yes. We research Arabic searches separately from English ones and write Arabic pages that read naturally, because direct translations rarely match how people search." },
@@ -211,7 +224,10 @@ export const DUBAI: Record<string, DubaiPage> = {
     bizIntro:
       "We run social media for businesses across Dubai, from restaurants and beauty brands to clinics, gyms, schools and B2B companies that want a professional presence on LinkedIn and Instagram.",
     pricing:
-      "Social media management in Dubai depends on how many platforms you need, how many posts and videos each month, who films the content, whether we reply to messages and whether ads are included. We do not publish one price for every business. On a free call we agree the scope and send a clear monthly quote.",
+      "Social media management is $300 per month for static posts and stories, and video content is $700 for 7 videos or $1,200 for 13 videos. Prices are in US dollars and the same in every country we work in. If you also run ads, the ad budget is paid directly to the platforms.",
+    plans: socialPlans(),
+    priceNotes: priceNotes(),
+    waText: "Hi MK7, I'm in Dubai and I'd like help with social media management.",
     faq: [
       { q: "Which platforms matter most for Dubai businesses?", a: "For most consumer businesses, Instagram and TikTok come first, with Facebook for ads and older audiences. LinkedIn matters for B2B. We recommend the platforms where your customers actually spend time instead of posting everywhere." },
       { q: "Do you film the videos?", a: "We plan the shots and write the scripts. You can film with your phone following our brief, or we arrange a videographer in Dubai and edit the footage ourselves." },
@@ -262,9 +278,12 @@ export const DUBAI: Record<string, DubaiPage> = {
     bizIntro:
       "Google Ads works best for businesses people actively search for in Dubai: home services, clinics, legal and financial services, car rental, education, real estate and online stores.",
     pricing:
-      "Google Ads in Dubai has two costs: the budget you pay Google for clicks, which depends on your category and competition, and our fee for managing the account, which depends on the number of campaigns, languages and services. We do not publish one price for every business. On a free call we look at your searches and suggest a realistic starting budget with a clear quote for our part.",
+      "Google Ads in Dubai has two costs: the budget you pay Google for clicks, which depends on your category and competition, and our management fee, which is $400 per month, in US dollars, the same in every country we work in. On a free call we look at your searches and suggest a realistic starting budget.",
+    plans: adsPlans(),
+    priceNotes: priceNotes("en", { platform: "Google" }),
+    waText: "Hi MK7, I'm in Dubai and I'd like help with Google Ads.",
     faq: [
-      { q: "How much should I spend on Google Ads in Dubai?", a: "It depends on how expensive clicks are in your category and how many leads you need. We look at real search volumes and costs for your keywords and suggest a starting budget that can produce enough data to learn from." },
+      { q: "How much should I spend on Google Ads in Dubai?", a: "It depends on how expensive clicks are in your category and how many leads you need. We look at real search volumes and costs for your keywords and suggest a starting budget that can produce enough data to learn from. Our management fee is $400 per month, separate from the click budget." },
       { q: "Should my Google Ads be in Arabic or English?", a: "Often both. Many Dubai customers search in English, but Arabic searches can be cheaper and less competitive. We run separate campaigns so you see which language brings customers." },
       { q: "Google Ads or Meta ads: which is better in Dubai?", a: "Google Ads catch people already searching for what you sell. Meta ads create demand among people who are not searching yet. Many Dubai businesses use both; we help you decide where to start based on your product." },
       { q: "Can you track calls and WhatsApp clicks from Google Ads?", a: "Yes. We set up call tracking, WhatsApp click events and form conversions, so the account optimises for real enquiries." },
@@ -313,12 +332,15 @@ export const DUBAI: Record<string, DubaiPage> = {
     bizIntro:
       "We build stores for fashion and abaya brands, jewellery, perfume and beauty, home decor, electronics, food and gifts, and for service businesses that sell packages online. Examples of our store work include mkatelier.club and silvaura.org.",
     pricing:
-      "The cost of an ecommerce website in Dubai depends on the number of products, whether you use a Shopify theme or a custom design, the languages, the payment and delivery integrations and who adds the products. We do not publish one price for every store. On a free call we go through your products and send a clear quote and timeline.",
+      "Our online store packages are the same in every country we work in, priced in US dollars, and they depend on how many products you sell. If you build on Shopify, Shopify's own monthly plan and any paid apps, payment or delivery services are paid directly to them.",
+    plans: websitePlans(),
+    priceNotes: priceNotes("en", { which: true }),
+    waText: "Hi MK7, I'm in Dubai and I'd like an online store. Can you tell me which package fits?",
     faq: [
       { q: "Shopify or a custom website: which is better for a Dubai store?", a: "Shopify suits most brands: it is reliable, secure and easy to run, with apps for UAE payments and delivery. A custom build makes sense for unusual products, complex pricing or marketplace features." },
       { q: "Can my store accept Tabby, Tamara and cash on delivery?", a: "Yes. We set up the payment options that fit your products and margins, including card payments, Apple Pay, Tabby and Tamara instalments and cash on delivery." },
       { q: "Can the store be in Arabic and English?", a: "Yes. We build bilingual stores with proper Arabic layout and translated product details, so Arabic speaking shoppers get the same experience." },
-      { q: "How long does it take to launch an online store?", a: "A Shopify store with a few dozen products usually takes three to six weeks once products and photos are ready. Custom builds take longer. You get a timeline with the quote." },
+      { q: "How long does it take to launch an online store?", a: "A Shopify store with a few dozen products usually takes three to six weeks once products and photos are ready. Custom builds take longer. You get a timeline before work starts." },
       OWN,
       { q: "Can you also run ads for the store?", a: "Yes. We run Meta, Google and TikTok ads for online stores and set up the tracking first, so the ads are optimised for purchases." },
     ],
@@ -364,7 +386,7 @@ export const DUBAI: Record<string, DubaiPage> = {
     bizIntro:
       "WhatsApp automation helps any Dubai business that gets many similar questions: restaurants and delivery, clinics and salons taking bookings, real estate brokers, car rental, retail and online stores.",
     pricing:
-      "WhatsApp marketing in Dubai has two parts: Meta's per conversation fees for the WhatsApp Business Platform, which depend on how many messages you send, and our work to set up and run the system, which depends on the automation, the number of team members and the integrations. We do not publish one price for every business. On a free call we map your chats and send a clear quote.",
+      "WhatsApp marketing in Dubai has two parts: Meta's per conversation fees for the WhatsApp Business Platform, which depend on how many messages you send, and our work to set up and run the system. There is no fixed package for the WhatsApp setup, because it depends on the automation, the number of team members and the integrations, so we quote it after a free call. If you also want ads that send people to WhatsApp, our ads management is $400 per month, in US dollars, with the ad budget paid directly to Meta.",
     faq: [
       { q: "What is the difference between the WhatsApp Business app and the WhatsApp Business Platform?", a: "The free app works on one or two phones. The Business Platform (API) lets a team share one number, add automation and chatbots, send approved broadcasts and connect WhatsApp to your CRM and ads." },
       { q: "Can a WhatsApp chatbot answer in Arabic and English?", a: "Yes. We set up replies in both languages and route customers to a person whenever the bot cannot help." },
@@ -415,7 +437,7 @@ export const DUBAI: Record<string, DubaiPage> = {
     bizIntro:
       "We work with fine dining and casual restaurants, cafes and coffee shops, bakeries, cloud kitchens and delivery-only brands, and food businesses with several branches across Dubai.",
     pricing:
-      "Restaurant marketing in Dubai depends on how many branches you have, how much content you need each month, who films it, whether ads are included and whether you need a website or ordering system. We do not publish one price for every restaurant. On a free call we look at your restaurant and send a clear monthly quote.",
+      "Restaurant marketing in Dubai depends on how many branches you have, how much content you need each month, who films it, whether ads are included and whether you need a website or ordering system. Our published prices are in US dollars: ads management is $400 per month plus your ad budget, social media management is $300 per month and websites start at $300. On a free call we look at your restaurant and send a clear monthly quote.",
     faq: [
       { q: "What is the best way to market a restaurant in Dubai?", a: "Start with what diners check before they decide: your Google Maps listing, your reviews and your Instagram. Then add regular short videos and ads aimed at people nearby, and make booking or ordering one tap away on WhatsApp or your website." },
       { q: "Can you help us get more direct orders instead of only delivery apps?", a: "Yes. Delivery apps bring new customers, but direct orders keep more of your margin. We set up WhatsApp or website ordering and promote it to your regulars and to people who already follow you." },
@@ -466,7 +488,7 @@ export const DUBAI: Record<string, DubaiPage> = {
     bizIntro:
       "We work with dental clinics, dermatology and aesthetic centres, physiotherapy and wellness clinics, specialist doctors, IVF and family clinics, and medical centres with several branches.",
     pricing:
-      "Clinic marketing in Dubai depends on the number of treatments and branches, the channels you need, the content and the ad budget. We do not publish one price for every clinic. On a free call we go through your treatments and goals and send a clear quote.",
+      "Clinic marketing in Dubai depends on the number of treatments and branches, the channels you need, the content and the ad budget. Our published prices are in US dollars: ads management is $400 per month plus your ad budget, social media management is $300 per month and websites start at $300. On a free call we go through your treatments and goals and send a clear quote.",
     faq: [
       { q: "Do clinic ads in Dubai need approval?", a: "Yes. Medical and health advertising in Dubai needs approval from the Dubai Health Authority (DHA). Your clinic applies for the permit; we make sure the ads and landing pages match what was approved." },
       { q: "Can clinics use before and after photos in ads?", a: "Meta and Google restrict before and after images and claims for many treatments, and local rules apply too. We plan creative that shows your clinic, team and results in ways the platforms and regulators allow." },
@@ -517,7 +539,7 @@ export const DUBAI: Record<string, DubaiPage> = {
     bizIntro:
       "We work with hair and beauty salons, spas and massage centres, barbershops, nail, lash and brow studios, and aesthetic and wellness studios across Dubai.",
     pricing:
-      "Salon marketing in Dubai depends on how many locations and services you promote, how much content you need, who films it and whether ads are included. We do not publish one price for every salon. On a free call we look at your salon and send a clear monthly quote.",
+      "Salon marketing in Dubai depends on how many locations and services you promote, how much content you need, who films it and whether ads are included. Our published prices are in US dollars: ads management is $400 per month plus your ad budget, social media management is $300 per month and websites start at $300. On a free call we look at your salon and send a clear monthly quote.",
     faq: [
       { q: "What is the best way to get more salon bookings in Dubai?", a: "A strong Instagram with real transformations, a complete Google Maps listing with recent reviews, and booking that takes one tap. Ads then fill the gaps on quieter days." },
       { q: "Do you work with booking apps like Fresha?", a: "Yes. We link your booking app from your profiles, website and ads, and track which posts and ads bring bookings where the app allows it." },
@@ -568,7 +590,7 @@ export const DUBAI: Record<string, DubaiPage> = {
     bizIntro:
       "We work with cleaning and deep cleaning companies, maintenance and handyman services, AC repair, plumbing and electrical, pest control, movers, landscaping and pool services, and interior fit-out companies.",
     pricing:
-      "Home services marketing in Dubai depends on how many services and areas you cover, the channels you need and your ad budget. We do not publish one price for every company. On a free call we look at your services and send a clear quote.",
+      "Home services marketing in Dubai depends on how many services and areas you cover, the channels you need and your ad budget. Our published prices are in US dollars: ads management is $400 per month plus your ad budget, social media management is $300 per month and websites start at $300. On a free call we look at your services and send a clear quote.",
     faq: [
       { q: "What is the fastest way to get home service leads in Dubai?", a: "Google Ads for urgent searches like AC repair or deep cleaning usually bring calls within days. Google Maps and SEO take longer but lower your cost per job over time." },
       { q: "Can you target specific areas of Dubai?", a: "Yes. Ads and pages can focus on the communities you serve, so you do not pay for leads from areas your teams do not cover." },

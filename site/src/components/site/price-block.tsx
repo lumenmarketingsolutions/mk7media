@@ -4,8 +4,7 @@ import { FadeUp } from "@/components/site/reveal";
 import { SITE, CTA_HREF } from "@/lib/site";
 import { getBuild } from "@/lib/builds";
 
-/* Prices shown on the Lebanon service pages. Text in [NEEDS INFO: ...] is a placeholder that must be
-   replaced with MaryKate's answer before this goes live. */
+/* Price cards for the service and country pages. Shared plans live in lib/prices.ts. */
 export type Plan = {
   name: string;
   price: number; // USD
@@ -13,6 +12,7 @@ export type Plan = {
   extra?: string; // second price line, e.g. "+ $300/month"
   features: string[];
   monthly?: boolean; // for units written in another language
+  from?: string; // small label before the price, e.g. "From" when the card covers several prices
 };
 
 export const waLink = (text: string) => `https://wa.me/${SITE.whatsapp}?text=${encodeURIComponent(text)}`;
@@ -49,6 +49,7 @@ export function PriceBlock({
           <FadeUp key={p.name} delay={i * 0.05} className="rounded-2xl border border-line-soft p-6">
             <h3 className="text-[15px] font-medium text-text">{p.name}</h3>
             <p className="mt-3 text-[34px] font-medium tracking-[-0.02em] text-text">
+              {p.from && <span className="mr-1.5 text-[15px] font-normal text-muted">{p.from}</span>}
               ${p.price.toLocaleString("en-US")}
               {p.unit && <span className="ml-1 text-[15px] font-normal text-muted">{p.unit}</span>}
             </p>

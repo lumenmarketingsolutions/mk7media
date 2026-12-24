@@ -5,6 +5,8 @@ import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
+import { PriceBlock, offerSchema } from "@/components/site/price-block";
+import { adsPlans, priceNotes } from "@/lib/prices";
 
 /* Landing page for "tiktok ads agency dubai", "snapchat ads uae" and "tiktok ads abu dhabi" searches.
    MK7 has no office or trade licence in the UAE: the team works remotely from Beirut, and the copy says so. */
@@ -22,7 +24,10 @@ const EYEBROW = "TikTok and Snapchat ads · UAE, run from Beirut";
 const LEDE =
   "TikTok and Snapchat ads for brands in Dubai, Abu Dhabi, Sharjah and the other emirates: vertical video made for each app, in English and Arabic, with server side tracking set up first so the ads learn from real sales.";
 const PRICING =
-  "Running TikTok and Snapchat ads has two costs: the ad budget you pay to TikTok and Snapchat directly, and the work to plan, make and manage the campaigns. Our side depends on how many products or services you advertise, how many new videos you need each month, whether you want English, Arabic or both, and how your tracking is set up today. We do not publish one price for everyone. On a free strategy call we look at your goal, suggest a realistic way to start and give you a clear quote for our work before anything begins.";
+  "Running TikTok and Snapchat ads has two costs: the ad budget you pay to TikTok and Snapchat directly, and our ads management, which is $400 per month, in US dollars, the same price in every country we work in. On a free strategy call we look at your goal and suggest a realistic way to start.";
+const PLANS = adsPlans();
+const PRICE_NOTES = priceNotes("en", { platform: "TikTok and Snapchat" });
+const WA_TEXT = "Hi MK7, I'm in the UAE and I'd like help with TikTok and Snapchat ads.";
 const H = {
   h1: ["TikTok and Snapchat ads", { t: "for UAE brands.", accent: true }],
   intro: ["Short video,", "real sales."],
@@ -81,7 +86,7 @@ const FAQ = [
   },
   {
     q: "How much should I spend on TikTok or Snapchat ads in the UAE?",
-    a: "There is no single right number. Enough budget is needed for each campaign to get results it can learn from, and that depends on your product price and goal. We suggest a starting budget on the strategy call after looking at your numbers. You pay the ad budget to TikTok and Snapchat directly.",
+    a: "There is no single right number. Enough budget is needed for each campaign to get results it can learn from, and that depends on your product price and goal. We suggest a starting budget on the strategy call after looking at your numbers. You pay the ad budget to TikTok and Snapchat directly. Our ads management fee is $400 per month, separate from the ad budget.",
   },
   {
     q: "Should UAE ads be in Arabic or English?",
@@ -140,6 +145,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: { "@type": "Country", name: "United Arab Emirates" },
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -245,11 +251,9 @@ export default function TiktokSnapchatAdsUae() {
                 {PRICING}
               </p>
             </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <div className="mt-8">
+              <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
+            </div>
           </div>
         </div>
       </section>

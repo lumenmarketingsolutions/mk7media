@@ -5,6 +5,8 @@ import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF } from "@/lib/site";
 import type { Part } from "@/lib/services";
 import { FrShell } from "./fr-shell";
+import { PriceBlock, offerSchema, type Plan } from "@/components/site/price-block";
+import { PRICE_LABELS } from "@/lib/prices";
 
 /* Shared template for the Arabic Lebanon landing pages. Mirrors the English landing pages section for section. */
 
@@ -34,6 +36,10 @@ export type FrLandingData = {
   svc: { name: string; type: string; description: string; crumb: string };
   links: FrLink[];
   area?: string; // schema areaServed country, default Lebanon
+  /* Optional price cards under the pricing text, with a prefilled WhatsApp message. */
+  plans?: Plan[];
+  priceNotes?: string[];
+  waText?: string;
 };
 
 /* Title is absolute so the whole tag stays under 60 characters. */
@@ -147,6 +153,7 @@ export function FrLanding({ d }: { d: FrLandingData }) {
         inLanguage: "fr",
         provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
         areaServed: { "@type": "Country", name: d.area ?? "Lebanon" },
+        ...(d.plans ? { offers: offerSchema(d.plans) } : {}),
       },
       {
         "@type": "FAQPage",
@@ -247,9 +254,15 @@ export function FrLanding({ d }: { d: FrLandingData }) {
             <FadeUp>
               <p className="text-[16.5px] leading-loose text-muted">{d.pricing}</p>
             </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <FrCta />
-            </FadeUp>
+            {d.plans && d.waText ? (
+              <div className="mt-8">
+                <PriceBlock plans={d.plans} notes={d.priceNotes} waText={d.waText} {...PRICE_LABELS.fr} />
+              </div>
+            ) : (
+              <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
+                <FrCta />
+              </FadeUp>
+            )}
           </div>
         </div>
       </section>

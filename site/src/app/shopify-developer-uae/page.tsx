@@ -5,6 +5,8 @@ import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
+import { PriceBlock, offerSchema } from "@/components/site/price-block";
+import { websitePlans, priceNotes } from "@/lib/prices";
 
 /* Landing page for "shopify developer uae", "shopify expert dubai" and "shopify store abu dhabi" searches.
    MK7 has no office or trade licence in the UAE: the team builds remotely from Beirut, and the copy says so. */
@@ -22,7 +24,10 @@ const EYEBROW = "Shopify · UAE, built from Beirut";
 const LEDE =
   "Shopify stores for brands selling in Dubai, Abu Dhabi, Sharjah and the other emirates, built remotely by our team in Beirut: Arabic and English, priced in dirhams, set up for how UAE customers pay and ready for paid traffic from day one.";
 const PRICING =
-  "There is no fixed Shopify package that fits every UAE store. The cost depends on the number of products, the design, whether you need English only or English and Arabic, the payment and delivery options, and the apps and integrations you want connected. Shopify also charges its own monthly plan, and payment providers, buy now pay later apps and courier apps have their own fees and terms. On a free strategy call we look at what you sell and how you sell it, then give you a clear scope and quote before any work starts.";
+  "Our Shopify store packages are $300 for up to 200 products, $500 for a larger catalog and $1,000 for unlimited products with 3 months of store management included. Prices are in US dollars and the same in every country we work in. Shopify also charges its own monthly plan, and payment providers, buy now pay later apps and courier apps have their own fees and terms, paid directly to them.";
+const PLANS = websitePlans("en", { shopify: true });
+const PRICE_NOTES = priceNotes("en", { which: true });
+const WA_TEXT = "Hi MK7, I'm in the UAE and I'd like a Shopify store. Can you tell me which package fits?";
 const H = {
   h1: ["Shopify developer", { t: "for UAE brands.", accent: true }],
   intro: ["A UAE store,", "in two languages."],
@@ -77,7 +82,7 @@ const STEPS = [
 const FAQ = [
   {
     q: "How much does it cost to build a Shopify store in Dubai?",
-    a: "It depends on the number of products, the design, the languages and the payment and delivery apps you need. Shopify charges its own monthly plan, and payment and delivery apps have their own fees. Book a free strategy call and we will scope the store and quote it before you commit.",
+    a: "Our Shopify packages are $300 for up to 200 products, $500 for a larger catalog and $1,000 for unlimited products with 3 months of store management included, in US dollars. Shopify charges its own monthly plan, and payment and delivery apps have their own fees.",
   },
   {
     q: "Can a Shopify store in the UAE be in Arabic and English?",
@@ -141,6 +146,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: { "@type": "Country", name: "United Arab Emirates" },
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -246,11 +252,9 @@ export default function ShopifyDeveloperUae() {
                 {PRICING}
               </p>
             </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <div className="mt-8">
+              <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
+            </div>
           </div>
         </div>
       </section>

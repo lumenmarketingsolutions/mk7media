@@ -5,6 +5,8 @@ import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
+import { PriceBlock, offerSchema } from "@/components/site/price-block";
+import { websitePlans, priceNotes } from "@/lib/prices";
 
 /* Landing page for "shopify developer saudi arabia", "shopify expert ksa" and "shopify store riyadh" searches.
    MK7 has no office in Saudi Arabia: the team builds remotely from Beirut, and the copy says so. */
@@ -22,7 +24,10 @@ const EYEBROW = "Shopify · Saudi Arabia, built from Beirut";
 const LEDE =
   "Shopify stores for brands selling in Saudi Arabia, built remotely by our team in Beirut: Arabic first, set up for how Saudi customers pay and order, and ready for paid traffic from day one.";
 const PRICING =
-  "There is no fixed Shopify package that fits every Saudi store. The cost depends on the number of products, the design, whether you need Arabic only or Arabic and English, the payment and delivery options, and the apps and integrations you want connected. Shopify also charges its own monthly plan, and some payment and delivery apps have their own fees. On a free strategy call we look at what you sell and how you sell it, then give you a clear scope and quote before any work starts.";
+  "Our Shopify store packages are $300 for up to 200 products, $500 for a larger catalog and $1,000 for unlimited products with 3 months of store management included. Prices are in US dollars and the same in every country we work in. Shopify also charges its own monthly plan, and some payment and delivery apps have their own fees, paid directly to them.";
+const PLANS = websitePlans("en", { shopify: true });
+const PRICE_NOTES = priceNotes("en", { which: true });
+const WA_TEXT = "Hi MK7, I'm in Saudi Arabia and I'd like a Shopify store. Can you tell me which package fits?";
 const H = {
   h1: ["Shopify developer", { t: "for Saudi stores.", accent: true }],
   intro: ["A Saudi store", "built the Saudi way."],
@@ -77,7 +82,7 @@ const STEPS = [
 const FAQ = [
   {
     q: "How much does a Shopify store cost in Saudi Arabia?",
-    a: "It depends on the number of products, the design, the languages and the payment and delivery apps you need. Shopify also charges its own monthly plan, and some apps have their own fees. Book a free strategy call and we will scope it and quote it before you commit.",
+    a: "Our Shopify packages are $300 for up to 200 products, $500 for a larger catalog and $1,000 for unlimited products with 3 months of store management included, in US dollars. Shopify also charges its own monthly plan, and some apps have their own fees.",
   },
   {
     q: "Does Shopify support Arabic and right to left stores?",
@@ -142,6 +147,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: { "@type": "Country", name: "Saudi Arabia" },
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -247,11 +253,9 @@ export default function ShopifyDeveloperSaudiArabia() {
                 {PRICING}
               </p>
             </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <div className="mt-8">
+              <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
+            </div>
           </div>
         </div>
       </section>

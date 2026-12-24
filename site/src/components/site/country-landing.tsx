@@ -3,7 +3,9 @@ import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF } from "@/lib/site";
 import { DUBAI_PAGES } from "@/lib/dubai";
-import { COUNTRIES, CITIES, ISO, LABELS, countryPath, cityPath, type Country, type Locale } from "@/lib/countries";
+import { PriceBlock, offerSchema } from "@/components/site/price-block";
+import { allPlans, overviewPlans, PRICE_LABELS } from "@/lib/prices";
+import { COUNTRIES, CITIES, ISO, LABELS, PRICE_SECTION, countryPath, cityPath, type Country, type Locale } from "@/lib/countries";
 
 /* Lebanon service pages, linked from the Lebanon city pages. */
 const LEBANON_SERVICES = [
@@ -21,6 +23,7 @@ const LEBANON_SERVICES = [
 /* One template for every country page, in any locale. Content comes from lib/countries/*.json. */
 export function CountryLanding({ c, locale, city = false }: { c: Country; locale: Locale; city?: boolean }) {
   const L = LABELS[locale];
+  const P = PRICE_SECTION[locale];
   const path = city ? cityPath(c.slug) : countryPath(locale, c.slug);
   const others = city
     ? CITIES.filter((o) => o.slug !== c.slug).map((o) => ({ href: cityPath(o.slug), name: o.country }))
@@ -37,6 +40,7 @@ export function CountryLanding({ c, locale, city = false }: { c: Country; locale
           ? { "@type": "City", name: c.country, containedInPlace: { "@type": "Country", name: "Lebanon" } }
           : { "@type": "Country", name: c.country, identifier: ISO[c.slug] },
         inLanguage: locale,
+        ...(city ? {} : { offers: offerSchema(allPlans(locale)) }),
       },
       {
         "@type": "BreadcrumbList",
@@ -133,6 +137,20 @@ export function CountryLanding({ c, locale, city = false }: { c: Country; locale
                   <p className="mt-3 text-[15px] leading-relaxed text-muted">{b.l}</p>
                 </div>
               ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {!city && (
+        <section className="border-t border-line-soft py-16 md:py-20">
+          <div className="wrap">
+            <RevealHeading as="h2" className="h-section max-w-[18ch]" parts={[P.prices, { t: `${c.in}.`, accent: true }]} />
+            <FadeUp>
+              <p className="mt-8 max-w-[60ch] text-[16.5px] leading-relaxed text-muted">{P.intro}</p>
+            </FadeUp>
+            <div className="mt-12">
+              <PriceBlock plans={overviewPlans(locale)} waText={P.wa(c.in)} {...PRICE_LABELS[locale]} />
             </div>
           </div>
         </section>

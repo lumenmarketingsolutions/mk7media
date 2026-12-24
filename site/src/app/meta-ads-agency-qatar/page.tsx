@@ -5,6 +5,8 @@ import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
+import { PriceBlock, offerSchema } from "@/components/site/price-block";
+import { adsPlans, priceNotes } from "@/lib/prices";
 
 /* Landing page for "meta ads agency qatar", "facebook ads agency doha" and "instagram ads qatar" searches.
    MK7 has no office in Qatar: the team works remotely from Beirut, and the copy says so. */
@@ -23,7 +25,10 @@ const EYEBROW = "Meta ads · Qatar, run from Beirut";
 const LEDE =
   "Facebook and Instagram ads for brands in Doha, Lusail and the rest of Qatar, planned and managed remotely by our Meta certified team in Beirut, in Arabic and English, and measured by the sales they bring in.";
 const PRICING =
-  "Qatar ad budgets behave differently from those in bigger markets. With roughly three million people, most of them in and around Doha, an audience runs out faster, so the budget that makes sense is usually the one your audience can absorb before frequency climbs, not the biggest one you can afford. Our fee depends on how many products or services you advertise, how many languages your creative needs and how often it has to be refreshed to stay fresh in a small market. We do not publish one price for everyone. On a free strategy call we size your audience, suggest a starting budget it can carry and quote our work before anything starts.";
+  "Qatar ad budgets behave differently from those in bigger markets. With roughly three million people, most of them in and around Doha, an audience runs out faster, so the budget that makes sense is usually the one your audience can absorb before frequency climbs, not the biggest one you can afford. Our ads management is $400 per month, in US dollars, the same price in every country we work in, and the ad budget is paid directly to Meta, separate from our fee. On a free strategy call we size your audience and suggest a starting budget it can carry.";
+const PLANS = adsPlans();
+const PRICE_NOTES = priceNotes("en", { platform: "Meta" });
+const WA_TEXT = "Hi MK7, I'm in Qatar and I'd like help with Meta ads (Facebook and Instagram).";
 const H = {
   h1: ["Meta ads agency", { t: "for Qatar brands.", accent: true }],
   intro: ["Meta ads in Qatar,", "run from Beirut."],
@@ -78,7 +83,7 @@ const STEPS = [
 const FAQ = [
   {
     q: "How much should I spend on Meta ads in Qatar?",
-    a: "Start with what your audience can absorb. Qatar is small, so a budget that would be modest in a big country can show the same people your ad many times a week here. We size your audience first, then suggest a starting budget and raise it only while cost per sale holds. Our own fee is quoted after a free call.",
+    a: "Start with what your audience can absorb. Qatar is small, so a budget that would be modest in a big country can show the same people your ad many times a week here. We size your audience first, then suggest a starting budget and raise it only while cost per sale holds. Our ads management fee is $400 per month, separate from the ad budget.",
   },
   {
     q: "Qatar is a small market. Will my ads keep reaching the same people?",
@@ -136,6 +141,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: { "@type": "Country", name: "Qatar" },
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -244,11 +250,9 @@ export default function MetaAdsAgencyQatar() {
                 {PRICING}
               </p>
             </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <div className="mt-8">
+              <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
+            </div>
           </div>
         </div>
       </section>

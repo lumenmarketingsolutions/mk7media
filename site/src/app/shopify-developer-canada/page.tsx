@@ -5,6 +5,8 @@ import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
+import { PriceBlock, offerSchema } from "@/components/site/price-block";
+import { websitePlans, priceNotes } from "@/lib/prices";
 
 /* Landing page for "shopify developer canada", "shopify agency toronto", "shopify expert montreal". Remote from Beirut, says so. No prices (MaryKate rule). Tax/language points are general guidance. */
 
@@ -22,7 +24,10 @@ const EYEBROW = "Shopify · Canada, built from Beirut";
 const LEDE =
   "Shopify stores for Canadian brands, built remotely by our team in Beirut: bilingual English and French storefronts, the payment options Canadians expect, clear shipping and tax messaging, and tracking that counts every sale.";
 const PRICING =
-  "The cost of a Shopify store depends on how many products you sell, whether you need English and French versions, which apps and integrations you need, and whether you are building new or moving from another platform. Shopify's own plan and app fees are paid to Shopify. We do not publish one price for everyone. On a free call we go through your catalogue and goals and give you a clear quote and timeline before anything starts.";
+  "Our Shopify store packages are $300 for up to 200 products, $500 for a larger catalog and $1,000 for unlimited products with 3 months of store management included. Prices are in US dollars and the same in every country we work in. Shopify's own plan and app fees are paid directly to Shopify.";
+const PLANS = websitePlans("en", { shopify: true });
+const PRICE_NOTES = priceNotes("en", { which: true });
+const WA_TEXT = "Hi MK7, I'm in Canada and I'd like a Shopify store. Can you tell me which package fits?";
 const H = {
   h1: [  "Shopify developer",  {    "t": "for Canadian stores.",    "accent": true  }],
   intro: [  "Shopify stores for Canada,",  "built from Beirut."],
@@ -89,7 +94,7 @@ const STEPS = [
 const FAQ = [
   {
     "q": "How much does a Shopify store cost in Canada?",
-    "a": "It depends on your catalogue, languages, apps and whether you are migrating. Shopify's plan fees go to Shopify. Book a free call and we will give you a clear quote and timeline for our work."
+    "a": "Our Shopify packages are $300 for up to 200 products, $500 for a larger catalog and $1,000 for unlimited products with 3 months of store management included, in US dollars. Shopify's plan fees go to Shopify."
   },
   {
     "q": "Can a Shopify developer in Lebanon build my Canadian store?",
@@ -165,6 +170,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: { "@type": "Country", name: "Canada" },
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -273,11 +279,9 @@ export default function ShopifyDeveloperCanada() {
                 {PRICING}
               </p>
             </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <div className="mt-8">
+              <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
+            </div>
           </div>
         </div>
       </section>

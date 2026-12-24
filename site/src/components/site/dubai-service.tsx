@@ -3,6 +3,7 @@ import { Shell } from "@/components/site/shell";
 import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
+import { PriceBlock, offerSchema } from "@/components/site/price-block";
 import { DUBAI_PAGES, DUBAI_BUSINESSES, type DubaiPage } from "@/lib/dubai";
 
 /* One template for the Dubai service pages. Content lives in lib/dubai.ts.
@@ -31,6 +32,7 @@ export function DubaiService({ d }: { d: DubaiPage }) {
         url: `${SITE.url}${d.path}`,
         provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
         areaServed: [{ "@type": "City", name: "Dubai" }, { "@type": "Country", name: "United Arab Emirates" }],
+        ...(d.plans ? { offers: offerSchema(d.plans) } : {}),
       },
       {
         "@type": "FAQPage",
@@ -159,11 +161,17 @@ export function DubaiService({ d }: { d: DubaiPage }) {
                 {d.pricing}
               </p>
             </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            {d.plans && d.waText ? (
+              <div className="mt-8">
+                <PriceBlock plans={d.plans} notes={d.priceNotes} waText={d.waText} />
+              </div>
+            ) : (
+              <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
+                <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
+                  {CTA_LABEL}
+                </Cta>
+              </FadeUp>
+            )}
           </div>
         </div>
       </section>

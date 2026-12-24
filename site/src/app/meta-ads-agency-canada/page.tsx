@@ -5,6 +5,8 @@ import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
+import { PriceBlock, offerSchema } from "@/components/site/price-block";
+import { adsPlans, priceNotes } from "@/lib/prices";
 
 /* Landing page for "meta ads agency canada", "facebook ads agency toronto", "instagram ads agency montreal". MK7 has no office in Canada: the team works remotely from Beirut, and the copy says so. Legal points (Quebec French rules, CASL, Law 25) are stated as general guidance with a "check with a lawyer" note. */
 
@@ -22,7 +24,10 @@ const EYEBROW = "Meta ads · Canada, run from Beirut";
 const LEDE =
   "Facebook and Instagram ads for brands in Toronto, Vancouver, Montreal and across Canada, planned and managed remotely by our Meta certified team in Beirut, in English and French, and measured by the sales they bring in.";
 const PRICING =
-  "The cost of Meta ads in Canada has two parts: the budget you pay to Meta for the ads themselves, and the work needed to run them well. Our side depends on how many products or services you advertise, whether you need English and French creative, how many provinces or audiences you target and how your tracking is set up today. We do not publish one price for everyone. On a free strategy call we look at your goal and your numbers, suggest a realistic starting budget in Canadian dollars and give you a clear quote for our work before anything starts.";
+  "Our ads management is $400 per month, in US dollars, and the price is the same in every country we work in. Your ad budget is separate: you pay it directly to Meta from your own account, and on a free strategy call we look at your goal and your numbers and suggest a realistic starting budget in Canadian dollars.";
+const PLANS = adsPlans();
+const PRICE_NOTES = priceNotes("en", { platform: "Meta" });
+const WA_TEXT = "Hi MK7, I'm in Canada and I'd like help with Meta ads (Facebook and Instagram).";
 const H = {
   h1: [  "Meta ads agency",  {    "t": "for Canadian brands.",    "accent": true  }],
   intro: [  "Meta ads in Canada,",  "run from Beirut."],
@@ -89,7 +94,7 @@ const STEPS = [
 const FAQ = [
   {
     "q": "How much do Meta ads cost in Canada?",
-    "a": "There is no single price. Your ad budget depends on your goal, your product, how competitive your category is and how fast you want to grow, and our management fee depends on the scope of work. Book a free strategy call and we will recommend a realistic starting budget and quote our part honestly."
+    "a": "Our ads management is $400 per month, in US dollars. Your ad budget is paid directly to Meta, separate from our fee, and we suggest a realistic starting budget on a free strategy call once we know your goal."
   },
   {
     "q": "Can an agency in Lebanon run ads for a Canadian brand?",
@@ -178,6 +183,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: { "@type": "Country", name: "Canada" },
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -286,11 +292,9 @@ export default function MetaAdsAgencyCanada() {
                 {PRICING}
               </p>
             </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <div className="mt-8">
+              <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
+            </div>
           </div>
         </div>
       </section>

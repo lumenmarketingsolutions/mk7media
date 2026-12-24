@@ -51,7 +51,7 @@ const HUB_FAQ = [
   { q: "What does a digital marketing agency do?", a: "It helps a business get found, win customers and keep them, using paid ads, websites, content, search and follow up systems. At MK7 every service is judged by the sales and leads it brings, not by likes or traffic." },
   { q: "Do I need every service?", a: "No. Most clients start with one or two, usually ads plus tracking, or a new website or store. We recommend only what fits your goal and budget on a free strategy call." },
   { q: "Do you work with businesses outside Lebanon?", a: "Yes. Our team is in Beirut and works remotely with businesses in the Gulf, Europe, North America and Australia, on video calls, WhatsApp and shared reports." },
-  { q: "How much do your services cost?", a: "We do not publish one price for everyone, because scope varies a lot. After a free strategy call you get a clear written quote before anything starts. Ad budgets are paid directly to the platforms from your own accounts." },
+  { q: "How much do your services cost?", a: "Our prices are published in US dollars: websites and online stores from $300, ads management $400 per month, SEO $650 setup plus $300 per month, social media management $300 per month and video content from $700 for 7 videos. Ad budgets are paid directly to the platforms from your own accounts. For other work, such as AI agents or custom software, you get a clear written quote after a free strategy call." },
 ];
 
 const LEBANON = [

@@ -22,7 +22,7 @@ const EYEBROW = "For agencies · White label";
 const LEDE =
   "MK7 Media builds websites and Shopify stores and runs Meta and Google ads for other agencies, under the agency's own brand, so you can sell more services to your clients without hiring a team.";
 const PRICING =
-  "White label work is priced per project or per account, depending on what you resell and how much support your clients need. We don't publish one price for everyone. Tell us what you sell and the kind of clients you have, and we will send a clear scope and quote for each type of job.";
+  "White label work is priced per project or per account, depending on what you resell and how much support your clients need. Tell us what you sell and the kind of clients you have, and we will send a clear scope and quote for each type of job.";
 const H = {
   h1: ["White label websites and ads", { t: "for agencies.", accent: true }],
   intro: ["Your brand.", "Our team."],

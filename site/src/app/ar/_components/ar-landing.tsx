@@ -38,6 +38,8 @@ export type ArLandingData = {
   plans?: Plan[];
   priceNotes?: string[];
   waText?: string;
+  /* true: also show the pricing text above the price cards (the Gulf and Dubai pages). */
+  pricingLead?: boolean;
   who?: string[];
   /* Country for the Service schema. Defaults to Lebanon. */
   areaServed?: string;
@@ -276,7 +278,14 @@ export function ArLanding({ d }: { d: ArLandingData }) {
           </FadeUp>
           <div>
             {d.plans && d.waText ? (
-              <PriceBlock plans={d.plans} notes={d.priceNotes} waText={d.waText} waLabel="راسلنا على WhatsApp" emailLabel="أو أرسل استفسارك بالبريد الإلكتروني" />
+              <>
+                {d.pricingLead && (
+                  <FadeUp className="mb-8">
+                    <p className="text-[16.5px] leading-loose text-muted">{d.pricing}</p>
+                  </FadeUp>
+                )}
+                <PriceBlock plans={d.plans} notes={d.priceNotes} waText={d.waText} waLabel="راسلنا على WhatsApp" emailLabel="أو أرسل استفسارك بالبريد الإلكتروني" />
+              </>
             ) : (
               <>
                 <FadeUp>

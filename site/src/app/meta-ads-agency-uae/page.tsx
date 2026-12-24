@@ -5,6 +5,8 @@ import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
+import { PriceBlock, offerSchema } from "@/components/site/price-block";
+import { adsPlans, priceNotes } from "@/lib/prices";
 
 /* Landing page for "meta ads agency uae", "facebook ads agency dubai" and "instagram ads abu dhabi" searches.
    MK7 has no office in the UAE: the team works remotely from Beirut, and the copy says so. */
@@ -23,7 +25,10 @@ const EYEBROW = "Meta ads · UAE, run from Beirut";
 const LEDE =
   "Facebook and Instagram ads for brands in Dubai, Abu Dhabi and the other emirates, planned and managed remotely by our Meta certified team in Beirut, in Arabic and English, and measured by the sales they bring in.";
 const PRICING =
-  "The cost of Meta ads in the UAE has two parts: the budget you pay to Meta for the ads themselves, and the work needed to run them well. Our side depends on how many products or services you advertise, how much Arabic and English creative you need each month, how many emirates or audiences you target and how your tracking is set up today. We do not publish one price for everyone. On a free strategy call we look at your goal and your numbers, suggest a realistic starting budget and give you a clear quote for our work before anything starts.";
+  "Our ads management is $400 per month, in US dollars, and the price is the same in every country we work in. Your ad budget is separate: you pay it directly to Meta from your own account, and on a free strategy call we look at your goal and your numbers and suggest a realistic starting budget.";
+const PLANS = adsPlans();
+const PRICE_NOTES = priceNotes("en", { platform: "Meta" });
+const WA_TEXT = "Hi MK7, I'm in the UAE and I'd like help with Meta ads (Facebook and Instagram).";
 const H = {
   h1: ["Meta ads agency", { t: "for UAE brands.", accent: true }],
   intro: ["Meta ads in the UAE,", "run from Beirut."],
@@ -78,7 +83,7 @@ const STEPS = [
 const FAQ = [
   {
     q: "How much do Meta ads cost in the UAE?",
-    a: "There is no single price. Your ad budget depends on your goal, your product, how competitive your category is and how fast you want to grow, and our management fee depends on the scope of work. Book a free strategy call and we will recommend a realistic starting budget and quote our part honestly.",
+    a: "Our ads management is $400 per month, in US dollars. Your ad budget is paid directly to Meta, separate from our fee, and we suggest a realistic starting budget on a free strategy call once we know your goal.",
   },
   {
     q: "Can a Lebanese agency run ads for a Dubai brand?",
@@ -146,6 +151,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: { "@type": "Country", name: "United Arab Emirates" },
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -254,11 +260,9 @@ export default function MetaAdsAgencyUae() {
                 {PRICING}
               </p>
             </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <div className="mt-8">
+              <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
+            </div>
           </div>
         </div>
       </section>

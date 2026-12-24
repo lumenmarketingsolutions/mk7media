@@ -57,6 +57,31 @@ export function countryLanguages(slug: string) {
   return langs;
 }
 
+/* Price section on the country pages: heading, one honest line above the cards, and the prefilled WhatsApp text
+   (inWhere is the country's "in" phrase, e.g. "in the UAE"). The prices themselves come from lib/prices.ts. */
+export const PRICE_SECTION: Record<Locale, { prices: string; intro: string; wa: (inWhere: string) => string }> = {
+  en: {
+    prices: "Our prices",
+    intro: "Our prices are the same in every country we work in, in US dollars. Ad budgets are paid directly to the platforms, separate from our fee.",
+    wa: (i) => `Hi MK7, I'm ${i} and I'd like to know which of your services fit my business.`,
+  },
+  ar: {
+    prices: "أسعارنا",
+    intro: "أسعارنا هي نفسها في كل البلدان التي نعمل فيها، بالدولار الأميركي. ميزانيات الإعلانات تُدفع مباشرةً إلى المنصات، بشكل منفصل عن رسومنا.",
+    wa: (i) => `مرحبا MK7، أنا ${i} وأريد أن أعرف أي خدماتكم تناسب عملي.`,
+  },
+  el: {
+    prices: "Οι τιμές μας",
+    intro: "Οι τιμές μας είναι ίδιες σε όλες τις χώρες όπου εργαζόμαστε, σε δολάρια ΗΠΑ. Ο προϋπολογισμός διαφήμισης πληρώνεται απευθείας στις πλατφόρμες, χωριστά από την αμοιβή μας.",
+    wa: (i) => `Γεια σας MK7, είμαι ${i} και θα ήθελα να μάθω ποιες υπηρεσίες σας ταιριάζουν στην επιχείρησή μου.`,
+  },
+  ro: {
+    prices: "Prețurile noastre",
+    intro: "Prețurile noastre sunt aceleași în toate țările în care lucrăm, în dolari americani. Bugetul de reclame se plătește direct platformelor, separat de onorariul nostru.",
+    wa: (i) => `Bună ziua, MK7! Sunt ${i} și aș vrea să aflu ce servicii mi se potrivesc.`,
+  },
+};
+
 export const LABELS: Record<Locale, { why: string; whyAccent: string; sectors: string; sectorsAccent: string; local: string; faq: string; ready: string; others: string; lang: string; cta: string }> = {
   en: { why: "Why work with", whyAccent: "MK7.", sectors: "Where we", sectorsAccent: "can help.", local: "Money and rules", faq: "Common", ready: "Ready to grow", others: "Other countries we work in", lang: "English", cta: "Book a free strategy call" },
   ar: { why: "لماذا تعمل مع", whyAccent: "MK7؟", sectors: "القطاعات التي", sectorsAccent: "نخدمها.", local: "الأسعار والقوانين", faq: "أسئلة", ready: "جاهز للنمو", others: "دول أخرى نعمل فيها", lang: "العربية", cta: "احجز مكالمة استراتيجية مجانية" },

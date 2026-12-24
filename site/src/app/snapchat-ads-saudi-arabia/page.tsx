@@ -5,6 +5,8 @@ import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
+import { PriceBlock, offerSchema } from "@/components/site/price-block";
+import { adsPlans, priceNotes } from "@/lib/prices";
 
 /* Landing page for "snapchat ads saudi arabia", "snapchat ads agency riyadh" and "tiktok ads ksa" searches.
    MK7 has no office in Saudi Arabia: the team runs ads remotely from Beirut, and the copy says so.
@@ -23,7 +25,10 @@ const EYEBROW = "Snapchat and TikTok · Saudi Arabia, run from Beirut";
 const LEDE =
   "Snapchat and TikTok ads for brands selling in Saudi Arabia, run remotely by our team in Beirut: vertical video made for each app, tracking that sees real orders, and budgets that follow what sells.";
 const PRICING =
-  "There is no fixed price for Snapchat or TikTok ads in Saudi Arabia. The ad budget is paid to each platform and depends on your product, your audience, your competition and how quickly you want to grow. Our fee depends on the scope: which platforms, how many campaigns, how much video creative you need each month, and whether we also set up the tracking or the store. On a free strategy call we look at what you sell and recommend where to start, then quote our part clearly before any work begins.";
+  "Our ads management is $400 per month, in US dollars, the same price in every country we work in. The ad budget is paid directly to Snapchat or TikTok, separate from our fee, and depends on your product, your audience, your competition and how quickly you want to grow. On a free strategy call we look at what you sell and recommend where to start.";
+const PLANS = adsPlans();
+const PRICE_NOTES = priceNotes("en", { platform: "Snapchat or TikTok" });
+const WA_TEXT = "Hi MK7, I'm in Saudi Arabia and I'd like help with Snapchat and TikTok ads.";
 const H = {
   h1: ["Snapchat and TikTok ads", { t: "for Saudi brands.", accent: true }],
   intro: ["Where Saudi buyers", "watch, scroll and shop."],
@@ -82,7 +87,7 @@ const FAQ = [
   },
   {
     q: "How much do Snapchat ads cost in Saudi Arabia?",
-    a: "There is no single price. Your ad budget is paid to Snapchat and depends on your audience, your goal and your competition. Our management fee depends on the scope of work. Book a free strategy call and we will recommend a realistic budget before you commit.",
+    a: "Our ads management is $400 per month, in US dollars. Your ad budget is paid directly to Snapchat, separate from our fee, and depends on your audience, your goal and your competition. We recommend a realistic starting budget on a free strategy call.",
   },
   {
     q: "Snapchat or TikTok: which is better for a Saudi brand?",
@@ -139,6 +144,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: { "@type": "Country", name: "Saudi Arabia" },
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -244,11 +250,9 @@ export default function SnapchatAdsSaudiArabia() {
                 {PRICING}
               </p>
             </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <div className="mt-8">
+              <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
+            </div>
           </div>
         </div>
       </section>

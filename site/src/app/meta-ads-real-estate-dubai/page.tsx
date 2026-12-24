@@ -5,6 +5,8 @@ import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
+import { PriceBlock, offerSchema } from "@/components/site/price-block";
+import { adsPlans, priceNotes } from "@/lib/prices";
 
 /* Landing page for "real estate marketing agency dubai", "meta ads for dubai real estate",
    "facebook ads for off-plan projects" searches. MK7 has no office in the UAE: the team works remotely
@@ -24,7 +26,10 @@ const EYEBROW = "Real estate marketing · Dubai";
 const LEDE =
   "Meta ads for Dubai brokerages, independent agents and developers: off-plan launches and ready units advertised to buyers and investors in the UAE and abroad, with every lead sent to WhatsApp and qualified before it reaches your sales team.";
 const PRICING =
-  "A real estate campaign in Dubai has two costs: the ad budget you pay to Meta, and the work to plan, build and run it. Our side depends on how many projects or listings you promote at once, how many countries and languages you target, whether you need landing pages and video for each launch, and how your WhatsApp and CRM follow up today. We do not publish one price for every brokerage. Most clients start with one or two projects as a test, so you can judge the lead quality before you scale. On a free strategy call we look at your projects and your numbers, suggest a starting budget and quote our part clearly before anything starts.";
+  "A real estate campaign in Dubai has two costs: the ad budget you pay directly to Meta, and our ads management, which is $400 per month, in US dollars, the same price in every country we work in. Most clients start with one or two projects as a test, so you can judge the lead quality before you scale. On a free strategy call we look at your projects and your numbers and suggest a starting budget.";
+const PLANS = adsPlans();
+const PRICE_NOTES = priceNotes("en", { platform: "Meta" });
+const WA_TEXT = "Hi MK7, I'd like help with Meta ads for Dubai real estate.";
 const H = {
   h1: ["Meta ads for", { t: "Dubai real estate.", accent: true }],
   intro: ["Property leads from Dubai", "and from abroad."],
@@ -95,7 +100,7 @@ const FAQ = [
   },
   {
     q: "How much does it cost to advertise property in Dubai on Meta?",
-    a: "There is no single price. The ad budget depends on the projects, the markets you target and how many leads your team can handle, and our fee depends on the scope of work. Most brokerages start with one or two projects as a test. Book a free strategy call and we will suggest a starting budget and quote our part.",
+    a: "Our ads management is $400 per month, in US dollars. The ad budget is paid directly to Meta, separate from our fee, and depends on the projects, the markets you target and how many leads your team can handle. Most brokerages start with one or two projects as a test.",
   },
   {
     q: "Can a Lebanese agency run real estate ads for a Dubai brokerage?",
@@ -139,6 +144,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: [{ "@type": "City", name: "Dubai" }, { "@type": "Country", name: "United Arab Emirates" }],
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -247,11 +253,9 @@ export default function MetaAdsRealEstateDubai() {
                 {PRICING}
               </p>
             </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <div className="mt-8">
+              <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
+            </div>
           </div>
         </div>
       </section>

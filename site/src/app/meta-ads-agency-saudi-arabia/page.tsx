@@ -5,6 +5,8 @@ import { RevealHeading, FadeUp } from "@/components/site/reveal";
 import { Cta } from "@/components/site/cta";
 import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import type { Part } from "@/lib/services";
+import { PriceBlock, offerSchema } from "@/components/site/price-block";
+import { adsPlans, priceNotes } from "@/lib/prices";
 
 /* Landing page for "meta ads agency saudi arabia", "facebook ads agency riyadh" and "instagram ads ksa" searches.
    MK7 has no office in Saudi Arabia: the team runs ads remotely from Beirut, and the copy says so. */
@@ -22,7 +24,10 @@ const EYEBROW = "Meta ads · Saudi Arabia, run from Beirut";
 const LEDE =
   "Facebook and Instagram ads for brands selling in Saudi Arabia, run remotely by our team in Beirut: Arabic and English creative, tracking that sees real sales, and reports you can read in five minutes.";
 const PRICING =
-  "There is no fixed price for Meta ads in Saudi Arabia. Your ad budget depends on what you sell, how competitive your category is, which cities you target and how fast you want to grow. Our management fee depends on the scope: how many campaigns, how much creative, and whether we also set up tracking, WhatsApp or the store. On a free strategy call we look at your numbers and recommend a realistic starting budget, then quote our part clearly before any work starts.";
+  "Our ads management is $400 per month, in US dollars, and the price is the same in every country we work in. Your ad budget is separate: you pay it directly to Meta from your own account, and on a free strategy call we look at your goal and your numbers and suggest a realistic starting budget.";
+const PLANS = adsPlans();
+const PRICE_NOTES = priceNotes("en", { platform: "Meta" });
+const WA_TEXT = "Hi MK7, I'm in Saudi Arabia and I'd like help with Meta ads (Facebook and Instagram).";
 const H = {
   h1: ["Meta ads agency", { t: "for Saudi brands.", accent: true }],
   intro: ["Ads built for", "how Saudi Arabia buys."],
@@ -77,7 +82,7 @@ const STEPS = [
 const FAQ = [
   {
     q: "How much does a Meta ads agency cost in Saudi Arabia?",
-    a: "There is no single price. Your ad budget is paid to Meta and depends on your goal, your product and your competition. Our management fee depends on the scope of work. Book a free strategy call and we will recommend a realistic budget and quote our part before you commit.",
+    a: "Our ads management is $400 per month, in US dollars. Your ad budget is paid directly to Meta, separate from our fee, and we suggest a realistic starting budget on a free strategy call once we know your goal.",
   },
   {
     q: "Can an agency in Lebanon run Facebook and Instagram ads for a Saudi brand?",
@@ -139,6 +144,7 @@ const jsonLd = {
       url: `${SITE.url}${PATH}`,
       provider: { "@type": "MarketingAgency", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url },
       areaServed: { "@type": "Country", name: "Saudi Arabia" },
+      offers: offerSchema(PLANS),
     },
     {
       "@type": "FAQPage",
@@ -244,11 +250,9 @@ export default function MetaAdsAgencySaudiArabia() {
                 {PRICING}
               </p>
             </FadeUp>
-            <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
-              <Cta href={CTA_HREF} size="lg" className="w-full md:w-auto">
-                {CTA_LABEL}
-              </Cta>
-            </FadeUp>
+            <div className="mt-8">
+              <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
+            </div>
           </div>
         </div>
       </section>

@@ -23,7 +23,7 @@ const EYEBROW = "Home services · United States";
 const LEDE =
   "MK7 Media is a marketing agency for home service businesses in the United States. We run Facebook, Instagram and Google ads, grow your Google Business Profile and reviews, and set up instant lead follow-up, so more calls turn into booked jobs.";
 const PRICING =
-  "A solo cleaner in one town and a roofing company covering three counties need very different things. We don't publish one price for everyone. On a free strategy call we look at your service area, your Google listing, your website and how leads come in today, then give you a clear scope and quote.";
+  "A solo cleaner in one town and a roofing company covering three counties need very different things. Our published prices are in US dollars: ads management is $400 per month plus your ad budget, and websites start at $300. On a free strategy call we look at your service area, your Google listing, your website and how leads come in today, then give you a clear scope and quote.";
 const H = {
   h1: ["Marketing for", { t: "home service businesses.", accent: true }],
   intro: ["Homeowners hire", "the business that answers first."],
