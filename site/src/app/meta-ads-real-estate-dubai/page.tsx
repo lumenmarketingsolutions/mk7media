@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   title: { absolute: "Meta Ads for Dubai Real Estate: Off-Plan & Investor Leads" },
   description:
     "Facebook and Instagram ads for Dubai brokerages and developers: off-plan launches, investor leads to WhatsApp, EN/AR/RU creative and landing pages.",
-  alternates: { canonical: PATH },
+  alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, "x-default": PATH } },
 };
 
 const UPDATED = "22 December 2026";
