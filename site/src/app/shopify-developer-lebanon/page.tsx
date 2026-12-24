@@ -292,7 +292,7 @@ export default function ShopifyDeveloperLebanon() {
               Sites we <span className="text-brand">have built.</span>
             </h2>
           </FadeUp>
-          <WorkStrip slugs={["mk-atelier", "links-beirut", "nostalgia-fridge"]} />
+          <WorkStrip slugs={["mk-atelier"]} />
         </div>
       </section>
 

@@ -301,7 +301,7 @@ export default function WebsiteDesignLebanon() {
               Sites we <span className="text-brand">have built.</span>
             </h2>
           </FadeUp>
-          <WorkStrip slugs={["silvaura", "mk-atelier", "links-beirut", "nostalgia-fridge"]} />
+          <WorkStrip slugs={["mk-atelier"]} />
         </div>
       </section>
 

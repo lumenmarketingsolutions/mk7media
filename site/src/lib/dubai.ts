@@ -114,7 +114,7 @@ export const DUBAI: Record<string, DubaiPage> = {
       { n: "Yours to keep", l: "The domain, the hosting account and the content are in your name. We hand over logins and a short guide to update the site." },
     ],
     bizIntro:
-      "We design websites for every kind of business in Dubai, from a single clinic or cafe to a company with several branches. A few of the sites we have built: mkatelier.club, silvaura.org, linksbeirut.com and nostalgiafridge.com.",
+      "We design websites for every kind of business in Dubai, from a single clinic or cafe to a company with several branches. One example is mkatelier.club, our own brand.",
     pricing:
       "Our website packages are the same in every country we work in, priced in US dollars, and they depend on how many products you sell. Pick the one that matches your catalog, or send us a message with what you need and we will tell you which fits.",
     plans: websitePlans(),
@@ -330,7 +330,7 @@ export const DUBAI: Record<string, DubaiPage> = {
       { n: "Tracking for ads", l: "Meta pixel, Conversions API, Google Analytics and Google Ads conversions, so every sale is counted." },
     ],
     bizIntro:
-      "We build stores for fashion and abaya brands, jewellery, perfume and beauty, home decor, electronics, food and gifts, and for service businesses that sell packages online. Examples of our store work include mkatelier.club and silvaura.org.",
+      "We build stores for fashion and abaya brands, jewellery, perfume and beauty, home decor, electronics, food and gifts, and for service businesses that sell packages online. One example is mkatelier.club, our own store.",
     pricing:
       "Our online store packages are the same in every country we work in, priced in US dollars, and they depend on how many products you sell. If you build on Shopify, Shopify's own monthly plan and any paid apps, payment or delivery services are paid directly to them.",
     plans: websitePlans(),

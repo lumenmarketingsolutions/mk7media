@@ -13,7 +13,7 @@ const PATH = "/industries/jewellery-lebanon";
 export const metadata: Metadata = {
   title: "Jewellery Store Websites and Ads in Lebanon",
   description:
-    "Online stores, Instagram and Meta ads and WhatsApp sales for jewellery brands in Lebanon, from MK7 Media in Beirut, with live jewellery stores we built.",
+    "Online stores, Instagram and Meta ads and WhatsApp sales for jewellery brands in Lebanon, from MK7 Media in Beirut, with cash on delivery and WhatsApp ordering built in.",
   alternates: { canonical: PATH },
 };
 
@@ -36,7 +36,7 @@ const H = {
 const INTRO = [
   "Selling jewellery online in Lebanon comes down to two questions every buyer asks before paying: will it look as good as the photo, and what happens if something goes wrong? A store that answers both on the first screen, with close-up photos, materials, sizing, delivery and a clear exchange or warranty policy, sells far more than one that leaves people to ask in DMs.",
   "Jewellery also sells in seasons. Valentine's Day, Mother's Day on 21 March, Eid, graduations and the Christmas and New Year period bring most of the year's gift orders, so the store, the ads and the content need to be ready a few weeks before each one.",
-  "We have built jewellery stores for brands including Links Beirut and Silvaura, which you can see in our case studies below.",
+  "We have built jewellery stores on Shopify and as custom coded sites. We keep our clients' names private, so ask us on WhatsApp and we will walk you through examples.",
 ];
 
 const GET = [
@@ -72,7 +72,7 @@ const STEPS = [
 const FAQ = [
   {
     q: "Do you build online stores for jewellery brands in Lebanon?",
-    a: "Yes. MK7 Media, a digital marketing agency in Beirut, builds jewellery stores on Shopify and as custom coded sites, with cash on delivery, WhatsApp ordering and tracking. You can see Links Beirut and Silvaura in our case studies.",
+    a: "Yes. MK7 Media, a digital marketing agency in Beirut, builds jewellery stores on Shopify and as custom coded sites, with cash on delivery, WhatsApp ordering and tracking.",
   },
   {
     q: "Which platform is best for a jewellery store?",
@@ -104,8 +104,6 @@ const SVC = {
 };
 
 const LINKS = [
-  { href: "/work/links-beirut", n: "Case study: Links Beirut", l: "A Shopify jewellery store for Lebanon with a lifetime warranty up front." },
-  { href: "/work/silvaura", n: "Case study: Silvaura", l: "A custom jewellery store with collections and categories." },
   { href: "/ecommerce-website-lebanon", n: "Ecommerce websites in Lebanon", l: "Stores built to sell, with cash on delivery." },
   { href: "/meta-ads-agency-lebanon", n: "Meta ads agency in Lebanon", l: "Facebook and Instagram ads tracked to sales." },
   { href: "/blog/shopify-vs-wix-vs-woocommerce-lebanon", n: "Shopify vs Wix vs WooCommerce", l: "Which platform fits a Lebanese store." },

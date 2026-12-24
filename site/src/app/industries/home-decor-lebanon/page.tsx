@@ -36,7 +36,7 @@ const H = {
 const INTRO = [
   "Furniture, décor and home appliances are considered purchases. Before paying for a sofa, a sculpture or a fridge, buyers in Lebanon want to see it from every angle, know the exact size, and know how and when it will reach their home, especially for large items that need a delivery team.",
   "That means the store has to do more than look good. Dimensions, materials, delivery areas and costs, and what happens if something arrives damaged all need to be on the product page, with a WhatsApp button for the questions that are left.",
-  "Examples we built include Nostalgia Fridge, a retro fridge brand launched in Lebanon with cash on delivery and free Beirut delivery, and MK Atelier, MK7's own brand for luxury sculpture and statement décor, which we use to test what works before bringing it to clients.",
+  "An example is MK Atelier, MK7's own brand for luxury sculpture and statement décor, which we use to test what works before bringing it to clients.",
 ];
 
 const GET = [
@@ -72,7 +72,7 @@ const STEPS = [
 const FAQ = [
   {
     q: "Do you build online stores for furniture and décor brands in Lebanon?",
-    a: "Yes. MK7 Media, a digital marketing agency in Beirut, builds home décor, furniture and home goods stores with clear delivery info, cash on delivery and WhatsApp ordering. You can see Nostalgia Fridge and MK Atelier in our case studies.",
+    a: "Yes. MK7 Media, a digital marketing agency in Beirut, builds home décor, furniture and home goods stores with clear delivery info, cash on delivery and WhatsApp ordering. You can see MK Atelier, our own brand, in our case studies.",
   },
   {
     q: "How do you sell large items like furniture online?",
@@ -100,7 +100,6 @@ const SVC = {
 };
 
 const LINKS = [
-  { href: "/work/nostalgia-fridge", n: "Case study: Nostalgia Fridge", l: "Launching a retro fridge brand in Lebanon." },
   { href: "/work/mk-atelier", n: "Case study: MK Atelier", l: "MK7's own Shopify store for luxury sculpture and décor." },
   { href: "/ecommerce-website-lebanon", n: "Ecommerce websites in Lebanon", l: "Stores built to sell, with cash on delivery." },
   { href: "/industries/jewellery-lebanon", n: "Jewellery brands in Lebanon", l: "Websites and ads for jewellery stores." },

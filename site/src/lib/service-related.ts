@@ -104,14 +104,6 @@ export const RELATED: Record<string, { href: string; label: string }[]> = {
       "label": "Ecommerce growth"
     },
     {
-      "href": "/work/nostalgia-fridge",
-      "label": "Case study: Nostalgia Fridge"
-    },
-    {
-      "href": "/work/links-beirut",
-      "label": "Case study: Links Beirut"
-    },
-    {
       "href": "/work/mk-atelier",
       "label": "Case study: MK Atelier"
     },

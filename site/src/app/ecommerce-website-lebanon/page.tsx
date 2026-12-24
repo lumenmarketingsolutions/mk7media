@@ -38,7 +38,7 @@ const INTRO = [
   "An online store in Lebanon has to handle things a store in Europe rarely thinks about. Many customers prefer to pay cash on delivery. Many would rather send a WhatsApp message than fill in a checkout form. Delivery fees change by area, and most visits come from a phone, straight from an Instagram ad.",
   "MK7 Media is an ecommerce website agency in Beirut. We build every online store on Shopify, because it is the most reliable way to run one, and we custom code the theme so it looks and loads like your brand. Checkout is set up for cards, cash on delivery and WhatsApp orders. The pixel and Conversions API are installed before launch, so every order teaches your ads who to find next.",
   "Then we stay. Most of our ecommerce clients have us run the Meta and Google ads too, so one team owns the store and the sales that come through it.",
-  "Recent Lebanese stores we built include Nostalgia Fridge, a retro fridge brand launched with cash on delivery and free Beirut delivery, and Links Beirut, a waterproof jewellery brand with free delivery across Lebanon and a lifetime warranty. We also run our own Shopify brand, MK Atelier, which is where we test new store layouts and growth ideas before we bring them to clients.",
+  "We run our own Shopify brand, MK Atelier, which is where we test new store layouts and growth ideas before we bring them to clients.",
 ];
 
 const GET = [
@@ -106,7 +106,7 @@ const FAQ = [
   },
   {
     q: "Can I see ecommerce websites you built in Lebanon?",
-    a: "Yes. Our work page has case studies for Nostalgia Fridge and Links Beirut, two Lebanese Shopify stores, and for MK Atelier, our own Shopify brand. Each one shows what the brand needed and how the store was built around it.",
+    a: "Yes. Our work page has a case study for MK Atelier, our own Shopify brand, showing what the store needed and how it was built. We keep our clients' names private.",
   },
   {
     q: "I already have an online store. Can you improve it?",
@@ -146,8 +146,7 @@ const LINKS = [
   { href: "/meta-ads-agency-lebanon", n: "Meta ads agency in Lebanon", l: "Facebook and Instagram ads that fill the store." },
   { href: "/marketing-agency-lebanon", n: "Marketing agency in Lebanon", l: "Everything MK7 does for Lebanese brands." },
   { href: "/work", n: "Our work", l: "Results from MK7 ecommerce and ad clients." },
-  { href: "/work/nostalgia-fridge", n: "Case study: Nostalgia Fridge", l: "A Shopify launch for a retro fridge brand in Lebanon." },
-  { href: "/work/links-beirut", n: "Case study: Links Beirut", l: "A Shopify jewellery store with free delivery across Lebanon." },
+  { href: "/work/mk-atelier", n: "Case study: MK Atelier", l: "MK7's own Shopify store for luxury sculpture and décor." },
   { href: "/industries/jewellery-lebanon", n: "Jewellery stores in Lebanon", l: "Websites and ads built for jewellery brands." },
   { href: "/industries/home-decor-lebanon", n: "Home décor and furniture stores in Lebanon", l: "Websites and ads for big-ticket home pieces." },
   { href: "/industries/fashion-lebanon", n: "Clothing stores in Lebanon", l: "Websites and ads for fashion brands." },
