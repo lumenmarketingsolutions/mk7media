@@ -155,3 +155,27 @@ Facts from each agency's own site, checked Dec 2026. Clutch and DesignRush pages
 - Social Hive: https://socialhive.agency ; https://socialhive.agency/services (Naameh, since 2023, 350+ brands; Meta ads service)
 - Dropped: Hovi (hovi.digital suspended; not rechecked at thehovi.com), Microbits (own site shows paid ads and TikTok but Meta/Facebook ads not named; Hazmieh office confirmed), Setsail Marketing (no own site or Lebanon address found).
 - Confirm /blog/how-to-choose-a-meta-ads-agency-in-lebanon, /meta-ads-agency-lebanon and /blog/track-whatsapp-sales-meta-ads exist.
+
+## social-media-marketing-agencies-lebanon (2026-12-24)
+Facts from each agency's own site, checked Dec 2026. Ratings from Clutch list https://clutch.co/lb/agencies/social-media-marketing (Dec 2026). Title says 8 (MK7 + 7).
+- Brighten Ads: https://www.brightenads.com/services (Dubai, Riyadh, Beirut, Erbil; "Over 10 Years"; content, ads, FMCG/F&B/beauty/retail). No Beirut street address on page; earlier notes say Sin El Fil, omitted. Languages omitted (page says Arabic and English, earlier notes say also French). Rating Not found.
+- Creators Specialist: https://creatorsspecialist.com (Jbeil, since 2018, social media mgmt, Arabic/French/English mention). Rating Not found.
+- intouch: https://www.intouchmena.com (HQ Mtayleb, offices Qatar/UAE/KSA, "20 years", social mgmt, content creation); Clutch https://clutch.co/profile/intouch-0 (4.8, 2 reviews, Mtayleb). Assumed same company by matching address.
+- Microbits: https://microbits.co (Hazmieh HQ, social media mgmt; own site client counts conflict so none used; offices from FAQ conflict 4 vs 5, listed Beirut/Dubai/Saudi/UK); Clutch https://clutch.co/profile/microbits (4.9, 21).
+- MK7 Media: facts supplied by MaryKate only.
+- Nascode: https://www.nascode.com (Sin El Fil + Adlieh, 2015, partner claims, social media mgmt listed as skill); Clutch https://clutch.co/profile/nascode (5.0, 3).
+- RD Digital Agency: https://www.rabihdib.com (founded Beirut 2011, Beirut+Dubai team, 50+ brands, short-form content). Rating Not found.
+- Social Hive: https://socialhive.agency/services (Naameh, 2023 per earlier notes, plan/shoot/edit/publish). Rating Not found.
+- Dropped: Blu Edge (own site does not list social media management), Hovi (no social media management on own site), Ethos Interactive (Mkalles office only on Clutch; own site not verified), Sociallyin/Iron Roots/others ("Serves Lebanon", no office).
+- Confirm /social-media-marketing-lebanon, /blog/instagram-ads-lebanon, /blog/social-media-management-packages-lebanon exist (last two files exist; page route not checked).
+
+## shopify-developers-lebanon (2026-12-24)
+Checked Dec 2026. Title says 8 (7 others + MK7).
+- ACONVERTS: https://www.shopify.com/partners/directory/partner/alex-chidiac (Beirut, partner since 2023, "5.0 rated by our clients", no review count shown; a search summary said 35 reviews, NOT confirmed so not used)
+- AphCom: https://www.shopify.com/partners/directory/partner/aphcom (Beirut, partner since 2024, no rating shown)
+- Emagine: https://clutch.co/profile/emagine-2 (Lebanon, Shopify Partner, founded 2016, 2-9 staff, not yet reviewed)
+- Endspace Mena: https://clutch.co/profile/endspace-mena ; list https://clutch.co/lb/developers/shopify (Zouk Mosbeh, 50% Shopify / 50% Magento, not yet reviewed)
+- Hellotree: https://clutch.co/profile/hellotree (Jounieh + Doha, 5.0 from 10 reviews, Shopify 30% of ecommerce focus)
+- Nascode: https://nascode.com (Sin El Fil + Adlieh, "Shopify Partner" in site markup only, no badge); Clutch 5.0 (3) from earlier research, not rechecked
+- Rarï: https://www.shopify.com/partners/directory/partner/yn-agency (Beirut, partner since 2023, team 1-10, no rating shown)
+- Dropped: LUMINA (Clutch entity is UAE, no Lebanon office stated), Anzimaty (Shopify directory page now 404), Weezli/TEDMOB/Bitwize/Webspot (Shopify not clear or not confirmed), Origin (Clutch profile is Watford, England), Amana Commerce (site 403), RD Digital (not rechecked)
