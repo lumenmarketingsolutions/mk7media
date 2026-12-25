@@ -7764,6 +7764,10 @@ A CRM or shared inbox connected to the WhatsApp Business Platform and to Instagr
 
 Use click to WhatsApp ads and receive the chats through the WhatsApp Business Platform. The first message of each chat carries the ad details, so your CRM can save which ad started it. When the customer pays, send the sale back to Meta and it shows against that ad in Ads Manager.
 
+### How do I see which services bring the most repeat bookings from WhatsApp?
+
+Tag every chat in your CRM with the service the customer asked about, alongside the ad it came from. Each new booking from the same contact then adds to that service's count, so a simple report by tag shows your top sellers and which customers come back. The pipeline view shows how many chats reach each stage, such as New, Quoted, Booked and Attended, so you can see where leads drop off and which follow ups to automate.
+
 ### What is WhatsApp conversion tracking?
 
 It means reporting what happens after a WhatsApp chat starts, such as a confirmed order, a deposit or a booking, back to Meta with its value. Meta then optimises your ads for buyers instead of for people who only send a message.
