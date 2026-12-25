@@ -4,7 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Shell } from "@/components/site/shell";
 import { Cta } from "@/components/site/cta";
-import { getPost, getPosts } from "@/lib/blog";
+import { getPost, getPosts, translationsOf } from "@/lib/blog";
 import { FOUNDER_REF } from "@/components/site/json-ld";
 import { CTA_HREF, CTA_LABEL, SITE } from "@/lib/site";
 
@@ -19,7 +19,12 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: seoTitle(p.seoTitle ?? p.title),
     description: p.description,
-    alternates: { canonical: `/blog/${p.slug}` },
+    alternates: {
+      canonical: `/blog/${p.slug}`,
+      ...(translationsOf(p.slug).length
+        ? { languages: Object.fromEntries([["en", `/blog/${p.slug}`], ["x-default", `/blog/${p.slug}`], ...translationsOf(p.slug).map((l) => [l, `/${l}/blog/${p.slug}`])]) }
+        : {}),
+    },
     openGraph: { type: "article", title: p.title, description: p.description, url: `/blog/${p.slug}`, images: ["/static/og-image.png"] },
   };
 }
@@ -79,6 +84,15 @@ export default async function PostPage({ params }: { params: Promise<{ slug: str
             </Link>
             , founder of MK7 Media
           </p>
+          {translationsOf(p.slug).length > 0 && (
+            <p className="mt-4 flex flex-wrap gap-x-5 text-[14px] text-muted">
+              {translationsOf(p.slug).map((l) => (
+                <Link key={l} href={`/${l}/blog/${p.slug}`} lang={l} hrefLang={l} className="underline decoration-line underline-offset-4 hover:text-text">
+                  {l === "el" ? "Διαβάστε στα ελληνικά" : "Читать на русском"}
+                </Link>
+              ))}
+            </p>
+          )}
         </header>
         <div className="wrap mt-14 max-w-[760px] border-t border-line pt-12">
           <div className="prose-mk" dangerouslySetInnerHTML={{ __html: p.html }} />

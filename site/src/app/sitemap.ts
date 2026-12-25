@@ -3,7 +3,7 @@ export const dynamic = "force-static";
 import { execFileSync } from "node:child_process";
 import { existsSync } from "node:fs";
 import { SERVICE_DEFS } from "@/lib/services";
-import { getPosts } from "@/lib/blog";
+import { getPosts, getPostSlugsIn } from "@/lib/blog";
 import { BUILDS } from "@/lib/builds";
 import { COUNTRIES, CITIES, countryPath, cityPath, type Locale } from "@/lib/countries";
 
@@ -67,6 +67,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...GULF_AR.map((p) => ({ url: `${BASE}/ar${p}`, lastModified: at(`/ar${p}`), priority: 0.8 })),
     // Greek versions of the Cyprus service pages (2026-12-25)
     ...["/website-design-cyprus", "/seo-agency-cyprus", "/social-media-marketing-cyprus", "/google-ads-agency-cyprus", "/ecommerce-website-cyprus", "/whatsapp-marketing-cyprus"].map((p) => ({ url: `${BASE}/el${p}`, lastModified: changed("src/lib/cyprus-el.json", `src/app/el${p}/page.tsx`), priority: 0.8 })),
+    // Greek and Russian translations of blog posts (2026-12-25)
+    ...(["el", "ru"] as const).flatMap((l) => getPostSlugsIn(l).map((slug) => ({ url: `${BASE}/${l}/blog/${slug}`, lastModified: changed(`content/blog-${l}/${slug}.md`), priority: 0.6 }))),
     // Russian versions of the Cyprus service pages (2026-12-25)
     ...["/website-design-cyprus", "/seo-agency-cyprus", "/social-media-marketing-cyprus", "/google-ads-agency-cyprus", "/ecommerce-website-cyprus", "/whatsapp-marketing-cyprus"].map((p) => ({ url: `${BASE}/ru${p}`, lastModified: changed("src/lib/cyprus-ru.json", `src/app/ru${p}/page.tsx`), priority: 0.8 })),
     // French versions of the Lebanon pages
