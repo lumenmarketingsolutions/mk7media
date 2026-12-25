@@ -8,7 +8,7 @@ import { websitePlans, adsPlans, seoPlans, socialPlans, priceNotes } from "@/lib
    Facts used (same as the vetted /marketing-agency/cyprus hub): Greek, English and Russian-speaking audiences; Google and
    Maps drive local discovery; Facebook and Instagram; WhatsApp enquiries; tourism seasons (summer, Easter, shoulder months);
    property and relocation enquiries from abroad; card payments often via JCC checkout, Revolut; euro, 19% standard VAT
-   included in consumer prices; GDPR and cookie consent; Cyprus and Beirut share a time zone. Greek copy: native reviewer. */
+   included in consumer prices; GDPR and cookie consent; Cyprus and Beirut share a time zone. Greek copy: never claim a native reviewer; client or their editor approves Greek before launch. */
 
 export const CYPRUS_PAGES = [
   { href: "/marketing-agency/cyprus", name: "Marketing agency in Cyprus" },
@@ -45,7 +45,7 @@ export const CYPRUS_AREA: ServiceArea = {
 };
 
 const REMOTE =
-  "MK7 Media is a digital marketing agency based in Beirut, Lebanon. We have no office in Cyprus and we say so plainly. We work remotely with businesses in Limassol, Nicosia, Larnaca, Paphos and Ayia Napa, inside accounts you own, on video calls and on WhatsApp. Cyprus and Beirut share a time zone, so our working hours match exactly. We write in English; for Greek pages and ads we work with a native reviewer so the wording reads naturally.";
+  "MK7 Media is a digital marketing agency based in Beirut, Lebanon. We have no office in Cyprus and we say so plainly. We work remotely with businesses in Limassol, Nicosia, Larnaca, Paphos and Ayia Napa, inside accounts you own, on video calls and on WhatsApp. Cyprus and Beirut share a time zone, so our working hours match exactly. We write in English; Greek pages and ads are checked with you, or a native editor you choose, before anything goes live.";
 
 const OWN = {
   q: "Can an agency based in Lebanon work for a business in Cyprus?",
@@ -83,7 +83,7 @@ export const CYPRUS: Record<string, DubaiPage> = {
       REMOTE,
     ],
     get: [
-      { n: "English and Greek pages", l: "English first, Greek where your local customers need it, reviewed by a native speaker, plus other languages for international buyers." },
+      { n: "English and Greek pages", l: "English first, Greek where your local customers need it, approved by you or a native editor before launch, plus other languages for international buyers." },
       { n: "Fast on a phone", l: "Pages that load quickly on mobile, because visitors arrive from Google, Maps, Instagram and booking links on their phones." },
       { n: "Bookings, calls and WhatsApp", l: "Booking and enquiry forms, click to call, WhatsApp buttons with a ready message, and directions on Google Maps." },
       { n: "Google and AI search ready", l: "Clear headings, titles, descriptions, schema markup and a sitemap, connected to Search Console, so Google, Bing and AI assistants understand the site." },
@@ -99,7 +99,7 @@ export const CYPRUS: Record<string, DubaiPage> = {
     waText: "Hi MK7, I'm in Cyprus and I'd like a website. Can you tell me which package fits?",
     faq: [
       { q: "How much does a website cost in Cyprus?", a: "Our packages are published above in US dollars and are the same in every country. The price depends on the number of pages, the languages and any booking or store features. Domain and hosting costs are paid by you directly." },
-      { q: "Should my website be in English or Greek?", a: "It depends on your customers. Tourism and international services usually lead with English. Local services often need Greek too. We plan the languages with you, and Greek text is written or reviewed by a native speaker." },
+      { q: "Should my website be in English or Greek?", a: "It depends on your customers. Tourism and international services usually lead with English. Local services often need Greek too. We plan the languages with you, and you, or a native editor you choose, approve the Greek wording before it goes live." },
       { q: "Does my website need a cookie banner?", a: "Yes. Cyprus is in the EU, so GDPR applies. Analytics, the Meta pixel and similar tools should only run after the visitor consents. We build this in from the start." },
       { q: "How long does it take to build a website?", a: "A business website usually takes two to four weeks once we have your content and photos. Larger sites and stores take longer, and we give you a timeline before we start." },
       OWN,
@@ -137,7 +137,7 @@ export const CYPRUS: Record<string, DubaiPage> = {
     ],
     get: [
       { n: "Google Business Profile and Maps", l: "Categories, services, photos, hours and posts set up properly for each location, so you appear in Maps for nearby searches." },
-      { n: "English and Greek pages", l: "Service and area pages written for how people actually search, with Greek reviewed by a native speaker and correct language tags." },
+      { n: "English and Greek pages", l: "Service and area pages written for how people actually search, with Greek wording approved before launch and correct language tags." },
       { n: "Technical SEO", l: "Speed, mobile layout, indexing, redirects, sitemaps and schema checked and fixed, with Search Console in your name." },
       { n: "AI search visibility", l: "Facts, FAQs and structured data that help ChatGPT, Gemini, Copilot and Google's AI answers describe your business correctly." },
       { n: "Helpful content", l: "Guides that answer the questions buyers ask before choosing, from relocation steps to what to do in Paphos." },
@@ -185,12 +185,12 @@ export const CYPRUS: Record<string, DubaiPage> = {
     },
     intro: [
       "Before they book a table, a room, a treatment or a viewing, people in Cyprus check your Instagram and Facebook. Tourists look for photos that match the trip they want, locals look for what is new, and residents look for proof that you are active and reliable. A feed that has not been updated in months, or that posts the same flyer everywhere, sends them to a competitor.",
-      "We plan content around your seasons and offers, from the summer rush and Easter to the quieter months, make it for each platform, and write captions in English, with Greek reviewed by a native speaker when your audience is local. Comments and messages are answered quickly, and each month we show which posts brought enquiries and change the plan around them.",
+      "We plan content around your seasons and offers, from the summer rush and Easter to the quieter months, make it for each platform, and write captions in English, with Greek ones checked with you before posting when your audience is local. Comments and messages are answered quickly, and each month we show which posts brought enquiries and change the plan around them.",
       REMOTE,
     ],
     get: [
       { n: "Monthly content plan", l: "Posts, Reels and stories planned around your offers and the Cyprus seasons." },
-      { n: "English and Greek captions", l: "Written for each audience, with Greek reviewed by a native speaker." },
+      { n: "English and Greek captions", l: "Written for each audience, with Greek checked with you before posting." },
       { n: "Instagram, Facebook and TikTok", l: "Each platform gets the format it rewards instead of one post copied everywhere." },
       { n: "Comments and messages handled", l: "Fast replies to common questions, with bookings and enquiries passed to your team." },
       { n: "Paid reach when it counts", l: "Your best posts turned into proper ads aimed at locals, residents or visitors, not a random boost." },
@@ -206,7 +206,7 @@ export const CYPRUS: Record<string, DubaiPage> = {
     faq: [
       { q: "Which platforms matter most in Cyprus?", a: "Instagram and Facebook reach most customers, with TikTok growing for younger audiences and discovery. LinkedIn matters for corporate services. We focus on two or three platforms rather than spreading thin." },
       { q: "Who films the content if you are in Beirut?", a: "We plan the shoot and give your team a simple shot list, or work with a local photographer or creator you choose. We do the editing, design and captions." },
-      { q: "Do you post in Greek?", a: "Yes, when your audience is local. We write the posts and a native Greek speaker reviews the wording, so captions read naturally." },
+      { q: "Do you post in Greek?", a: "Yes, when your audience is local. We write the posts and you, or a native editor you choose, approve the Greek wording before anything goes out." },
       { q: "How do you handle the tourist season?", a: "We plan ahead: content and ads ramp up before the season starts, focus on bookings during it, and shift to locals and residents in the quieter months." },
       OWN,
       { q: "Will you use bought followers?", a: "Never. Bought followers and engagement hurt reach and trust. We grow accounts with content and targeted ads, and report on enquiries, not vanity numbers." },
@@ -365,7 +365,7 @@ export const CYPRUS: Record<string, DubaiPage> = {
       { q: "What is the difference between the WhatsApp Business app and the Business Platform?", a: "The free app works on one phone and suits a very small team. The Business Platform (the API) lets several people answer from one number, connects chatbots and booking systems and sends approved template messages." },
       { q: "Can the chatbot answer at night?", a: "Yes. It answers common questions and takes booking requests at any hour, which matters for visitors in other time zones, and passes them to your team in the morning." },
       { q: "Is WhatsApp marketing allowed under GDPR?", a: "Yes, with consent. Customers must opt in to marketing messages and be able to opt out easily. We set up opt-in collection and keep records properly." },
-      { q: "Can the chatbot answer in Greek?", a: "Yes. It replies in English or Greek depending on how the customer writes, with Greek replies reviewed by a native speaker." },
+      { q: "Can the chatbot answer in Greek?", a: "Yes. It replies in English or Greek depending on how the customer writes, and you approve the Greek reply templates before it goes live." },
       OWN,
       { q: "Can WhatsApp send booking reminders?", a: "Yes. Booking confirmations and reminders can be sent automatically with approved templates, which cuts no-shows." },
     ],
