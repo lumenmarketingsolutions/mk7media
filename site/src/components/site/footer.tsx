@@ -86,6 +86,15 @@ const COLS = [
   },
 ];
 
+const PRODUCTS = [
+  { label: "MK7 creator video posting", href: "https://mk7.io/" },
+  { label: "AI receptionist", href: "https://mk7.io/ai-receptionist" },
+  { label: "Unlimited graphic design", href: "https://mk7.io/design" },
+  { label: "Website subscription", href: "https://mk7.io/websites" },
+  { label: "DM automation", href: "https://mk7.io/dm-automation" },
+  { label: "Google review software", href: "https://mk7.io/google-review-software" },
+];
+
 /* Final call to action + full sitemap. On desktop the content above lifts off it like a curtain. */
 export function Footer() {
   return (
@@ -138,6 +147,19 @@ export function Footer() {
                 </ul>
               </div>
             ))}
+          </div>
+
+          <div className="mt-12 border-t border-line pt-8">
+            <p className="text-[13px] text-faint">Our products</p>
+            <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-3">
+              {PRODUCTS.map((p) => (
+                <li key={p.label}>
+                  <Link href={p.href} className="text-[14px] text-muted transition-colors hover:text-text">
+                    {p.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
 
           <div className="mt-12">
