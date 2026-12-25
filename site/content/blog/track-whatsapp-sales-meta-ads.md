@@ -1,7 +1,7 @@
 ---
 title: "Which Platform Tracks WhatsApp Leads and Sales from Your Ads?"
-seoTitle: "Which Platform Tracks WhatsApp Leads and Sales from Ads?"
-description: "Get messages on WhatsApp and Instagram from your ads? Here is the kind of platform that shows which ad each lead and sale came from, and how to set it up."
+seoTitle: "Track WhatsApp Sales from Meta Ads: Which Ad Got the Sale?"
+description: "Meta sees the chat, not the sale. Capture the ad click ID, store it in your CRM and send a purchase event through the Conversions API. Step by step."
 date: "2026-11-13"
 category: "WhatsApp"
 readMinutes: 8
@@ -144,3 +144,5 @@ It means reporting what happens after a WhatsApp chat starts, such as a confirme
 ## Want help with this?
 
 As a [Meta ads agency in Lebanon](/meta-ads-agency-lebanon), we set up WhatsApp sales tracking for businesses across Lebanon and the Gulf and can tell you quickly which version fits your setup. [Book a free strategy call](/contact) and we will map it out with you.
+
+The same tracking works for search ads. Our [Google Ads agency in Lebanon](/google-ads-agency-lebanon) page explains how we count WhatsApp clicks as conversions.

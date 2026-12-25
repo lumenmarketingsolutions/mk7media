@@ -12,9 +12,9 @@ import type { Part } from "@/lib/services";
 const PATH = "/social-media-marketing-lebanon";
 
 export const metadata: Metadata = {
-  title: { absolute: "Social Media Agency in Lebanon: Marketing in Beirut" },
+  title: { absolute: "Social Media Agency in Lebanon: Management and Marketing in Beirut" },
   description:
-    "Social media agency in Beirut, Lebanon: management, Reels, content creation and ad creative that build your brand and bring DMs and WhatsApp orders.",
+    "Social media agency in Beirut, Lebanon: social media management, Reels, content creation and ad creative that bring DMs and WhatsApp orders.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, fr: `/fr${PATH}`, "x-default": PATH } },
 };
 
@@ -113,6 +113,14 @@ const STEPS = [
   { n: "Post and improve", l: "Content goes live on schedule, and what performs shapes next month's plan." }
 ];
 
+const MGMT = [
+  "Content calendar planned with you each month",
+  "Posts, Reels and stories designed, edited and published for you",
+  "Captions in English, Arabic or the mix your customers use",
+  "Replies to comments and messages so nobody waits for an answer",
+  "A monthly report on what performed and what came in through DMs and WhatsApp"
+];
+
 const FAQ = [
   {
     q: "How much does social media management cost in Lebanon?",
@@ -173,7 +181,15 @@ const FAQ = [
   {
     q: "Do you do social media for restaurants and cafés in Lebanon?",
     a: "Yes. For restaurants and cafés we plan food and behind the scenes Reels, menu and offer launches, and Stories that drive bookings and delivery orders, with WhatsApp or DM ordering made easy from the page.",
-  }
+  },
+  {
+    q: "What does social media management in Lebanon include?",
+    a: "Planning the content calendar, making and publishing posts, Reels and stories, writing captions, replying to comments and messages, and a monthly report. We run it as one service so your page stays active and consistent.",
+  },
+  {
+    q: "Can you manage my Instagram and Facebook pages together?",
+    a: "Yes. We plan one calendar for both and adapt each piece to the platform, so you are not posting the same file twice without thought.",
+  },
 ];
 
 const SVC = {
@@ -354,6 +370,27 @@ export default function SocialMediaMarketingLebanon() {
           <div>
             <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
           </div>
+        </div>
+      </section>
+
+      {/* FIRST MONTH */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              What social media <span className="text-brand">management includes.</span>
+            </h2>
+          </FadeUp>
+          <FadeUp>
+            <ul className="space-y-3 text-[16.5px] leading-relaxed text-muted">
+              {MGMT.map((w) => (
+                <li key={w} className="flex gap-3">
+                  <span aria-hidden className="text-brand">✓</span>
+                  <span>{w}</span>
+                </li>
+              ))}
+            </ul>
+          </FadeUp>
         </div>
       </section>
 

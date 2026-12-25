@@ -104,3 +104,5 @@ Clutch, DesignRush, Sortlist and Google Maps list agencies in Lebanon. Look at t
 ## Want help with this?
 
 If you want SEO for Google, Maps and AI search from one team that also builds websites and runs ads, [talk to MK7 Media](/contact) about a free strategy call. If another agency on this list fits you better, we would rather you choose them than the wrong fit.
+
+AI answers now matter next to Google. See our [GEO services in Lebanon](/geo-services-lebanon).

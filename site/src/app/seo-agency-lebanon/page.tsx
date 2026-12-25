@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 const EYEBROW = "SEO · Beirut, Lebanon";
 const UPDATED = "22 December 2026";
 const LEDE =
-  "SEO services in Lebanon that get your business found on Google, on Google Maps and in AI answers, by the people already searching for what you sell.";
+  "An SEO company in Lebanon that gets your business found on Google, on Google Maps and in AI answers, by the people already searching for what you sell.";
 const PLANS: Plan[] = [
   {
     "name": "SEO setup",
@@ -64,7 +64,7 @@ const H = {
 
 const INTRO = [
   "When someone in Lebanon needs a dentist in Jounieh, a caterer in Beirut or a supplier in Zahle, they type it into Google or ask ChatGPT. The businesses that show up in those first answers get the call. Everyone else waits for the next ad to run.",
-  "MK7 Media is an SEO company based in Beirut. We make your website easy for Google to read, put your business on the map where local buyers look, write the pages that answer their questions, and give AI tools clear facts they can repeat about you. The goal is simple: more customers who find you on their own, without paying for every click."
+  "MK7 Media is an SEO company in Lebanon, based in Beirut. We make your website easy for Google to read, put your business on the map where local buyers look, write the pages that answer their questions, and give AI tools clear facts they can repeat about you. The goal is simple: more customers who find you on their own, without paying for every click."
 ];
 
 const GET = [

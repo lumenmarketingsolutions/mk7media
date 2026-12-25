@@ -6,6 +6,8 @@ category: "Paid Ads"
 readMinutes: 8
 ---
 
+> **What are Meta ads?** Meta ads are paid ads that show on Facebook, Instagram, Messenger and WhatsApp. You pick a goal, such as sales, leads or messages, choose who sees the ad, and pay Meta based on how many people see it or take action. They are managed in Meta Ads Manager.
+
 Meta ads (the ads you run on Facebook, Instagram, Messenger and WhatsApp) are organized in three layers. The **campaign** sets your goal, the **ad set** decides who sees the ads, where and with what budget, and the **ad** is the actual video or image people see. The **pixel** and **Conversions API** report what people do after they click, using **events** like "purchase" or "lead," so Meta can find more people like your buyers.
 
 That is the whole system in one paragraph. Everything else is detail.
@@ -160,3 +162,5 @@ Once you understand these pieces, you can read any Meta ad account and ask good 
 ## Want help with this?
 
 If you want someone to check your pixel, events and campaign structure, we will do it with you on a call. [Book a free strategy call](/contact).
+
+If you are a business in Lebanon, see how we run these as a [Meta ads agency in Lebanon](/meta-ads-agency-lebanon), and when search ads fit better, our [Google Ads agency in Lebanon](/google-ads-agency-lebanon) page.

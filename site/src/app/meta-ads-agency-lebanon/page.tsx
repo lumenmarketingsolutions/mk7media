@@ -12,7 +12,7 @@ import type { Part } from "@/lib/services";
 const PATH = "/meta-ads-agency-lebanon";
 
 export const metadata: Metadata = {
-  title: { absolute: "Meta Ads Agency in Lebanon: Facebook & Instagram Ads, Beirut" },
+  title: { absolute: "Meta Ads Agency in Lebanon: Facebook and Instagram Ads" },
   description:
     "Meta ads agency in Beirut, Lebanon: Facebook and Instagram ads that bring WhatsApp chats and sales, with Conversions API and WhatsApp sales tracking.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, fr: `/fr${PATH}`, "x-default": PATH } },
@@ -95,6 +95,14 @@ const STEPS = [
   { n: "Improve every week", l: "Budget moves to what sells, new creative goes in, and you get a report on what changed." }
 ];
 
+const FIRST = [
+  "Pixel and Conversions API checked or installed before launch",
+  "WhatsApp sales tracking, so a chat that becomes an order is reported back to Meta",
+  "Campaigns built around one goal: sales, leads or messages",
+  "A first round of creative with several angles to test",
+  "A weekly report on spend, cost per result and sales"
+];
+
 const FAQ = [
   {
     q: "How much do Facebook and Instagram ads cost in Lebanon?",
@@ -147,7 +155,19 @@ const FAQ = [
   {
     q: "Who is behind MK7's Meta ads?",
     a: "MK7 Media was founded in Beirut in 2023 by Marykate Ghazarian, who leads the paid ads work and builds the websites the ads send people to, so the ad, the page and the tracking are planned together.",
-  }
+  },
+  {
+    q: "How much should I spend on Meta ads in Lebanon?",
+    a: "Our management fee is $400 per month and the ad budget is paid to Meta separately. We suggest a starting budget after we know your product, margin and goal, then raise it only when the numbers support it.",
+  },
+  {
+    q: "Do Meta ads work for cash on delivery businesses?",
+    a: "Yes. Many Lebanese stores sell through WhatsApp and cash on delivery. We track the order when it is confirmed, not just the click, so Meta learns from real buyers.",
+  },
+  {
+    q: "Who owns the ad account and the pixel?",
+    a: "You do. The ad account, pixel and page stay in your business, and we work inside them as partners.",
+  },
 ];
 
 const SVC = {
@@ -312,6 +332,27 @@ export default function MetaAdsAgencyLebanon() {
           <div>
             <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
           </div>
+        </div>
+      </section>
+
+      {/* FIRST MONTH */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              What you get in <span className="text-brand">the first month.</span>
+            </h2>
+          </FadeUp>
+          <FadeUp>
+            <ul className="space-y-3 text-[16.5px] leading-relaxed text-muted">
+              {FIRST.map((w) => (
+                <li key={w} className="flex gap-3">
+                  <span aria-hidden className="text-brand">✓</span>
+                  <span>{w}</span>
+                </li>
+              ))}
+            </ul>
+          </FadeUp>
         </div>
       </section>
 

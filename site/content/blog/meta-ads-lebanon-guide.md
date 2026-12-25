@@ -1,7 +1,7 @@
 ---
 title: "How to run Meta ads in Lebanon that actually sell (2026 guide)"
-seoTitle: "How to Run Meta Ads in Lebanon That Sell (2026 Guide)"
-description: "A practical 2026 guide to Meta ads in Lebanon: tracking, WhatsApp campaigns, creative, budgets and the numbers to watch so your ads turn into sales."
+seoTitle: "Meta Ads in Lebanon: Tracking, WhatsApp and Budgets (2026)"
+description: "How to run Meta ads in Lebanon that sell: set up tracking, send clicks to WhatsApp, test creative and watch the numbers that matter. Updated for 2026."
 date: "2026-11-13"
 category: "Paid Ads"
 readMinutes: 6
@@ -96,3 +96,5 @@ Change one thing at a time, give it a few days, and keep notes. That habit alone
 ## Want help with this?
 
 We are a [Meta ads agency in Lebanon](/meta-ads-agency-lebanon) based in Beirut. If you want us to look at your ad account and tell you honestly what is holding it back, [book a free strategy call](/contact). We will walk you through what we would change first.
+
+Search demand matters too. See our [Google Ads agency in Lebanon](/google-ads-agency-lebanon) page for when to add Google next to Meta.

@@ -12,9 +12,9 @@ import type { Part } from "@/lib/services";
 const PATH = "/google-ads-agency-lebanon";
 
 export const metadata: Metadata = {
-  title: { absolute: "Google Ads Agency in Lebanon | PPC Management in Beirut" },
+  title: { absolute: "Google Ads Agency in Lebanon: PPC Management in Beirut" },
   description:
-    "Google Ads agency in Beirut, Lebanon: Search, Shopping, Performance Max and YouTube, with conversion tracking set up first so every dollar is judged on sales.",
+    "Google Ads agency in Lebanon: Search, Shopping, Performance Max and YouTube campaigns run from Beirut, with conversion tracking set up before launch.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, fr: `/fr${PATH}`, "x-default": PATH } },
 };
 
@@ -90,6 +90,14 @@ const STEPS = [
   { n: "Scale and report", l: "We move budget to what works, cut what does not, and send a short report every month." }
 ];
 
+const FIRST = [
+  "Conversion tracking for calls, WhatsApp clicks, forms and purchases, checked before launch",
+  "A keyword and competitor review for your market in Lebanon",
+  "Search campaigns live with negative keywords and ad copy written for your buyers",
+  "A landing page review, with fixes if the page loses visitors",
+  "A short written report on spend, results and what we change next"
+];
+
 const FAQ = [
   {
     q: "What is pay-per-click (PPC) advertising?",
@@ -142,7 +150,19 @@ const FAQ = [
   {
     q: "Do you run Google Ads for other agencies (white label)?",
     a: "Yes. We manage Google Ads and build websites under your agency's name for your clients, so you can offer the service without hiring a team.",
-  }
+  },
+  {
+    q: "How much should I spend on Google Ads in Lebanon?",
+    a: "Our management fee is $400 per month. The ad budget is separate and paid to Google. The right starting budget depends on how many people search for what you sell and what a customer is worth to you, so we recommend a figure after a short call, not before.",
+  },
+  {
+    q: "Can Google Ads send people to WhatsApp?",
+    a: "Yes. We track clicks on your WhatsApp button and calls as conversions, so you can see which searches and ads bring chats, not only visits.",
+  },
+  {
+    q: "Who owns the Google Ads account?",
+    a: "You do. The account stays in your name, so you keep the campaigns and data if we ever stop working together.",
+  },
 ];
 
 const SVC = {
@@ -304,6 +324,27 @@ export default function GoogleAdsAgencyLebanon() {
           <div>
             <PriceBlock plans={PLANS} notes={PRICE_NOTES} waText={WA_TEXT} />
           </div>
+        </div>
+      </section>
+
+      {/* FIRST MONTH */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              What you get in <span className="text-brand">the first month.</span>
+            </h2>
+          </FadeUp>
+          <FadeUp>
+            <ul className="space-y-3 text-[16.5px] leading-relaxed text-muted">
+              {FIRST.map((w) => (
+                <li key={w} className="flex gap-3">
+                  <span aria-hidden className="text-brand">✓</span>
+                  <span>{w}</span>
+                </li>
+              ))}
+            </ul>
+          </FadeUp>
         </div>
       </section>
 

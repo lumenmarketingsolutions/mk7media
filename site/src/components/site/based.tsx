@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Globe } from "./globe";
 import { RevealHeading, FadeUp } from "./reveal";
 
@@ -12,6 +13,16 @@ export function Based() {
             <p className="lede mt-6 max-w-[38ch]">
               Our team lives and works in Beirut. Our clients stretch from
               Toronto to Dubai to Sydney.
+            </p>
+            <p className="mt-5 max-w-[46ch] text-[15px] leading-relaxed text-muted">
+              In Lebanon, we run a{" "}
+              <Link href="/meta-ads-agency-lebanon" className="text-text underline decoration-line underline-offset-4 hover:decoration-text">Meta ads agency</Link>,{" "}
+              <Link href="/google-ads-agency-lebanon" className="text-text underline decoration-line underline-offset-4 hover:decoration-text">Google Ads agency</Link>,{" "}
+              <Link href="/social-media-marketing-lebanon" className="text-text underline decoration-line underline-offset-4 hover:decoration-text">social media agency</Link>{" "}
+              and{" "}
+              <Link href="/geo-services-lebanon" className="text-text underline decoration-line underline-offset-4 hover:decoration-text">GEO services in Lebanon</Link>{" "}
+              for local businesses, as a{" "}
+              <Link href="/marketing-agency-lebanon" className="text-text underline decoration-line underline-offset-4 hover:decoration-text">digital marketing agency in Lebanon</Link>.
             </p>
             <dl className="mt-12 grid max-w-sm grid-cols-2 gap-y-6 border-t border-line pt-8 text-[14px]">
               <div>

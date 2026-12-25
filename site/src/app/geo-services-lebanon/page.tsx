@@ -11,9 +11,9 @@ import type { Part } from "@/lib/services";
 const PATH = "/geo-services-lebanon";
 
 export const metadata: Metadata = {
-  title: { absolute: "GEO Services in Lebanon: Get Found in ChatGPT and AI Search" },
+  title: { absolute: "GEO Services in Lebanon: Get Recommended by ChatGPT and AI Search" },
   description:
-    "GEO (generative engine optimisation) in Lebanon from MK7 Media. Get your business recommended by ChatGPT, Perplexity, Gemini and Google AI Overviews.",
+    "GEO services in Lebanon from MK7 Media: get your business found and recommended by ChatGPT, Perplexity, Gemini and Google AI Overviews.",
   alternates: { canonical: PATH, languages: { en: PATH, ar: `/ar${PATH}`, fr: `/fr${PATH}`, "x-default": PATH } },
 };
 
@@ -77,6 +77,14 @@ const SOURCES = [
   { n: "Forums and social profiles", l: "Discussions, social media bios and LinkedIn pages. Consistent names, links and descriptions help tools connect all of them to the same business." },
 ];
 
+const FIRST = [
+  "A written check of what ChatGPT, Perplexity, Gemini and Google say about you and your competitors",
+  "Your business facts made consistent across your website, Google Business Profile and directories",
+  "Answer-first pages for the questions your buyers ask AI tools",
+  "Schema markup and an llms.txt file added to your site",
+  "A short plan for profiles and mentions on sites AI tools read"
+];
+
 const FAQ = [
   {
     q: "What is GEO?",
@@ -113,6 +121,18 @@ const FAQ = [
   {
     q: "Do you do GEO in Arabic too?",
     a: "Yes. We can publish your key facts and answers in Arabic and English, so you show up whichever language buyers use.",
+  },
+  {
+    q: "Which AI tools do you optimise for?",
+    a: "ChatGPT, Perplexity, Gemini and Google AI Overviews. The work is the same for all of them: clear facts, answer-first pages and structured data that these tools can read and quote.",
+  },
+  {
+    q: "Is GEO worth it for a local business in Lebanon?",
+    a: "If your buyers ask AI tools for recommendations, such as a clinic, an agency or a supplier, yes. It also helps normal Google search, because the same clear pages and facts serve both.",
+  },
+  {
+    q: "What do you need from me to start GEO?",
+    a: "Your website access, your Google Business Profile details and a short call about your services and the areas you serve. We handle the rest.",
   },
 ];
 
@@ -277,6 +297,27 @@ export default function GeoServicesLebanon() {
               </Cta>
             </FadeUp>
           </div>
+        </div>
+      </section>
+
+      {/* FIRST MONTH */}
+      <section className="border-t border-line-soft py-16 md:py-20">
+        <div className="wrap grid gap-10 md:grid-cols-[1fr_1.4fr] md:gap-20">
+          <FadeUp>
+            <h2 className="h-section max-w-[14ch]">
+              What you get in <span className="text-brand">the first month.</span>
+            </h2>
+          </FadeUp>
+          <FadeUp>
+            <ul className="space-y-3 text-[16.5px] leading-relaxed text-muted">
+              {FIRST.map((w) => (
+                <li key={w} className="flex gap-3">
+                  <span aria-hidden className="text-brand">✓</span>
+                  <span>{w}</span>
+                </li>
+              ))}
+            </ul>
+          </FadeUp>
         </div>
       </section>
 

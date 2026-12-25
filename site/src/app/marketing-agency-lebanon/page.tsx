@@ -10,7 +10,7 @@ import { CITIES, cityPath } from "@/lib/countries";
 /* Landing page for "marketing agency in Lebanon" searches. Linked from the footer and the sitemap. */
 
 export const metadata: Metadata = {
-  title: { absolute: "Marketing Agency in Lebanon: Digital Marketing in Beirut" },
+  title: { absolute: "Digital Marketing Agency in Lebanon: Marketing in Beirut" },
   description:
     "MK7 Media is a digital marketing agency in Beirut, Lebanon: Meta and Google ads, SEO, websites, Shopify stores and WhatsApp sales tracking.",
   alternates: {
@@ -66,6 +66,10 @@ const SECTORS = [
 ];
 
 const FAQ_LB = [
+  {
+    q: "What is a digital marketing agency in Lebanon?",
+    a: "A digital marketing agency in Lebanon plans and runs the online side of selling: Meta and Google ads, SEO, social media content, websites and the follow up on WhatsApp. MK7 Media does all of these from Beirut, so one team is responsible for the result.",
+  },
   {
     q: "What does a marketing agency in Lebanon do for my business?",
     a: "We find your customers and turn them into sales: Meta and Google ads, a website or Shopify store that converts, WhatsApp follow up, and the tracking that shows which ads actually sell.",
@@ -131,10 +135,10 @@ export default function MarketingAgencyLebanon() {
           <FadeUp instant>
             <p className="eyebrow">Beirut, Lebanon</p>
           </FadeUp>
-          <RevealHeading as="h1" onView={false} delay={0.1} className="h-display mt-5 max-w-[15ch]" parts={["Marketing agency", { t: "in Lebanon.", accent: true }]} />
+          <RevealHeading as="h1" onView={false} delay={0.1} className="h-display mt-5 max-w-[15ch]" parts={["Digital marketing agency", { t: "in Lebanon.", accent: true }]} />
           <FadeUp instant delay={0.4}>
             <p className="lede mt-6 max-w-[48ch]">
-              MK7 Media is the number 1 marketing agency in Lebanon for brands that want sales, not likes. Ads, websites, WhatsApp and the systems
+              MK7 Media is the number 1 digital marketing agency in Lebanon for brands that want sales, not likes. Ads, websites, WhatsApp and the systems
               behind them, run by one team in Beirut.
             </p>
           </FadeUp>

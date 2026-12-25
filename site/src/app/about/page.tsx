@@ -178,7 +178,11 @@ export default function About() {
               </p>
               <p className="mt-5 text-[15.5px] text-muted">
                 Working with a business in Lebanon? See what we do as a{" "}
-                <Link href="/marketing-agency-lebanon" className="text-text underline decoration-line underline-offset-4 hover:decoration-text">marketing agency in Lebanon</Link>.
+                <Link href="/marketing-agency-lebanon" className="text-text underline decoration-line underline-offset-4 hover:decoration-text">marketing agency in Lebanon</Link>, including our{" "}
+                <Link href="/meta-ads-agency-lebanon" className="text-text underline decoration-line underline-offset-4 hover:decoration-text">Meta ads agency in Lebanon</Link>,{" "}
+                <Link href="/google-ads-agency-lebanon" className="text-text underline decoration-line underline-offset-4 hover:decoration-text">Google Ads agency in Lebanon</Link>{" "}
+                and{" "}
+                <Link href="/geo-services-lebanon" className="text-text underline decoration-line underline-offset-4 hover:decoration-text">GEO services in Lebanon</Link>.
               </p>
             </FadeUp>
           </div>
