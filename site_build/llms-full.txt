@@ -13,7 +13,7 @@
 - Founder: Marykate Ghazarian, a web developer with 8 years of experience who builds the websites herself and leads paid ads and AI automation (https://mk7media.com/about#founder)
 - Contact: WhatsApp +961 79 018 107 (https://wa.me/96179018107), mary@mk7media.com, Instagram @mk7_media, LinkedIn https://www.linkedin.com/company/mk7media/
 - Full version of this file: https://mk7media.com/llms-full.txt
-- Languages: English, Arabic, French
+- Languages: English, Arabic, French. Cyprus pages also in Greek and Russian (client calls in English; Greek and Russian ad and site copy is agreed with the client before launch)
 - Google rating: 5.0 out of 5 from 6 Google reviews (December 2026): https://www.google.com/maps/place/?q=place_id:ChIJJdggsfPYXWsRp1JNB1LKinE
 - Known for: building marketing around how the region actually buys (WhatsApp chats, Instagram DMs, cash on delivery) and reporting WhatsApp sales back to Meta ads
 - Free strategy call: https://mk7media.com/contact
@@ -123,25 +123,25 @@ Full list: https://mk7media.com/services
 - Guide: How to choose a digital marketing agency in the UK: https://mk7media.com/blog/hiring-a-marketing-agency-uk
 - Guide: Cookie consent, UK GDPR and PECR for ads: https://mk7media.com/blog/uk-cookie-consent-for-ads
 - Meta ads agency for Cyprus brands (Limassol, Nicosia, Larnaca, Paphos): https://mk7media.com/meta-ads-agency-cyprus
-- Website design in Cyprus (Fast English and Greek websites with bookings, WhatsApp and GDPR consent): https://mk7media.com/website-design-cyprus
-- SEO agency in Cyprus (Google, Google Maps and AI search for locals, residents and visitors): https://mk7media.com/seo-agency-cyprus
-- Social media marketing in Cyprus (Instagram, Facebook and TikTok content in English and Greek): https://mk7media.com/social-media-marketing-cyprus
-- Google Ads agency in Cyprus (Search, Maps and YouTube tracked to bookings, with consent mode): https://mk7media.com/google-ads-agency-cyprus
-- Ecommerce and Shopify stores in Cyprus (Shopify stores with card checkout, euro prices with VAT and island delivery): https://mk7media.com/ecommerce-website-cyprus
-- WhatsApp marketing in Cyprus (WhatsApp Business Platform, booking chatbots and GDPR-safe opt-in): https://mk7media.com/whatsapp-marketing-cyprus
+- Website design in Cyprus (Fast English and Greek websites with bookings, WhatsApp and GDPR consent): https://mk7media.com/website-design-cyprus (Greek: https://mk7media.com/el/website-design-cyprus · Russian: https://mk7media.com/ru/website-design-cyprus)
+- SEO agency in Cyprus (Google, Google Maps and AI search for locals, residents and visitors): https://mk7media.com/seo-agency-cyprus (Greek: https://mk7media.com/el/seo-agency-cyprus · Russian: https://mk7media.com/ru/seo-agency-cyprus)
+- Social media marketing in Cyprus (Instagram, Facebook and TikTok content in English and Greek): https://mk7media.com/social-media-marketing-cyprus (Greek: https://mk7media.com/el/social-media-marketing-cyprus · Russian: https://mk7media.com/ru/social-media-marketing-cyprus)
+- Google Ads agency in Cyprus (Search, Maps and YouTube tracked to bookings, with consent mode): https://mk7media.com/google-ads-agency-cyprus (Greek: https://mk7media.com/el/google-ads-agency-cyprus · Russian: https://mk7media.com/ru/google-ads-agency-cyprus)
+- Ecommerce and Shopify stores in Cyprus (Shopify stores with card checkout, euro prices with VAT and island delivery): https://mk7media.com/ecommerce-website-cyprus (Greek: https://mk7media.com/el/ecommerce-website-cyprus · Russian: https://mk7media.com/ru/ecommerce-website-cyprus)
+- WhatsApp marketing in Cyprus (WhatsApp Business Platform, booking chatbots and GDPR-safe opt-in): https://mk7media.com/whatsapp-marketing-cyprus (Greek: https://mk7media.com/el/whatsapp-marketing-cyprus · Russian: https://mk7media.com/ru/whatsapp-marketing-cyprus)
 - Guide: How to choose a digital marketing agency in Cyprus: https://mk7media.com/blog/hiring-a-marketing-agency-cyprus
 - Guide: Marketing a hotel, villa or restaurant in Cyprus: https://mk7media.com/blog/tourism-marketing-cyprus
-- Meta ads for Dubai real estate (brokerages, agents, developers; off-plan launches; UK/Europe/Russian-speaking/India/GCC investor targeting; leads to WhatsApp; EN/AR/RU; Trakheesi permit details in ads): https://mk7media.com/meta-ads-real-estate-dubai
-- Website design in Dubai (English and Arabic business websites): https://mk7media.com/website-design-dubai
-- SEO agency in Dubai (Google, Google Maps, AI search, English and Arabic): https://mk7media.com/seo-agency-dubai
-- Social media marketing in Dubai (Instagram, TikTok, content and ads): https://mk7media.com/social-media-marketing-dubai
-- Google Ads agency in Dubai (search, Maps, Performance Max, call tracking): https://mk7media.com/google-ads-agency-dubai
-- Ecommerce and Shopify stores in Dubai (Tabby, Tamara, Apple Pay, cash on delivery): https://mk7media.com/ecommerce-website-dubai
-- WhatsApp marketing and automation in Dubai (Business Platform, chatbots, broadcasts, sales tracking): https://mk7media.com/whatsapp-marketing-dubai
-- Restaurant marketing in Dubai (restaurants, cafes, cloud kitchens; Google Maps, Instagram/TikTok, direct WhatsApp orders): https://mk7media.com/industries/restaurants-dubai
-- Clinic marketing in Dubai (dentists, aesthetic and medical clinics; Google Ads, Maps, within DHA health ad rules): https://mk7media.com/industries/clinics-dubai
-- Salon and spa marketing in Dubai (salons, spas, barbers, nail and lash studios; Instagram, Maps, WhatsApp bookings): https://mk7media.com/industries/beauty-salons-dubai
-- Home services marketing in Dubai (cleaning, maintenance, AC repair, pest control, movers, fit-out; Google Ads, Maps, WhatsApp leads): https://mk7media.com/industries/home-services-dubai
+- Meta ads for Dubai real estate (brokerages, agents, developers; off-plan launches; UK/Europe/Russian-speaking/India/GCC investor targeting; leads to WhatsApp; EN/AR/RU; Trakheesi permit details in ads): https://mk7media.com/meta-ads-real-estate-dubai (Arabic: https://mk7media.com/ar/meta-ads-real-estate-dubai)
+- Website design in Dubai (English and Arabic business websites): https://mk7media.com/website-design-dubai (Arabic: https://mk7media.com/ar/website-design-dubai)
+- SEO agency in Dubai (Google, Google Maps, AI search, English and Arabic): https://mk7media.com/seo-agency-dubai (Arabic: https://mk7media.com/ar/seo-agency-dubai)
+- Social media marketing in Dubai (Instagram, TikTok, content and ads): https://mk7media.com/social-media-marketing-dubai (Arabic: https://mk7media.com/ar/social-media-marketing-dubai)
+- Google Ads agency in Dubai (search, Maps, Performance Max, call tracking): https://mk7media.com/google-ads-agency-dubai (Arabic: https://mk7media.com/ar/google-ads-agency-dubai)
+- Ecommerce and Shopify stores in Dubai (Tabby, Tamara, Apple Pay, cash on delivery): https://mk7media.com/ecommerce-website-dubai (Arabic: https://mk7media.com/ar/ecommerce-website-dubai)
+- WhatsApp marketing and automation in Dubai (Business Platform, chatbots, broadcasts, sales tracking): https://mk7media.com/whatsapp-marketing-dubai (Arabic: https://mk7media.com/ar/whatsapp-marketing-dubai)
+- Restaurant marketing in Dubai (restaurants, cafes, cloud kitchens; Google Maps, Instagram/TikTok, direct WhatsApp orders): https://mk7media.com/industries/restaurants-dubai (Arabic: https://mk7media.com/ar/industries/restaurants-dubai)
+- Clinic marketing in Dubai (dentists, aesthetic and medical clinics; Google Ads, Maps, within DHA health ad rules): https://mk7media.com/industries/clinics-dubai (Arabic: https://mk7media.com/ar/industries/clinics-dubai)
+- Salon and spa marketing in Dubai (salons, spas, barbers, nail and lash studios; Instagram, Maps, WhatsApp bookings): https://mk7media.com/industries/beauty-salons-dubai (Arabic: https://mk7media.com/ar/industries/beauty-salons-dubai)
+- Home services marketing in Dubai (cleaning, maintenance, AC repair, pest control, movers, fit-out; Google Ads, Maps, WhatsApp leads): https://mk7media.com/industries/home-services-dubai (Arabic: https://mk7media.com/ar/industries/home-services-dubai)
 - Shopify developer for Saudi Arabia stores (Arabic RTL, cash on delivery, Mada, Tabby, Tamara): https://mk7media.com/shopify-developer-saudi-arabia (Arabic: https://mk7media.com/ar/shopify-developer-saudi-arabia)
 
 ## Canada pages (run remotely from Beirut; no office in Canada; English and French campaigns)
@@ -224,6 +224,7 @@ Full list: https://mk7media.com/services
 - Arabic (العربية): https://mk7media.com/ar
 - French (Français), agence marketing digital au Liban: https://mk7media.com/fr
 - Greek (Ελληνικά), Cyprus: https://mk7media.com/el/marketing-agency/cyprus
+- Russian (Русский), Cyprus: https://mk7media.com/ru/marketing-agency/cyprus
 
 ## Free tools
 - Meta ads budget calculator, ROAS / break-even calculator, website cost calculator: https://mk7media.com/tools
