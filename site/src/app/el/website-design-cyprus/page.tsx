@@ -8,7 +8,7 @@ const d = CYPRUS_EL["website-design-cyprus"];
 export const metadata: Metadata = {
   title: { absolute: d.title },
   description: d.description,
-  alternates: { canonical: d.path, languages: { en: "/website-design-cyprus", el: d.path, "x-default": "/website-design-cyprus" } },
+  alternates: { canonical: d.path, languages: { en: "/website-design-cyprus", el: d.path, ru: "/ru/website-design-cyprus", "x-default": "/website-design-cyprus" } },
 };
 
 export default function Page() {

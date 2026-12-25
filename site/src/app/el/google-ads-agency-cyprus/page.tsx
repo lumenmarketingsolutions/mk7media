@@ -8,7 +8,7 @@ const d = CYPRUS_EL["google-ads-agency-cyprus"];
 export const metadata: Metadata = {
   title: { absolute: d.title },
   description: d.description,
-  alternates: { canonical: d.path, languages: { en: "/google-ads-agency-cyprus", el: d.path, "x-default": "/google-ads-agency-cyprus" } },
+  alternates: { canonical: d.path, languages: { en: "/google-ads-agency-cyprus", el: d.path, ru: "/ru/google-ads-agency-cyprus", "x-default": "/google-ads-agency-cyprus" } },
 };
 
 export default function Page() {

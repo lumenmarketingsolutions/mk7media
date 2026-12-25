@@ -8,7 +8,7 @@ const d = CYPRUS_EL["whatsapp-marketing-cyprus"];
 export const metadata: Metadata = {
   title: { absolute: d.title },
   description: d.description,
-  alternates: { canonical: d.path, languages: { en: "/whatsapp-marketing-cyprus", el: d.path, "x-default": "/whatsapp-marketing-cyprus" } },
+  alternates: { canonical: d.path, languages: { en: "/whatsapp-marketing-cyprus", el: d.path, ru: "/ru/whatsapp-marketing-cyprus", "x-default": "/whatsapp-marketing-cyprus" } },
 };
 
 export default function Page() {

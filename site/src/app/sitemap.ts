@@ -67,13 +67,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...GULF_AR.map((p) => ({ url: `${BASE}/ar${p}`, lastModified: at(`/ar${p}`), priority: 0.8 })),
     // Greek versions of the Cyprus service pages (2026-12-25)
     ...["/website-design-cyprus", "/seo-agency-cyprus", "/social-media-marketing-cyprus", "/google-ads-agency-cyprus", "/ecommerce-website-cyprus", "/whatsapp-marketing-cyprus"].map((p) => ({ url: `${BASE}/el${p}`, lastModified: changed("src/lib/cyprus-el.json", `src/app/el${p}/page.tsx`), priority: 0.8 })),
+    // Russian versions of the Cyprus service pages (2026-12-25)
+    ...["/website-design-cyprus", "/seo-agency-cyprus", "/social-media-marketing-cyprus", "/google-ads-agency-cyprus", "/ecommerce-website-cyprus", "/whatsapp-marketing-cyprus"].map((p) => ({ url: `${BASE}/ru${p}`, lastModified: changed("src/lib/cyprus-ru.json", `src/app/ru${p}/page.tsx`), priority: 0.8 })),
     // French versions of the Lebanon pages
     { url: `${BASE}/fr`, lastModified: at("/fr"), priority: 0.8 },
     ...[...LANDING, ...LANDING_EN, "/email-sms-marketing-lebanon"].map((p) => ({ url: `${BASE}/fr${p}`, lastModified: at(`/fr${p}`), priority: 0.8 })),
     { url: `${BASE}/fr/meta-ads-agency-canada`, lastModified: at("/fr/meta-ads-agency-canada"), priority: 0.8 },
     { url: `${BASE}/fr/shopify-developer-canada`, lastModified: at("/fr/shopify-developer-canada"), priority: 0.8 },
     // Country pages (English, Arabic for the Gulf, Greek for Cyprus)
-    ...(["en", "ar", "el", "ro"] as Locale[]).flatMap((l) =>
+    ...(["en", "ar", "el", "ro", "ru"] as Locale[]).flatMap((l) =>
       COUNTRIES[l].map((c) => ({
         url: `${BASE}${countryPath(l, c.slug)}`,
         lastModified: changed(`src/lib/countries/${l}.json`, COUNTRY_TEMPLATE),

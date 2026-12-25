@@ -8,7 +8,7 @@ const d = CYPRUS_EL["seo-agency-cyprus"];
 export const metadata: Metadata = {
   title: { absolute: d.title },
   description: d.description,
-  alternates: { canonical: d.path, languages: { en: "/seo-agency-cyprus", el: d.path, "x-default": "/seo-agency-cyprus" } },
+  alternates: { canonical: d.path, languages: { en: "/seo-agency-cyprus", el: d.path, ru: "/ru/seo-agency-cyprus", "x-default": "/seo-agency-cyprus" } },
 };
 
 export default function Page() {

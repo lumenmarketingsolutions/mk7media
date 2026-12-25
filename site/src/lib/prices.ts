@@ -4,7 +4,7 @@ import type { Plan } from "@/components/site/price-block";
    so every country page (and its translations) shows the same prices. The Lebanon pages keep their own copies
    of the same numbers. Non-English text is listed in INTL-PRICE-REVIEW.md for a native speaker to check. */
 
-export type PriceLang = "en" | "ar" | "fr" | "el" | "ro";
+export type PriceLang = "en" | "ar" | "fr" | "el" | "ro" | "ru";
 
 export const PRICE = {
   website: [300, 500, 1000],
@@ -29,6 +29,7 @@ const MONTH: Record<PriceLang, Pick<Plan, "unit" | "monthly">> = {
   fr: { unit: "/mois", monthly: true },
   el: { unit: "/μήνα", monthly: true },
   ro: { unit: "/lună", monthly: true },
+  ru: { unit: "/мес.", monthly: true },
 };
 
 const T = {
@@ -154,6 +155,30 @@ const T = {
     budget: (p: string) => `Bugetul de reclame se plătește direct către ${p}, separat de onorariul nostru de administrare.`,
     which: "Nu știți ce pachet vi se potrivește? Scrieți-ne pe WhatsApp ce vindeți și cam câte produse aveți, și vă recomandăm pachetul potrivit.",
   },
+  ru: {
+    web: ["До 200 товаров", "Большой каталог", "Без ограничений + сопровождение"],
+    shopifyPrefix: "Магазин Shopify: ",
+    webF: ["Сайт или интернет-магазин до 200 товаров", "Для каталогов больше 200 товаров", "Без ограничения по количеству товаров", "3 месяца сопровождения сайта включены"],
+    ads: "Ведение рекламы",
+    adsF: ["Планирование, запуск и ведение кампаний", "Регулярное тестирование новых объявлений", "Еженедельный отчёт о расходах, стоимости результата и продажах"],
+    seo: ["Настройка SEO", "разово", "Оплачивается один раз, в начале работы", "Ежемесячное SEO", "Постоянная работа над SEO после настройки"],
+    social: ["Ведение соцсетей", "Статичные посты и stories", "Контент: 7 видео", "7 видео", "Контент: 13 видео", "13 видео"],
+    ov: {
+      from: "От",
+      web: "Сайт или интернет-магазин",
+      webF: ["$300: до 200 товаров", "$500: большой каталог", "$1.000: без ограничений + 3 месяца сопровождения сайта"],
+      adsF: ["Реклама в Meta, Google, TikTok или Snapchat", "Рекламный бюджет оплачивается отдельно, напрямую платформе"],
+      seo: "SEO",
+      seoUnit: "настройка",
+      seoExtra: "+ $300/мес.",
+      seoF: ["Разовая настройка, затем ежемесячное SEO"],
+      video: "Видеоконтент",
+      videoF: ["7 видео: $700", "13 видео: $1.200"],
+    },
+    usd: "Цены в долларах США, одинаковые во всех странах, где мы работаем.",
+    budget: (p: string) => `Рекламный бюджет вы оплачиваете напрямую ${p}, отдельно от нашей оплаты за ведение.`,
+    which: "Не знаете, какой пакет вам подходит? Напишите нам в WhatsApp, что вы продаёте и примерно сколько у вас товаров, и мы подскажем подходящий пакет.",
+  },
 } as const;
 
 /* Website or online store packages ($300 / $500 / $1,000). shopify adds "Shopify store: " to the names. */
@@ -250,4 +275,5 @@ export const PRICE_LABELS: Record<PriceLang, { waLabel: string; emailLabel: stri
   fr: { waLabel: "Écrivez-nous sur WhatsApp", emailLabel: "Ou envoyez une demande par courriel" },
   el: { waLabel: "Στείλτε μας μήνυμα στο WhatsApp", emailLabel: "Ή στείλτε μας email" },
   ro: { waLabel: "Scrieți-ne pe WhatsApp", emailLabel: "Sau trimiteți-ne un e-mail" },
+  ru: { waLabel: "Написать нам в WhatsApp", emailLabel: "Или отправьте запрос по email" },
 };

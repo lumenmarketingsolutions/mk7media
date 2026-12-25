@@ -6,6 +6,7 @@ import { SITE, CTA_HREF, CTA_LABEL } from "@/lib/site";
 import { PriceBlock, offerSchema } from "@/components/site/price-block";
 import { DUBAI_PAGES, DUBAI_BUSINESSES, type DubaiPage } from "@/lib/dubai";
 import { ElShell } from "@/app/el/_components/el-shell";
+import { RuShell } from "@/app/ru/_components/ru-shell";
 import { PRICE_LABELS } from "@/lib/prices";
 
 /* One template for the city service pages (Dubai in lib/dubai.ts, Doha/Qatar in lib/qatar.ts).
@@ -49,18 +50,26 @@ const stepsEl = (place: string, langs = "στα ελληνικά και στα �
   { n: "Αναφορές και βελτίωση", l: "Εβδομαδιαία ενημέρωση με απλά λόγια μέσω email ή WhatsApp, και αλλαγές με βάση ό,τι φέρνει πελάτες." },
 ];
 
+const stepsRu = (place: string, langs = "на нужных вам языках") => [
+  { n: "Стратегический звонок", l: `Видеозвонок о вашем бизнесе, ваших клиентах ${place} и о том, какой результат вы считаете хорошим.` },
+  { n: "План и цена", l: "Письменный план с задачами, сроками и понятной ценой за нашу работу, до начала проекта." },
+  { n: "Запуск", l: `Мы настраиваем всё в ваших собственных аккаунтах, ${langs}, и проверяем аналитику перед запуском.` },
+  { n: "Отчёты и улучшения", l: "Еженедельные отчёты простыми словами по email или в WhatsApp и изменения на основе того, что приносит клиентов." },
+];
+
 /* Interface words for the Greek pages (lang="el"). Page copy itself comes from the data. */
 const UI = {
   en: { by: "By", founder: "founder of MK7 Media", updated: "Updated", step: "Step", biz: "Businesses we work with", read: ["Keep", "reading."], ours: "Our services", home: "Home", cta: CTA_LABEL },
   el: { by: "Από τη", founder: "ιδρύτρια της MK7 Media", updated: "Ενημέρωση", step: "Βήμα", biz: "Επιχειρήσεις με τις οποίες συνεργαζόμαστε", read: ["Διαβάστε", "επίσης."], ours: "Οι υπηρεσίες μας", home: "Αρχική", cta: "Κλείστε δωρεάν κλήση στρατηγικής" },
+  ru: { by: "Автор:", founder: "основательница MK7 Media", updated: "Обновлено", step: "Шаг", biz: "С кем мы работаем", read: ["Читайте", "также."], ours: "Наши услуги", home: "Главная", cta: "Записаться на бесплатную консультацию" },
 };
 
-export function DubaiService({ d, area = DUBAI_AREA, lang = "en", enHref }: { d: DubaiPage; area?: ServiceArea; lang?: "en" | "el"; enHref?: string }) {
+export function DubaiService({ d, area = DUBAI_AREA, lang = "en", enHref }: { d: DubaiPage; area?: ServiceArea; lang?: "en" | "el" | "ru"; enHref?: string }) {
   const links = d.links;
   const t = UI[lang];
-  const STEPS = lang === "el" ? stepsEl(area.inPlace, area.langs) : steps(area.inPlace, area.langs);
+  const STEPS = lang === "el" ? stepsEl(area.inPlace, area.langs) : lang === "ru" ? stepsRu(area.inPlace, area.langs) : steps(area.inPlace, area.langs);
   const Wrap = ({ children }: { children: React.ReactNode }) =>
-    lang === "el" ? <ElShell enHref={enHref ?? "/"}>{children}</ElShell> : <Shell>{children}</Shell>;
+    lang === "el" ? <ElShell enHref={enHref ?? "/"}>{children}</ElShell> : lang === "ru" ? <RuShell enHref={enHref ?? "/"}>{children}</RuShell> : <Shell>{children}</Shell>;
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
@@ -104,7 +113,7 @@ export function DubaiService({ d, area = DUBAI_AREA, lang = "en", enHref }: { d:
               {d.lede}
             </p>
             <p className="mt-5 text-[13.5px] text-faint">
-              {t.by} <Link href="/about#founder" className="underline decoration-line underline-offset-4 hover:text-text">Marykate Ghazarian</Link>, {t.founder} · {t.updated} {lang === "el" ? "25 Δεκεμβρίου 2026" : UPDATED}
+              {t.by} <Link href="/about#founder" className="underline decoration-line underline-offset-4 hover:text-text">Marykate Ghazarian</Link>, {t.founder} · {t.updated} {lang === "el" ? "25 Δεκεμβρίου 2026" : lang === "ru" ? "25 декабря 2026" : UPDATED}
             </p>
           </FadeUp>
           <FadeUp instant delay={0.55} className="mt-10 w-full max-w-[340px] md:w-auto md:max-w-none">
@@ -204,7 +213,7 @@ export function DubaiService({ d, area = DUBAI_AREA, lang = "en", enHref }: { d:
             </FadeUp>
             {d.plans && d.waText ? (
               <div className="mt-8">
-                <PriceBlock plans={d.plans} notes={d.priceNotes} waText={d.waText} {...(lang === "el" ? PRICE_LABELS.el : {})} />
+                <PriceBlock plans={d.plans} notes={d.priceNotes} waText={d.waText} {...(lang !== "en" ? PRICE_LABELS[lang] : {})} />
               </div>
             ) : (
               <FadeUp delay={0.1} className="mt-8 w-full max-w-[340px] md:w-auto md:max-w-none">
